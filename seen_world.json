@@ -1,13 +1,4 @@
 [
-  "skip:https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case?traffic_source=rss",
-  "title:Суд в Израиле порекомендовал закрыть дело против премьер-министра Биньямина Нетаньяху",
-  "skip:https://www.interfax.ru/russia/1131433",
-  "skip:https://www.rbc.ru/rbcfreenews/6b073bb78170a56894d9c20e",
-  "https://www.kommersant.ru/doc/9130775",
-  "title:Владимир Путин и Касым-Жомарт Токаев провели переговоры в Кремле",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28355675",
-  "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
   "title:В Каире в результате ДТП с бензовозом погибли 30 человек",
   "skip:https://www.interfax.ru/world/1131442",
   "https://www.rbc.ru/rbcfreenews/6b0755ca9144335a03e80529",
@@ -998,5 +989,14 @@
   "skip:https://www.rbc.ru/rbcfreenews/6b0b3e55de41e7576bd4a9dc",
   "skip:https://ria.ru/20261128/aeroport-2134665550.html",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
-  "title:У побережья Южной Калифорнии зафиксировано землетрясение магнитудой 5,0"
+  "title:У побережья Южной Калифорнии зафиксировано землетрясение магнитудой 5,0",
+  "skip:https://tass.ru/sport/28365595",
+  "skip:https://ria.ru/20261129/kubok-2134670256.html",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlVEd0diZS00MEE4TWNNUDBqa2VtdWtjdUNBQTk5MEw1RXpiT0h3Um9DekN0UmNaNW9faURrQzc1eFo5UUxCUUJIRGw3QkRhcHFiMFpDZnlIZHBJVUo5UXdkU3dZZ1UtQ1h1M0pSelc2M01DcWh3MTVJZEFWRjFjOWxXa2pEY3FoUlVLMnhsUEE0cVQzQjUzeHd2UFRkbldicEUyYkRlUGhPSUpLbmdNSzZGUkNxUQ?oc=5",
+  "title:«Палмейрас» в четвертый раз выиграл Кубок Либертадорес",
+  "skip:https://tass.ru/ekonomika/28365599",
+  "skip:https://tass.ru/ekonomika/28365569",
+  "skip:https://www.interfax.ru/moscow/1132049",
+  "https://ria.ru/20261129/ogranicheniya-2134670560.html",
+  "title:В аэропортах Шереметьево и ряда городов введены временные ограничения"
 ]

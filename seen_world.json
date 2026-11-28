@@ -1,15 +1,4 @@
 [
-  "skip:https://www.rbc.ru/politics/25/11/2026/6b07385df8262f45047c55a0",
-  "skip:https://ria.ru/20261125/putin-2133988802.html",
-  "https://ria.ru/20261125/ukraina-2133996586.html",
-  "title:Спецпосланник США Джаред Кушнер сделал ряд заявлений об урегулировании конфликта на Украине и перспективах диалога",
-  "skip:https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEhpcnZZbkFLdDdZb1VrR2laRkJMMUxDYi1FZHZPOUo0LVpBdl9wUUlXMG1Ealh0eHJOU0o3Q0JSOFU4LXVlcWgyUDd6bDVLa2ZNWGY2aWVId0pnYlNNaHkzSkw2YzdEN3dMN0hGUzNZRktJekRLQWZIbmk5d2lrTElCeXZSV1IxUi0yamFWZzJsUQ?oc=5",
-  "skip:https://news.google.com/rss/articles/CBMivgFBVV95cUxQek1Ma05abHVBcXY5WHhUQWpvTUJKZl82T0xDWjVqc2dqdDRvdnMtNFFRLUhHdFgtU3d4eEFnd3UycFdxMTF5d3N2U010UGRuR3NPU2VHQzYzeGd1dndCSlVPWjJkeUZGZUpzcXQyM3h4aXZHRGl4eS1kV3NUVjhfYVYyZExXVnVMQmoxWGV4TUYzRFNCZHQ1YnNWMFJ3QzZweUY0SXFDeko3YnFILURaUmVvNGVqd1RkMFlfZEhB?oc=5",
-  "https://www.rbc.ru/rbcfreenews/6b07369ac11784054f5f3522",
-  "title:В Египте в результате ДТП и возгорания бензовоза погибли 30 человек",
-  "skip:https://www.france24.com/en/us-unveils-proposed-tariffs-on-major-partners-including-eu-and-china",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWJ0MDE3ZEJzV2tVdThRbXdzcGxXN0phLUpNTHAyVWlEQV9JNzVUWlpsRXp6ZHFTNnY1dnpKMHJjNExkUnZxTlRXdzZNTUFOeXhkUTk5XzF0ZW55b1lZcnhJYTkyYUt5N1lvdm5TZ3QyZDh5UkNsVmtHMmhuNm5xcGc3VmVUcV9fellldEtWcTdaYWJpRUlBcm5R?oc=5",
-  "title:США предложили ввести новые пошлины в отношении ЕС, Китая и других стран",
   "skip:https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
   "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case?traffic_source=rss",
   "title:Суд в Израиле порекомендовал закрыть дело против премьер-министра Биньямина Нетаньяху",
@@ -998,5 +987,16 @@
   "skip:https://www.kommersant.ru/doc/9145141",
   "skip:https://tass.ru/proisshestviya/28365535",
   "https://www.interfax.ru/russia/1132050",
-  "title:В подмосковных Химках загорелся склад на площади 4 тыс. кв. м"
+  "title:В подмосковных Химках загорелся склад на площади 4 тыс. кв. м",
+  "skip:https://tass.ru/proisshestviya/28365575",
+  "skip:https://ria.ru/20261129/pozhar-2134669476.html",
+  "skip:https://tass.ru/proisshestviya/28365563",
+  "skip:https://tass.ru/proisshestviya/28365555",
+  "skip:https://tass.ru/proisshestviya/28365551",
+  "https://www.rbc.ru/society/29/11/2026/6b0b4bea89e85385d5152a16",
+  "title:В подмосковных Химках произошел крупный пожар на складе",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0b3e55de41e7576bd4a9dc",
+  "skip:https://ria.ru/20261128/aeroport-2134665550.html",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
+  "title:У побережья Южной Калифорнии зафиксировано землетрясение магнитудой 5,0"
 ]

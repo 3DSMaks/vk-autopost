@@ -1,14 +1,4 @@
 [
-  "skip:https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3JaTmxlVEkyOG9FXzM3d0dwUEdpV0ZwZk1FUUdZNG45Q0xYMWxaMndSZXNib0NXdDNNN1p3UzI5MnJBRTVhdll0Rm1EamNoMUpYRHg2R2JrcFlqTXFpdE9PeTgtVWktV3YzY012TDMtclByVHpIQnFucGhJbl9CZVlCMXNBb2pLRkxveWhIVEN0eEtUampuVkNRTzhBV1NPVWRnWEswMHlVbjhkeUZSeWVR?oc=5",
-  "https://www.rbc.ru/rbcfreenews/6b075d70c11784054f5f3553",
-  "title:Армия США уничтожила запасы опасного химиката в Айове",
-  "skip:https://www.kommersant.ru/doc/9130801",
-  "https://ria.ru/20261126/parol-2134005992.html",
-  "title:Менеджер паролей 1Password подвергся хакерской атаке",
-  "skip:https://www.aljazeera.com/sports/2026/11/25/malen-and-roma-deny-injury-hit-psg-in-champions-league-draw?traffic_source=rss",
-  "skip:https://www.sport-interfax.ru/1131444",
-  "skip:https://ria.ru/20261126/pszh-roma-2133965117.html",
-  "https://www.france24.com/en/sport/20261125-psg-s-perfect-champions-league-record-ends-as-roma-snatch-2-2-draw-with-late-penalty",
   "title:ПСЖ сыграл вничью с Ромой в матче Лиги чемпионов",
   "skip:https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ1BxUnRfOE9veTNLV19RWTd2aE9zMllwRkFzTDJfekJWNU9NWC1yUVJzVUlGR0Z5VG1KMXBrTWxwSDQ0c2w2T3RGa2IyYWFyS1cwalFtT0poZWJOUU9LeDZzMkxBMTk1LWQ4blMtbWx1SlB6RWZzSEJWMDNtcjIwYUlLVjlPMExqdmxmdVBoaTFJS0k?oc=5",
   "skip:https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
@@ -998,5 +988,15 @@
   "title:Площадь пожара на складе в Химках увеличилась до 7,5 тысячи квадратных метров",
   "skip:https://www.kommersant.ru/doc/9145143",
   "https://ria.ru/20261129/iran-2134671835.html",
-  "title:WP сообщила об использовании Ираном спутникового интернета Starlink"
+  "title:WP сообщила об использовании Ираном спутникового интернета Starlink",
+  "skip:https://www.kommersant.ru/doc/9145148",
+  "skip:https://www.interfax.ru/moscow/1132055",
+  "skip:https://tass.ru/proisshestviya/28365643",
+  "skip:https://ria.ru/20261129/bpla-2134672141.html",
+  "https://www.rbc.ru/rbcfreenews/6b0b6053d561dba2df866fed",
+  "title:Силы ПВО сбили 17 украинских беспилотников на подлете к Москве",
+  "skip:https://ria.ru/20261129/tanker-2134670677.html",
+  "skip:https://www.interfax.ru/world/1132051",
+  "https://www.interfax.ru/world/1132054",
+  "title:Иранский нефтяной танкер подорвался на мине в районе Ормузского пролива"
 ]

@@ -1,15 +1,4 @@
 [
-  "skip:https://www.kommersant.ru/doc/9130777",
-  "skip:https://ria.ru/20261125/kushner-2133996277.html",
-  "skip:https://www.interfax.ru/world/1131438",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28355593",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28355583",
-  "skip:https://www.interfax.ru/world/1131435",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28355575",
-  "skip:https://www.rbc.ru/politics/25/11/2026/6b073d72f8262f45047c55aa",
-  "skip:https://ria.ru/20261125/kushner-2133992725.html",
-  "skip:https://ria.ru/20261125/kushner-2133992575.html",
-  "skip:https://ria.ru/20261125/kushner-2133991940.html",
   "skip:https://www.rbc.ru/politics/25/11/2026/6b07385df8262f45047c55a0",
   "skip:https://ria.ru/20261125/putin-2133988802.html",
   "https://ria.ru/20261125/ukraina-2133996586.html",
@@ -998,5 +987,16 @@
   "title:ФИФА планирует отменить или переименовать Премию мира после присуждения ее Дональду Трампу",
   "skip:https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
   "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-  "title:Коста-Рика запретила въезд спецдокладчику ООН по палестинским территориям Франческе Альбанезе"
+  "title:Коста-Рика запретила въезд спецдокладчику ООН по палестинским территориям Франческе Альбанезе",
+  "skip:https://tass.ru/ekonomika/28365507",
+  "skip:https://www.interfax.ru/moscow/1132047",
+  "skip:https://ria.ru/20261128/rosaviatsiya-2134663314.html",
+  "skip:https://tass.ru/ekonomika/28365467",
+  "https://ria.ru/20261128/sheremetevo-2134666277.html",
+  "title:В аэропорту Шереметьево ввели временные ограничения на полеты",
+  "skip:https://ria.ru/20261129/pozhar-2134667059.html",
+  "skip:https://www.kommersant.ru/doc/9145141",
+  "skip:https://tass.ru/proisshestviya/28365535",
+  "https://www.interfax.ru/russia/1132050",
+  "title:В подмосковных Химках загорелся склад на площади 4 тыс. кв. м"
 ]

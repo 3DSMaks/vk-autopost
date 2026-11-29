@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/sostoyalsya_tsifrovoj_reliz_odissei_kristofera_nolana_mirovye_sbory_filma_prevysili_1_8_mlrd-1891397#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/169994/10-let-do-itaki-i-4-mesyatsa-do-reliza-v-tsifre-odisseyu-kristofera-nolana-teper-mozhno-smotret-doma/",
-  "https://www.igromania.ru/news/169996/remejk-the-legend-of-zelda-ocarina-of-time-stal-samoj-prodavaemoj-igroj-v-roznitse-ssha-v-2026-godu/",
   "title:Ремейк The Legend of Zelda: Ocarina of Time стал самой продаваемой игрой в рознице США в 2026 году",
   "skip:https://www.playground.ru/gta_6/news/subway_vypustila_tematicheskij_sendvich_v_chest_gta_6_no_est_odin_podvoh-1891407#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/subway-is-releasing-a-gta-6-themed-sandwich-but-theres-a-catch",
@@ -998,5 +995,8 @@
   "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\"",
   "skip:https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
   "https://gamemag.ru/news/202341/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-  "title:Rockstar Games не собирается переносить действие Grand Theft Auto за пределы США"
+  "title:Rockstar Games не собирается переносить действие Grand Theft Auto за пределы США",
+  "skip:https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
+  "https://www.igromania.ru/news/170292/razrabotchiki-final-fantasy-xv-pokazali-rolik-k-desyatiletiyu-igryi/",
+  "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры"
 ]

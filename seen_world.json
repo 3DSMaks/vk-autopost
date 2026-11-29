@@ -1,12 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28359213",
-  "skip:https://tass.ru/ekonomika/28359209",
-  "skip:https://www.interfax.ru/russia/1131662",
-  "skip:https://ria.ru/20261126/putin-2134205412.html",
-  "skip:https://ria.ru/20261126/putin-2134205147.html",
-  "skip:https://ria.ru/20261126/putin-2134205046.html",
-  "skip:https://tass.ru/ekonomika/28359205",
-  "skip:https://ria.ru/20261126/ii-2134204950.html",
   "skip:https://ria.ru/20261126/putin-2134204825.html",
   "skip:https://ria.ru/20261126/putin-2134204731.html",
   "skip:https://tass.ru/ekonomika/28359201",
@@ -998,5 +990,13 @@
   "skip:https://www.kommersant.ru/doc/9145298",
   "skip:https://tass.ru/proisshestviya/28366465",
   "https://ria.ru/20261129/dron-2134725326.html",
-  "title:Беспилотник ВСУ атаковал пассажирский поезд в Брянской области"
+  "title:Беспилотник ВСУ атаковал пассажирский поезд в Брянской области",
+  "skip:https://ria.ru/20261129/albaniya-2134726580.html",
+  "skip:https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
+  "https://tass.ru/proisshestviya/28366609",
+  "title:В Албании прошли массовые протесты и столкновения с полицией с требованиями отставки премьер-министра",
+  "skip:https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+  "skip:https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
+  "https://www.interfax.ru/world/1132111",
+  "title:Биньямин Нетаньяху и Гади Айзенкот не смогли согласовать формирование коалиционного правительства"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/hardware/vr-hardware/modder-beats-valve-to-the-punch-adding-steam-controller-tracking-for-the-steam-frame/",
-  "skip:https://www.igromania.ru/news/170005/fanatyi-world-of-warcraft-forever-ustroili-skandal-iz-za-eksplojta-na-zoloto/",
-  "skip:https://www.ign.com/articles/blizzard-tries-two-world-of-warcraft-dungeon-fixes-over-the-weekend-to-stop-boosting-services",
-  "https://www.playground.ru/resident_evil_code_veronica_x/news/na_serverah_capcom_obnaruzheny_sledy_aktivnyh_plejtestov_remejka_resident_evil_code_veronica-1891466#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:На серверах Capcom обнаружены следы активных плейтестов ремейка Resident Evil Code: Veronica",
   "skip:https://gamemag.ru/news/202199/vtoroy-krug-krovososa-sozdateli-the-blood-of-dawnwalker-vypustili-obnovlenie-12",
   "skip:https://stopgame.ru/newsdata/73532/avtory_chronicles_medieval_obankrotilis_no_igru_spas_izdatel_coffee_stain",
@@ -998,5 +994,9 @@
   "title:Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
   "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
   "video:2026-11-29:https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
-  "title:Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”"
+  "title:Nathan Fillion Shares ‘Firefly’ Animated Reboot Update: “Still Moving Forward”",
+  "skip:https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
+  "skip:https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
+  "https://www.igromania.ru/news/170292/razrabotchiki-final-fantasy-xv-pokazali-rolik-k-desyatiletiyu-igryi/",
+  "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры"
 ]

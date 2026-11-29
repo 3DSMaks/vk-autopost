@@ -1,10 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28359281",
-  "skip:https://tass.ru/obschestvo/28359257",
-  "skip:https://ria.ru/20261126/putin-2134211005.html",
-  "skip:https://tass.ru/ekonomika/28359269",
-  "skip:https://ria.ru/20261126/putin-2134210671.html",
-  "skip:https://www.kommersant.ru/doc/9131633",
   "skip:https://tass.ru/ekonomika/28359259",
   "skip:https://www.interfax.ru/russia/1131668",
   "skip:https://www.kommersant.ru/doc/9131631",
@@ -998,5 +992,11 @@
   "skip:https://www.interfax.ru/russia/1132104",
   "skip:https://tass.ru/proisshestviya/28366397",
   "https://ria.ru/20261129/dtp-2134716916.html",
-  "title:Число погибших в ДТП с автобусом в Красноярском крае возросло до шести человек"
+  "title:Число погибших в ДТП с автобусом в Красноярском крае возросло до шести человек",
+  "skip:https://ria.ru/20261129/shveytsariya-2134719848.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28366435",
+  "title:В Швейцарии на референдуме поддерживают смягчение правил экспорта оружия",
+  "skip:https://www.kommersant.ru/doc/9145275",
+  "https://www.rbc.ru/politics/29/11/2026/6b0becd7881866e00e1c209d",
+  "title:Зеленский заявил о готовности к прекращению огня по линии фронта и переговорам"
 ]

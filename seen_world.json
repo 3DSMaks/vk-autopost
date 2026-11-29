@@ -1,13 +1,4 @@
 [
-  "https://www.interfax.ru/russia/1131560",
-  "title:Ставропольский край подвергся масштабной атаке беспилотников",
-  "skip:https://tass.ru/politika/28358005",
-  "https://www.interfax.ru/business/1131582",
-  "title:Госдума утвердила Ольгу Полякову на должность члена совета директоров ЦБ",
-  "skip:https://www.interfax.ru/world/1131580",
-  "https://ria.ru/20261126/serbiya-2134120305.html",
-  "title:Досрочные президентские выборы в Сербии назначены на 27 декабря",
-  "skip:https://www.interfax.ru/russia/1131590",
   "skip:https://tass.ru/ekonomika/28358151",
   "skip:https://www.rbc.ru/quote/26/11/2026/6b0445150b8c95d97832d12b",
   "https://www.rbc.ru/finances/26/11/2026/6b081e52a42946ff8254328b",
@@ -998,5 +989,14 @@
   "title:Джорджа Мелони заявила о приоритете национальных интересов Италии над поддержкой Украины",
   "skip:https://ria.ru/20261129/ogranicheniya-2134677938.html",
   "skip:https://tass.ru/ekonomika/28365749",
-  "https://www.interfax.ru/russia/1132060"
+  "https://www.interfax.ru/russia/1132060",
+  "skip:https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+  "skip:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zTjJKcE5DcElPSGhZM2pEMk4zNTI0N09Ca2lyX0g1blV3aEFUY0V4WllTa21OeWJDMWxXd2wyM3pySW1MV2hYVzhwdXd0VThnOXBmTVFRM3BEV2RReUhBTGRzSnhsajA?oc=5",
+  "skip:https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+  "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+  "title:Партия власти на Тайване добилась успеха на местных выборах, Пекин призвал к воссоединению",
+  "skip:https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+  "skip:https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+  "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+  "title:Оппозиционная коалиция победила на выборах в австралийском штате Виктория"
 ]

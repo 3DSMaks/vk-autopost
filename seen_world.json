@@ -1,14 +1,4 @@
 [
-  "skip:https://www.kommersant.ru/doc/9131064",
-  "https://www.rbc.ru/rbcfreenews/6b07ebcd966e24e29f54c4d6",
-  "title:Александр Лукашенко внес в парламент Белоруссии законопроект об амнистии в честь «Года белорусской женщины»",
-  "skip:https://www.interfax.ru/russia/1131536",
-  "https://www.rbc.ru/society/26/11/2026/6b07e24979d7994c1d8d50e1",
-  "title:Суд в Краснодаре изъял в доход государства активы первого вице-губернатора Кубани Игоря Галася на 970 млн рублей",
-  "skip:https://www.kommersant.ru/doc/9131114",
-  "https://www.interfax.ru/world/1131543",
-  "title:На Запорожской АЭС обнаружили поврежденный участок линии электропередачи",
-  "skip:https://www.interfax.ru/russia/1131542",
   "https://ria.ru/20261126/stavropole-2134089987.html",
   "title:Рейсовый автобус подвергся атаке дрона в Запорожской области",
   "skip:https://www.rbc.ru/politics/26/11/2026/6b07fb3ec3a8644b89bd82df",
@@ -998,5 +988,15 @@
   "title:В Индии полиция применила водометы против протестующих у офиса Meta",
   "skip:https://www.rbc.ru/politics/29/11/2026/6b0b6264a95d74859539450d",
   "https://www.kommersant.ru/doc/9145156",
-  "title:Илон Маск обвинил USAID в гибели людей и подкупе журналистов"
+  "title:Илон Маск обвинил USAID в гибели людей и подкупе журналистов",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0b8a306a6f6f7c842a8818",
+  "skip:https://www.interfax.ru/moscow/1132059",
+  "skip:https://ria.ru/20261129/bpla-2134677425.html",
+  "skip:https://tass.ru/proisshestviya/28365733",
+  "https://www.kommersant.ru/doc/9145157",
+  "title:Силы ПВО сбили 36 украинских беспилотников на подлете к Москве",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0b6f87de41e7576bd4a9df",
+  "skip:https://ria.ru/20261129/pozhar-2134674074.html",
+  "https://www.interfax.ru/russia/1132058",
+  "title:Пожар на складе в подмосковных Химках локализован на площади около 11 тыс. кв. м"
 ]

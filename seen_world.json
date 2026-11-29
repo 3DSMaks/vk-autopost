@@ -1,9 +1,4 @@
 [
-  "title:Госдума одобрила в первом чтении законопроект о переводе пенсионных накоплений в программу долгосрочных сбережений",
-  "skip:https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbGp2czVFcWVOelBIb0Y5SDlsbVYyM2lXc211QnNqQ0NSb3p1UlBqOXBPdVNVejRsSGZvMFU2elhudXo0ZWE3VUw2cXQxYnVhb0N4S21YTzdwc0szNnFVc3AxdDYwa1hfTGZQN2dZS1BXNS1oZV9SVl8tdWlnS09NWVJlLW1EZjJkWU1zYl9JVnRSNnY0ZWpCMWFza3VWaWluZTRkOVMxQnpNR3RLcUR6ZnJvTjk4aWVVSGc1aEVHcms?oc=5",
-  "skip:https://ria.ru/20261126/fifa-2134137923.html",
-  "https://www.kommersant.ru/doc/9131341",
-  "title:ФИФА подверглась кибератаке со стороны хакеров",
   "skip:https://news.google.com/rss/articles/CBMiywFBVV95cUxPNkR2SS1TcWRuWnFYeng0TTFWaUc4NXB4R0hVM2dBN1hSVDZPSUZCMi1WTlc0WFFodE9YR3J2RE02by1fZ1B1cVNmX09PcWlYWkpsWmdrVWplcmpDLTNuM3VocXhHSEdrT01mUnVMTzZsOERtcUgtb2tvWE04WURTQUhyTmV4eWw5STVwNEF5ZEZzc0pPTlMyQ3lESlFuNWZJaVhUcFdhN1oxeWpZREwxTXNkRUFRV3Y0c0gxb21oSlhTbXlwc2hTZUU2RQ?oc=5",
   "https://www.interfax.ru/world/1131597",
   "title:Китайский маркетплейс Temu обязался изменить практики в ЕС",
@@ -998,5 +993,10 @@
   "title:Оппозиционная коалиция победила на выборах в австралийском штате Виктория",
   "skip:https://www.rbc.ru/finances/29/11/2026/6b0b86ffcc8a718ef0e28830",
   "https://www.kommersant.ru/doc/9145161",
-  "title:Российский инвестор Виталий Безродных оказался совладельцем криптокомпании Tether"
+  "title:Российский инвестор Виталий Безродных оказался совладельцем криптокомпании Tether",
+  "skip:https://ria.ru/20261129/bpla-2134682719.html",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0ba5323948b5e678f3bea6",
+  "skip:https://tass.ru/proisshestviya/28365841",
+  "https://www.interfax.ru/moscow/1132064",
+  "title:Силы ПВО сбили более 100 беспилотников на подлете к Москве"
 ]

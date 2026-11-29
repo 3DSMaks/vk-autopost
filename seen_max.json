@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170004/the-blood-of-dawnwalker-poluchila-obnovlenie-s-novoj-igroj/",
-  "skip:https://www.pcgamer.com/games/fps/ex-call-of-duty-live-service-manager-joins-ea-as-the-new-gm-of-battlefield/",
-  "https://www.igromania.ru/news/170006/bolshe-polovinyi-predzakazavshih-gta-6-lyudi-molozhe-35-let/",
   "title:Больше половины предзаказавших GTA 6 — люди моложе 35 лет",
   "skip:https://www.playground.ru/world_of_warcraft/news/skandal_v_world_of_warcraft_forever_igroki_uspeli_nafarmit_tysyachi_zolotyh_do_hotfiksa-1891442#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-economy-has-a-problem-as-a-now-hotfixed-grind-rakes-in-thousands-of-gold-for-the-people-who-got-in-early/",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144372/",
   "title:Новый тизер \"Шрека 5\" показал возвращение Драконихи и Осла",
   "https://www.film.ru/news/kak-pravilno-smotret-odisseyu-doma",
-  "title:Как правильно смотреть «Одиссею» дома"
+  "title:Как правильно смотреть «Одиссею» дома",
+  "skip:https://www.playground.ru/final_fantasy_15/news/final_fantasy_xv_ispolnilos_10_let_square_enix_otmetila_yubilej_muzykalnym_video-1894862#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/elder_scrolls_6/news/todd_govard_zayavil_chto_bolshaya_chast_bethesda_game_studios_rabotaet_nad_the_elder_scrolls_vi_sentinel-1894851#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Тодд Говард заявил, что большая часть Bethesda Game Studios работает над The Elder Scrolls VI: Sentinel"
 ]

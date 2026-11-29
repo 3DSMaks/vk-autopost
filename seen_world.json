@@ -1,10 +1,4 @@
 [
-  "skip:https://www.rbc.ru/rbcfreenews/6b084742ea46f55c7c5c8a72",
-  "skip:https://ria.ru/20261126/tramp-2134217518.html",
-  "https://ria.ru/20261126/tramp-2134226290.html",
-  "title:Дональд Трамп обсудил с генсеком НАТО и Владимиром Путиным урегулирование конфликта на Украине",
-  "skip:https://www.rbc.ru/politics/26/11/2026/6b0862fbcabec9ea8a4894d3",
-  "skip:https://ria.ru/20261126/putin-2134224084.html",
   "skip:https://tass.ru/ekonomika/28359467",
   "skip:https://tass.ru/ekonomika/28359465",
   "https://ria.ru/20261126/putin-2134226482.html",
@@ -998,5 +992,11 @@
   "title:В Швейцарии на референдуме поддержали смягчение правил оружейного экспорта",
   "skip:https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
   "skip:https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+  "skip:https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+  "https://www.kommersant.ru/doc/9145386",
+  "title:Иранский риал упал до исторического минимума из-за инфляции и санкций",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0c221f0155b8c7f1472ffa",
+  "https://ria.ru/20261129/polsha-2134745129.html",
+  "title:Почти половина жителей Польши поддержала разрыв дипотношений с Россией"
 ]

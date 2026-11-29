@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/169989/myi-vas-porezhem-cozdateli-fable-pokazali-znakomoe-mesto-na-novyih-skrinshotah/",
-  "skip:https://www.igromania.ru/news/169985/novyij-kontent-i-podarki-gta-6-uchastvuet-v-kollaboratsiyah-s-nba-2k27-i-escape-from-tarkov/",
   "skip:https://gamemag.ru/news/202178/treyarch-pokinul-avtor-zombi-rejima-call-of-duty",
   "skip:https://stopgame.ru/newsdata/73526/nba_2k27_poluchit_kontent_po_motivam_grand_theft_auto_vi",
   "https://www.ign.com/articles/gta-6-gets-new-screenshots-highlighting-leonidas-dynamic-weather",
@@ -998,5 +996,7 @@
   "skip:https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
   "skip:https://kg-portal.ru/comments/136015-disneevskij-multfilm-billi-i-mir-magii-silno-proigryvaet-golodnym-igram-rassvet-zhatvy/",
   "https://www.kinonews.ru/news_144370/",
-  "title:Капитан Прайс появится в фильме \"Call of Duty\""
+  "title:Капитан Прайс появится в фильме \"Call of Duty\"",
+  "https://gamemag.ru/news/202059/creative-assembly-rasskazali-o-razrabotke-alien-isolation-2-nad-igroy-rabotayu-poklonniki-pervoy",
+  "title:«Наступило идеальное время»: Creative Assembly задумала Alien: Isolation 2 ещё до выхода первой части"
 ]

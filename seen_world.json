@@ -1,13 +1,4 @@
 [
-  "https://www.france24.com/en/spain-s-de-cos-chosen-as-next-ecb-president",
-  "title:Пабло Эрнандес де Кос назначен новым председателем Европейского центрального банка",
-  "skip:https://www.rbc.ru/rbcfreenews/6b08021ef5a47c749ce724b1",
-  "https://ria.ru/20261127/sbor-2134257301.html",
-  "title:В России начался сбор вопросов для прямой линии с Владимиром Путиным",
-  "skip:https://www.kommersant.ru/doc/9131835",
-  "skip:https://ria.ru/20261127/finljandija-2134260117.html",
-  "skip:https://news.google.com/rss/articles/CBMitwFBVV95cUxQQTlISjVuc0VWRk9XLWpHbFBVNUxKNWk4NzVSX3ZFVDZLbG12em9VX2RVLThzaHI0SXJ5M0dKOG9pR2VnZWhFelVYZXNnbjBvOUVDQW1xaHNYUl9wSmRRNl80a19GcDRwdnRva0NsMlI4Y3hPamhGUnlSbkpqWmRSRkJxVUNsdGNUUzJCcERsN3kzVFJmY1psTTh5ekhyX2x2N2JWNXl5Z3BIZ2hvYi0wNDBIRGJtTzQ?oc=5",
-  "https://tass.ru/ekonomika/28360113",
   "skip:https://ria.ru/20261127/kiberataka-2134257698.html",
   "https://www.rbc.ru/rbcfreenews/6b08ad41caec2fc9b7eabd6e",
   "title:Информагентство France-Presse подверглось хакерской атаке",
@@ -998,5 +989,14 @@
   "skip:https://tass.ru/mezhdunarodnaya-panorama/28366891",
   "skip:https://www.interfax.ru/world/1132146",
   "https://ria.ru/20261129/pentagon-2134761695.html",
-  "title:Пентагон заявил об отсутствии данных об использовании Ираном спутниковой системы Starlink"
+  "title:Пентагон заявил об отсутствии данных об использовании Ираном спутниковой системы Starlink",
+  "skip:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9MNkg3RmRYc3ROTGQzMVBrTmdfaTVhRUVEdW5sZ3VjemZhbmNkMjF4Mnp6WUVGYjVUTUJsclMxRmVGQzN2cGEzaHZqX2d6OTc1NjFSdjN6NVpReW92RnhKbkRpN1dQVjdNcFFIUkNIc3hSUmN3OURBc2hELXZicE8wZU4zdF8xVFVYNHF3M2Y3LU1QcHJCekNRZ05oQWNWUWtheEtGQlEtLW8?oc=5",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28366951",
+  "skip:https://ria.ru/20261129/ispanija-2134763306.html",
+  "https://ria.ru/20261129/ispaniya-2134764620.html",
+  "title:Правая оппозиция лидирует на досрочных парламентских выборах в Испании",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28366959",
+  "skip:https://www.interfax.ru/world/1132148",
+  "https://www.kommersant.ru/doc/9145456",
+  "title:Никол Пашинян заявил о бесперспективности российской базы в Гюмри"
 ]

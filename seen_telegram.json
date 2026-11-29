@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73545/infinity_ward_mogla_vypustit_srednevekovuyu_call_of_duty_s_rycaryami_i_mechami",
-  "skip:https://www.ign.com/articles/it-was-pretty-traumatic-it-was-hilarious-exodus-lead-actors-talk-romance-scenes-and-embodying-player-choice",
-  "skip:https://www.pcgamer.com/games/rpg/sci-fi-rpg-exodus-gets-even-more-mass-effect-like-with-its-female-lead-who-they-are-calling-femjun/",
-  "skip:https://gamemag.ru/news/202203/gta-protiv-the-legend-of-zelda-raskryt-spisok-nominantov-the-game-awards-2026",
   "skip:https://stopgame.ru/newsdata/73544/remeyk_the_legend_of_zelda_ocarina_of_time_stal_samoy_prodavaemoy_fizicheskoy_igroy_goda_v_ssha",
   "skip:https://stopgame.ru/newsdata/73542/nominanty_tga_2026_grand_theft_auto_vi_pretenduet_na_zvanie_igry_goda",
   "skip:https://www.igromania.ru/news/170013/gta-6-pretenduet-na-8-nagrad-na-the-game-awards-2026-v-tom-chisle-igra-goda/",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
   "skip:https://www.igromania.ru/news/170296/kritik-mindseye-mozhet-poteryat-dom-iz-za-sudebnyih-razbiratelstv-s-razrabotchikami/",
   "https://www.playground.ru/red_dead_redemption_2/news/red_dead_redemption_2_obnovila_rekord_onlajna_v_steam_sobrav_105_tysyach_igrokov-1894873#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Red Dead Redemption 2 обновила рекорд онлайна в Steam, собрав 105 тысяч игроков"
+  "title:Red Dead Redemption 2 обновила рекорд онлайна в Steam, собрав 105 тысяч игроков",
+  "skip:https://stopgame.ru/newsdata/73668/supermassive_games_rabotaet_nad_psihologicheskim_horror_priklyucheniem_v_partnerstve_s_krupnym_izdatelem",
+  "skip:https://www.igromania.ru/news/170300/supermassive-games-mozhet-rabotat-nad-neanonsirovannyim-horrorom/",
+  "https://www.playground.ru/lords_of_the_fallen_2/news/lords_of_the_fallen_ii_poluchit_polnotsennyj_zhurnal_zadanij_i_tri_kontsovki-1894882#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Lords of the Fallen II получит полноценный журнал заданий и три концовки"
 ]

@@ -1,14 +1,4 @@
 [
-  "https://www.interfax.ru/world/1131710",
-  "title:В результате удара беспилотника по НПЗ в Саудовской Аравии погиб рабочий",
-  "skip:https://ria.ru/20261126/telbott-2134248712.html",
-  "https://www.rbc.ru/politics/26/11/2026/6b088d20288c4ab90b2f5a57",
-  "title:Умер бывший заместитель госсекретаря США Строуб Тэлботт",
-  "skip:https://tass.ru/obschestvo/28359909",
-  "skip:https://ria.ru/20261126/ospa-2134246028.html",
-  "https://www.rbc.ru/society/26/11/2026/6b08884d3d7da285b8c89458",
-  "title:В Санкт-Петербурге госпитализировали двоих человек с подозрением на оспу обезьян",
-  "skip:https://tass.ru/proisshestviya/28359959",
   "https://ria.ru/20261126/dnr-2134254848.html",
   "title:Четыре человека погибли и шесть пострадали при обстрелах ДНР",
   "skip:https://ria.ru/20261126/es-2134253487.html",
@@ -998,5 +988,15 @@
   "title:Ливия отозвала посла с Украины после атаки на порт Бенгази",
   "skip:https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
   "https://tass.ru/proisshestviya/28366847",
-  "title:На юго-западе Пакистана боевики расстреляли 11 шахтеров"
+  "title:На юго-западе Пакистана боевики расстреляли 11 шахтеров",
+  "skip:https://www.kommersant.ru/doc/9145440",
+  "skip:https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5",
+  "skip:https://ria.ru/20261129/f1-2134756567.html",
+  "skip:https://tass.ru/sport/28366867",
+  "https://www.rbc.ru/sport/29/11/2026/6b0c59f0c2deb79d4cb8f1ef",
+  "title:Кими Антонелли одержал победу на Гран-при Катара Формулы-1",
+  "skip:https://ria.ru/20261129/spacex-2134756707.html",
+  "skip:https://www.kommersant.ru/doc/9145424",
+  "https://www.rbc.ru/rbcfreenews/6b0c64d59103e35e4b256fc0",
+  "title:SpaceX опровергла сообщения об использовании Ираном спутниковой системы Starlink"
 ]

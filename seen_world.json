@@ -1,10 +1,4 @@
 [
-  "skip:https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2k5ZE4zX1RNVDhlc3RhSzRLNVEzVF9GSm9WaEd1SzFxZllTMUt4a3VwX3M1eG91b1pyLXVNZFpKZ0VoaUVQYnZCYk8zTHZPSFBsdUFuZnZTU1VxLVp1a2JROVdCNVZ3VTB5eTJRVHV3MzhHckZuY1RvWThqR194VDNhbmhqUjQtaTRRRWxubUpFUFRzOWh4MDhDOA?oc=5",
-  "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify?traffic_source=rss",
-  "title:При наводнении на золотом руднике в Индонезии погибли люди",
-  "skip:https://www.france24.com/en/asia-pacific/20261126-huge-explosion-at-oil-depot-in-bangkok-sends-fireball-into-sky",
-  "https://tass.ru/proisshestviya/28357085",
-  "title:На нефтехранилище в Бангкоке произошел мощный взрыв",
   "skip:https://ria.ru/20261126/lukashenko-2134055657.html",
   "https://www.interfax.ru/world/1131535",
   "title:Лукашенко внес в белорусский парламент законопроект об амнистии",
@@ -998,5 +992,11 @@
   "skip:https://www.interfax.ru/world/1132052",
   "skip:https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
   "https://tass.ru/mezhdunarodnaya-panorama/28365689",
-  "title:Саудовская коалиция перехватила ракеты хуситов над Эр-Риядом"
+  "title:Саудовская коалиция перехватила ракеты хуситов над Эр-Риядом",
+  "skip:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5",
+  "https://www.interfax.ru/world/1132057",
+  "title:Министерство труда Великобритании и администратор SAT College Board подверглись кибератакам",
+  "skip:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81MlhlbDJTTkxZYVFqQ2dvVmtoWTI4dWdGU0JxeVlxQjVJQktXMjRHcjZNXzRKVDlsOHIzOVA4d0MwemtWWklkek55QjgzazlxMjdpem0ybkloUDVOX2RCYzdIcWUwQkk?oc=5",
+  "https://www.kommersant.ru/doc/9145152",
+  "title:В Индии полиция применила водометы против протестующих у офиса Meta"
 ]

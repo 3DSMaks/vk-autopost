@@ -1,11 +1,4 @@
 [
-  "skip:https://tass.ru/armiya-i-opk/28358929",
-  "skip:https://tass.ru/armiya-i-opk/28358919",
-  "https://www.kommersant.ru/doc/9131575",
-  "title:ВС России нанесли удары по электроподстанциям на Украине и судну с грузом в Черном море",
-  "skip:https://tass.ru/ekonomika/28359335",
-  "skip:https://ria.ru/20261126/putin-2134213562.html",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28359323",
   "skip:https://ria.ru/20261126/putin-2134213263.html",
   "skip:https://tass.ru/ekonomika/28359317",
   "skip:https://tass.ru/ekonomika/28359321",
@@ -998,5 +991,12 @@
   "skip:https://tass.ru/mezhdunarodnaya-panorama/28366211",
   "skip:https://www.interfax.ru/world/1132090",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
-  "title:Пакистан направил военных в Саудовскую Аравию для укрепления обороны королевства"
+  "title:Пакистан направил военных в Саудовскую Аравию для укрепления обороны королевства",
+  "skip:https://ria.ru/20261129/mo-2134708567.html",
+  "skip:https://www.interfax.ru/russia/1132097",
+  "https://www.interfax.ru/russia/1132100",
+  "title:Минобороны РФ сообщило о взятии под контроль села Коломийцы",
+  "skip:https://www.interfax.ru/world/1132087",
+  "https://www.rbc.ru/rbcfreenews/6b0bf16d70cd4dfafd39d8dc",
+  "title:Польша продлила действие буферной зоны на границе с Белоруссией"
 ]

@@ -1,12 +1,4 @@
 [
-  "skip:https://tass.ru/politika/28356665",
-  "skip:https://www.rbc.ru/politics/26/11/2026/6b07f7dde6153abf0d61dad8",
-  "https://tass.ru/politika/28359029",
-  "title:Владимир Путин и Касым-Жомарт Токаев приняли участие в конференции AI Journey в Москве",
-  "skip:https://www.interfax.ru/world/1131649",
-  "skip:https://www.interfax.ru/russia/1131648",
-  "skip:https://ria.ru/20261126/spetsoperatsiya-2134188905.html",
-  "skip:https://ria.ru/20261126/podstantsii-2134188548.html",
   "skip:https://tass.ru/armiya-i-opk/28358929",
   "skip:https://tass.ru/armiya-i-opk/28358919",
   "https://www.kommersant.ru/doc/9131575",
@@ -998,5 +990,13 @@
   "title:Российские военные взяли под контроль село Коломийцы в Днепропетровской области",
   "skip:https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
   "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-  "title:Нетаньяху и Айзенкоты провели переговоры о формировании коалиции"
+  "title:Нетаньяху и Айзенкоты провели переговоры о формировании коалиции",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0be745ab2b24739c720849",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28366183",
+  "https://tass.ru/mezhdunarodnaya-panorama/28366271",
+  "title:В Испании началось голосование на досрочных всеобщих выборах",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28366211",
+  "skip:https://www.interfax.ru/world/1132090",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+  "title:Пакистан направил военных в Саудовскую Аравию для укрепления обороны королевства"
 ]

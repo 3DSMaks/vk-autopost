@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/smi_robert_pattinson_poluchit_bolee_100_mln_za_tri_filma_o_novom_dzhejmse_bonde-1891405#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.ign.com/articles/ghost-of-yotei-plummets-to-35-in-stellar-50-off-black-friday-deal-from-playstation",
-  "title:Ghost of Yotei Drops to an All-Time Low of $35 in PlayStation’s Black Friday Sale",
   "skip:https://www.kinonews.ru/news_144186/",
   "skip:https://www.film.ru/news/keydzh-i-payn-v-amerikanskom-epike",
   "https://www.film.ru/news/odisseya-oficialno-v-seti",
@@ -998,5 +995,8 @@
   "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири",
   "skip:https://www.igromania.ru/news/170300/supermassive-games-mozhet-rabotat-nad-neanonsirovannyim-horrorom/",
   "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
+  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+  "skip:https://www.igromania.ru/news/170299/v-lords-of-the-fallen-2-poyavitsya-zhurnal-zadanij/",
+  "https://gamemag.ru/news/202340/fable-boss-says-the-witcher-3-and-assassins-creed-reset-player-expectations-of-rpgs-so-only-taking-i",
+  "title:Авторы новой Fable хотят предложить амбициозную RPG с оглядкой на третьего «Ведьмака»"
 ]

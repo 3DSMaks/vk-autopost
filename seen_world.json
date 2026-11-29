@@ -1,15 +1,4 @@
 [
-  "skip:https://ria.ru/20261126/putin-2134203380.html",
-  "skip:https://ria.ru/20261126/putin-2134203186.html",
-  "skip:https://ria.ru/20261126/putin-2134203079.html",
-  "skip:https://www.kommersant.ru/doc/9131614",
-  "https://ria.ru/20261126/putin-2134214622.html",
-  "title:Владимир Путин выступил на конференции AI Journey, заявив о необходимости развития искусственного интеллекта и обеспечении кибербезопасности",
-  "skip:https://news.google.com/rss/articles/CBMiowFBVV95cUxPazQ1LXNCQnNXd2lVdDExZDdCQVFxV2NwTmluQ1FXU2wzUkN5REwxYWVzdFdOVS1LN1ZrcEllQ0lleGdic2VHai1VTldNOS1TTXAyQVpiWmhKbXhLaTI3eFNNQnRNMzlFZUpUamI4R0VqS2pBY2NwQkItUm1MeHhacldyQ3FiUm1tUmVzdEM4ZTJndHpteFY2LUthU18weTdMdTZN?oc=5",
-  "skip:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOV8wZkxRVTY5U0ZQeVZwSGtCMVZJTjV2d2t5TlhsSVoxQmpLRXI4OTV1R0QwQkV1QmZma3BDN0lrOEJTNGFVeloyeE5HbnhmWDZfR1VrbzN5TzZrck5WTTlKNTBaeFhVbDd4RldhY0hZMnFsczlsTURLY0FpWWgzeE5YVVc2NUZqMy1KbldQVDJfcUtsVEhINHF2emJ5SEFrMXozWUdTM3BFQQ?oc=5",
-  "https://www.france24.com/en/europe/20261126-spanish-economist-de-cos-succeed-lagarde-head-ecb",
-  "title:Бывший глава Банка Испании Пабло Эрнандес де Кос назначен новым председателем Европейского центрального банка",
-  "skip:https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
   "skip:https://www.aljazeera.com/video/newsfeed/2026/11/26/two-dead-after-iranian-drone-attack-on-kuwait?traffic_source=rss",
   "https://tass.ru/mezhdunarodnaya-panorama/28359413",
   "title:Иран опроверг обвинения в нападении на объект в Кувейте",
@@ -998,5 +987,16 @@
   "skip:https://ria.ru/20261129/karelija-2134733138.html",
   "skip:https://ria.ru/20261129/karelija-2134732771.html",
   "https://www.kommersant.ru/doc/9145338",
-  "title:Задержанный по делу об убийстве школьницы в Карелии подросток признал вину"
+  "title:Задержанный по делу об убийстве школьницы в Карелии подросток признал вину",
+  "skip:https://www.kommersant.ru/doc/9145362",
+  "skip:https://tass.ru/armiya-i-opk/28366659",
+  "skip:https://ria.ru/20261129/rossiya-2134737332.html",
+  "https://www.interfax.ru/russia/1132121",
+  "title:Минобороны РФ сообщило об ударе по судну с военными грузами в Черном море",
+  "skip:https://www.interfax.ru/russia/1132118",
+  "skip:https://tass.ru/armiya-i-opk/28366657",
+  "skip:https://ria.ru/20261129/fabrika-2134737244.html",
+  "skip:https://tass.ru/armiya-i-opk/28366655",
+  "https://www.interfax.ru/russia/1132120",
+  "title:ВС РФ нанесли удары по объектам энергетики и промышленности Украины"
 ]

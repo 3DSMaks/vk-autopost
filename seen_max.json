@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/odisseya-oficialno-v-seti",
-  "title:Одиссея официально в Сети",
-  "skip:https://variety.com/2026/film/global/brad-pitt-robert-pattinson-bond-villain-1236950118/",
   "skip:https://www.kinonews.ru/news_144187/",
   "https://www.kinonews.ru/news_144184/",
   "title:Расширенная версия \"Человека-паука 4: Новый день\" выйдет в прокат",
@@ -998,5 +995,8 @@
   "https://gamemag.ru/news/202340/fable-boss-says-the-witcher-3-and-assassins-creed-reset-player-expectations-of-rpgs-so-only-taking-i",
   "title:Авторы новой Fable хотят предложить амбициозную RPG с оглядкой на третьего «Ведьмака»",
   "https://gamemag.ru/news/202065/sega-prodoljaet-razrabotku-novyh-chastey-streets-of-rage-jet-set-radio-i-golden-axe-uje-skoro-ih",
-  "title:Возвращение классики в силе: SEGA продолжает работу над новыми Streets of Rage, Jet Set Radio и Golden Axe"
+  "title:Возвращение классики в силе: SEGA продолжает работу над новыми Streets of Rage, Jet Set Radio и Golden Axe",
+  "skip:https://www.film.ru/news/vyshel-novyy-tizer-shreka-5",
+  "https://www.film.ru/news/mstiteli-doktor-dum-pobyut-dyunu-3-v-prokate",
+  "title:«Мстители: Доктор Дум» побьют «Дюну 3» в прокате"
 ]

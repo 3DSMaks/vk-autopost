@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/netflix_predstavila_pervyj_tizer_trejler_vtorogo_sezona_nauchno_fantasticheskogo_seriala_zadacha_tryoh_tel-1891500#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://stopgame.ru/newsdata/73528/sigeru_miyamoto_poluchit_osobuyu_nagradu_legenda_ot_akademii_interaktivnyh_iskusstv_i_nauk",
-  "title:Сигэру Миямото получит особую награду «Легенда» от Академии интерактивных искусств и наук",
   "skip:https://deadline.com/2026/11/cannes-protests-sanctions-iranian-director-jafar-panahi-1237226517/",
   "https://deadline.com/2026/11/only-murders-in-the-buildings-season-6-trailer-1237225973/",
   "video:2026-11-17:https://deadline.com/2026/11/only-murders-in-the-buildings-season-6-trailer-1237225973/",
@@ -998,5 +995,8 @@
   "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири",
   "skip:https://www.film.ru/news/vyshel-novyy-tizer-shreka-5",
   "https://www.kinonews.ru/news_144372/",
-  "title:Новый тизер \"Шрека 5\" показал возвращение Драконихи и Осла"
+  "title:Новый тизер \"Шрека 5\" показал возвращение Драконихи и Осла",
+  "skip:https://www.film.ru/news/adam-drayver-i-dzhenna-ortega-u-leosa-karaksa",
+  "https://www.film.ru/news/karri-barker-rasskazal-o-sikvele-obsessii",
+  "title:Карри Баркер рассказал о сиквеле «Обсессии»"
 ]

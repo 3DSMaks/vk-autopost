@@ -1,15 +1,4 @@
 [
-  "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss",
-  "title:Ким Чен Ын заявил о необходимости расширения производства ядерного оружия в КНДР",
-  "skip:https://www.interfax.ru/russia/1131471",
-  "skip:https://www.kommersant.ru/doc/9130818",
-  "skip:https://www.interfax.ru/russia/1131468",
-  "skip:https://ria.ru/20261126/vzryv-2134013682.html",
-  "https://www.rbc.ru/rbcfreenews/6b079fda3ab33d4bd6403470",
-  "title:Число погибших при взрыве газа в жилом доме на Алтае увеличилось до двух",
-  "skip:https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmZUbzlMdjVtVDNjMmxRZHZ2Rk50anZIMDlOZ0swTEZBNi1aakVXV0NBT19oTkkzWTk0cUhXbUJEN0xuczdibXF0Y09WaUxmaWRwU2RvOVY3cXhNNE44XzY4TV9Rc2hISnBiSGI1T3FpdEdIR2JETGYta01tc203a2RJaVNhc1VYTEh5UTAxNGRreEFNTTlHcGJiT09QZURZdW9yQWtwX2Y4ckRhUkRFZE9QVTdlM1N1WlhjUGFyTno4cXBtcjFvLQ?oc=5",
-  "https://tass.ru/proisshestviya/28356967",
-  "title:У берегов Ибицы затонул танкер, погиб член экипажа",
   "skip:https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2k5ZE4zX1RNVDhlc3RhSzRLNVEzVF9GSm9WaEd1SzFxZllTMUt4a3VwX3M1eG91b1pyLXVNZFpKZ0VoaUVQYnZCYk8zTHZPSFBsdUFuZnZTU1VxLVp1a2JROVdCNVZ3VTB5eTJRVHV3MzhHckZuY1RvWThqR194VDNhbmhqUjQtaTRRRWxubUpFUFRzOWh4MDhDOA?oc=5",
   "https://www.aljazeera.com/news/2026/11/26/at-least-13-dead-in-indonesia-gold-mine-flood-as-rescue-efforts-intensify?traffic_source=rss",
   "title:При наводнении на золотом руднике в Индонезии погибли люди",
@@ -998,5 +987,16 @@
   "skip:https://www.kommersant.ru/doc/9145151",
   "skip:https://www.interfax.ru/russia/1132053",
   "https://tass.ru/proisshestviya/28365691",
-  "title:Площадь пожара на складе в подмосковных Химках выросла до 11 тысяч квадратных метров"
+  "title:Площадь пожара на складе в подмосковных Химках выросла до 11 тысяч квадратных метров",
+  "skip:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28365635",
+  "https://www.interfax.ru/world/1132056",
+  "title:WP: Иран использовал спутниковый интернет Starlink при ударах по объектам США",
+  "skip:https://ria.ru/20261129/raketa-2134674612.html",
+  "skip:https://ria.ru/20261129/udary-2134673826.html",
+  "skip:https://ria.ru/20261129/rakety-2134673133.html",
+  "skip:https://www.interfax.ru/world/1132052",
+  "skip:https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+  "https://tass.ru/mezhdunarodnaya-panorama/28365689",
+  "title:Саудовская коалиция перехватила ракеты хуситов над Эр-Риядом"
 ]

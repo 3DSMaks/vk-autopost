@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144186/",
-  "skip:https://www.film.ru/news/keydzh-i-payn-v-amerikanskom-epike",
   "https://www.film.ru/news/odisseya-oficialno-v-seti",
   "title:Одиссея официально в Сети",
   "skip:https://variety.com/2026/film/global/brad-pitt-robert-pattinson-bond-villain-1236950118/",
@@ -998,5 +996,7 @@
   "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
   "skip:https://www.igromania.ru/news/170299/v-lords-of-the-fallen-2-poyavitsya-zhurnal-zadanij/",
   "https://gamemag.ru/news/202340/fable-boss-says-the-witcher-3-and-assassins-creed-reset-player-expectations-of-rpgs-so-only-taking-i",
-  "title:Авторы новой Fable хотят предложить амбициозную RPG с оглядкой на третьего «Ведьмака»"
+  "title:Авторы новой Fable хотят предложить амбициозную RPG с оглядкой на третьего «Ведьмака»",
+  "https://gamemag.ru/news/202065/sega-prodoljaet-razrabotku-novyh-chastey-streets-of-rage-jet-set-radio-i-golden-axe-uje-skoro-ih",
+  "title:Возвращение классики в силе: SEGA продолжает работу над новыми Streets of Rage, Jet Set Radio и Golden Axe"
 ]

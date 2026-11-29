@@ -1,15 +1,4 @@
 [
-  "skip:https://ria.ru/20261126/putin-2134204825.html",
-  "skip:https://ria.ru/20261126/putin-2134204731.html",
-  "skip:https://tass.ru/ekonomika/28359201",
-  "skip:https://tass.ru/ekonomika/28359197",
-  "skip:https://ria.ru/20261126/putin-2134204501.html",
-  "skip:https://ria.ru/20261126/putin-2134204414.html",
-  "skip:https://ria.ru/20261126/putin-2134204306.html",
-  "skip:https://www.kommersant.ru/doc/9131616",
-  "skip:https://ria.ru/20261126/putin-2134204069.html",
-  "skip:https://ria.ru/20261126/putin-2134203967.html",
-  "skip:https://ria.ru/20261126/gigachat-2134203465.html",
   "skip:https://ria.ru/20261126/putin-2134203380.html",
   "skip:https://ria.ru/20261126/putin-2134203186.html",
   "skip:https://ria.ru/20261126/putin-2134203079.html",
@@ -998,5 +987,16 @@
   "skip:https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
   "skip:https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
   "https://www.interfax.ru/world/1132111",
-  "title:Биньямин Нетаньяху и Гади Айзенкот не смогли согласовать формирование коалиционного правительства"
+  "title:Биньямин Нетаньяху и Гади Айзенкот не смогли согласовать формирование коалиционного правительства",
+  "skip:https://www.kommersant.ru/doc/9145327",
+  "skip:https://ria.ru/20261129/ispaniya-2134731967.html",
+  "skip:https://ria.ru/20261129/vybory-2134729104.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28366619",
+  "title:В Испании проходит голосование на досрочных парламентских выборах",
+  "skip:https://ria.ru/20261129/karelija-2134734355.html",
+  "skip:https://tass.ru/proisshestviya/28366621",
+  "skip:https://ria.ru/20261129/karelija-2134733138.html",
+  "skip:https://ria.ru/20261129/karelija-2134732771.html",
+  "https://www.kommersant.ru/doc/9145338",
+  "title:Задержанный по делу об убийстве школьницы в Карелии подросток признал вину"
 ]

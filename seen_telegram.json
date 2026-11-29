@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144177/",
-  "skip:https://www.film.ru/news/start-semok-novogo-oushena",
   "https://variety.com/2026/film/box-office/johnny-depp-ebenezer-ramayana-uk-ireland-box-office-1236950157/",
   "title:Johnny Depp’s ‘Ebenezer’ Conquers U.K., Ireland Box Office as ‘Ramayana’ Stays in Top Three",
   "skip:https://www.igromania.ru/news/170009/predzakazyi-gta-6-priblizhayutsya-k-otmetke-v-16-mln-kopij/",
@@ -998,5 +996,7 @@
   "video:2026-11-29:https://gamemag.ru/news/202059/creative-assembly-rasskazali-o-razrabotke-alien-isolation-2-nad-igroy-rabotayu-poklonniki-pervoy",
   "title:«Наступило идеальное время»: Creative Assembly задумала Alien: Isolation 2 ещё до выхода первой части",
   "https://kg-portal.ru/comments/136011-ciklop-zver-tor-i-drugie-supergeroi-na-novyh-kadrah-iz-filma-mstiteli-doktor-dum/",
-  "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\""
+  "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\"",
+  "https://kg-portal.ru/comments/136017-zvezda-seguna-hirojuki-sanada-sygraet-v-naruto-ot-rezhissera-poslednego-chelovekapauka/",
+  "title:Звезда \"Сёгуна\" Хироюки Санада сыграет в \"Наруто\" от режиссёра последнего \"Человека-паука\""
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28358151",
-  "skip:https://www.rbc.ru/quote/26/11/2026/6b0445150b8c95d97832d12b",
-  "https://www.rbc.ru/finances/26/11/2026/6b081e52a42946ff8254328b",
   "title:Госдума одобрила в первом чтении законопроект о переводе пенсионных накоплений в программу долгосрочных сбережений",
   "skip:https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbGp2czVFcWVOelBIb0Y5SDlsbVYyM2lXc211QnNqQ0NSb3p1UlBqOXBPdVNVejRsSGZvMFU2elhudXo0ZWE3VUw2cXQxYnVhb0N4S21YTzdwc0szNnFVc3AxdDYwa1hfTGZQN2dZS1BXNS1oZV9SVl8tdWlnS09NWVJlLW1EZjJkWU1zYl9JVnRSNnY0ZWpCMWFza3VWaWluZTRkOVMxQnpNR3RLcUR6ZnJvTjk4aWVVSGc1aEVHcms?oc=5",
   "skip:https://ria.ru/20261126/fifa-2134137923.html",
@@ -998,5 +995,8 @@
   "skip:https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
   "skip:https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
   "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-  "title:Оппозиционная коалиция победила на выборах в австралийском штате Виктория"
+  "title:Оппозиционная коалиция победила на выборах в австралийском штате Виктория",
+  "skip:https://www.rbc.ru/finances/29/11/2026/6b0b86ffcc8a718ef0e28830",
+  "https://www.kommersant.ru/doc/9145161",
+  "title:Российский инвестор Виталий Безродных оказался совладельцем криптокомпании Tether"
 ]

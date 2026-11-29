@@ -1,14 +1,4 @@
 [
-  "skip:https://ria.ru/20261127/tramp-2134267657.html",
-  "skip:https://www.interfax.ru/world/1131721",
-  "skip:https://www.kommersant.ru/doc/9131842",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28360243",
-  "skip:https://www.interfax.ru/world/1131716",
-  "skip:https://www.kommersant.ru/doc/9131840",
-  "skip:https://www.rbc.ru/politics/27/11/2026/6b08c83a70dceef9b37d9209",
-  "skip:https://ria.ru/20261127/tramp-2134264895.html",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28360177",
-  "https://tass.ru/mezhdunarodnaya-panorama/28360263",
   "title:Дональд Трамп заявил, что формат G8 был эффективнее G7, а также высказался об урегулировании конфликта на Украине",
   "skip:https://www.rbc.ru/politics/27/11/2026/6b08dd3b9d5a93ebcca8ba42",
   "skip:https://www.interfax.ru/russia/1131725",
@@ -998,5 +988,15 @@
   "https://tass.ru/mezhdunarodnaya-panorama/28367031",
   "skip:https://ria.ru/20261129/izrail-2134769273.html",
   "https://tass.ru/mezhdunarodnaya-panorama/28367039",
-  "title:Израиль подписал соглашение о вводе международных сил в сектор Газа для разоружения ХАМАС"
+  "title:Израиль подписал соглашение о вводе международных сил в сектор Газа для разоружения ХАМАС",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28367151",
+  "skip:https://ria.ru/20261130/gagauziya-2134770702.html",
+  "skip:https://ria.ru/20261130/vybory-2134768164.html",
+  "skip:https://www.kommersant.ru/doc/9145474",
+  "skip:https://ria.ru/20261129/stoyanoglo-2134768870.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28367155",
+  "title:Александр Стояногло лидирует на выборах главы Гагаузии",
+  "skip:https://ria.ru/20261130/lavrov-2134769987.html",
+  "https://www.rbc.ru/politics/30/11/2026/6b0c94a16846fc64f5006367",
+  "title:Правые партии получили большинство на парламентских выборах в Испании"
 ]

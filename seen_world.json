@@ -1,12 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28359467",
-  "skip:https://tass.ru/ekonomika/28359465",
-  "https://ria.ru/20261126/putin-2134226482.html",
-  "title:Владимир Путин утвердил стратегию развития Арктической зоны и Трансарктического коридора",
-  "skip:https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait?traffic_source=rss",
-  "https://www.kommersant.ru/doc/9131685",
-  "title:Два гражданина Италии погибли в Кувейте в результате удара беспилотника",
-  "skip:https://news.google.com/rss/articles/CBMitwFBVV95cUxNQzFOeDFjM0VPTXBIZkxlelN0ZFAtQ25fOUZkTVVheGM0cURoX1RqVXUzTGttUDlLTmhuczVlelh1eGJUYkVWQllDQ1ZzTlB3OUdQMjloczZsRGR4WGwzbF9XWURoSk9Tb2FybGNlbExBc243elBHTGxtNnpacDR3Y1pSaDctcFZqdUs5UkJiZ1R1Q09lTWxkUmN2TnNSZUdaQlpPNUl1N0tZVDJGd0xOT0lTU0tGUzA?oc=5",
   "https://www.kommersant.ru/doc/9131691",
   "title:Заместитель командующего ВКС России генерал Юрий Грехов арестован по делу о взятке",
   "skip:https://ria.ru/20261126/strana-2134230999.html",
@@ -998,5 +990,13 @@
   "title:Иранский риал упал до исторического минимума из-за инфляции и санкций",
   "skip:https://www.rbc.ru/rbcfreenews/6b0c221f0155b8c7f1472ffa",
   "https://ria.ru/20261129/polsha-2134745129.html",
-  "title:Почти половина жителей Польши поддержала разрыв дипотношений с Россией"
+  "title:Почти половина жителей Польши поддержала разрыв дипотношений с Россией",
+  "skip:https://www.rbc.ru/rbcfreenews/6b0c3cda60839c3f5296e283",
+  "skip:https://ria.ru/20261129/storonniki-2134741102.html",
+  "https://tass.ru/mezhdunarodnaya-panorama/28366731",
+  "title:Швейцарцы поддержали на референдуме упрощение правил экспорта оружия",
+  "skip:https://www.rbc.ru/sport/29/11/2026/6b0c3f6af3203656bac28f62",
+  "skip:https://tass.ru/sport/28366703",
+  "https://ria.ru/20261129/noyer-2134745925.html",
+  "title:Вратарь сборной Германии по футболу Мануэль Нойер объявил о планах завершить карьеру"
 ]

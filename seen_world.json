@@ -1,7 +1,4 @@
 [
-  "skip:https://ria.ru/20261126/lukashenko-2134055657.html",
-  "https://www.interfax.ru/world/1131535",
-  "title:Лукашенко внес в белорусский парламент законопроект об амнистии",
   "skip:https://www.kommersant.ru/doc/9131064",
   "https://www.rbc.ru/rbcfreenews/6b07ebcd966e24e29f54c4d6",
   "title:Александр Лукашенко внес в парламент Белоруссии законопроект об амнистии в честь «Года белорусской женщины»",
@@ -998,5 +995,8 @@
   "title:Министерство труда Великобритании и администратор SAT College Board подверглись кибератакам",
   "skip:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81MlhlbDJTTkxZYVFqQ2dvVmtoWTI4dWdGU0JxeVlxQjVJQktXMjRHcjZNXzRKVDlsOHIzOVA4d0MwemtWWklkek55QjgzazlxMjdpem0ybkloUDVOX2RCYzdIcWUwQkk?oc=5",
   "https://www.kommersant.ru/doc/9145152",
-  "title:В Индии полиция применила водометы против протестующих у офиса Meta"
+  "title:В Индии полиция применила водометы против протестующих у офиса Meta",
+  "skip:https://www.rbc.ru/politics/29/11/2026/6b0b6264a95d74859539450d",
+  "https://www.kommersant.ru/doc/9145156",
+  "title:Илон Маск обвинил USAID в гибели людей и подкупе журналистов"
 ]

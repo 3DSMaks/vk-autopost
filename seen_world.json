@@ -1,7 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28359259",
-  "skip:https://www.interfax.ru/russia/1131668",
-  "skip:https://www.kommersant.ru/doc/9131631",
   "skip:https://www.kommersant.ru/doc/9131626",
   "skip:https://www.interfax.ru/russia/1131667",
   "skip:https://tass.ru/ekonomika/28359239",
@@ -998,5 +995,8 @@
   "title:В Швейцарии на референдуме поддерживают смягчение правил экспорта оружия",
   "skip:https://www.kommersant.ru/doc/9145275",
   "https://www.rbc.ru/politics/29/11/2026/6b0becd7881866e00e1c209d",
-  "title:Зеленский заявил о готовности к прекращению огня по линии фронта и переговорам"
+  "title:Зеленский заявил о готовности к прекращению огня по линии фронта и переговорам",
+  "skip:https://www.kommersant.ru/doc/9145267",
+  "https://tass.ru/mezhdunarodnaya-panorama/28366463",
+  "title:В Ираке семерых граждан Франции приговорили к пожизненному заключению за участие в ИГ"
 ]

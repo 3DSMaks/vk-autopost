@@ -1,13 +1,4 @@
 [
-  "title:Дональд Трамп заявил, что формат G8 был эффективнее G7, а также высказался об урегулировании конфликта на Украине",
-  "skip:https://www.rbc.ru/politics/27/11/2026/6b08dd3b9d5a93ebcca8ba42",
-  "skip:https://www.interfax.ru/russia/1131725",
-  "skip:https://ria.ru/20261127/bpla-2134269161.html",
-  "skip:https://www.rbc.ru/rbcfreenews/6b08ce3508921b8b778029ac",
-  "skip:https://ria.ru/20261127/opasnost-2134266495.html",
-  "https://www.kommersant.ru/doc/9131844",
-  "title:Над Ленинградской областью силы ПВО сбили четыре беспилотника",
-  "skip:https://ria.ru/20261127/bpla-2134271387.html",
   "skip:https://tass.ru/proisshestviya/28360385",
   "https://www.rbc.ru/rbcfreenews/6b08e76bc559741977bff4bc",
   "title:Силы ПВО перехватили десять беспилотников в небе над Ленинградской областью",
@@ -998,5 +989,14 @@
   "title:Александр Стояногло лидирует на выборах главы Гагаузии",
   "skip:https://ria.ru/20261130/lavrov-2134769987.html",
   "https://www.rbc.ru/politics/30/11/2026/6b0c94a16846fc64f5006367",
-  "title:Правые партии получили большинство на парламентских выборах в Испании"
+  "title:Правые партии получили большинство на парламентских выборах в Испании",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28367165",
+  "skip:https://www.interfax.ru/world/1132156",
+  "skip:https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+  "https://ria.ru/20261130/ispaniya-2134773271.html",
+  "title:Правая оппозиция лидирует на парламентских выборах в Испании",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28367167",
+  "skip:https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+  "https://www.kommersant.ru/doc/9145493",
+  "title:SpaceX опровергла сообщения об использовании Ираном системы Starlink"
 ]

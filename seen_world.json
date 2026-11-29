@@ -1,10 +1,4 @@
 [
-  "skip:https://ria.ru/20261126/putin-2134213263.html",
-  "skip:https://tass.ru/ekonomika/28359317",
-  "skip:https://tass.ru/ekonomika/28359321",
-  "skip:https://www.kommersant.ru/doc/9131639",
-  "skip:https://ria.ru/20261126/putin-2134212911.html",
-  "skip:https://tass.ru/politika/28359305",
   "skip:https://tass.ru/ekonomika/28359295",
   "skip:https://ria.ru/20261126/putin-2134212508.html",
   "skip:https://www.interfax.ru/russia/1131672",
@@ -998,5 +992,11 @@
   "title:Минобороны РФ сообщило о взятии под контроль села Коломийцы",
   "skip:https://www.interfax.ru/world/1132087",
   "https://www.rbc.ru/rbcfreenews/6b0bf16d70cd4dfafd39d8dc",
-  "title:Польша продлила действие буферной зоны на границе с Белоруссией"
+  "title:Польша продлила действие буферной зоны на границе с Белоруссией",
+  "skip:https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+  "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+  "title:Пакистан направил военных в Саудовскую Аравию на фоне угроз хуситов",
+  "skip:https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+  "https://ria.ru/20261129/ispanija-2134711755.html",
+  "title:В Испании началось голосование на досрочных парламентских выборах"
 ]

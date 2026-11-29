@@ -1,12 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28359295",
-  "skip:https://ria.ru/20261126/putin-2134212508.html",
-  "skip:https://www.interfax.ru/russia/1131672",
-  "skip:https://www.interfax.ru/russia/1131671",
-  "skip:https://ria.ru/20261126/putin-2134212404.html",
-  "skip:https://tass.ru/ekonomika/28359309",
-  "skip:https://ria.ru/20261126/putin-2134212027.html",
-  "skip:https://ria.ru/20261126/putin-2134211425.html",
   "skip:https://tass.ru/ekonomika/28359281",
   "skip:https://tass.ru/obschestvo/28359257",
   "skip:https://ria.ru/20261126/putin-2134211005.html",
@@ -998,5 +990,13 @@
   "title:Пакистан направил военных в Саудовскую Аравию на фоне угроз хуситов",
   "skip:https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
   "https://ria.ru/20261129/ispanija-2134711755.html",
-  "title:В Испании началось голосование на досрочных парламентских выборах"
+  "title:В Испании началось голосование на досрочных парламентских выборах",
+  "skip:https://tass.ru/proisshestviya/28366425",
+  "skip:https://ria.ru/20261129/pasechnik-2134717553.html",
+  "https://tass.ru/proisshestviya/28366427",
+  "title:В ЛНР при обстрелах ВСУ погибли два человека и пострадали 18",
+  "skip:https://www.interfax.ru/russia/1132104",
+  "skip:https://tass.ru/proisshestviya/28366397",
+  "https://ria.ru/20261129/dtp-2134716916.html",
+  "title:Число погибших в ДТП с автобусом в Красноярском крае возросло до шести человек"
 ]

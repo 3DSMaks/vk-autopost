@@ -1,15 +1,4 @@
 [
-  "skip:https://ria.ru/20261127/kiberataka-2134257698.html",
-  "https://www.rbc.ru/rbcfreenews/6b08ad41caec2fc9b7eabd6e",
-  "title:Информагентство France-Presse подверглось хакерской атаке",
-  "skip:https://tass.ru/mezhdunarodnaya-panorama/28360095",
-  "skip:https://news.google.com/rss/articles/CBMinwFBVV95cUxObUt5bnNUdEVaVjhETTRjWFI5cnZYaUtyV0R1VE50ZGFPcnJyVmppY2xxeVFpOEtPWURRSFpKUGFXcDVkZGVtZnF2Ykg5aEk2NXY4VTVBVHZQWEstSk9CRGp6cHZLUWhyQkdDQ2ktQjl6WldZSlFRdzhfVUQ0dGNkNlZJaFZKMkFYeWdFUmNQSXdSTDJscjlEcXBZdVdhZWs?oc=5",
-  "https://www.rbc.ru/politics/27/11/2026/6b08ba209d5a93ebcca8ba2a",
-  "title:Лидеры Евросоюза не смогли согласовать многолетний бюджет и финансирование Украины",
-  "skip:https://www.rbc.ru/society/27/11/2026/6b08ac5cf99dc6939a45d269",
-  "skip:https://ria.ru/20261127/elektrichestvo-2134258535.html",
-  "https://www.kommersant.ru/doc/9131836",
-  "title:В Крыму и Севастополе ввели аварийный роуминг и ограничения света из-за аварии на ЛЭП",
   "skip:https://www.kommersant.ru/doc/9131839",
   "skip:https://tass.ru/mezhdunarodnaya-panorama/28360155",
   "skip:https://ria.ru/20261127/tramp-2134263641.html",
@@ -998,5 +987,16 @@
   "skip:https://tass.ru/mezhdunarodnaya-panorama/28366959",
   "skip:https://www.interfax.ru/world/1132148",
   "https://www.kommersant.ru/doc/9145456",
-  "title:Никол Пашинян заявил о бесперспективности российской базы в Гюмри"
+  "title:Никол Пашинян заявил о бесперспективности российской базы в Гюмри",
+  "skip:https://www.rbc.ru/sport/29/11/2026/6b0c6d6f62f8785bc631d4d8",
+  "skip:https://tass.ru/sport/28366903",
+  "skip:https://ria.ru/20261129/shakhmaty-2134760057.html",
+  "https://www.sport-interfax.ru/1132150",
+  "title:Жавохир Синдаров обыграл Гукеша Доммараджу и вышел вперед в матче за шахматную корону",
+  "skip:https://www.rbc.ru/sport/29/11/2026/6b0c70ddb0d2a06efc3f35be",
+  "skip:https://www.kommersant.ru/doc/9145448",
+  "skip:https://tass.ru/sport/28366909",
+  "skip:https://ria.ru/20261129/apl-2134760837.html",
+  "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
+  "title:«Арсенал» сыграл вничью с «Манчестер Сити» в матче АПЛ"
 ]

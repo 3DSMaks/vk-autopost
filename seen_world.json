@@ -1,15 +1,4 @@
 [
-  "title:Четыре человека погибли и 11 пострадали при обстрелах ЛНР со стороны ВСУ",
-  "skip:https://ria.ru/20261126/etsb-2134182121.html",
-  "skip:https://www.interfax.ru/business/1131632",
-  "https://www.rbc.ru/economics/26/11/2026/6b0839b11b49217d7800ea14",
-  "title:Бывший глава ЦБ Испании Пабло Эрнандес де Кос станет председателем Европейского центрального банка",
-  "skip:https://www.interfax.ru/russia/1131636",
-  "skip:https://www.kommersant.ru/doc/9131464",
-  "skip:https://www.rbc.ru/politics/26/11/2026/6b0834581b49217d7800ea0e",
-  "https://ria.ru/20261126/gosduma-2134182904.html",
-  "title:В Госдуму внесли законопроекты об уголовной ответственности за публикацию последствий атак БПЛА и терактов",
-  "skip:https://www.rbc.ru/politics/26/11/2026/6b06dea67c4b5cebe26d14e6",
   "skip:https://tass.ru/politika/28356665",
   "skip:https://www.rbc.ru/politics/26/11/2026/6b07f7dde6153abf0d61dad8",
   "https://tass.ru/politika/28359029",
@@ -998,5 +987,16 @@
   "skip:https://www.rbc.ru/sport/24/11/2026/6b0017255e2ed76366e4dde4",
   "skip:https://www.rbc.ru/sport/29/11/2026/6b0bca174e514fd9d9a34dcd",
   "https://www.sport-interfax.ru/1132091",
-  "title:World Aquatics лишила Канаду этапов Кубка мира из-за визовых ограничений для россиян"
+  "title:World Aquatics лишила Канаду этапов Кубка мира из-за визовых ограничений для россиян",
+  "skip:https://tass.ru/armiya-i-opk/28366253",
+  "skip:https://www.kommersant.ru/doc/9145236",
+  "skip:https://www.interfax.ru/russia/1132094",
+  "skip:https://tass.ru/armiya-i-opk/28366247",
+  "skip:https://ria.ru/20261129/kolomiytsy-2134704896.html",
+  "skip:https://tass.ru/armiya-i-opk/28366225",
+  "https://www.rbc.ru/politics/29/11/2026/6b0be8da3b744503e60cbe2b",
+  "title:Российские военные взяли под контроль село Коломийцы в Днепропетровской области",
+  "skip:https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+  "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+  "title:Нетаньяху и Айзенкоты провели переговоры о формировании коалиции"
 ]

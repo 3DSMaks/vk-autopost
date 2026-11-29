@@ -1,12 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170004/the-blood-of-dawnwalker-poluchila-obnovlenie-s-novoj-igroj/",
-  "https://www.pcgamer.com/games/fps/ex-call-of-duty-live-service-manager-joins-ea-as-the-new-gm-of-battlefield/",
-  "title:Ex-Call of Duty live service manager joins EA as the new GM of Battlefield",
-  "skip:https://www.film.ru/news/pervye-otzyvy-na-kliffa-buta",
-  "skip:https://www.kinonews.ru/news_144186/",
-  "skip:https://www.kinonews.ru/news_144185/",
-  "https://variety.com/2026/film/global/brad-pitt-robert-pattinson-bond-villain-1236950118/",
-  "title:Brad Pitt Pitches Himself to Be Robert Pattinson’s Bond Villain: ‘Sign Me Up’",
   "skip:https://www.kinonews.ru/news_144182/",
   "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-ne-vypolnjat-kontrakt-na-tri-filma/",
   "skip:https://www.kinonews.ru/news_144181/",
@@ -998,5 +990,13 @@
   "https://www.playground.ru/warframe/news/pokazali_gejmplej_syuzhetnoj_glavy_warframe_tau-1894649#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Показали геймплей сюжетной главы Warframe: Tau",
   "https://www.playground.ru/rayman_legends/news/rayman_4_stal_blizhe_k_realnosti_fizicheskoe_izdanie_legends_retold_rasprodali_eschyo_do_vyhoda-1894648#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Rayman 4 стал ближе к реальности: физическое издание Legends Retold распродали ещё до выхода"
+  "title:Rayman 4 стал ближе к реальности: физическое издание Legends Retold распродали ещё до выхода",
+  "skip:https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/",
+  "skip:https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
+  "skip:https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
+  "skip:https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
+  "skip:https://kg-portal.ru/comments/136015-disneevskij-multfilm-billi-i-mir-magii-silno-proigryvaet-golodnym-igram-rassvet-zhatvy/",
+  "skip:https://www.kinonews.ru/news_144370/",
+  "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
+  "title:‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)"
 ]

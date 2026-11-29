@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170003/pesochnitsu-chronicles-medieval-vyikupil-izdatel-satisfactory/",
-  "https://www.igromania.ru/news/170001/odna-iz-igr-serii-call-of-duty-mogla-otpravit-igrokov-v-srednevekove-zayavil-stsenarist-infinite-warfare/",
-  "title:Одна из игр серии Call of Duty могла отправить игроков в Средневековье, заявил сценарист Infinite Warfare",
   "skip:https://www.playground.ru/misc/news/netflix_predstavila_pervyj_tizer_trejler_vtorogo_sezona_nauchno_fantasticheskogo_seriala_zadacha_tryoh_tel-1891500#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73528/sigeru_miyamoto_poluchit_osobuyu_nagradu_legenda_ot_akademii_interaktivnyh_iskusstv_i_nauk",
   "title:Сигэру Миямото получит особую награду «Легенда» от Академии интерактивных искусств и наук",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170299/v-lords-of-the-fallen-2-poyavitsya-zhurnal-zadanij/",
   "skip:https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
   "https://www.playground.ru/witcher_4/news/vedmak_4_mozhet_poyavitsya_na_tga_2026_rezhisser_igry_opublikoval_zagadochnyj_tizer_s_tsiri-1894795#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири"
+  "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири",
+  "skip:https://www.film.ru/news/vyshel-novyy-tizer-shreka-5",
+  "https://www.kinonews.ru/news_144372/",
+  "title:Новый тизер \"Шрека 5\" показал возвращение Драконихи и Осла"
 ]

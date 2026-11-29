@@ -1,11 +1,4 @@
 [
-  "skip:https://ria.ru/20261126/putin-2134207273.html",
-  "skip:https://tass.ru/ekonomika/28359223",
-  "skip:https://www.interfax.ru/russia/1131664",
-  "skip:https://ria.ru/20261126/putin-2134206936.html",
-  "skip:https://ria.ru/20261126/putin-2134207043.html",
-  "skip:https://tass.ru/ekonomika/28359231",
-  "skip:https://ria.ru/20261126/putin-2134206720.html",
   "skip:https://tass.ru/ekonomika/28359213",
   "skip:https://tass.ru/ekonomika/28359209",
   "skip:https://www.interfax.ru/russia/1131662",
@@ -998,5 +991,12 @@
   "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
   "title:Нетаньяху и Айзенкот провели переговоры о формировании коалиционного правительства",
   "skip:https://www.interfax.ru/world/1132106",
-  "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power"
+  "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
+  "skip:https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+  "https://www.rbc.ru/rbcfreenews/6b0c12e13eca57a55b6d9f3a",
+  "title:КСИР сообщил о подрыве двух судов на минах в Ормузском проливе",
+  "skip:https://www.kommersant.ru/doc/9145298",
+  "skip:https://tass.ru/proisshestviya/28366465",
+  "https://ria.ru/20261129/dron-2134725326.html",
+  "title:Беспилотник ВСУ атаковал пассажирский поезд в Брянской области"
 ]

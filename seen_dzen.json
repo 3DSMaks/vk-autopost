@@ -530,5 +530,8 @@
   "skip:https://www.igromania.ru/news/170301/rannij-gejmplej-otmenyonnoj-star-wars-orca-pokazali-v-seti/",
   "skip:https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
   "https://stopgame.ru/newsdata/73664/v_set_popal_geympley_iz_otmenennoy_star_wars_orca",
-  "title:В Сеть попал геймплей из отменённой Star Wars: Orca"
+  "title:В Сеть попал геймплей из отменённой Star Wars: Orca",
+  "skip:https://gamemag.ru/news/202350/gta-6-story-or-map-expansions-could-release-alongside-online-mode",
+  "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
 ]

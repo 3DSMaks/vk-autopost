@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kommersant.ru/doc/9131626",
-  "skip:https://www.interfax.ru/russia/1131667",
-  "skip:https://tass.ru/ekonomika/28359239",
-  "skip:https://ria.ru/20261126/putin-2134208003.html",
-  "skip:https://ria.ru/20261126/putin--2134207576.html",
   "skip:https://ria.ru/20261126/putin-2134207273.html",
   "skip:https://tass.ru/ekonomika/28359223",
   "skip:https://www.interfax.ru/russia/1131664",
@@ -998,5 +993,10 @@
   "title:Зеленский заявил о готовности к прекращению огня по линии фронта и переговорам",
   "skip:https://www.kommersant.ru/doc/9145267",
   "https://tass.ru/mezhdunarodnaya-panorama/28366463",
-  "title:В Ираке семерых граждан Франции приговорили к пожизненному заключению за участие в ИГ"
+  "title:В Ираке семерых граждан Франции приговорили к пожизненному заключению за участие в ИГ",
+  "skip:https://www.interfax.ru/world/1132107",
+  "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+  "title:Нетаньяху и Айзенкот провели переговоры о формировании коалиционного правительства",
+  "skip:https://www.interfax.ru/world/1132106",
+  "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power"
 ]

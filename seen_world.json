@@ -1,11 +1,4 @@
 [
-  "skip:https://news.google.com/rss/articles/CBMiywFBVV95cUxPNkR2SS1TcWRuWnFYeng0TTFWaUc4NXB4R0hVM2dBN1hSVDZPSUZCMi1WTlc0WFFodE9YR3J2RE02by1fZ1B1cVNmX09PcWlYWkpsWmdrVWplcmpDLTNuM3VocXhHSEdrT01mUnVMTzZsOERtcUgtb2tvWE04WURTQUhyTmV4eWw5STVwNEF5ZEZzc0pPTlMyQ3lESlFuNWZJaVhUcFdhN1oxeWpZREwxTXNkRUFRV3Y0c0gxb21oSlhTbXlwc2hTZUU2RQ?oc=5",
-  "https://www.interfax.ru/world/1131597",
-  "title:Китайский маркетплейс Temu обязался изменить практики в ЕС",
-  "skip:https://www.theguardian.com/politics/2026/nov/26/ministry-of-defence-deal-babcock-maintain-submarines",
-  "https://www.interfax.ru/world/1131608",
-  "title:Финляндия закупит 160 боевых машин пехоты CV9035 Mk IV Nordic Edition у шведской компании BAE Systems",
-  "skip:https://www.rbc.ru/sport/26/11/2026/6b081d4af5a47c749ce724f6",
   "https://tass.ru/mezhdunarodnaya-panorama/28358641",
   "title:Премьер Болгарии раскритиковал планы ЕС ввести ограничения против российского спорта",
   "skip:https://www.theguardian.com/politics/2026/nov/26/peter-mandelson-trump-adviser-meeting-lobbying-firm",
@@ -998,5 +991,12 @@
   "skip:https://www.rbc.ru/rbcfreenews/6b0ba5323948b5e678f3bea6",
   "skip:https://tass.ru/proisshestviya/28365841",
   "https://www.interfax.ru/moscow/1132064",
-  "title:Силы ПВО сбили более 100 беспилотников на подлете к Москве"
+  "title:Силы ПВО сбили более 100 беспилотников на подлете к Москве",
+  "skip:https://www.interfax.ru/russia/1132074",
+  "https://www.kommersant.ru/doc/9145199",
+  "title:Минобороны РФ сообщило об уничтожении более тысячи украинских беспилотников за ночь",
+  "skip:https://www.kommersant.ru/doc/9145180",
+  "skip:https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+  "https://ria.ru/20261129/shveytsariya-2134697543.html",
+  "title:В Швейцарии проходит референдум о смягчении правил экспорта вооружений"
 ]

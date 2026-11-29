@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73544/remeyk_the_legend_of_zelda_ocarina_of_time_stal_samoy_prodavaemoy_fizicheskoy_igroy_goda_v_ssha",
-  "skip:https://stopgame.ru/newsdata/73542/nominanty_tga_2026_grand_theft_auto_vi_pretenduet_na_zvanie_igry_goda",
-  "skip:https://www.igromania.ru/news/170013/gta-6-pretenduet-na-8-nagrad-na-the-game-awards-2026-v-tom-chisle-igra-goda/",
-  "https://www.playground.ru/resident_evil/news/vmesto_zombi_prizraki_sindzi_mikami_rasskazal_chto_originalnaya_resident_evil_zadumyvalas_kak_misticheskij_horror-1891675#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "video:2026-11-18:https://www.playground.ru/resident_evil/news/vmesto_zombi_prizraki_sindzi_mikami_rasskazal_chto_originalnaya_resident_evil_zadumyvalas_kak_misticheskij_horror-1891675#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Вместо зомби - призраки: Синдзи Миками рассказал, что оригинальная Resident Evil задумывалась как мистический хоррор",
   "skip:https://gamemag.ru/news/202207/playstation-beats-2-6-billion-lawsuit-over-its-game-prices",
   "skip:https://www.igromania.ru/news/170027/studiya-sozdatelej-igr-civilization-teryaet-sotrudnikov-sokratili-tret-shtata-vklyuchaya-prezidenta/",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73668/supermassive_games_rabotaet_nad_psihologicheskim_horror_priklyucheniem_v_partnerstve_s_krupnym_izdatelem",
   "skip:https://www.igromania.ru/news/170300/supermassive-games-mozhet-rabotat-nad-neanonsirovannyim-horrorom/",
   "https://www.playground.ru/lords_of_the_fallen_2/news/lords_of_the_fallen_ii_poluchit_polnotsennyj_zhurnal_zadanij_i_tri_kontsovki-1894882#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Lords of the Fallen II получит полноценный журнал заданий и три концовки"
+  "title:Lords of the Fallen II получит полноценный журнал заданий и три концовки",
+  "skip:https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
+  "skip:https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/",
+  "skip:https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
+  "https://kg-portal.ru/comments/136023-prikvel-golodnye-igry-rassvet-zhatvy-sobral-polmilliarda-rublej-v-rossijskom-prokate/",
+  "title:Приквел \"Голодные игры: Рассвет Жатвы\" собрал полмиллиарда рублей в российском прокате"
 ]

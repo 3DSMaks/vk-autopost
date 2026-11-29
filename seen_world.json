@@ -1,10 +1,4 @@
 [
-  "title:ПСЖ сыграл вничью с Ромой в матче Лиги чемпионов",
-  "skip:https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ1BxUnRfOE9veTNLV19RWTd2aE9zMllwRkFzTDJfekJWNU9NWC1yUVJzVUlGR0Z5VG1KMXBrTWxwSDQ0c2w2T3RGa2IyYWFyS1cwalFtT0poZWJOUU9LeDZzMkxBMTk1LWQ4blMtbWx1SlB6RWZzSEJWMDNtcjIwYUlLVjlPMExqdmxmdVBoaTFJS0k?oc=5",
-  "skip:https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
-  "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-  "title:США анонсировали новые таможенные пошлины в отношении Китая, ЕС и других стран",
-  "skip:https://www.kommersant.ru/doc/9130805",
   "https://www.france24.com/en/africa/20261126-at-least-31-killed-in-cairo-fire-after-fuel-truck-overturns-on-busy-highway",
   "title:В результате крупного ДТП с бензовозом в Каире погибли более 30 человек",
   "skip:https://news.google.com/rss/articles/CBMimgFBVV95cUxORm14bFpCNEQ3SVZfb1VRZEpuWGw3dXpPVjZYRS1zTFJvU2Q2cEZBMGVJNGNOZjVQMGtPTzJWeXo0WldmV0xzN0hjV2djWlRYMThidUZleHVNVTYxcFdBLW94UllVbG9jd0xQMTlyQ3FOdkNIQnpoODhsZmlsUFVEVXUwYzE4MFVaRDl0MGx4NWxLVTNMeXAtd0ZR?oc=5",
@@ -998,5 +992,11 @@
   "skip:https://ria.ru/20261129/tanker-2134670677.html",
   "skip:https://www.interfax.ru/world/1132051",
   "https://www.interfax.ru/world/1132054",
-  "title:Иранский нефтяной танкер подорвался на мине в районе Ормузского пролива"
+  "title:Иранский нефтяной танкер подорвался на мине в районе Ормузского пролива",
+  "skip:https://tass.ru/ekonomika/28365621",
+  "https://www.kommersant.ru/doc/9145150",
+  "title:Жители Тайваня на референдуме проголосовали за отмену безъядерного статуса",
+  "skip:https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+  "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+  "title:Герой нападения на пляже Бонди в Австралии награжден высшим знаком гражданского мужества"
 ]

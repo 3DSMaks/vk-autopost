@@ -1,11 +1,4 @@
 [
-  "https://www.france24.com/en/africa/20261126-at-least-31-killed-in-cairo-fire-after-fuel-truck-overturns-on-busy-highway",
-  "title:В результате крупного ДТП с бензовозом в Каире погибли более 30 человек",
-  "skip:https://news.google.com/rss/articles/CBMimgFBVV95cUxORm14bFpCNEQ3SVZfb1VRZEpuWGw3dXpPVjZYRS1zTFJvU2Q2cEZBMGVJNGNOZjVQMGtPTzJWeXo0WldmV0xzN0hjV2djWlRYMThidUZleHVNVTYxcFdBLW94UllVbG9jd0xQMTlyQ3FOdkNIQnpoODhsZmlsUFVEVXUwYzE4MFVaRDl0MGx4NWxLVTNMeXAtd0ZR?oc=5",
-  "https://tass.ru/obschestvo/28355923",
-  "skip:https://www.interfax.ru/world/1131466",
-  "skip:https://ria.ru/20261126/kndr-2134010591.html",
-  "skip:https://news.google.com/rss/articles/CBMingFBVV95cUxQcjR1N2UyTm5TeG50ZVdtSHRYd1NuZ2lfeWxNQWluM182WUtVUHpGbGRSN05QdkQ2Ti00ZUZzeFFxTE9yMU1SbEVYMlM5RHRicmtoT1R2QTlJUjQ5VFp3Y0RwQmFGRzJpd3lYWmUzUjBFQThMTkhYbGs1TnZSTEF3RnotdE5QVWhaaG54dm9UYW0xQUNJeTg1YXRHZ1JvQQ?oc=5",
   "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes?traffic_source=rss",
   "title:Ким Чен Ын заявил о необходимости расширения производства ядерного оружия в КНДР",
   "skip:https://www.interfax.ru/russia/1131471",
@@ -998,5 +991,12 @@
   "title:Жители Тайваня на референдуме проголосовали за отмену безъядерного статуса",
   "skip:https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
   "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
-  "title:Герой нападения на пляже Бонди в Австралии награжден высшим знаком гражданского мужества"
+  "title:Герой нападения на пляже Бонди в Австралии награжден высшим знаком гражданского мужества",
+  "skip:https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+  "https://www.rbc.ru/rbcfreenews/6b0b684f0155b8c7f1472f9f",
+  "title:Иранский нефтяной танкер подорвался на мине у Ормузского пролива",
+  "skip:https://www.kommersant.ru/doc/9145151",
+  "skip:https://www.interfax.ru/russia/1132053",
+  "https://tass.ru/proisshestviya/28365691",
+  "title:Площадь пожара на складе в подмосковных Химках выросла до 11 тысяч квадратных метров"
 ]

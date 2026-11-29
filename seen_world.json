@@ -1,10 +1,4 @@
 [
-  "https://ria.ru/20261126/stavropole-2134089987.html",
-  "title:Рейсовый автобус подвергся атаке дрона в Запорожской области",
-  "skip:https://www.rbc.ru/politics/26/11/2026/6b07fb3ec3a8644b89bd82df",
-  "https://www.kommersant.ru/doc/9131142",
-  "title:Россия и Украина провели обмен телами погибших военнослужащих",
-  "skip:https://tass.ru/proisshestviya/28357661",
   "https://www.interfax.ru/russia/1131560",
   "title:Ставропольский край подвергся масштабной атаке беспилотников",
   "skip:https://tass.ru/politika/28358005",
@@ -998,5 +992,11 @@
   "skip:https://www.rbc.ru/rbcfreenews/6b0b6f87de41e7576bd4a9df",
   "skip:https://ria.ru/20261129/pozhar-2134674074.html",
   "https://www.interfax.ru/russia/1132058",
-  "title:Пожар на складе в подмосковных Химках локализован на площади около 11 тыс. кв. м"
+  "title:Пожар на складе в подмосковных Химках локализован на площади около 11 тыс. кв. м",
+  "skip:https://www.kommersant.ru/doc/9145159",
+  "https://tass.ru/mezhdunarodnaya-panorama/28365767",
+  "title:Джорджа Мелони заявила о приоритете национальных интересов Италии над поддержкой Украины",
+  "skip:https://ria.ru/20261129/ogranicheniya-2134677938.html",
+  "skip:https://tass.ru/ekonomika/28365749",
+  "https://www.interfax.ru/russia/1132060"
 ]

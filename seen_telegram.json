@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144182/",
-  "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-ne-vypolnjat-kontrakt-na-tri-filma/",
-  "skip:https://www.kinonews.ru/news_144181/",
-  "skip:https://www.film.ru/news/keydzh-i-payn-v-amerikanskom-epike",
   "https://www.film.ru/news/data-vtorogo-sezona-zadachi-treh-tel",
   "title:Дата второго сезона Задачи трех тел",
   "skip:https://www.kinonews.ru/news_144177/",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136015-disneevskij-multfilm-billi-i-mir-magii-silno-proigryvaet-golodnym-igram-rassvet-zhatvy/",
   "skip:https://www.kinonews.ru/news_144370/",
   "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
-  "title:‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)"
+  "title:‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)",
+  "skip:https://www.playground.ru/gta_6/news/dazhe_razrabotchiki_gta_vi_ne_verili_chto_den_reliza_kogda_nibud_nastupit_v_rockstar_rasskazali_o_svoih_emotsiyah-1894740#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://gamemag.ru/news/202059/creative-assembly-rasskazali-o-razrabotke-alien-isolation-2-nad-igroy-rabotayu-poklonniki-pervoy",
+  "video:2026-11-29:https://gamemag.ru/news/202059/creative-assembly-rasskazali-o-razrabotke-alien-isolation-2-nad-igroy-rabotayu-poklonniki-pervoy",
+  "title:«Наступило идеальное время»: Creative Assembly задумала Alien: Isolation 2 ещё до выхода первой части"
 ]

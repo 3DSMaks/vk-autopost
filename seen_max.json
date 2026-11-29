@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202185/sozdatel-resident-evil-sindzi-mikami-nazval-sroki-vyhoda-svoey-sleduyushchey-igry",
-  "https://gamemag.ru/news/202194/star-wars-fate-of-the-old-republic-director-has-some-pretty-exciting-things-planned-for-2027",
-  "title:Star Wars: Fate of the Old Republic от ветеранов BioWare напомнит о себе в начале 2027 года — разработка идёт быстро",
   "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-ne-vypolnjat-kontrakt-na-tri-filma/",
   "skip:https://kg-portal.ru/comments/135820-postery-filma-chelovekpauk-novyj-den/",
   "skip:https://www.film.ru/news/kogda-vyydet-rasshirennaya-versiya-pauka",
@@ -998,5 +995,8 @@
   "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
   "title:John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You ",
   "https://kg-portal.ru/comments/136021-oboroten-aaron-tejlordzhonson-zlitsja-na-svezhem-kadre-iz-horrora-ot-rezhissera-nosferatu/",
-  "title:\"Оборотень\" Аарон Тейлор-Джонсон злится на свежем кадре из хоррора от режиссёра \"Носферату\""
+  "title:\"Оборотень\" Аарон Тейлор-Джонсон злится на свежем кадре из хоррора от режиссёра \"Носферату\"",
+  "skip:https://www.film.ru/news/adam-drayver-i-dzhenna-ortega-u-leosa-karaksa",
+  "https://kg-portal.ru/comments/136019-pavel-tabakov-igraet-killeraprofi-v-boevike-gildija-ubijc-s-vajbami-dzhona-uika/",
+  "title:Павел Табаков играет киллера-профи в боевике \"Гильдия убийц\" с вайбами \"Джона Уика\""
 ]

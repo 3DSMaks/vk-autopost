@@ -1,10 +1,4 @@
 [
-  "skip:https://www.film.ru/news/rey-gann-poluchil-novyy-treyler",
-  "https://www.film.ru/news/bred-pitt-v-roli-montazhnika",
-  "title:Брэд Питт в роли монтажника",
-  "posted:2026-11-13T09:33:23+00:00",
-  "skip:https://www.kinonews.ru/news_144134/",
-  "skip:https://kg-portal.ru/comments/135771-zataivshijsja-arnold-shvarcenegger-i-pishuschie-scenaristy-sikvelov-kommandos-hischnika-i-konana/",
   "skip:https://deadline.com/2026/11/the-spot-release-date-claire-danes-ewan-mcgregor-hulu-photo-1237222480/",
   "https://www.kinonews.ru/news_144133/",
   "title:Световой меч Дарта Вейдера продали за рекордную сумму",
@@ -998,5 +992,11 @@
   "title:Bali Studio That Rebuilt Postwar Malaya for Netflix’s ‘The Ghost and the Gun’ Sets Sights on International Shoots",
   "posted:2026-11-29T09:01:28+00:00",
   "https://kg-portal.ru/comments/136017-zvezda-seguna-hirojuki-sanada-sygraet-v-naruto-ot-rezhissera-poslednego-chelovekapauka/",
-  "title:Звезда \"Сёгуна\" Хироюки Санада сыграет в \"Наруто\" от режиссёра последнего \"Человека-паука\""
+  "title:Звезда \"Сёгуна\" Хироюки Санада сыграет в \"Наруто\" от режиссёра последнего \"Человека-паука\"",
+  "posted:2026-11-29T10:32:32+00:00",
+  "skip:https://www.film.ru/news/karri-barker-rasskazal-o-sikvele-obsessii",
+  "skip:https://kg-portal.ru/comments/136011-ciklop-zver-tor-i-drugie-supergeroi-na-novyh-kadrah-iz-filma-mstiteli-doktor-dum/",
+  "skip:https://www.film.ru/news/adam-drayver-i-dzhenna-ortega-u-leosa-karaksa",
+  "https://www.film.ru/news/vyshel-novyy-tizer-shreka-5",
+  "title:Вышел новый тизер «Шрэка 5»"
 ]

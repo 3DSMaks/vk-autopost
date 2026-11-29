@@ -1,8 +1,4 @@
 [
-  "title:На серверах Capcom обнаружены следы активных плейтестов ремейка Resident Evil Code: Veronica",
-  "skip:https://gamemag.ru/news/202199/vtoroy-krug-krovososa-sozdateli-the-blood-of-dawnwalker-vypustili-obnovlenie-12",
-  "skip:https://stopgame.ru/newsdata/73532/avtory_chronicles_medieval_obankrotilis_no_igru_spas_izdatel_coffee_stain",
-  "skip:https://stopgame.ru/newsdata/73530/the_blood_of_dawnwalker_poluchila_apdeyt_s_novoy_igroy",
   "skip:https://www.igromania.ru/news/170003/pesochnitsu-chronicles-medieval-vyikupil-izdatel-satisfactory/",
   "https://www.igromania.ru/news/170001/odna-iz-igr-serii-call-of-duty-mogla-otpravit-igrokov-v-srednevekove-zayavil-stsenarist-infinite-warfare/",
   "title:Одна из игр серии Call of Duty могла отправить игроков в Средневековье, заявил сценарист Infinite Warfare",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
   "skip:https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
   "https://www.igromania.ru/news/170292/razrabotchiki-final-fantasy-xv-pokazali-rolik-k-desyatiletiyu-igryi/",
-  "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры"
+  "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры",
+  "skip:https://www.igromania.ru/news/170299/v-lords-of-the-fallen-2-poyavitsya-zhurnal-zadanij/",
+  "skip:https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+  "https://www.playground.ru/witcher_4/news/vedmak_4_mozhet_poyavitsya_na_tga_2026_rezhisser_igry_opublikoval_zagadochnyj_tizer_s_tsiri-1894795#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://www.aljazeera.com/video/newsfeed/2026/11/26/two-dead-after-iranian-drone-attack-on-kuwait?traffic_source=rss",
-  "https://tass.ru/mezhdunarodnaya-panorama/28359413",
-  "title:Иран опроверг обвинения в нападении на объект в Кувейте",
-  "skip:https://www.interfax.ru/world/1131674",
-  "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
-  "title:Мощный взрыв произошел на нефтеперерабатывающем заводе в Бангкоке",
   "skip:https://www.rbc.ru/rbcfreenews/6b084742ea46f55c7c5c8a72",
   "skip:https://ria.ru/20261126/tramp-2134217518.html",
   "https://ria.ru/20261126/tramp-2134226290.html",
@@ -998,5 +992,11 @@
   "skip:https://ria.ru/20261129/fabrika-2134737244.html",
   "skip:https://tass.ru/armiya-i-opk/28366655",
   "https://www.interfax.ru/russia/1132120",
-  "title:ВС РФ нанесли удары по объектам энергетики и промышленности Украины"
+  "title:ВС РФ нанесли удары по объектам энергетики и промышленности Украины",
+  "skip:https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
+  "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+  "title:В Швейцарии на референдуме поддержали смягчение правил оружейного экспорта",
+  "skip:https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+  "skip:https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
 ]

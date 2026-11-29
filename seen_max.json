@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/ray-tintori-dead-filmmaker-beasts-southern-wild-1236949816/",
-  "https://www.film.ru/news/data-vtorogo-sezona-zadachi-treh-tel",
-  "title:Дата второго сезона Задачи трех тел",
   "skip:https://www.playground.ru/misc/news/sostoyalsya_tsifrovoj_reliz_odissei_kristofera_nolana_mirovye_sbory_filma_prevysili_1_8_mlrd-1891397#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/169994/10-let-do-itaki-i-4-mesyatsa-do-reliza-v-tsifre-odisseyu-kristofera-nolana-teper-mozhno-smotret-doma/",
   "https://www.igromania.ru/news/169996/remejk-the-legend-of-zelda-ocarina-of-time-stal-samoj-prodavaemoj-igroj-v-roznitse-ssha-v-2026-godu/",
@@ -998,5 +995,8 @@
   "title:Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
   "skip:https://kg-portal.ru/comments/136017-zvezda-seguna-hirojuki-sanada-sygraet-v-naruto-ot-rezhissera-poslednego-chelovekapauka/",
   "https://kg-portal.ru/comments/136011-ciklop-zver-tor-i-drugie-supergeroi-na-novyh-kadrah-iz-filma-mstiteli-doktor-dum/",
-  "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\""
+  "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\"",
+  "skip:https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
+  "https://gamemag.ru/news/202341/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
+  "title:Rockstar Games не собирается переносить действие Grand Theft Auto за пределы США"
 ]

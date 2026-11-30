@@ -50,6 +50,7 @@ jobs:
           MAX_BOT_TOKEN: ${{ secrets.MAX_BOT_TOKEN }}
           MAX_CHAT_ID: ${{ secrets.MAX_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_CLICKBAIT_SHARE: ${{ vars.MAX_CLICKBAIT_SHARE }}
         run: python max_post.py
       - name: Сохранить историю MAX
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish')

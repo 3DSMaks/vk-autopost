@@ -1,9 +1,4 @@
 [
-  "skip:https://www.interfax.ru/russia/1131860",
-  "https://www.kommersant.ru/doc/9144274",
-  "title:На прямую линию с президентом РФ Владимиром Путиным поступило около 100 тысяч вопросов",
-  "skip:https://www.interfax.ru/russia/1131882",
-  "skip:https://ria.ru/20261127/veypy-2134398893.html",
   "https://www.interfax.ru/russia/1131890",
   "title:Совфед одобрил закон о раскрытии состава вейпов и табачной продукции с 2027 года",
   "skip:https://www.interfax.ru/russia/1131887",
@@ -998,5 +993,10 @@
   "title:В Израиле впервые потребовали смертной казни для палестинца по новому закону",
   "skip:https://www.kommersant.ru/doc/9145512",
   "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-  "title:Число жертв вспышки лихорадки Эбола в Демократической Республике Конго превысило 6 тысяч"
+  "title:Число жертв вспышки лихорадки Эбола в Демократической Республике Конго превысило 6 тысяч",
+  "skip:https://www.kommersant.ru/doc/9145536",
+  "skip:https://www.interfax.ru/russia/1132195",
+  "skip:https://ria.ru/20261130/ataka-2134799304.html",
+  "https://www.rbc.ru/rbcfreenews/6b0cfa62e222cd94f7dff13d",
+  "title:При атаке беспилотника на промышленное предприятие в Калуге погиб человек"
 ]

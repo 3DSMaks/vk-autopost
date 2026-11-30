@@ -1,13 +1,4 @@
 [
-  "https://www.kommersant.ru/doc/9134664",
-  "title:Правительство России ввело временный запрет на экспорт гречихи",
-  "skip:https://tass.ru/obschestvo/28361615",
-  "https://www.kommersant.ru/doc/9136346",
-  "title:Самолет из Стамбула в Петербург совершил посадку в Хельсинки из-за ограничений",
-  "skip:https://www.kommersant.ru/doc/9144122",
-  "skip:https://ria.ru/20261127/poshliny-2134338992.html",
-  "skip:https://tass.ru/ekonomika/28361851",
-  "https://www.interfax.ru/business/1131825",
   "title:Минфин РФ предложил ввести импортные пошлины на морепродукты из недружественных стран в размере до 35%",
   "skip:https://tass.ru/armiya-i-opk/28361819",
   "https://www.interfax.ru/russia/1131822",
@@ -998,5 +989,14 @@
   "title:Дональд Трамп не исключил использование Ираном спутниковой системы Starlink",
   "skip:https://tass.ru/proisshestviya/28367181",
   "https://www.interfax.ru/russia/1132173",
-  "title:На Камчатке на новом куполе вулкана Шивелуч зафиксирован горячий лавовый поток"
+  "title:На Камчатке на новом куполе вулкана Шивелуч зафиксирован горячий лавовый поток",
+  "skip:https://www.interfax.ru/russia/1132175",
+  "skip:https://ria.ru/20261130/bespilotniki-2134785009.html",
+  "skip:https://tass.ru/proisshestviya/28367283",
+  "https://www.rbc.ru/rbcfreenews/6b0cbecc60839c3f5296e2ab",
+  "title:Средства ПВО сбили шесть беспилотников над Ленинградской областью",
+  "skip:https://ria.ru/20261130/aeroport-2134783316.html",
+  "skip:https://tass.ru/ekonomika/28367257",
+  "https://www.interfax.ru/russia/1132171",
+  "title:В петербургском аэропорту Пулково ввели временные ограничения на полеты"
 ]

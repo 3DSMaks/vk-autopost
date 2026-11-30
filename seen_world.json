@@ -1,10 +1,4 @@
 [
-  "https://www.rbc.ru/sport/27/11/2026/6b0964fd38ef3b65fb2e4d2d",
-  "title:Фигурист Илья Малинин установил мировой рекорд в короткой программе на этапе Гран-при в Японии",
-  "skip:https://www.france24.com/en/video/20261127-kuwait-two-italians-killed-in-drone-attack",
-  "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss",
-  "title:Два итальянских специалиста погибли при атаке беспилотника в Кувейте",
-  "skip:https://www.interfax.ru/russia/1131865",
   "skip:https://www.kommersant.ru/doc/9144288",
   "https://www.interfax.ru/russia/1131872",
   "title:Работник коммунального предприятия погиб при ударе ВСУ по Луганской Народной Республике",
@@ -998,5 +992,11 @@
   "skip:https://www.interfax.ru/russia/1132184",
   "skip:https://tass.ru/ekonomika/28367379",
   "https://ria.ru/20261130/aeroport-2134793109.html",
-  "title:В петербургском аэропорту Пулково сняли временные ограничения на полеты"
+  "title:В петербургском аэропорту Пулково сняли временные ограничения на полеты",
+  "skip:https://tass.ru/proisshestviya/28367415",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS25aUi1rUmozZGhZS2w5bTVnZGppd2ZZaUpRMGRRRWMxTjVqQUJrZnI3VXItbmNmaEwxUzFwRGJYQnoxT0NaV3V1aEktdnBTcEEyQzhvdG9aZmZFcDczSjduWktmVG9md2FvQjdGR1hmaGtqWktObVJhLWFXaWJjbnprYTJZMzJrX2tSLVQ4czl2WUU3akhqRGFIbjZDSEgwVnhKUk8yZlVtLS1tbnNOdV9YVQ?oc=5",
+  "title:В Южной Корее неизвестный с ножом напал на школу, есть пострадавшие",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28367417",
+  "https://ria.ru/20261130/iran-2134794115.html",
+  "title:Вооруженные силы США уничтожили иранский беспилотник в районе Ормузского пролива"
 ]

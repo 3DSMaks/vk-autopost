@@ -1,11 +1,4 @@
 [
-  "skip:https://www.interfax.ru/business/1131839",
-  "skip:https://www.interfax.ru/business/1131837",
-  "skip:https://tass.ru/ekonomika/28362183",
-  "skip:https://tass.ru/ekonomika/28362173",
-  "skip:https://www.rbc.ru/rbcfreenews/6b095d1fde41e7576bd4a976",
-  "skip:https://tass.ru/ekonomika/28362159",
-  "skip:https://tass.ru/ekonomika/28362157",
   "skip:https://www.kommersant.ru/doc/9144184",
   "https://www.rbc.ru/economics/27/11/2026/6b095e629e82f28fc09de5dd",
   "title:Совет Федерации одобрил федеральный бюджет на 2027–2029 годы и социальные законы",
@@ -998,5 +991,12 @@
   "title:Ким Чен Ын планирует посетить Китай по приглашению Си Цзиньпина",
   "skip:https://tass.ru/ekonomika/28367323",
   "https://www.kommersant.ru/doc/9145504",
-  "title:ВТБ прогнозирует снижение ключевой ставки ниже 10% к 2029-2030 годам"
+  "title:ВТБ прогнозирует снижение ключевой ставки ниже 10% к 2029-2030 годам",
+  "skip:https://www.kommersant.ru/doc/9145510",
+  "skip:https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
+  "https://www.interfax.ru/world/1132178",
+  "title:Ким Чен Ын планирует посетить Китай с государственным визитом по приглашению Си Цзиньпина",
+  "skip:https://ria.ru/20261130/drozdenko-2134791183.html",
+  "https://www.interfax.ru/russia/1132180",
+  "title:Силы ПВО за ночь сбили 15 беспилотников над Ленинградской областью"
 ]

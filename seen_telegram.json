@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202225/otpusk-v-vays-siti-sostoyalsya-globalnyy-reliz-gta-vi",
-  "skip:https://www.ign.com/articles/gta-6-launch-causes-massive-spike-in-traffic-for-internet-provider-xfinity",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/devolvers-not-just-launching-a-game-on-the-same-day-as-gta-6-its-using-a-shot-by-shot-remake-of-the-gta-6-launch-trailer-too/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/",
@@ -998,5 +996,7 @@
   "skip:https://gamemag.ru/news/202354/insider-gaming-ubisoft-otmenila-novyy-remeyk-assassins-creed",
   "skip:https://www.igromania.ru/news/170310/skrinshotyi-konkurenta-gta-last-sentinel-utekli-v-set/",
   "https://stopgame.ru/newsdata/73680/red_dead_redemption_2_ustanovila_rekord_onlayna_v_steam_na_fone_vyhoda_gta_vi",
-  "title:Red Dead Redemption 2 установила рекорд онлайна в Steam на фоне выхода GTA VI"
+  "title:Red Dead Redemption 2 установила рекорд онлайна в Steam на фоне выхода GTA VI",
+  "https://www.kinonews.ru/news_144403/",
+  "title:Звезда \"Чужестранки\" Сэм Юэн сыграет одного из последних жителей Лихолесья"
 ]

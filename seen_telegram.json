@@ -1,6 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/grand-theft-auto-vi-review",
-  "skip:https://www.ign.com/articles/gta-6-how-microtransactions-and-gta-benefits-work",
   "skip:https://www.ign.com/articles/gta-6-doesnt-let-you-replay-story-missions-heres-why",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-ultimate-edition-bonuses/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
   "skip:https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
   "https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
-  "title:Продюсер Persona 6 назвал её кульминацией работы студии"
+  "title:Продюсер Persona 6 назвал её кульминацией работы студии",
+  "https://www.film.ru/news/data-i-treyler-chetvertogo-sezona-triggera",
+  "title:Дата и трейлер четвертого сезона Триггера"
 ]

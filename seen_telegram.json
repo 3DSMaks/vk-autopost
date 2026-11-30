@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144205/",
-  "https://kg-portal.ru/comments/135838-nikomu-ne-prigodivshijsja-alarmistskij-triller-socialnaja-rasplata-skoro-vyhodit-na-cifre/",
-  "title:Никому не пригодившийся алармистский триллер \"Социальная расплата\" скоро выходит на цифре",
-  "skip:https://www.igromania.ru/news/170044/startovuyu-stsenu-gta-6-pokazali-v-seti/",
-  "skip:https://www.playground.ru/gta_6/news/rockstar_potratila_500_millionov_na_retsenzii_fanaty_zelda_schitayut_otsenki_gta_6_kuplennymi-1891790#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-review-roundup-rockstars-magnum-opus-a-great-love-story-and-a-new-bar-for-open-worlds/",
   "skip:https://www.playground.ru/gta_6/news/razrabotchiki_gta_6_stremilis_ujti_ot_linejnosti_i_dat_igrokam_maksimalnuyu_svobodu_v_missiyah-1891784#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/cyberleak_sovral_zhurnalisty_izuchili_vse_intimnye_stseny_i_momenty_s_nagotoj_v_gta_6_i_vynesli_verdikt_utechkam-1891782#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/pervye_testy_gta_vi_pokazali_prosadki_nizhe_30_fps_na_playstation_5_versiya_dlya_playstation_5_pro_stabilnee-1891773#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +992,11 @@
   "https://www.kinonews.ru/news_144381/",
   "title:Гильермо Дель Торо рассказал о влиянии \"Блэйда 2\" на его карьеру",
   "https://www.film.ru/news/treyler-vtorogo-sezona-krasnoy-polyany",
-  "title:Трейлер второго сезона Красной Поляны"
+  "title:Трейлер второго сезона Красной Поляны",
+  "skip:https://www.igromania.ru/news/170312/odin-iz-remejkov-assassins-creed-otmenili-zayavil-tom-henderson/",
+  "skip:https://www.playground.ru/assassins_creed_codename_hexe/news/po_dannym_insajdera_ubisoft_otmenila_eschyo_odin_remejk_assassins_creed_a_vyhod_hexe_ozhidaetsya_ne_ranshe_2028_goda-1895038#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/sem_hyuen_predstal_v_obraze_odnogo_iz_poslednih_lesnyh_lyudej_v_ohote_na_golluma-1895035#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
+  "https://www.igromania.ru/news/170311/razrabotchik-vedmaka-4-nazval-gta-6-vpechatlyayuschim-opyitom/",
+  "title:Разработчик «Ведьмака 4» назвал GTA 6 впечатляющим опытом"
 ]

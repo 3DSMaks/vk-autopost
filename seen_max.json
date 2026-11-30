@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/articles/zendeya-margaret-kuolli-ili-sidni-suini-kto-stanet-sleduyushchey-devushkoy-bonda",
-  "title:Зендея, Маргарет Куолли или Сидни Суини: кто станет следующей девушкой Бонда?",
-  "skip:https://stopgame.ru/newsdata/73548/igra_pokoleniya_chto_pishut_v_reviewah_gta_vi",
   "skip:https://gamemag.ru/news/202213/gta-vi-epic-review-scores",
   "skip:https://www.igromania.ru/news/170041/gta-6-poluchaet-otlichnyie-otsenki-pressyi-v-srednem-99-iz-100/",
   "skip:https://www.ign.com/articles/grand-theft-auto-vi-review",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73672/gta_vi_poluchila_vtoroy_patch_s_ukroscheniem_pogody_potnyh_podmyshek_i_ne_tolko",
   "skip:https://gamemag.ru/news/202354/insider-gaming-ubisoft-otmenila-novyy-remeyk-assassins-creed",
   "https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
-  "title:Убить Чужого в Alien: Isolation 2 не получится"
+  "title:Убить Чужого в Alien: Isolation 2 не получится",
+  "skip:https://www.ign.com/articles/gta-6-flying-aircrafts-weather-effects",
+  "https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/vyshel_reliznyj_trejler_warhammer_40_000_dawn_of_war_4_strategiya_stala_dostupna_dlya_obladatelej_commander_edition-1895131#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Вышел релизный трейлер Warhammer 40,000: Dawn of War 4 - стратегия стала доступна для обладателей Commander Edition"
 ]

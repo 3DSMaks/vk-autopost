@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170040/dlya-zapuska-gta-6-na-ps5-dejstvitelno-potrebuetsya-osobyij-patch/",
-  "skip:https://www.playground.ru/gta_6/news/eto_shutka_igroki_raskritikovali_vosem_nominatsij_gta_vi_na_the_game_awards_2026_do_reliza-1891737#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/novaya_zelandiya_napomnila_chto_vstrechaet_ne_tolko_rassvet_no_i_reliz_gta_6_ranshe_drugih-1891734#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170034/gejmeryi-raskritikovali-the-game-awards-za-obilie-nominatsij-dlya-gta-6/",
   "skip:https://www.ign.com/articles/gta-6-launch-live-blog",
@@ -998,5 +996,7 @@
   "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
   "skip:https://www.film.ru/news/popolnenie-v-sostave-ohoty-na-golluma",
   "https://www.film.ru/news/lili-dzheyms-v-detektive-universal",
-  "title:Лили Джеймс в детективе Universal"
+  "title:Лили Джеймс в детективе Universal",
+  "https://www.film.ru/news/treyler-novyh-petrova-i-vasechkina",
+  "title:Трейлер новых Петрова и Васечкина"
 ]

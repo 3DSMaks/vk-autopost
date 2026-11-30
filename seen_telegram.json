@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-15-minutes-of-first-mission-gameplay",
-  "skip:https://www.ign.com/articles/gta-flu-trends-online-as-reports-suggest-thousands-will-skip-school-and-call-in-sick-at-work-with-a-measurable-hit-to-countrys-economies",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-pre-order-bonus-vintage-vice-city-pack/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/100-hours-with-gta-6-a-sprawling-adventure-that-will-be-so-much-better-on-pc/",
-  "skip:https://www.ign.com/articles/parties-murals-and-anxiety-what-its-like-to-launch-a-gta-game",
   "https://stopgame.ru/newsdata/73549/novyy_trailer_spyro_a_realm_beyond_pokazhut_na_the_game_awards_2026",
   "title:Новый трейлер Spyro: A Realm Beyond покажут на The Game Awards 2026",
   "skip:https://variety.com/2026/film/global/robert-pattinson-trolled-by-uk-government-after-bond-reveal-1236951991/",
@@ -998,5 +993,10 @@
   "skip:https://gamemag.ru/news/202361/gosling-pytaetsya-spasti-lucasfilm-v-tizere-filma-zvezdnye-voyny-zvezdnyy-istrebitel",
   "skip:https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
   "https://gamemag.ru/news/202357/gta-6-pushes-the-dualsenses-battery-life-to-its-limit-on-ps5-and-ps5-pro",
-  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense"
+  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense",
+  "skip:https://www.kinonews.ru/news_144401/",
+  "skip:https://kg-portal.ru/comments/136038-pervyj-trejler-kosmoopery-zvezdnye-vojny-starfajter/",
+  "skip:https://kg-portal.ru/comments/136034-promoart-filma-vlastelin-kolec-ohota-za-gollumom/",
+  "https://variety.com/2026/film/festivals/naomi-watts-sam-worthington-george-miller-tropfest-2027-jury-1236960663/",
+  "title:Naomi Watts, Sam Worthington and George Miller Join Rose Byrne on Australia’s Tropfest 2027 Jury (EXCLUSIVE)"
 ]

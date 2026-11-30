@@ -1,6 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-criminal-profile-honor-system-explained/",
-  "skip:https://www.ign.com/articles/how-gta-6-came-together-at-rockstar-north",
   "skip:https://www.ign.com/articles/gta-6-how-the-ultimate-edition-content-works",
   "skip:https://www.ign.com/articles/how-long-is-gta-6",
   "skip:https://www.ign.com/articles/gta-6-photo-mode-confirmed-at-launch",
@@ -998,5 +996,7 @@
   "skip:https://stopgame.ru/newsdata/73670/v_bethesda_nikto_nikogo_ne_zastavlyaet_delat_to_chego_on_ne_hochet_zayavila_glava_kompanii",
   "https://gamemag.ru/news/202346/bethesda-on-arkane-studios-future",
   "video:2026-11-30:https://gamemag.ru/news/202346/bethesda-on-arkane-studios-future",
-  "title:Глава Bethesda надеется спасти Arkane Studios от закрытия — есть шанс продать студию новым владельцам"
+  "title:Глава Bethesda надеется спасти Arkane Studios от закрытия — есть шанс продать студию новым владельцам",
+  "https://www.film.ru/news/cifrovoy-reliz-diggera",
+  "title:Цифровой релиз Диггера"
 ]

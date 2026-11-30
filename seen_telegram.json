@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/dzhejson_vurhiz_vernyotsya_v_kino_13_avgusta_2027_goda_novaya_pyatnitsa_13_e_poluchila_nazvanie_i_aktyorskij_sostav-1891842#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://gamemag.ru/news/202215/gta-6-99-metascore-best-reviewed-game-all-time",
-  "title:Grand Theft Auto VI стала самой высокооценённой игрой в истории индустрии",
   "skip:https://www.playground.ru/gta_6/news/glava_rockstar_sem_hauzer_obratilsya_k_igrokam_v_chest_vyhoda_gta_6_i_poobeschal_novye_proekty-1891853#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-looks-gorgeous-and-seeing-it-run-at-a-stable-30-fps-on-ageing-ps5-pro-hardware-makes-me-hopeful-for-pc-performance/",
   "skip:https://www.igromania.ru/news/170047/zhurnalistyi-obyasnili-smyisl-novyih-ikonok-v-gta-6-pri-poiske-geroya-politsiej/",
@@ -998,5 +995,8 @@
   "https://stopgame.ru/newsdata/73672/gta_vi_poluchila_vtoroy_patch_s_ukroscheniem_pogody_potnyh_podmyshek_i_ne_tolko",
   "title:GTA VI получила второй патч — с укрощением погоды, потных подмышек и не только",
   "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
-  "title:David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never B"
+  "title:David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never B",
+  "skip:https://deadline.com/2026/11/michael-de-luca-pam-abdy-netflix-1237235396/",
+  "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
+  "title:‘Star Wars: Starfighter’ Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy"
 ]

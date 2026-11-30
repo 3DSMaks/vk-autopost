@@ -1,11 +1,4 @@
 [
-  "skip:https://www.rbc.ru/politics/27/11/2026/6b0921db6b4725d246fdc75c",
-  "skip:https://www.kommersant.ru/doc/9131969",
-  "https://www.interfax.ru/russia/1131793",
-  "title:Бывший главред «Коммерсанта» Владимир Желонкин назначен замминистра культуры",
-  "skip:https://www.rbc.ru/economics/27/11/2026/6b0947899182460b44027254",
-  "skip:https://ria.ru/20261127/pravitelstvo-2134329420.html",
-  "skip:https://www.interfax.ru/russia/1131801",
   "https://www.kommersant.ru/doc/9134664",
   "title:Правительство России ввело временный запрет на экспорт гречихи",
   "skip:https://tass.ru/obschestvo/28361615",
@@ -998,5 +991,12 @@
   "skip:https://tass.ru/kosmos/28367169",
   "skip:https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
   "https://www.interfax.ru/world/1132168",
-  "title:Космический корабль \"Шэньчжоу-23\" с первыми тайконавтами и космонавтом Пакистана вернулся на Землю"
+  "title:Космический корабль \"Шэньчжоу-23\" с первыми тайконавтами и космонавтом Пакистана вернулся на Землю",
+  "skip:https://www.interfax.ru/world/1132172",
+  "skip:https://ria.ru/20261130/tramp-2134780654.html",
+  "https://www.rbc.ru/politics/30/11/2026/6b0cbb13f6596d1c1083c912",
+  "title:Дональд Трамп не исключил использование Ираном спутниковой системы Starlink",
+  "skip:https://tass.ru/proisshestviya/28367181",
+  "https://www.interfax.ru/russia/1132173",
+  "title:На Камчатке на новом куполе вулкана Шивелуч зафиксирован горячий лавовый поток"
 ]

@@ -1,14 +1,4 @@
 [
-  "skip:https://www.kommersant.ru/doc/9144184",
-  "https://www.rbc.ru/economics/27/11/2026/6b095e629e82f28fc09de5dd",
-  "title:Совет Федерации одобрил федеральный бюджет на 2027–2029 годы и социальные законы",
-  "skip:https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEFLUWhpVjJtMnI0OFh1TEdVVHp5TkRIN1ZQeHUxRDQ3bTd3clhnR0JETXhSbHBhMGZNUThhdlFPY2FYZFVURmR5aHhqVWFQTkRHbV9hUng4M0Z2NGM4X1cwYXJZNzBmWTV3enE3S0N0TXZoaURvY2lkVVVRcE1aMWV2QjBuV0YydkFpVGNVMnI4WmUyYUJKcnBjN1ItUEpJM3JtWjE2OWZfdlR3ZnFiaE00c0ZvemdjcVhNLUhobTQtM3lKNER1ag?oc=5",
-  "skip:https://www.interfax.ru/world/1131840",
-  "https://tass.ru/mezhdunarodnaya-panorama/28362171",
-  "title:Дональд Трамп поддержал премьер-министра Ирака в борьбе с контрабандой нефти",
-  "skip:https://www.kommersant.ru/doc/9144275",
-  "skip:https://tass.ru/sport/28362391",
-  "skip:https://ria.ru/20261127/malinin-2134375564.html",
   "https://www.rbc.ru/sport/27/11/2026/6b0964fd38ef3b65fb2e4d2d",
   "title:Фигурист Илья Малинин установил мировой рекорд в короткой программе на этапе Гран-при в Японии",
   "skip:https://www.france24.com/en/video/20261127-kuwait-two-italians-killed-in-drone-attack",
@@ -998,5 +988,15 @@
   "title:Ким Чен Ын планирует посетить Китай с государственным визитом по приглашению Си Цзиньпина",
   "skip:https://ria.ru/20261130/drozdenko-2134791183.html",
   "https://www.interfax.ru/russia/1132180",
-  "title:Силы ПВО за ночь сбили 15 беспилотников над Ленинградской областью"
+  "title:Силы ПВО за ночь сбили 15 беспилотников над Ленинградской областью",
+  "skip:https://tass.ru/obschestvo/28367331",
+  "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+  "title:Лидер КНДР Ким Чен Ын планирует посетить Китай с визитом по приглашению Си Цзиньпина",
+  "skip:https://www.interfax.ru/russia/1132186",
+  "skip:https://tass.ru/ekonomika/28367397",
+  "skip:https://ria.ru/20261130/aeroporty-2134792276.html",
+  "skip:https://www.interfax.ru/russia/1132184",
+  "skip:https://tass.ru/ekonomika/28367379",
+  "https://ria.ru/20261130/aeroport-2134793109.html",
+  "title:В петербургском аэропорту Пулково сняли временные ограничения на полеты"
 ]

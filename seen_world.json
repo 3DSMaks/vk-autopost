@@ -1,9 +1,4 @@
 [
-  "title:Минфин РФ предложил ввести импортные пошлины на морепродукты из недружественных стран в размере до 35%",
-  "skip:https://tass.ru/armiya-i-opk/28361819",
-  "https://www.interfax.ru/russia/1131822",
-  "title:Минобороны РФ сообщило о взятии под контроль двух населенных пунктов в Харьковской и Запорожской областях",
-  "skip:https://www.interfax.ru/business/1131834",
   "skip:https://tass.ru/ekonomika/28362089",
   "https://ria.ru/20261127/sovfed-2134348804.html",
   "title:Совет Федерации одобрил закон о федеральном бюджете на 2027-2029 годы",
@@ -998,5 +993,10 @@
   "skip:https://ria.ru/20261130/aeroport-2134783316.html",
   "skip:https://tass.ru/ekonomika/28367257",
   "https://www.interfax.ru/russia/1132171",
-  "title:В петербургском аэропорту Пулково ввели временные ограничения на полеты"
+  "title:В петербургском аэропорту Пулково ввели временные ограничения на полеты",
+  "skip:https://www.kommersant.ru/doc/9145499",
+  "skip:https://ria.ru/20261130/tramp-2134781487.html",
+  "skip:https://ria.ru/20261130/tramp-2134780993.html",
+  "https://www.kommersant.ru/doc/9145501",
+  "title:Дональд Трамп выступил против доступа Китая к передовым чипам Nvidia серии Blackwell"
 ]

@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/netflix-vernetsya-v-kanny",
-  "title:Netflix вернется в Канны",
-  "skip:https://www.igromania.ru/news/170039/gta-6-vyishla-v-novoj-zelandii-s-kazhdyim-chasom-ona-budet-dostupna-vo-vsyo-novyih-regionah/",
   "skip:https://www.igromania.ru/news/170040/dlya-zapuska-gta-6-na-ps5-dejstvitelno-potrebuetsya-osobyij-patch/",
   "skip:https://www.playground.ru/gta_6/news/eto_shutka_igroki_raskritikovali_vosem_nominatsij_gta_vi_na_the_game_awards_2026_do_reliza-1891737#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/novaya_zelandiya_napomnila_chto_vstrechaet_ne_tolko_rassvet_no_i_reliz_gta_6_ranshe_drugih-1891734#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/misc/news/semki_seriala_assassins_creed_ot_netflix_ofitsialno_zavershilis_raskryty_istoricheskie_lokatsii_v_shou-1895006#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Съемки сериала Assassin's Creed от Netflix официально завершились - раскрыты исторические локации в шоу",
   "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
+  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+  "skip:https://www.film.ru/news/popolnenie-v-sostave-ohoty-na-golluma",
+  "https://www.film.ru/news/lili-dzheyms-v-detektive-universal",
+  "title:Лили Джеймс в детективе Universal"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/firaxis-lays-off-one-third-of-its-workforce",
-  "skip:https://stopgame.ru/newsdata/73541/sud_ne_priznal_monopoliyu_playstation_na_rynke_cifrovyh_igr",
   "skip:https://stopgame.ru/newsdata/73540/shrayer_firaxis_sokraschaet_tret_shtata_razrabotka_novoy_xcom_otstaet_ot_plana",
   "skip:https://gamemag.ru/news/202202/bloomberg-tret-sotrudnikov-firaxis-games-uvolena-iz-za-problem-s-xcom-3",
   "https://www.playground.ru/marvels_wolverine/news/marvels_wolverine_vpervye_podeshevela_v_standartnom_tsifrovom_izdanii_dlya_ps5_sony_snizila_tsenu_na_29_k_rasprodazhe-1891702#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "title:‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
   "skip:https://stopgame.ru/newsdata/73670/v_bethesda_nikto_nikogo_ne_zastavlyaet_delat_to_chego_on_ne_hochet_zayavila_glava_kompanii",
   "https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
-  "title:GTA 6 получила обновление с исправлением сломанных квестов и погодных багов"
+  "title:GTA 6 получила обновление с исправлением сломанных квестов и погодных багов",
+  "https://www.film.ru/news/data-i-treyler-chetvertogo-sezona-triggera",
+  "title:Дата и трейлер четвертого сезона Триггера"
 ]

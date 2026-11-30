@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/were-getting-gta-6-first-new-zealand-trick-celebrated-by-countrys-official-tourist-board",
-  "skip:https://www.ign.com/articles/sony-issues-official-ps5-firmware-update-warning-confirms-gta-6-requirement",
-  "https://www.playground.ru/resident_evil_4/news/sindzi_mikami_obyasnil_pochemu_v_resident_evil_4_otkazalis_ot_klassicheskih_zombi-1891739#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Синдзи Миками объяснил, почему в Resident Evil 4 отказались от классических зомби",
-  "skip:https://www.kinonews.ru/news_144205/",
   "https://www.film.ru/articles/zendeya-margaret-kuolli-ili-sidni-suini-kto-stanet-sleduyushchey-devushkoy-bonda",
   "title:Зендея, Маргарет Куолли или Сидни Суини: кто станет следующей девушкой Бонда?",
   "skip:https://stopgame.ru/newsdata/73548/igra_pokoleniya_chto_pishut_v_reviewah_gta_vi",
@@ -998,5 +993,10 @@
   "title:Zach Braff Previews ‘Scrubs’ 200th Episode: Here’s Every Alum Who Is Returning For Touching Sam Lloyd Tribute",
   "skip:https://kg-portal.ru/comments/136030-nedelja-kino-na-kg-glavnye-novosti-2329-nojabrja/",
   "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
-  "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms"
+  "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms",
+  "skip:https://gamemag.ru/news/202355/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200",
+  "skip:https://stopgame.ru/newsdata/73672/gta_vi_poluchila_vtoroy_patch_s_ukroscheniem_pogody_potnyh_podmyshek_i_ne_tolko",
+  "skip:https://gamemag.ru/news/202354/insider-gaming-ubisoft-otmenila-novyy-remeyk-assassins-creed",
+  "https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
+  "title:Убить Чужого в Alien: Isolation 2 не получится"
 ]

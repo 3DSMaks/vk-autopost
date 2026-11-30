@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202220/rockstar-explains-why-gta-6-doesnt-have-a-40-fps-mode",
-  "skip:https://gamemag.ru/news/202221/gta-6-xbox-series-s-performance-analysis-admires-the-effort-but-says-significant-frame-drops-are-a-p",
-  "skip:https://stopgame.ru/newsdata/73560/gta_vi_ne_poluchit_apdeyt_s_podderzhkoy_40_60_fps_zayavila_rockstar",
-  "skip:https://www.ign.com/articles/gta-6-shatters-streaming-records-before-it-even-launches-globally",
   "skip:https://www.ign.com/articles/ive-played-the-first-30-minutes-of-gta-6-on-every-console-heres-how-performance-compares",
   "skip:https://www.ign.com/articles/clair-obscur-expedition-33-lead-writer-left-sandfall",
   "https://stopgame.ru/newsdata/73557/po_motivam_beguschego_po_lezviyu_hotyat_vypustit_aaa_igru",
@@ -998,5 +994,9 @@
   "title:Производство The Elder Scrolls VI идёт по плану, заверил Тодд Говард",
   "skip:https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
   "https://deadline.com/2026/11/dune-part-three-world-premiere-postponed-weather-1237235610/",
-  "title:‘Dune: Part Three’ World Premiere Postponed Due To Severe Weather & Flood Warning In SoCal"
+  "title:‘Dune: Part Three’ World Premiere Postponed Due To Severe Weather & Flood Warning In SoCal",
+  "skip:https://www.ign.com/articles/hideo-kojima-diapers-horror-game-od",
+  "skip:https://www.playground.ru/od/news/hideo_kodzima_poshutil_chto_dobavit_podguzniki_v_spetsialnoe_izdanie_od_lyudyam_oni_ponadobyatsya-1895177#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/gta_6/news/dzhejson_shrajer_dopuskaet_poyavlenie_krupnyh_odinochnyh_dopolnenij_dlya_gta_6-1895180#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Джейсон Шрайер допускает появление крупных одиночных дополнений для GTA 6"
 ]

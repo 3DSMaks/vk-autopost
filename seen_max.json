@@ -1,14 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202213/gta-vi-epic-review-scores",
-  "skip:https://www.igromania.ru/news/170041/gta-6-poluchaet-otlichnyie-otsenki-pressyi-v-srednem-99-iz-100/",
-  "skip:https://www.ign.com/articles/grand-theft-auto-vi-review",
-  "https://www.igromania.ru/news/170042/gta-6-ustanavlivaet-novyij-standart-kachestva-dlya-otkryityih-mirov-zayavili-v-digital-foundry/",
-  "title:GTA 6 устанавливает новый стандарт качества открытых миров, заявили в Digital Foundry",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-review-roundup-rockstars-magnum-opus-a-great-love-story-and-a-new-bar-for-open-worlds/",
-  "https://www.playground.ru/gta_6/news/razrabotchiki_gta_6_stremilis_ujti_ot_linejnosti_i_dat_igrokam_maksimalnuyu_svobodu_v_missiyah-1891784#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики GTA 6 стремились уйти от линейности и дать игрокам максимальную свободу в миссиях",
-  "https://www.film.ru/news/netflix-vernetsya-v-kanny",
-  "title:Netflix вернется в Канны",
   "skip:https://www.igromania.ru/news/170044/startovuyu-stsenu-gta-6-pokazali-v-seti/",
   "skip:https://www.igromania.ru/news/170043/gta-6-rabotaet-dostojno-dazhe-na-xbox-series-s/",
   "skip:https://www.ign.com/articles/gta-6-is-now-the-joint-highest-rated-game-of-all-time",
@@ -998,5 +988,15 @@
   "title:Убить Чужого в Alien: Isolation 2 не получится",
   "skip:https://www.ign.com/articles/gta-6-flying-aircrafts-weather-effects",
   "https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/vyshel_reliznyj_trejler_warhammer_40_000_dawn_of_war_4_strategiya_stala_dostupna_dlya_obladatelej_commander_edition-1895131#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Вышел релизный трейлер Warhammer 40,000: Dawn of War 4 - стратегия стала доступна для обладателей Commander Edition"
+  "title:Вышел релизный трейлер Warhammer 40,000: Dawn of War 4 - стратегия стала доступна для обладателей Commander Edition",
+  "skip:https://www.playground.ru/misc/news/zenimax_media_pereimenovana_v_bethesda_softworks_kompaniya_sdelala_stavku_na_bolee_uznavaemyj_brend-1895142#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202361/gosling-pytaetsya-spasti-lucasfilm-v-tizere-filma-zvezdnye-voyny-zvezdnyy-istrebitel",
+  "skip:https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
+  "skip:https://www.igromania.ru/news/170321/strategiyu-warhammer-40000-dawn-of-war-iv-otsenili-v-srednem-na-8-iz-10-igra-vyishla-dlya-vladeltsev-dorogo-izdaniya/",
+  "skip:https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
+  "skip:https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+  "skip:https://stopgame.ru/newsdata/73673/dlya_jurassic_world_evolution_3_anonsirovali_novoe_dopolnenie",
+  "skip:https://www.igromania.ru/news/170319/sozdateli-jurassic-world-evolution-3-anonsirovali-novoe-dopolnenie-o-pomoschi-dinozavram/",
+  "https://gamemag.ru/news/202357/gta-6-pushes-the-dualsenses-battery-life-to-its-limit-on-ps5-and-ps5-pro",
+  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense"
 ]

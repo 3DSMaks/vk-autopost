@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202211/oficialno-sovet-direktorov-nvidia-otkazalsya-vozvrashchat-djensena-huanga",
-  "skip:https://www.igromania.ru/news/170024/dzhensen-huang-gotov-vernutsya-na-post-glavyi-nvidia-no-sovet-direktorov-ne-planiruet-ego-priglashat/",
-  "skip:https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-would-come-back-as-nvidias-ceo-if-america-needs-him-a-technique-i-now-intend-to-use-at-my-next-job-interview/",
   "https://www.ign.com/articles/the-game-awards-2026-nominations-revealed-gta-6-dominates",
   "title:The Game Awards 2026 Nominations Revealed, GTA 6 Dominates",
   "skip:https://www.kinonews.ru/news_144204/",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144380/",
   "skip:https://www.kinonews.ru/news_144379/",
   "https://www.film.ru/news/trilogiya-kornetto-mozhet-byt-prodolzhena",
-  "title:Трилогия Корнетто может быть продолжена"
+  "title:Трилогия Корнетто может быть продолжена",
+  "skip:https://www.film.ru/news/golodnye-igry-zahvatili-prokat",
+  "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/",
+  "title:‘Outlander’ Star Sam Heughan Cast In ‘The Hunt For Gollum’"
 ]

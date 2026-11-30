@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-how-the-ultimate-edition-content-works",
-  "skip:https://www.ign.com/articles/how-long-is-gta-6",
-  "skip:https://www.ign.com/articles/gta-6-photo-mode-confirmed-at-launch",
-  "skip:https://www.ign.com/articles/gta-6-switches-sprint-to-l3-saving-thumbs-globally",
   "skip:https://www.ign.com/articles/grand-theft-auto-vi-review",
   "skip:https://www.ign.com/articles/gta-6-how-microtransactions-and-gta-benefits-work",
   "skip:https://www.ign.com/articles/gta-6-doesnt-let-you-replay-story-missions-heres-why",
@@ -998,5 +994,9 @@
   "video:2026-11-30:https://gamemag.ru/news/202346/bethesda-on-arkane-studios-future",
   "title:Глава Bethesda надеется спасти Arkane Studios от закрытия — есть шанс продать студию новым владельцам",
   "https://www.film.ru/news/cifrovoy-reliz-diggera",
-  "title:Цифровой релиз Диггера"
+  "title:Цифровой релиз Диггера",
+  "skip:https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
+  "skip:https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
+  "https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
+  "title:Продюсер Persona 6 назвал её кульминацией работы студии"
 ]

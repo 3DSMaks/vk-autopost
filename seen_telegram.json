@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-doesnt-let-you-replay-story-missions-heres-why",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-ultimate-edition-bonuses/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-romance-jason-lucia/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
   "skip:https://stopgame.ru/newsdata/73546/v_crystal_dynamics_vnov_uvolneniya_v_pyatyy_raz_za_pochti_dva_goda",
@@ -998,5 +995,8 @@
   "https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
   "title:Продюсер Persona 6 назвал её кульминацией работы студии",
   "https://www.film.ru/news/data-i-treyler-chetvertogo-sezona-triggera",
-  "title:Дата и трейлер четвертого сезона Триггера"
+  "title:Дата и трейлер четвертого сезона Триггера",
+  "skip:https://www.igromania.ru/news/170317/ispolnitelnitsa-pesni-run-away-with-me-iz-gta-6-gotova-stat-gejmerom-iz-za-naplyiva-fanatov/",
+  "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
+  "title:GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1"
 ]

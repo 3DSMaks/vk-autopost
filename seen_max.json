@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135831-deni-vilnev-hochet-chtoby-ego-dzhejms-bond-byl-umnym-harizmatichnym-ubijcej-s-chernym-chuvstvom-jumora-poluchajuschim-udovolstvie-ot-dermovyh-situacij/",
-  "https://www.film.ru/news/russkiy-treyler-praym-tayma-s-pattinsonom",
-  "title:Русский трейлер Прайм-тайма с Паттинсоном",
   "skip:https://www.kinonews.ru/news_144194/",
   "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-nevypolnjat-kontrakt-natri-filma/",
   "skip:https://www.kinonews.ru/news_144197/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/misc/news/prikvel_golodnyh_igr_zarabotal_v_mirovom_prokate_419_mln_dollarov_obojdya_balladu_o_zmeyah_i_pevchih_ptitsah-1895020#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
   "https://www.playground.ru/baldurs_gate_3/news/baldurs_gate_3_poluchila_krupnoe_obnovlenie_russkoj_nejroozvuchki_3_0_0_igru_zanovo_ozvuchili_na_novoj_modeli-1895017#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели"
+  "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели",
+  "skip:https://www.kinonews.ru/news_144384/",
+  "https://www.kinonews.ru/news_144382/",
+  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\""
 ]

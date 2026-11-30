@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73550/monumentalnyy_proryv_v_digital_foundry_protestirovali_gta_vi_na_ps5_i_ps5_pro",
-  "skip:https://www.ign.com/articles/gta-6-will-never-get-a-60fps-update-on-playstation-pro-as-its-not-powerful-enough",
-  "skip:https://www.igromania.ru/news/170031/analitiki-vyiskazalis-o-fps-v-gta-6-i-nazvali-30-kadrov-v-sekundu-optimalnyim-variantom/",
   "https://www.playground.ru/gta_6/news/v_gta_vi_est_pobochnye_rassledovaniya_bez_markerov_igrokam_pridyotsya_iskat_uliki_i_vesti_sobstvennye_zapisi-1891836#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В GTA VI есть побочные расследования без маркеров - игрокам придётся искать улики и вести собственные записи",
   "skip:https://www.playground.ru/misc/news/dzhejson_vurhiz_vernyotsya_v_kino_13_avgusta_2027_goda_novaya_pyatnitsa_13_e_poluchila_nazvanie_i_aktyorskij_sostav-1891842#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170307/fanatyi-mass-effect-spasli-stranitsyi-bloga-razrabotchikov-za-18-let/",
   "https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
   "video:2026-11-30:https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
-  "title:Убить Чужого в Alien: Isolation 2 не получится"
+  "title:Убить Чужого в Alien: Isolation 2 не получится",
+  "skip:https://www.igromania.ru/news/170320/tretij-tizer-atomic-heart-the-cube-posvyatili-ustrojstvu-dlya-issledovaniya-okruzheniya/",
+  "https://stopgame.ru/newsdata/73672/gta_vi_poluchila_vtoroy_patch_s_ukroscheniem_pogody_potnyh_podmyshek_i_ne_tolko",
+  "title:GTA VI получила второй патч — с укрощением погоды, потных подмышек и не только"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/",
-  "skip:https://stopgame.ru/newsdata/73553/gta_vi_nakonec_vyshla_chto_nuzhno_znat_o_dolgozhdannom_prodolzhenii_serii",
-  "skip:https://www.ign.com/articles/a-gta-6-location-was-teased-by-rockstar-all-the-way-back-in-2021-and-whats-inside-was-worth-the-wait",
   "skip:https://gamemag.ru/news/202220/rockstar-explains-why-gta-6-doesnt-have-a-40-fps-mode",
   "skip:https://gamemag.ru/news/202221/gta-6-xbox-series-s-performance-analysis-admires-the-effort-but-says-significant-frame-drops-are-a-p",
   "skip:https://stopgame.ru/newsdata/73560/gta_vi_ne_poluchit_apdeyt_s_podderzhkoy_40_60_fps_zayavila_rockstar",
@@ -998,5 +995,8 @@
   "title:Звезда \"Чужестранки\" Сэм Юэн сыграет одного из последних жителей Лихолесья",
   "skip:https://stopgame.ru/newsdata/73681/saundtrek_gta_vi_vozglavil_chart_billboard_200_i_ustanovil_istoricheskiy_rekord",
   "https://stopgame.ru/newsdata/73682/proizvodstvo_the_elder_scrolls_vi_idet_po_planu_zaveril_todd_govard",
-  "title:Производство The Elder Scrolls VI идёт по плану, заверил Тодд Говард"
+  "title:Производство The Elder Scrolls VI идёт по плану, заверил Тодд Говард",
+  "skip:https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
+  "https://deadline.com/2026/11/dune-part-three-world-premiere-postponed-weather-1237235610/",
+  "title:‘Dune: Part Three’ World Premiere Postponed Due To Severe Weather & Flood Warning In SoCal"
 ]

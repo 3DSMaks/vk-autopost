@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
-  "skip:https://stopgame.ru/newsdata/73546/v_crystal_dynamics_vnov_uvolneniya_v_pyatyy_raz_za_pochti_dva_goda",
   "skip:https://gamemag.ru/news/202173/gta-6-igm-live-stream",
   "https://www.playground.ru/anno_117_pax_romana/news/anno_117_pax_romana_poluchila_patch_3_0_1_s_ispravleniem_bagov_i_balansnymi_pravkami-1891779#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Anno 117: Pax Romana получила патч 3.0.1 с исправлением багов и балансными правками",
@@ -998,5 +995,8 @@
   "title:Дата и трейлер четвертого сезона Триггера",
   "skip:https://www.igromania.ru/news/170317/ispolnitelnitsa-pesni-run-away-with-me-iz-gta-6-gotova-stat-gejmerom-iz-za-naplyiva-fanatov/",
   "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
-  "title:GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1"
+  "title:GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+  "skip:https://kg-portal.ru/comments/136030-nedelja-kino-na-kg-glavnye-novosti-2329-nojabrja/",
+  "https://deadline.com/2026/11/ilana-glazer-drew-tarver-amy-gledhill-opening-up-bbc-romcom-1237235156/",
+  "title:Ilana Glazer & Drew Tarver Join Amy Gledhill’s BBC Rom-Com Series ‘Opening Up’"
 ]

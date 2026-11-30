@@ -1,10 +1,4 @@
 [
-  "skip:https://deadline.com/2026/11/gta-6-launch-biggest-ever-video-game-1237218665/",
-  "https://deadline.com/2026/11/new-friday-13-movie-jason-cast-release-date-title-1237226827/",
-  "title:New ‘Friday The 13th’ Movie Unveils Cast, Title & Release Date",
-  "skip:https://www.igromania.ru/news/170046/ogranichenie-gta-6-lish-30-fps-eto-idealnyij-balans-govoryat-v-rockstar/",
-  "skip:https://gamemag.ru/news/202214/grand-theft-auto-vi-amd-fsr-4-xbox-series-s-ray-tracing",
-  "skip:https://www.playground.ru/gta_6/news/13_let_30_k_s_radi_etogo_ya_pokupal_ps5_pro_izvestnye_strimery_raskritikovali_gta_6_za_chastotu_kadrov-1891838#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73550/monumentalnyy_proryv_v_digital_foundry_protestirovali_gta_vi_na_ps5_i_ps5_pro",
   "skip:https://www.ign.com/articles/gta-6-will-never-get-a-60fps-update-on-playstation-pro-as-its-not-powerful-enough",
   "skip:https://www.igromania.ru/news/170031/analitiki-vyiskazalis-o-fps-v-gta-6-i-nazvali-30-kadrov-v-sekundu-optimalnyim-variantom/",
@@ -998,5 +992,11 @@
   "https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
   "title:‘The Summer I Turned Pretty: The Movie’ Lands Late June 2027 Theatrical Release",
   "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
-  "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms"
+  "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms",
+  "skip:https://gamemag.ru/news/202355/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200",
+  "skip:https://www.pcgamer.com/games/the-elder-scrolls/skyrim-lead-says-players-hardly-ever-play-the-bad-guy-but-it-would-be-fatal-not-to-give-them-the-option-anyway/",
+  "skip:https://www.igromania.ru/news/170307/fanatyi-mass-effect-spasli-stranitsyi-bloga-razrabotchikov-za-18-let/",
+  "https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
+  "video:2026-11-30:https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
+  "title:Убить Чужого в Alien: Isolation 2 не получится"
 ]

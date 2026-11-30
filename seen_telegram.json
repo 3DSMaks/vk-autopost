@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73554/veduschaya_scenaristka_expedition_33_pokinula_komandu_sandfall_interactive",
-  "https://stopgame.ru/newsdata/73556/v_counter_strike_2_vernulas_karta_cobblestone",
-  "title:В Counter-Strike 2 вернулась карта Cobblestone",
-  "skip:https://kg-portal.ru/comments/135850-kris-pratt-sygraet-temporalno-nestabilnogo-otca-v-fantasticheskoj-drame/",
-  "skip:https://www.kinonews.ru/news_144216/",
   "skip:https://www.kinonews.ru/news_144215/",
   "skip:https://www.kinonews.ru/news_144210/",
   "https://www.kinonews.ru/news_144221/",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/misc/news/servis_po_remontu_ps5_i_xbox_prekratil_priyom_konsolej_do_2027_goda_posle_vspleska_polomok_na_fone_vyhoda_igry_gta_vi-1895194#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170323/gta-6-resident-evil-requiem-i-the-legend-of-zelda-ocarina-of-time-budut-borotsya-za-liderstvo-v-kategorii-golos-igrokov-na-tga-2026/",
   "https://www.playground.ru/elder_scrolls_4_oblivion/news/skyblivion_vyjdet_v_pervom_kvartale_2027_goda_tochnuyu_datu_obyavyat_v_dekabre-1895213#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Skyblivion выйдет в первом квартале 2027 года - точную дату объявят в декабре"
+  "title:Skyblivion выйдет в первом квартале 2027 года - точную дату объявят в декабре",
+  "skip:https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/",
+  "skip:https://www.kinonews.ru/news_144402/",
+  "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
+  "video:2026-12-01:https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
+  "title:Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore"
 ]

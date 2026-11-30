@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/gaming-industry/events-conferences/we-got-8-game-awards-nominations-for-gta-6-before-gta-6/",
-  "https://www.playground.ru/control_2/news/control_resonant_poluchila_besplatnuyu_probnuyu_versiyu_na_xbox-1891733#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Control Resonant получила бесплатную пробную версию на Xbox",
-  "skip:https://www.igromania.ru/news/170039/gta-6-vyishla-v-novoj-zelandii-s-kazhdyim-chasom-ona-budet-dostupna-vo-vsyo-novyih-regionah/",
-  "skip:https://www.igromania.ru/news/170040/dlya-zapuska-gta-6-na-ps5-dejstvitelno-potrebuetsya-osobyij-patch/",
   "skip:https://www.playground.ru/gta_6/news/eto_shutka_igroki_raskritikovali_vosem_nominatsij_gta_vi_na_the_game_awards_2026_do_reliza-1891737#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/novaya_zelandiya_napomnila_chto_vstrechaet_ne_tolko_rassvet_no_i_reliz_gta_6_ranshe_drugih-1891734#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/gta-6-launch-live-blog",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
   "skip:https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
   "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
-  "title:GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1"
+  "title:GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+  "skip:https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/",
+  "skip:https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
+  "skip:https://kg-portal.ru/comments/136032-novyj-vkus-morozhenogo-sajmon-pegg-i-edgar-rajt-obsuzhdajut-sledujuschij-film-trilogii-kornetto/",
+  "https://deadline.com/2026/11/scrubs-200th-episode-returning-alums-sam-lloyd-tribute-1237233039/",
+  "title:Zach Braff Previews ‘Scrubs’ 200th Episode: Here’s Every Alum Who Is Returning For Touching Sam Lloyd Tribute"
 ]

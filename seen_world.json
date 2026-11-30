@@ -1,11 +1,4 @@
 [
-  "skip:https://tass.ru/ekonomika/28362089",
-  "https://ria.ru/20261127/sovfed-2134348804.html",
-  "title:Совет Федерации одобрил закон о федеральном бюджете на 2027-2029 годы",
-  "skip:https://www.interfax.ru/business/1131824",
-  "https://ria.ru/20261127/novak-2134347792.html",
-  "title:Запуск первого энергоблока АЭС Аккую в Турции начнется в декабре",
-  "skip:https://tass.ru/ekonomika/28362133",
   "skip:https://www.interfax.ru/business/1131839",
   "skip:https://www.interfax.ru/business/1131837",
   "skip:https://tass.ru/ekonomika/28362183",
@@ -998,5 +991,12 @@
   "skip:https://ria.ru/20261130/tramp-2134781487.html",
   "skip:https://ria.ru/20261130/tramp-2134780993.html",
   "https://www.kommersant.ru/doc/9145501",
-  "title:Дональд Трамп выступил против доступа Китая к передовым чипам Nvidia серии Blackwell"
+  "title:Дональд Трамп выступил против доступа Китая к передовым чипам Nvidia серии Blackwell",
+  "skip:https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXgyM0tqZ1lJTVVWUWZOeGlfX3Eya3FCcE9WajlFamhiM3d1V201cVpITDA0LW9DT2RBWktteDBBRGptSWt3ek5UMFhGc1M5d3R6MmY1Mmd5TTlQZkhIbk1tbktNRDJkOXZuYjZqTXBvV0JYWWhHRG1jN01MTkRzNjN0eVZ4SldZNmMwVTNfT01uWGJJTFV2ekhDenowS1pmcG1OX1UydE1Ra2EwVEpibA?oc=5",
+  "skip:https://tass.ru/mezhdunarodnaya-panorama/28367321",
+  "https://www.rbc.ru/politics/30/11/2026/6b0cd16462f8785bc631d4fc",
+  "title:Ким Чен Ын планирует посетить Китай по приглашению Си Цзиньпина",
+  "skip:https://tass.ru/ekonomika/28367323",
+  "https://www.kommersant.ru/doc/9145504",
+  "title:ВТБ прогнозирует снижение ключевой ставки ниже 10% к 2029-2030 годам"
 ]

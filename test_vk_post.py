@@ -16,6 +16,11 @@ def quiet():
 class VKPostTests(unittest.TestCase):
     def run_main(self, photos, uploaded):
         calls = []
+        self.format_kwargs = []
+
+        def fake_format(*args, **kwargs):
+            self.format_kwargs.append(kwargs)
+            return '<b>Заголовок</b>\n\n<blockquote>— пункт</blockquote>\n\nФакт.'
 
         def fake_vk(method, token=None, **params):
             calls.append((method, params))
@@ -29,7 +34,7 @@ class VKPostTests(unittest.TestCase):
             with patch.object(vp, 'SEEN_FILE', state), patch.object(vp.news, 'photo_server', return_value='https://up'), \
                  patch.object(vp.tg, 'fresh_for', return_value=[pick]), patch.object(vp.tg, 'drop_duplicates', side_effect=lambda c, r: (c, [])), \
                  patch.object(vp.tg, 'pick_with_photos', return_value=(pick, 'Текст\n\nИсточник: x', photos, [])), \
-                 patch.object(vp.tg, 'tg_format', return_value='<b>Заголовок</b>\n\n<blockquote>— пункт</blockquote>\n\nФакт.'), \
+                 patch.object(vp.tg, 'tg_format', side_effect=fake_format), \
                  patch.object(vp.news, 'http', return_value=json.dumps(uploaded).encode()), \
                  patch.object(vp.news, 'vk', side_effect=fake_vk), patch.object(vp.news, 'photo_token', return_value='T'), quiet():
                 try:
@@ -67,9 +72,18 @@ class VKPostTests(unittest.TestCase):
 
     def test_pause_between_posts(self):
         now = vp.datetime(2026, 11, 10, 12, 0, tzinfo=vp.timezone.utc)
+        gap = vp.MIN_GAP_MINUTES
         self.assertFalse(vp.too_soon([], now))
-        self.assertTrue(vp.too_soon(['posted:2026-11-10T11:00:00+00:00'], now))
-        self.assertFalse(vp.too_soon(['posted:2026-11-10T10:30:00+00:00'], now))
+        recent = (now - vp.timedelta(minutes=gap - 5)).isoformat(timespec='seconds')
+        old = (now - vp.timedelta(minutes=gap + 5)).isoformat(timespec='seconds')
+        self.assertTrue(vp.too_soon(['posted:' + recent], now))
+        self.assertFalse(vp.too_soon(['posted:' + old], now))
+
+    def test_clickbait_flag_follows_share(self):
+        for share, expected in ((1.0, True), (0.0, False)):
+            with patch.object(vp, 'CLICKBAIT_SHARE', share):
+                self.run_main([b'a'], {'server': 1, 'photo': '[1]', 'hash': 'h'})
+            self.assertIs(self.format_kwargs[-1]['clickbait'], expected)
 
     def test_posted_time_remembered(self):
         _, seen, _ = self.run_main([b'a'], {'server': 1, 'photo': '[1]', 'hash': 'h'})
@@ -81,3 +95,4 @@ class VKPostTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/treyler-vtoroy-zadachi-treh-tel",
-  "https://www.film.ru/news/gonorar-pattinsona-za-bonda",
   "title:Гонорар Паттинсона за Бонда",
   "skip:https://kg-portal.ru/comments/135837-golodnye-igry-rassvet-zhatvy-uzhe-sovershenno-ne-originalny-no-ostajutsja-zrelischnymi-neploho-razvlekajut-i-radujut-fanservisom/",
   "skip:https://www.kinonews.ru/news_144202/",
@@ -998,5 +996,7 @@
   "https://kg-portal.ru/comments/136024-promoart-filma-narnija-plemjannik-charodeja/",
   "title:Модный Аслан в озвучке Мэрил Стрип на постере \"Нарнии: Племянник чародея\"",
   "https://www.playground.ru/playerunknowns_battlegrounds/news/pubg_battlegrounds_poluchit_analog_rezhima_s_bomboj_iz_counter_strike_2-1895016#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2"
+  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
+  "https://www.film.ru/news/pochemu-dikaprio-ne-snyalsya-v-kliffe-bute",
+  "title:Почему ДиКаприо не снялся в Клиффе Буте"
 ]

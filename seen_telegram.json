@@ -1,8 +1,4 @@
 [
-  "https://gamemag.ru/news/202208/tomb-raider-studio-lays-off-employees-for-the-sixth-time-since-its-last-game",
-  "video:2026-11-18:https://gamemag.ru/news/202208/tomb-raider-studio-lays-off-employees-for-the-sixth-time-since-its-last-game",
-  "title:Шестая волна увольнений: Crystal Dynamics сократила штат разработчиков Tomb Raider: Catalyst",
-  "skip:https://www.playground.ru/gta_6/news/grand_theft_auto_vi_poluchila_fenomenalnye_99_na_metacritic_kritiki_nazyvayut_eyo_novym_etalonom_otkrytogo_mira-1891750#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170041/gta-6-poluchaet-otlichnyie-otsenki-pressyi-v-srednem-99-iz-100/",
   "https://stopgame.ru/newsdata/73547/boss_remedy_o_control_resonant_eto_aaa_igra_za_byudzhet_aa_urovnya",
   "title:Босс Remedy о Control Resonant: это ААА-игра за бюджет АА-уровня",
@@ -998,5 +994,9 @@
   "https://www.kinonews.ru/news_144382/",
   "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\"",
   "https://www.playground.ru/playerunknowns_battlegrounds/news/pubg_battlegrounds_poluchit_analog_rezhima_s_bomboj_iz_counter_strike_2-1895016#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2"
+  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
+  "skip:https://www.kinonews.ru/news_144384/",
+  "skip:https://www.film.ru/news/pochemu-dikaprio-ne-snyalsya-v-kliffe-bute",
+  "https://kg-portal.ru/comments/136024-promoart-filma-narnija-plemjannik-charodeja/",
+  "title:Модный Аслан в озвучке Мэрил Стрип на постере \"Нарнии: Племянник чародея\""
 ]

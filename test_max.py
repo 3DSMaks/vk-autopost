@@ -100,6 +100,20 @@ class MaxTests(unittest.TestCase):
                 self.assertEqual(json.loads(state.read_text()), [pick['link']] if success else [])
 
 
+    def test_clickbait_flag_follows_share(self):
+        for share, expected in ((1.0, True), (0.0, False)):
+            with tempfile.TemporaryDirectory() as tmp:
+                state = Path(tmp) / 'seen.json'
+                state.write_text('[]')
+                pick = {'link': 'https://example.com/news'}
+                with patch('sys.argv', ['max_post.py']), patch.object(mx, 'SEEN_FILE', state), patch.object(mx, 'CLICKBAIT_SHARE', share), \
+                     patch.object(mx, 'check_channel', return_value='-1'), patch.object(mx.tg, 'drop_duplicates', side_effect=lambda c, r: (c, [])), \
+                     patch.object(mx.tg, 'fresh_for', return_value=[pick]), patch.object(mx.news, 'write_post', return_value=(pick, 'Text')), \
+                     patch.object(mx.tg, 'pictures', return_value=[b'jpg']), patch.object(mx.tg, 'tg_format', return_value=None) as fmt, \
+                     patch.object(mx, 'publish', return_value={'message': {'url': 'u'}}), quiet():
+                    mx.main()
+                self.assertIs(fmt.call_args.kwargs['clickbait'], expected)
+
     def test_find_chats_from_updates(self):
         replies = [{'updates': [{'update_type': 'bot_added', 'chat_id': -77}, {'update_type': 'message_created',
                     'message': {'recipient': {'chat_id': -77}}}, {'update_type': 'bot_added', 'chat_id': -88}]},

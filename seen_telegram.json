@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/firaxis-lays-off-one-third-of-its-workforce",
-  "skip:https://stopgame.ru/newsdata/73541/sud_ne_priznal_monopoliyu_playstation_na_rynke_cifrovyh_igr",
-  "skip:https://stopgame.ru/newsdata/73540/shrayer_firaxis_sokraschaet_tret_shtata_razrabotka_novoy_xcom_otstaet_ot_plana",
-  "https://www.playground.ru/marvels_wolverine/news/marvels_wolverine_vpervye_podeshevela_v_standartnom_tsifrovom_izdanii_dlya_ps5_sony_snizila_tsenu_na_29_k_rasprodazhe-1891702#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Marvel's Wolverine впервые подешевела в стандартном цифровом издании для PS5 - Sony снизила цену на 29% к распродаже",
-  "skip:https://www.playground.ru/misc/news/sovet_direktorov_nvidia_ne_vernyot_dzhensena_huanga_na_post_ceo_podtverdila_kolett_kress-1891706#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202211/oficialno-sovet-direktorov-nvidia-otkazalsya-vozvrashchat-djensena-huanga",
   "skip:https://www.igromania.ru/news/170024/dzhensen-huang-gotov-vernutsya-na-post-glavyi-nvidia-no-sovet-direktorov-ne-planiruet-ego-priglashat/",
   "skip:https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-would-come-back-as-nvidias-ceo-if-america-needs-him-a-technique-i-now-intend-to-use-at-my-next-job-interview/",
@@ -998,5 +992,11 @@
   "title:Байкерша Рысь вспоминает Барса в тизере мелодрамы \"По осколкам твоего сердца\"",
   "skip:https://www.playground.ru/lords_of_the_fallen_2/news/v_lords_of_the_fallen_ii_igroki_ne_smogut_sluchajno_provalit_zadaniya_razrabotchiki_obyasnili_kak_budet_rabotat_zhurnal-1894886#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/fatal_fury_city_of_the_wolves/news/v_fatal_fury_city_of_the_wolves_pokazali_rejnu_iz_tekken_8-1894898#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Fatal Fury: City of the Wolves показали Рейну из Tekken 8"
+  "title:В Fatal Fury: City of the Wolves показали Рейну из Tekken 8",
+  "skip:https://kg-portal.ru/comments/136026-golodnye-igry-rassvet-zhatvy-za-10-dnej-zarabotali-bolshe-chem-ballada-o-pevchih-pticah-i-zmejah-za-ves-prokat/",
+  "skip:https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/",
+  "skip:https://www.kinonews.ru/news_144380/",
+  "skip:https://www.kinonews.ru/news_144379/",
+  "https://www.film.ru/news/trilogiya-kornetto-mozhet-byt-prodolzhena",
+  "title:Трилогия Корнетто может быть продолжена"
 ]

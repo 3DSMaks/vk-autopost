@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/were-getting-gta-6-first-new-zealand-trick-celebrated-by-countrys-official-tourist-board",
-  "skip:https://www.ign.com/articles/sony-issues-official-ps5-firmware-update-warning-confirms-gta-6-requirement",
-  "skip:https://www.ign.com/articles/gta-6-fans-baffled-after-jasons-actor-gets-left-out-of-game-awards-nominations",
   "skip:https://www.pcgamer.com/gaming-industry/events-conferences/we-got-8-game-awards-nominations-for-gta-6-before-gta-6/",
   "skip:https://www.playground.ru/control_2/news/control_resonant_poluchila_besplatnuyu_probnuyu_versiyu_na_xbox-1891733#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202208/tomb-raider-studio-lays-off-employees-for-the-sixth-time-since-its-last-game",
@@ -998,5 +995,8 @@
   "title:Трейлер новых Петрова и Васечкина",
   "skip:https://www.playground.ru/misc/news/prikvel_golodnyh_igr_zarabotal_v_mirovom_prokate_419_mln_dollarov_obojdya_balladu_o_zmeyah_i_pevchih_ptitsah-1895020#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/baldurs_gate_3/news/baldurs_gate_3_poluchila_krupnoe_obnovlenie_russkoj_nejroozvuchki_3_0_0_igru_zanovo_ozvuchili_na_novoj_modeli-1895017#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели"
+  "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели",
+  "skip:https://www.kinonews.ru/news_144383/",
+  "https://www.kinonews.ru/news_144382/",
+  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\""
 ]

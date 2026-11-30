@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144188/",
-  "https://kg-portal.ru/comments/135837-golodnye-igry-rassvet-zhatvy-uzhe-sovershenno-ne-originalny-no-ostajutsja-zrelischnymi-neploho-razvlekajut-i-radujut-fanservisom/",
-  "title:\"Голодные игры: Рассвет Жатвы\" уже совершенно не оригинальны, но остаются зрелищными, неплохо развлекают и радуют фансервисом",
-  "skip:https://www.kinonews.ru/news_144202/",
   "skip:https://www.film.ru/news/kritiki-o-rassvete-zhatvy",
   "skip:https://www.kinonews.ru/news_144197/",
   "https://www.film.ru/news/netflix-vernetsya-v-kanny",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202350/gta-6-story-or-map-expansions-could-release-alongside-online-mode",
   "https://gamemag.ru/news/202348/obitateli-kuba-predstavlen-vtoroy-tizer-atomic-heart-the-cube",
   "video:2026-11-30:https://gamemag.ru/news/202348/obitateli-kuba-predstavlen-vtoroy-tizer-atomic-heart-the-cube",
-  "title:Обитатели Куба: Представлен второй тизер Atomic Heart: The CUBE"
+  "title:Обитатели Куба: Представлен второй тизер Atomic Heart: The CUBE",
+  "skip:https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+  "skip:https://gamemag.ru/news/202344/ubisoft-wants-rayman-to-become-the-next-global-transmedia-game-character",
+  "https://www.playground.ru/misc/news/semki_seriala_assassins_creed_ot_netflix_ofitsialno_zavershilis_raskryty_istoricheskie_lokatsii_v_shou-1895006#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Съемки сериала Assassin's Creed от Netflix официально завершились - раскрыты исторические локации в шоу"
 ]

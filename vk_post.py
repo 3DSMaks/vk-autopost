@@ -7,6 +7,8 @@
 import html
 import json
 from pathlib import Path
+import os
+import random
 import re
 import sys
 import time
@@ -151,13 +153,17 @@ def stats(pages=3):
         print(f"  {get(p, 'views')} просм., {get(p, 'likes')} лайков: {p.get('text', '')[:70]!r}")
 
 
-MIN_GAP_MINUTES = 80  # пауза между постами: будильник каждые 30 мин, с 10 до 22 выходит ~8 постов в день
+# Пауза между постами. Было 80 минут (~8 постов в день при будильнике каждые 30 мин). Теперь 35 минут:
+# при будильнике cron-job.org каждые 20–30 минут и окне 8:00–23:00 выходит ~14–20 постов в день.
+# Можно переопределить без правки кода: переменная окружения VK_MIN_GAP_MINUTES.
+MIN_GAP_MINUTES = int(os.environ.get('VK_MIN_GAP_MINUTES') or 35)
+# Доля постов с кликбейтным заголовком (0.35 = примерно каждый третий). Переменная окружения VK_CLICKBAIT_SHARE: 0..1.
+CLICKBAIT_SHARE = float(os.environ.get('VK_CLICKBAIT_SHARE') or 0.35)
 POSTED = 'posted:'     # в истории: posted:<время публикации UTC>
 
 
 def too_soon(seen, now=None):
-    """С прошлого поста прошло меньше MIN_GAP_MINUTES — пропускаем запуск (просьба пользователя: 6–10 постов в день,
-    чтобы авторские клипы не терялись в ленте новостей)."""
+    """С прошлого поста прошло меньше MIN_GAP_MINUTES — пропускаем запуск (частоту постов задаёт MIN_GAP_MINUTES)."""
     times = [datetime.fromisoformat(s[len(POSTED):]) for s in seen if s.startswith(POSTED)]
     return bool(times) and (now or datetime.now(timezone.utc)) - max(times) < timedelta(minutes=MIN_GAP_MINUTES)
 
@@ -203,7 +209,9 @@ def main():
     else:
         tg.save_history(SEEN_FILE, seen, skipped=skipped)
         raise RuntimeError('ВК не принял фото ни одной из выбранных новостей — пост не опубликован; они пропущены')
-    formatted = tg.tg_format(pick, text, channel='ВКонтакте', recent=recent_texts())
+    clickbait = random.random() < CLICKBAIT_SHARE
+    print('Кликбейтный заголовок:', 'да' if clickbait else 'нет')
+    formatted = tg.tg_format(pick, text, channel='ВКонтакте', recent=recent_texts(), clickbait=clickbait)
     body = plain(formatted) if formatted else text.rsplit('\n\nИсточник:', 1)[0]
     message = f"{body}\n\nИсточник: {pick['link']}" if tg.SHOW_SOURCE else body
     res = news.vk('wall.post', owner_id='-' + news.GROUP_ID, from_group=1, message=message,
@@ -220,3 +228,4 @@ if __name__ == '__main__':
     except RuntimeError as exc:
         print(str(exc), file=sys.stderr)
         sys.exit(1)
+

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170044/startovuyu-stsenu-gta-6-pokazali-v-seti/",
-  "skip:https://www.igromania.ru/news/170043/gta-6-rabotaet-dostojno-dazhe-na-xbox-series-s/",
-  "skip:https://www.ign.com/articles/gta-6-is-now-the-joint-highest-rated-game-of-all-time",
-  "skip:https://www.ign.com/articles/gta-6-xbox-series-s-performance",
-  "skip:https://www.ign.com/articles/gta-6-15-minutes-of-first-mission-gameplay",
   "skip:https://www.ign.com/articles/gta-flu-trends-online-as-reports-suggest-thousands-will-skip-school-and-call-in-sick-at-work-with-a-measurable-hit-to-countrys-economies",
   "https://www.playground.ru/gta_6/news/on_polnostyu_menyaet_igru_v_rockstar_dovolny_chto_glavnyj_sekret_gta_6_udalos_uberech_ot_utechek-1891817#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:\"Он полностью меняет игру\": в Rockstar довольны, что главный секрет GTA 6 удалось уберечь от утечек",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73673/dlya_jurassic_world_evolution_3_anonsirovali_novoe_dopolnenie",
   "skip:https://www.igromania.ru/news/170319/sozdateli-jurassic-world-evolution-3-anonsirovali-novoe-dopolnenie-o-pomoschi-dinozavram/",
   "https://gamemag.ru/news/202357/gta-6-pushes-the-dualsenses-battery-life-to-its-limit-on-ps5-and-ps5-pro",
-  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense"
+  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense",
+  "skip:https://stopgame.ru/newsdata/73678/sluh_ubisoft_otmenila_remeyk_odnoy_iz_assassin_s_creed",
+  "skip:https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+  "skip:https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
+  "https://gamemag.ru/news/202362/raznoobrazie-posporilo-s-balansom-pervye-ocenki-warhammer-40000-dawn-of-war-iv",
+  "title:Разнообразие поспорило с балансом: Первые оценки Warhammer 40,000: Dawn of War IV"
 ]

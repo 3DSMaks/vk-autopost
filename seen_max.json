@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170026/fanatyi-the-elder-scrolls-online-v-vostorge-ot-skorogo-poyavleniya-vinterholda-v-igre/",
-  "skip:https://gamemag.ru/news/202211/oficialno-sovet-direktorov-nvidia-otkazalsya-vozvrashchat-djensena-huanga",
   "skip:https://www.igromania.ru/news/170024/dzhensen-huang-gotov-vernutsya-na-post-glavyi-nvidia-no-sovet-direktorov-ne-planiruet-ego-priglashat/",
   "skip:https://www.pcgamer.com/software/ai/jensen-huang-isnt-coming-back-says-nvidia-board/",
   "skip:https://www.pcgamer.com/gaming-industry/tomb-raider-developer-makes-fifth-round-of-layoffs-in-less-than-2-years/",
@@ -998,5 +996,7 @@
   "title:По данным инсайдера, Ubisoft отменила ещё один ремейк Assassin's Creed, а выход Hexe ожидается не раньше 2028 года",
   "skip:https://www.igromania.ru/news/170312/odin-iz-remejkov-assassins-creed-otmenili-zayavil-tom-henderson/",
   "https://www.igromania.ru/news/170311/razrabotchik-vedmaka-4-nazval-gta-6-vpechatlyayuschim-opyitom/",
-  "title:Разработчик «Ведьмака 4» назвал GTA 6 впечатляющим опытом"
+  "title:Разработчик «Ведьмака 4» назвал GTA 6 впечатляющим опытом",
+  "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
+  "title:‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’"
 ]

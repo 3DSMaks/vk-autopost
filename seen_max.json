@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/eto_shutka_igroki_raskritikovali_vosem_nominatsij_gta_vi_na_the_game_awards_2026_do_reliza-1891737#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/novaya_zelandiya_napomnila_chto_vstrechaet_ne_tolko_rassvet_no_i_reliz_gta_6_ranshe_drugih-1891734#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/gta-6-launch-live-blog",
   "skip:https://www.ign.com/articles/were-getting-gta-6-first-new-zealand-trick-celebrated-by-countrys-official-tourist-board",
   "skip:https://www.ign.com/articles/sony-issues-official-ps5-firmware-update-warning-confirms-gta-6-requirement",
   "https://www.playground.ru/resident_evil_4/news/sindzi_mikami_obyasnil_pochemu_v_resident_evil_4_otkazalis_ot_klassicheskih_zombi-1891739#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
   "skip:https://kg-portal.ru/comments/136032-novyj-vkus-morozhenogo-sajmon-pegg-i-edgar-rajt-obsuzhdajut-sledujuschij-film-trilogii-kornetto/",
   "https://deadline.com/2026/11/scrubs-200th-episode-returning-alums-sam-lloyd-tribute-1237233039/",
-  "title:Zach Braff Previews ‘Scrubs’ 200th Episode: Here’s Every Alum Who Is Returning For Touching Sam Lloyd Tribute"
+  "title:Zach Braff Previews ‘Scrubs’ 200th Episode: Here’s Every Alum Who Is Returning For Touching Sam Lloyd Tribute",
+  "skip:https://kg-portal.ru/comments/136030-nedelja-kino-na-kg-glavnye-novosti-2329-nojabrja/",
+  "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
+  "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms"
 ]

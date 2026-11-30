@@ -1,12 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73540/shrayer_firaxis_sokraschaet_tret_shtata_razrabotka_novoy_xcom_otstaet_ot_plana",
-  "skip:https://gamemag.ru/news/202202/bloomberg-tret-sotrudnikov-firaxis-games-uvolena-iz-za-problem-s-xcom-3",
-  "https://www.playground.ru/marvels_wolverine/news/marvels_wolverine_vpervye_podeshevela_v_standartnom_tsifrovom_izdanii_dlya_ps5_sony_snizila_tsenu_na_29_k_rasprodazhe-1891702#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Marvel's Wolverine впервые подешевела в стандартном цифровом издании для PS5 - Sony снизила цену на 29% к распродаже",
-  "https://www.film.ru/news/treyler-shestyh-ubiystv-v-odnom-zdanii",
-  "title:Трейлер шестых Убийств в одном здании",
-  "skip:https://www.igromania.ru/news/170034/gejmeryi-raskritikovali-the-game-awards-za-obilie-nominatsij-dlya-gta-6/",
-  "skip:https://www.ign.com/articles/gta-6-fans-baffled-after-jasons-actor-gets-left-out-of-game-awards-nominations",
   "skip:https://www.pcgamer.com/gaming-industry/events-conferences/we-got-8-game-awards-nominations-for-gta-6-before-gta-6/",
   "https://www.playground.ru/control_2/news/control_resonant_poluchila_besplatnuyu_probnuyu_versiyu_na_xbox-1891733#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Control Resonant получила бесплатную пробную версию на Xbox",
@@ -998,5 +990,13 @@
   "https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
   "title:GTA 6 получила обновление с исправлением сломанных квестов и погодных багов",
   "https://www.film.ru/news/data-i-treyler-chetvertogo-sezona-triggera",
-  "title:Дата и трейлер четвертого сезона Триггера"
+  "title:Дата и трейлер четвертого сезона Триггера",
+  "skip:https://www.playground.ru/gta_5/news/svezhij_patch_dlya_gta_6_ubral_populyarnyj_bag_s_vidom_ot_pervogo_litsa_igroki_nedovolny-1895083#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170317/ispolnitelnitsa-pesni-run-away-with-me-iz-gta-6-gotova-stat-gejmerom-iz-za-naplyiva-fanatov/",
+  "skip:https://www.playground.ru/gta_6/news/v_cd_projekt_red_nazvali_tehnologicheskij_uroven_gta_6_orientirom_dlya_buduschej_razrabotki_igr-1895077#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
+  "skip:https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
+  "skip:https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
+  "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
+  "title:GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1"
 ]

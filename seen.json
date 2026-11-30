@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144157/",
-  "https://kg-portal.ru/comments/135790-skrudzh-s-dzhonni-deppom-legko-raspravilsja-s-konkurentami-ekshenom-prizrachnyj-soldat-i-kriminalnym-trillerom-kak-ograbit-bank/",
-  "title:\"Скрудж\" с Джонни Деппом легко расправился с конкурентами — экшеном \"Призрачный солдат\" и криминальным триллером \"Как ограбить банк\"",
-  "posted:2026-11-14T23:01:35+00:00",
   "skip:https://variety.com/2026/film/news/chris-pratt-james-gunn-guardians-of-the-galaxy-4-dc-exit-1236947808/",
   "https://deadline.com/2026/11/glee-lea-michele-kevin-mchale-rocky-horror-1237224000/",
   "title:‘Glee’ Stars Stage Broadway Mini-Reunion As Hulu Reboot Gears Up",
@@ -998,5 +994,9 @@
   "title:Ilana Glazer & Drew Tarver Join Amy Gledhill’s BBC Rom-Com Series ‘Opening Up’",
   "posted:2026-11-30T13:03:21+00:00",
   "https://www.film.ru/news/treyler-romkoma-bud-moim-parnem",
-  "title:Трейлер ромкома Будь моим парнем"
+  "title:Трейлер ромкома Будь моим парнем",
+  "posted:2026-11-30T13:30:59+00:00",
+  "skip:https://kg-portal.ru/comments/136030-nedelja-kino-na-kg-glavnye-novosti-2329-nojabrja/",
+  "https://variety.com/2026/film/global/isabelle-huppert-dario-argento-torino-film-festival-1236960738/",
+  "title:Isabelle Huppert Praises Horror Master Dario Argento’s ‘Unique Way of Portraying Rather Monstrous Aspects of Human Nature’"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/kritiki-o-rassvete-zhatvy",
-  "skip:https://www.kinonews.ru/news_144197/",
   "https://www.film.ru/news/netflix-vernetsya-v-kanny",
   "title:Netflix вернется в Канны",
   "skip:https://www.igromania.ru/news/170039/gta-6-vyishla-v-novoj-zelandii-s-kazhdyim-chasom-ona-budet-dostupna-vo-vsyo-novyih-regionah/",
@@ -998,5 +996,7 @@
   "skip:https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
   "skip:https://gamemag.ru/news/202344/ubisoft-wants-rayman-to-become-the-next-global-transmedia-game-character",
   "https://www.playground.ru/misc/news/semki_seriala_assassins_creed_ot_netflix_ofitsialno_zavershilis_raskryty_istoricheskie_lokatsii_v_shou-1895006#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Съемки сериала Assassin's Creed от Netflix официально завершились - раскрыты исторические локации в шоу"
+  "title:Съемки сериала Assassin's Creed от Netflix официально завершились - раскрыты исторические локации в шоу",
+  "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
 ]

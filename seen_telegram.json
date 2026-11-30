@@ -1,6 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/gaming-industry/events-conferences/we-got-8-game-awards-nominations-for-gta-6-before-gta-6/",
-  "skip:https://www.playground.ru/control_2/news/control_resonant_poluchila_besplatnuyu_probnuyu_versiyu_na_xbox-1891733#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202208/tomb-raider-studio-lays-off-employees-for-the-sixth-time-since-its-last-game",
   "video:2026-11-18:https://gamemag.ru/news/202208/tomb-raider-studio-lays-off-employees-for-the-sixth-time-since-its-last-game",
   "title:Шестая волна увольнений: Crystal Dynamics сократила штат разработчиков Tomb Raider: Catalyst",
@@ -998,5 +996,7 @@
   "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели",
   "skip:https://www.kinonews.ru/news_144383/",
   "https://www.kinonews.ru/news_144382/",
-  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\""
+  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\"",
+  "https://www.playground.ru/playerunknowns_battlegrounds/news/pubg_battlegrounds_poluchit_analog_rezhima_s_bomboj_iz_counter_strike_2-1895016#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2"
 ]

@@ -6,6 +6,7 @@ import argparse
 import html
 import json
 import os
+import random
 import re
 from pathlib import Path
 import ssl
@@ -22,6 +23,8 @@ import telegram_post as tg
 API = 'https://platform-api2.max.ru'
 SEEN_FILE = Path(__file__).with_name('seen_max.json')
 CA_FILE = Path(__file__).with_name('russian_trusted_ca.pem')
+# Доля постов с кликбейтным заголовком (0.35 = примерно каждый третий). Переменная окружения MAX_CLICKBAIT_SHARE: 0..1.
+CLICKBAIT_SHARE = float(os.environ.get('MAX_CLICKBAIT_SHARE') or 0.35)
 TEXT_LIMIT = 3800  # у MAX предел 4000 символов, оставляем запас на ссылку и разметку
 
 
@@ -233,7 +236,9 @@ def main():
         tg.save_history(SEEN_FILE, seen, skipped=skipped)
         raise RuntimeError('Ни к одной из выбранных новостей не нашлось фото — публикация отменена; '
                            'эти новости больше не будут предлагаться')
-    formatted = tg.tg_format(pick, text, channel='MAX, комментарии закрыты — никаких вопросов к читателю')
+    clickbait = random.random() < CLICKBAIT_SHARE
+    print('Кликбейтный заголовок:', 'да' if clickbait else 'нет')
+    formatted = tg.tg_format(pick, text, channel='MAX, комментарии закрыты — никаких вопросов к читателю', clickbait=clickbait)
     result = publish(cid, text, pick['link'], photos, formatted)
     tg.save_history(SEEN_FILE, seen, pick['link'], skipped, title=pick.get('title'))
     message = (result or {}).get('message') or {}

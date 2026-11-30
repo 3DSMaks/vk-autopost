@@ -1,11 +1,4 @@
 [
-  "skip:https://www.kommersant.ru/doc/9144288",
-  "https://www.interfax.ru/russia/1131872",
-  "title:Работник коммунального предприятия погиб при ударе ВСУ по Луганской Народной Республике",
-  "skip:https://www.rbc.ru/politics/27/11/2026/6b096bd5d08ea766c332d021",
-  "skip:https://www.interfax.ru/russia/1131861",
-  "https://www.kommersant.ru/doc/9144279",
-  "title:В Кремле прокомментировали инициативу о введении уголовной ответственности за публикацию последствий атак беспилотников",
   "skip:https://ria.ru/20261127/hakery-2134396329.html",
   "https://www.kommersant.ru/doc/9144309",
   "title:Хакеры взломали облачную платформу ВВС США",
@@ -998,5 +991,12 @@
   "title:В Южной Корее неизвестный с ножом напал на школу, есть пострадавшие",
   "skip:https://tass.ru/mezhdunarodnaya-panorama/28367417",
   "https://ria.ru/20261130/iran-2134794115.html",
-  "title:Вооруженные силы США уничтожили иранский беспилотник в районе Ормузского пролива"
+  "title:Вооруженные силы США уничтожили иранский беспилотник в районе Ормузского пролива",
+  "skip:https://tass.ru/proisshestviya/28367469",
+  "skip:https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0taYkdnbWxuMlYzTlRnWGlKZldtczhrNlpndkdudlA5ZWV1eVcyWVVtMGhObXlPSTVTUkZXSkkwWHFNb3dPUjdXbDc0VjFSN1h2ZVBNUEczamhGMGZwblI3M1FoRVJsaVU0Q1VKS2hXZWdRVkxPMUg0cGZfcHhWT0xhanp1SlE2TTRKbl9rc0lqVHJWZVlCUGF2R2x5bjhuc3pfM3ZFQkh3TzJZa05YV0xB?oc=5",
+  "https://ria.ru/20261130/alyaska-2134796093.html",
+  "title:У берегов Аляски произошло мощное землетрясение магнитудой до 7,5",
+  "skip:https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+  "https://www.rbc.ru/rbcfreenews/6b0ce189cd1aaca23eb91b0a",
+  "title:В Израиле впервые потребовали смертной казни для палестинца по новому закону"
 ]

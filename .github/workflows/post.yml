@@ -93,6 +93,8 @@ jobs:
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
           VK_PHOTO_TOKEN: ${{ env.VK_PHOTO_TOKEN || secrets.VK_PHOTO_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VK_MIN_GAP_MINUTES: ${{ vars.VK_MIN_GAP_MINUTES }}
+          VK_CLICKBAIT_SHARE: ${{ vars.VK_CLICKBAIT_SHARE }}
         run: python vk_post.py
       - name: Запомнить опубликованную новость
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish')

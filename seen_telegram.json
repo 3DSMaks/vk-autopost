@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/rpg/clair-obscur-expedition-33-lead-writer-left-sandfall-interactive-last-summer-weve-parted-ways/",
-  "skip:https://gamemag.ru/news/202222/clair-obscurs-narrative-lead-has-left-developer-sandfall-interactive",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/i-finished-gta-6s-main-story-ask-me-anything-except-for-major-spoilers/",
-  "skip:https://gamemag.ru/news/202216/jason-movie-premiere-date-2027",
   "skip:https://stopgame.ru/newsdata/73554/veduschaya_scenaristka_expedition_33_pokinula_komandu_sandfall_interactive",
   "https://stopgame.ru/newsdata/73556/v_counter_strike_2_vernulas_karta_cobblestone",
   "title:В Counter-Strike 2 вернулась карта Cobblestone",
@@ -998,5 +994,9 @@
   "title:How ‘Hunger Games’ Executive Music Producer Assembled a ‘Fantasy Football League’ Artist Lineup for the ‘Sunrise on the Reaping’ Soundtrack",
   "https://gamemag.ru/news/202364/phantom-blade-zero-sales-success-future",
   "video:2026-12-01:https://gamemag.ru/news/202364/phantom-blade-zero-sales-success-future",
-  "title:Продажи Phantom Blade Zero превзошли все ожидания — разработчики готовят новый контент и хотят развивать франшизу"
+  "title:Продажи Phantom Blade Zero превзошли все ожидания — разработчики готовят новый контент и хотят развивать франшизу",
+  "skip:https://www.playground.ru/misc/news/servis_po_remontu_ps5_i_xbox_prekratil_priyom_konsolej_do_2027_goda_posle_vspleska_polomok_na_fone_vyhoda_igry_gta_vi-1895194#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170323/gta-6-resident-evil-requiem-i-the-legend-of-zelda-ocarina-of-time-budut-borotsya-za-liderstvo-v-kategorii-golos-igrokov-na-tga-2026/",
+  "https://www.playground.ru/elder_scrolls_4_oblivion/news/skyblivion_vyjdet_v_pervom_kvartale_2027_goda_tochnuyu_datu_obyavyat_v_dekabre-1895213#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Skyblivion выйдет в первом квартале 2027 года - точную дату объявят в декабре"
 ]

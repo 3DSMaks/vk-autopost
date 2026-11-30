@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144194/",
-  "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-nevypolnjat-kontrakt-natri-filma/",
-  "skip:https://www.kinonews.ru/news_144197/",
   "https://variety.com/2026/film/news/ron-howard-jim-carrey-grinch-sequel-1236951121/",
   "title:Ron Howard Says a Jim Carrey ‘Grinch’ Sequel Won’t Get Made Unless ‘It Has a Chance to Be Great’: We’re Moving ‘Cautiously’",
   "skip:https://www.playground.ru/misc/news/posle_otstavki_dzhensen_huang_mozhet_vydvinut_dvuh_kandidatov_v_sovet_direktorov_nvidia_i_vliyat_na_resheniya_kompanii-1891720#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели",
   "skip:https://www.kinonews.ru/news_144384/",
   "https://www.kinonews.ru/news_144382/",
-  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\""
+  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\"",
+  "skip:https://www.kinonews.ru/news_144383/",
+  "https://www.kinonews.ru/news_144381/",
+  "title:Гильермо Дель Торо рассказал о влиянии \"Блэйда 2\" на его карьеру"
 ]

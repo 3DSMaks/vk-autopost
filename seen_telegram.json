@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/glava_rockstar_sem_hauzer_obratilsya_k_igrokam_v_chest_vyhoda_gta_6_i_poobeschal_novye_proekty-1891853#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-looks-gorgeous-and-seeing-it-run-at-a-stable-30-fps-on-ageing-ps5-pro-hardware-makes-me-hopeful-for-pc-performance/",
-  "skip:https://www.igromania.ru/news/170047/zhurnalistyi-obyasnili-smyisl-novyih-ikonok-v-gta-6-pri-poiske-geroya-politsiej/",
-  "skip:https://www.playground.ru/gta_6/news/gta_vi_nevozmozhno_zapustit_na_pk_cherez_emulyatory_ps5_neofitsialnogo_porta_net_a_roliki_s_dlss_5_vvodyat_v_zabluzhdenie-1891850#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-guide/",
   "skip:https://www.ign.com/articles/gta-6-uses-fsr-41-on-xbox-series-s-to-upscale-from-720p-to-1080p",
   "skip:https://www.ign.com/articles/gta-6-xbox-series-s-performance",
@@ -998,5 +994,9 @@
   "title:David Fincher Made Digital Double of Brad Pitt to Add to ‘Cliff Booth’ Scene, Used AI to Adjust Wigs and Eye Lines: ‘I’m Fixing Things You May Never B",
   "skip:https://deadline.com/2026/11/michael-de-luca-pam-abdy-netflix-1237235396/",
   "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
-  "title:‘Star Wars: Starfighter’ Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy"
+  "title:‘Star Wars: Starfighter’ Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy",
+  "skip:https://deadline.com/2026/11/star-wars-starfighter-first-trailer-1237235390/",
+  "skip:https://www.film.ru/news/treyler-zvezdnyh-voyn-s-rayanom-goslingom",
+  "https://variety.com/2026/artisans/news/the-art-and-soul-of-dune-part-three-book-1236960891/",
+  "title:‘Dune: Part Three’ Art Book Offers Real Sandworm Prop, Behind-the-Scenes Secrets and More (EXCLUSIVE)"
 ]

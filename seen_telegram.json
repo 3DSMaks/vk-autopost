@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ubisoft-cuts-166-jobs-assassins-creed",
-  "skip:https://stopgame.ru/newsdata/73566/glava_gamestop_raskritikoval_otkaz_rynka_ot_diskov_na_fone_vyhoda_gta_vi",
-  "skip:https://www.ign.com/articles/gamestop-ceo-blasts-digital-only-gta-6-no-disc",
-  "https://www.playground.ru/misc/news/ubisoft_poteryala_254_5_mln_za_polgoda_postupleniya_upali_na_16_5_a_assassins_creed_black_flag_prevzoshla_prognozy-1892195#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ubisoft потеряла 254,5 млн за полгода: поступления упали на 16,5%, а Assassin's Creed Black Flag превзошла прогнозы",
-  "skip:https://www.film.ru/news/detali-novoy-pyatnicy-13-e",
   "skip:https://www.film.ru/news/sestry-fanning-v-treylere-dramy-solovey",
   "skip:https://www.film.ru/news/recenzii-kliffa-buta",
   "https://www.film.ru/news/osnovnoy-treyler-lednikovogo-perioda-6",
@@ -998,5 +992,11 @@
   "skip:https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/",
   "skip:https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
   "https://www.film.ru/news/uillem-defo-vozglavit-zhyuri-berlinale-2027",
-  "title:Уиллем Дефо возглавит жюри Берлинале-2027"
+  "title:Уиллем Дефо возглавит жюри Берлинале-2027",
+  "skip:https://gamemag.ru/news/202368/od-kojima-too-scary-diapers",
+  "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/warhammer_40_000_dawn_of_war_4_poluchila_ochen_polozhitelnye_otzyvy_v_steam_posle_zapuska_rannego_dostupa-1895357#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170348/v-kompanii-razrabotchikov-eve-online-provodyat-sokrascheniya/",
+  "skip:https://www.playground.ru/cyberpunk_2077/news/fanaty_prosyat_cdpr_vypustit_vtoroe_dopolnenie_dlya_cyberpunk_2077_iz_za_eyo_neprekraschayuschegosya_uspeha-1895364#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/cyberpunk_2077/news/veduschij_dizajner_cyberpunk_2077_obyasnil_zachem_prevratil_finalnyj_kvest_phantom_liberty_v_horror-1895360#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144215/",
-  "skip:https://www.kinonews.ru/news_144210/",
-  "https://www.kinonews.ru/news_144221/",
-  "title:Фильм \"Трансформеры 8\" перепишет историю франшизы",
   "skip:https://www.igromania.ru/news/170069/k-iskusstvennomu-intellektu-s-yuroj-borisovyim-vyishel-russkoyazyichnyij-trejler-v-rossii-s-21-yanvarya/",
   "skip:https://gamemag.ru/news/202226/sem-altmen-protiv-ilona-maska-predstavlen-treyler-filma-iskusstvennyy-intellekt",
   "skip:https://gamemag.ru/news/202210/resident-evil-creator-shinji-mikami-worried-the-game-would-get-banned-from-sale",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144402/",
   "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
   "video:2026-12-01:https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
-  "title:Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore"
+  "title:Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore",
+  "skip:https://www.film.ru/news/tarantino-peredumal-ostanavlivatsya",
+  "https://kg-portal.ru/comments/136022-aaron-tejlordzhonson-pugaet-volka-v-otryvke-iz-uzhastika-oboroten/",
+  "video:2026-12-01:https://kg-portal.ru/comments/136022-aaron-tejlordzhonson-pugaet-volka-v-otryvke-iz-uzhastika-oboroten/",
+  "title:Аарон Тейлор-Джонсон пугает волка в отрывке из ужастика \"Оборотень\""
 ]

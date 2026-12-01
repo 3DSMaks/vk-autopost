@@ -1,12 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144203/",
-  "skip:https://kg-portal.ru/comments/135844-vin-dizel-sygraet-kladbischenskogo-storozha-s-temnym-proshlym-v-boevike-kotoryj-zamenit-emu-forsazh/",
-  "skip:https://www.film.ru/news/vachovski-i-prava-na-matricu",
-  "skip:https://kg-portal.ru/comments/135848-postery-filma-mstiteli-doktor-dum/",
-  "https://www.kinonews.ru/news_144210/",
-  "title:Создательницы \"Матрицы\" намерены отнять права у Warner Bros.",
-  "https://variety.com/2026/film/news/jamie-dornan-viggo-mortensen-lord-of-the-rings-1236952845/",
-  "title:Jamie Dornan Hasn’t ‘Spoken Directly’ to Viggo Mortensen About Aragorn Recasting in ‘Lord of the Rings: Hunt for Gollum,’ But Says ‘His Approval’ is ‘",
   "skip:https://www.igromania.ru/news/170061/dazhe-ne-mechtajte-rockstar-podtverdila-chto-gta-6-ne-poluchit-60-pfs-na-playstation-5-pro-v-buduschem/",
   "skip:https://www.playground.ru/gta_6/news/sozdatel_deus_ex_nadeetsya_chto_gta_6_stanet_poslednej_igroj_s_milliardnym_byudzhetom_ya_predpochyol_by_sotni_proektov-1892020#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170058/sozdatel-deus-ex-i-thief-nadeetsya-chto-igr-kak-gta-6-bolshe-ne-budet/",
@@ -998,5 +990,13 @@
   "title:Аарон Тейлор-Джонсон пугает волка в отрывке из ужастика \"Оборотень\"",
   "skip:https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/",
   "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/",
-  "title:‘Avengers: Doomsday’ Directors Tease First Scene & Reveal “There’s A Reason” No MCU Movies Until ‘Secret Wars’"
+  "title:‘Avengers: Doomsday’ Directors Tease First Scene & Reveal “There’s A Reason” No MCU Movies Until ‘Secret Wars’",
+  "skip:https://www.igromania.ru/news/170324/valve-reshila-otmenit-festival-igram-byit-v-fevrale-2027-goda-nazvav-3-osnovnyie-problemyi/",
+  "skip:https://www.playground.ru/misc/news/valve_propustit_fevralskij_steam_next_fest_chtoby_uluchshit_festival_i_sokratit_kolichestvo_nejroslopa-1895235#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/la_noire/news/rockstar_australia_pochti_ne_upominaetsya_v_titrah_gta_6_fanaty_podozrevayut_razrabotku_l_a_noire_2-1895232#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
+  "skip:https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+  "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+  "https://stopgame.ru/newsdata/73680/red_dead_redemption_2_ustanovila_rekord_onlayna_v_steam_na_fone_vyhoda_gta_vi",
+  "title:Red Dead Redemption 2 установила рекорд онлайна в Steam на фоне выхода GTA VI"
 ]

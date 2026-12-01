@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144216/",
-  "skip:https://www.kinonews.ru/news_144215/",
-  "skip:https://www.kinonews.ru/article_144206/",
-  "https://kg-portal.ru/comments/135847-samyj-bolshoj-sjurpriz-mstitelej-doktor-dum-vozvraschenie-roberta-daunimladshego/",
   "title:Самый большой сюрприз \"Мстителей: Доктор Дум\": возвращение Роберта Дауни-младшего",
   "https://www.kinonews.ru/news_144221/",
   "title:Фильм \"Трансформеры 8\" перепишет историю франшизы",
@@ -998,5 +994,9 @@
   "https://www.kinonews.ru/news_144408/",
   "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи",
   "https://kg-portal.ru/comments/136047-kadry-iz-filma-voltron-zaschitnik-vselennoj/",
-  "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\""
+  "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\"",
+  "skip:https://www.playground.ru/misc/news/veteran_rockstar_somnevaetsya_chto_sleduyuschej_igroj_studii_stanet_rdr_3_u_kompanii_mogut_byt_drugie_plany-1895337#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170343/veteran-rockstar-ne-verit-v-skoryij-vyihod-red-dead-redemption-3/",
+  "https://www.igromania.ru/news/170345/gejmeryi-uvideli-namyok-na-sikvel-la-noire-v-titrah-gta-6/",
+  "title:Геймеры увидели намёк на сиквел L.A. Noire в титрах GTA 6"
 ]

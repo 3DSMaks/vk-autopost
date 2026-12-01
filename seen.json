@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/reviews/the-hunger-games-sunrise-on-the-reaping-review-1236944341/",
-  "skip:https://deadline.com/2026/11/the-hunger-games-sunrise-on-the-reaping-review-1237224967/",
-  "skip:https://www.kinonews.ru/news_144188/",
-  "skip:https://www.kinonews.ru/news_144187/",
   "https://www.film.ru/news/start-semok-novogo-oushena",
   "title:Старт съемок нового Оушена",
   "posted:2026-11-17T15:39:27+00:00",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/snaxx-european-premium-microdrama-platform-live-1237236815/",
   "skip:https://variety.com/2026/film/news/raindance-india-platoon-one-horror-lab-1236961692/",
   "https://www.kinonews.ru/news_144407/",
-  "title:Актрису из \"Хищника 2\" приговорили к 18 месяцам тюрьмы"
+  "title:Актрису из \"Хищника 2\" приговорили к 18 месяцам тюрьмы",
+  "posted:2026-12-01T14:02:48+00:00",
+  "skip:https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
+  "https://variety.com/2026/film/awards/new-york-film-critics-circle-winners-2026-1236961688/",
+  "title:New York Film Critics Circle Winners 2026 (Updating Live)"
 ]

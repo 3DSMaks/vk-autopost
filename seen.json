@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144181/",
-  "skip:https://www.film.ru/news/novyy-treyler-ostansya-m-nayta-shyamalana",
-  "skip:https://kg-portal.ru/comments/135818-ostansja-trejler/",
-  "skip:https://variety.com/2026/film/columns/brad-pitt-oceans-14-shooting-late-2027-1236950020/",
-  "skip:https://www.kinonews.ru/news_144183/",
   "https://variety.com/2026/film/news/jennifer-lawrence-hunger-games-sunrise-on-the-reaping-premiere-1236949116/",
   "title:Jennifer Lawrence Reunites With ‘Hunger Games’ Co-Star Josh Hutcherson at ‘Sunrise on the Reaping’ World Premiere",
   "posted:2026-11-17T11:01:42+00:00",
@@ -998,5 +993,10 @@
   "title:‘Maxton Hall – The World Between Us’ Stars Gather For Final Season World Premiere",
   "posted:2026-12-01T11:01:25+00:00",
   "https://kg-portal.ru/comments/136047-kadry-iz-filma-voltron-zaschitnik-vselennoj/",
-  "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\""
+  "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\"",
+  "posted:2026-12-01T11:31:02+00:00",
+  "skip:https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
+  "skip:https://www.kinonews.ru/news_144410/",
+  "https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/",
+  "title:Willem Dafoe Named As Jury President Of 2027 Berlin Film Festival"
 ]

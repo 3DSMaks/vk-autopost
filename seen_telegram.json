@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202231/call-of-dutys-influence-is-fading-fast-as-modern-warfare-4-fails-to-make-us-top-10",
-  "skip:https://www.playground.ru/gta_6/news/v_gta_6_nashli_novye_otsylki_k_red_dead_redemption_v_igre_upominayutsya_sobytiya_iz_istorii_artura_morgana-1892353#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/battlefield_bad_company/news/pervaya_battlefield_bad_company_nakonets_to_perenesena_na_pk-1892355#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Первая Battlefield: Bad Company наконец-то перенесена на ПК",
   "skip:https://www.kinonews.ru/news_144236/",
   "skip:https://deadline.com/2026/11/quentin-tarantino-popinjay-cavalier-cast-1237229997/",
   "https://kg-portal.ru/comments/135873-milosh-bikovich-iroman-kurcyn-snimajutsja-vkriminalnoj-drame-banda-otrezhissera-bumera/",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/ign-awards-2026-winners",
   "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
   "https://www.playground.ru/metro_4/news/deep_silver_predlozhila_vladeltsam_predyduschih_chastej_metro_skidku_10_na_predzakaz_metro_2039_digital_deluxe_edition-1895471#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Deep Silver предложила владельцам предыдущих частей Metro скидку 10% на предзаказ Metro 2039 Digital Deluxe Edition"
+  "title:Deep Silver предложила владельцам предыдущих частей Metro скидку 10% на предзаказ Metro 2039 Digital Deluxe Edition",
+  "skip:https://www.playground.ru/payday_3/news/avtory_payday_3_vypustili_v_fortnite_prodolzhenie_svoego_rezhima_ob_ogrableniyah_spustya_vsego_4_mesyatsa-1895482#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
+  "https://www.playground.ru/fallout_76/news/pitomtsy_v_fallout_76_smogut_soprovozhdat_igrokov_v_puteshestviyah_po_pustoshi_vyshel_trejler_world_pets-1895485#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Питомцы в Fallout 76 смогут сопровождать игроков в путешествиях по пустоши - вышел трейлер World Pets"
 ]

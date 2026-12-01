@@ -1,10 +1,4 @@
 [
-  "skip:https://www.playground.ru/sea_of_thieves/news/razmer_sea_of_thieves_sokratilsya_do_53_gb_v_steam_i_26_61_gb_na_konsolyah-1892129#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170078/prodazhi-gta-6-po-predzakazam-prevyisili-19-millionov-kopij-analitiki/",
-  "skip:https://www.ign.com/articles/gta-6-estimated-to-have-reached-20-million-preorders-ahead-of-launch",
-  "skip:https://www.ign.com/articles/gta-6-doesnt-let-players-pick-up-prostitutes-but-rockstar-has-a-logical-reason-for-it",
-  "https://www.igromania.ru/news/170076/tirazh-slay-the-spire-2-tolko-v-steam-prevyishaet-otmetku-v-79-mln-kopij-zayavili-analitiki/",
-  "title:Тираж Slay the Spire 2 превысил отметку в 7,9 млн копий, заявили аналитики",
   "skip:https://gamemag.ru/news/202229/gta-6-estimated-to-have-reached-20-million-preorders-ahead-of-launch",
   "skip:https://stopgame.ru/newsdata/73565/crimson_desert_pobedila_v_vosmi_nominaciyah_na_korea_game_awards_2026",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_stala_samoj_prodavaemoj_igroj_oktyabrya_v_ssha_no_ne_popala_v_top_10_bestsellerov_2026_goda-1892180#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +992,11 @@
   "https://kg-portal.ru/comments/136047-kadry-iz-filma-voltron-zaschitnik-vselennoj/",
   "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\"",
   "https://www.film.ru/news/ulichnyy-boec-poyavilsya-v-seti",
-  "title:Уличный боец появился в Сети"
+  "title:Уличный боец появился в Сети",
+  "skip:https://www.playground.ru/misc/news/veteran_rockstar_somnevaetsya_chto_sleduyuschej_igroj_studii_stanet_rdr_3_u_kompanii_mogut_byt_drugie_plany-1895337#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170343/veteran-rockstar-ne-verit-v-skoryij-vyihod-red-dead-redemption-3/",
+  "skip:https://stopgame.ru/newsdata/73685/vyhod_skyblivion_perenesli_na_pervyy_kvartal_2027_go",
+  "skip:https://stopgame.ru/newsdata/73684/dlya_phantom_blade_zero_anonsirovali_novyy_geympleynyy_kontent",
+  "https://www.playground.ru/gta_6/news/karta_gta_6_mozhet_rasshiritsya_posle_reliza_rockstar_zaranee_ostavila_mesto_dlya_novyh_territorij-1895333#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Карта GTA 6 может расшириться после релиза - Rockstar заранее оставила место для новых территорий"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144184/",
-  "skip:https://www.film.ru/news/kogda-vyydet-rasshirennaya-versiya-pauka",
-  "skip:https://www.film.ru/news/data-vtorogo-sezona-zadachi-treh-tel",
   "skip:https://www.film.ru/news/odisseya-oficialno-v-seti",
   "https://www.kinonews.ru/news_144174/",
   "title:Крис Пратт предложил Джеймсу Ганну вернуться к \"Стражам Галактики\"",
@@ -998,5 +995,8 @@
   "title:Jason Isaacs & Joe Locke Leading Audible’s ‘The Name Of The Rose’ Adaptation; Italian, French & Spanish Versions Also Set",
   "posted:2026-12-01T09:31:52+00:00",
   "https://www.film.ru/news/nolan-hvalit-diggera",
-  "title:Нолан хвалит Диггера"
+  "title:Нолан хвалит Диггера",
+  "posted:2026-12-01T10:01:16+00:00",
+  "https://www.film.ru/news/osnovnoy-treyler-i-data-fgup-luch",
+  "title:Основной трейлер и дата ФГУП «ЛУЧ»"
 ]

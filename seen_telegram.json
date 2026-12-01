@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-bikini-girl-trailer-easter-egg",
-  "skip:https://stopgame.ru/newsdata/73579/goodbye_seoul_pro_seul_pered_stolknoveniem_zemli_s_asteroidom_vyydet_v_nachale_2027_goda",
-  "https://www.playground.ru/silent_hill_3/news/dlya_silent_hill_3_gotovyat_remaster_s_trassirovkoj_putej_hd_teksturami_vidom_ot_tretego_litsa_i_uluchshennoj_sistemoj_boya-1892445#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Silent Hill 3 готовят ремастер с трассировкой путей, HD-текстурами, видом от третьего лица и улучшенной системой боя",
   "skip:https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-previews-1236953592/",
   "https://kg-portal.ru/comments/135877-gambit-mister-fantastik-shanchi-idrugie-nasvezhih-kadrah-izkrossovera-mstiteli-doktor-dum/",
   "title:Гамбит, Мистер Фантастик, Шан-Чи и другие на свежих кадрах из кроссовера \"Мстители: Доктор Дум\"",
@@ -998,5 +994,9 @@
   "title:Christopher Nolan Praises ‘Digger’ & Alejandro González Iñárritu: “People Will Be Talking About This Film Forever”",
   "skip:https://www.playground.ru/misc/news/hbo_predstavil_novye_kadry_seriala_po_garri_potteru_s_prepodavatelyami_i_uchenikami_hogvartsa-1895521#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73704/subnautica_2_obnovilas_do_versii_20_s_relizom_apdeyta_tar_trek",
-  "title:Subnautica 2 обновилась до версии 2.0 с релизом апдейта Tar Trek"
+  "title:Subnautica 2 обновилась до версии 2.0 с релизом апдейта Tar Trek",
+  "skip:https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+  "skip:https://gamemag.ru/news/202373/vrag-1-sozdatel-provalnoy-mindseye-pytaetsya-razorit-blogera-cyberboi",
+  "https://www.playground.ru/gta_6/news/gta_6_mozhno_projti_bez_ubijstv_igrok_podtverdil_vozmozhnost_polnostyu_neletalnogo_prohozhdeniya-1895540#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:GTA 6 можно пройти без убийств: игрок подтвердил возможность полностью нелетального прохождения"
 ]

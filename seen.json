@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/odisseya-oficialno-v-seti",
-  "https://www.kinonews.ru/news_144174/",
-  "title:Крис Пратт предложил Джеймсу Ганну вернуться к \"Стражам Галактики\"",
-  "posted:2026-11-17T09:32:20+00:00",
   "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-ne-vypolnjat-kontrakt-na-tri-filma/",
   "skip:https://www.kinonews.ru/news_144185/",
   "skip:https://variety.com/2026/film/news/cliff-booth-first-reactions-brad-pitt-fincher-tarantino-1236948975/",
@@ -998,5 +994,9 @@
   "title:Нолан хвалит Диггера",
   "posted:2026-12-01T10:01:16+00:00",
   "https://www.film.ru/news/osnovnoy-treyler-i-data-fgup-luch",
-  "title:Основной трейлер и дата ФГУП «ЛУЧ»"
+  "title:Основной трейлер и дата ФГУП «ЛУЧ»",
+  "posted:2026-12-01T10:32:12+00:00",
+  "skip:https://www.film.ru/news/ulichnyy-boec-poyavilsya-v-seti",
+  "https://deadline.com/2026/12/maxton-hall-world-between-season-3-red-carpet-prime-video-1237236747/",
+  "title:‘Maxton Hall – The World Between Us’ Stars Gather For Final Season World Premiere"
 ]

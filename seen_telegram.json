@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144207/",
-  "skip:https://www.kinonews.ru/article_144206/",
-  "skip:https://kg-portal.ru/comments/135844-vin-dizel-sygraet-kladbischenskogo-storozha-s-temnym-proshlym-v-boevike-kotoryj-zamenit-emu-forsazh/",
-  "https://www.film.ru/news/gde-smotret-bayopik-medden",
   "title:Где смотреть байопик «Мэдден»",
   "skip:https://kg-portal.ru/comments/135851-dzhon-travolta-dvazhdy-otkazalsja-ot-bez-lica-2-potomu-chto-sikvel-vo-vsem-proigryval-originalu/",
   "https://kg-portal.ru/comments/135854-solovej-trejler/",
@@ -998,5 +994,9 @@
   "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон",
   "skip:https://www.kinonews.ru/news_144409/",
   "https://www.kinonews.ru/news_144408/",
-  "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи"
+  "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи",
+  "skip:https://variety.com/2026/film/global/cannes-marche-du-film-launch-creator-economy-forum-may-2027-1236961696/",
+  "skip:https://deadline.com/2026/12/cannes-market-first-creator-economy-forum-2027-1237236707/",
+  "https://www.kinonews.ru/news_144404/",
+  "title:Netflix приютил уволенных руководителей Warner Bros."
 ]

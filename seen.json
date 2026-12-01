@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144201/",
-  "skip:https://www.kinonews.ru/news_144197/",
-  "skip:https://www.film.ru/news/heteuey-rodila-tretego",
   "skip:https://www.film.ru/news/vilnev-nazval-dyunu-3-luchshey",
   "skip:https://www.film.ru/news/treyler-vtoroy-zadachi-treh-tel",
   "https://www.film.ru/news/netflix-vernetsya-v-kanny",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/nekrolog-maykla-keyna",
   "skip:https://www.kinonews.ru/news_144415/",
   "https://deadline.com/2026/12/adele-lim-deal-hbo-max-warner-bros-television-1237236688/",
-  "title:Adele Lim, ‘Crazy Rich Asians’ TV Series Showrunner & EP, Signs Overall Deal With HBO Max & Warner Bros. Television"
+  "title:Adele Lim, ‘Crazy Rich Asians’ TV Series Showrunner & EP, Signs Overall Deal With HBO Max & Warner Bros. Television",
+  "posted:2026-12-01T18:31:29+00:00",
+  "https://deadline.com/2026/12/bbc-drama-boss-surprised-hbo-aboard-1536-ava-pickett-1237237192/",
+  "title:BBC Drama Boss “Surprised” HBO Jumped Aboard Tudor England Series ‘1536’"
 ]

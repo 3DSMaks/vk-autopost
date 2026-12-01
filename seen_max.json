@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73553/gta_vi_nakonec_vyshla_chto_nuzhno_znat_o_dolgozhdannom_prodolzhenii_serii",
-  "skip:https://gamemag.ru/news/202220/rockstar-explains-why-gta-6-doesnt-have-a-40-fps-mode",
   "skip:https://gamemag.ru/news/202222/clair-obscurs-narrative-lead-has-left-developer-sandfall-interactive",
   "skip:https://stopgame.ru/newsdata/73560/gta_vi_ne_poluchit_apdeyt_s_podderzhkoy_40_60_fps_zayavila_rockstar",
   "https://www.igromania.ru/news/170063/crimson-desert-stala-igroj-goda-na-korea-game-awards-na-the-game-awards-ej-dali-odnu-nominatsiyu/",
@@ -998,5 +996,7 @@
   "skip:https://www.kinonews.ru/news_144405/",
   "skip:https://www.film.ru/news/perehod-bossov-uornerov-v-netflix",
   "https://www.kinonews.ru/news_144406/",
-  "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон"
+  "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон",
+  "https://www.playground.ru/forza_horizon_6/news/playground_games_vypustila_krupnoe_obnovlenie_dlya_forza_horizon_6_s_novymi_trassami_i_avtomobilyami-1895283#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Playground Games выпустила крупное обновление для Forza Horizon 6 с новыми трассами и автомобилями"
 ]

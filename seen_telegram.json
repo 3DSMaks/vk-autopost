@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202229/gta-6-estimated-to-have-reached-20-million-preorders-ahead-of-launch",
-  "skip:https://stopgame.ru/newsdata/73565/crimson_desert_pobedila_v_vosmi_nominaciyah_na_korea_game_awards_2026",
-  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_stala_samoj_prodavaemoj_igroj_oktyabrya_v_ssha_no_ne_popala_v_top_10_bestsellerov_2026_goda-1892180#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Call of Duty: Modern Warfare 4 стала самой продаваемой игрой октября в США, но не попала в топ-10 бестселлеров 2026 года",
   "skip:https://www.playground.ru/gta_6/news/zapusk_gta_6_na_pk_okazalsya_fejkom_haker_poddelal_demonstratsiyu_s_pomoschyu_materialov_gta_5-1892194#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/v_seti_obsuzhdayut_vozmozhnyj_proryv_v_zapuske_gta_vi_na_pk-1892189#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73570/ubisoft_uvolnyaet_166_chelovek_iz_studiy_v_monreale_i_kvebeke",
@@ -998,5 +994,9 @@
   "skip:https://stopgame.ru/newsdata/73685/vyhod_skyblivion_perenesli_na_pervyy_kvartal_2027_go",
   "skip:https://stopgame.ru/newsdata/73684/dlya_phantom_blade_zero_anonsirovali_novyy_geympleynyy_kontent",
   "https://www.playground.ru/gta_6/news/karta_gta_6_mozhet_rasshiritsya_posle_reliza_rockstar_zaranee_ostavila_mesto_dlya_novyh_territorij-1895333#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Карта GTA 6 может расшириться после релиза - Rockstar заранее оставила место для новых территорий"
+  "title:Карта GTA 6 может расшириться после релиза - Rockstar заранее оставила место для новых территорий",
+  "skip:https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
+  "skip:https://www.igromania.ru/news/170339/pokazali-pervyie-kadryi-filma-voltron-so-zvezdoj-vedmaka-i-cheloveka-iz-stali-genri-kavillom/",
+  "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
+  "title:GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing"
 ]

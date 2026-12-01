@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170076/tirazh-slay-the-spire-2-tolko-v-steam-prevyishaet-otmetku-v-79-mln-kopij-zayavili-analitiki/",
-  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_stala_samoj_prodavaemoj_igroj_oktyabrya_v_ssha_no_ne_popala_v_top_10_bestsellerov_2026_goda-1892180#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Call of Duty: Modern Warfare 4 стала самой продаваемой игрой октября в США, но не попала в топ-10 бестселлеров 2026 года",
-  "skip:https://www.playground.ru/gta_6/news/zapusk_gta_6_na_pk_okazalsya_fejkom_haker_poddelal_demonstratsiyu_s_pomoschyu_materialov_gta_5-1892194#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/v_seti_obsuzhdayut_vozmozhnyj_proryv_v_zapuske_gta_vi_na_pk-1892189#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73570/ubisoft_uvolnyaet_166_chelovek_iz_studiy_v_monreale_i_kvebeke",
   "skip:https://www.playground.ru/misc/news/ubisoft_uvolnyaet_eschyo_166_sotrudnikov_sokrascheniya_dobralis_do_klyuchevyh_franshiz_kompanii-1892182#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170080/ubisoft-uvolila-166-sotrudnikov-v-kanadskih-otdeleniyah/",
@@ -998,5 +993,10 @@
   "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
   "skip:https://kg-portal.ru/comments/136054-glava-disney-ne-ponimal-zachem-toni-stark-tak-mnogo-shutit-v-pervyh-mstiteljah-pochemu-tor-ne-ischet-dzhejn-i-hotel-dorabotat-zhenskih-personazhej/",
   "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
-  "title:‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX"
+  "title:‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
+  "skip:https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
+  "skip:https://www.kinonews.ru/news_144418/",
+  "skip:https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
+  "https://variety.com/2026/film/news/christopher-nolan-tribute-michael-caine-batman-1236962181/",
+  "title:Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’"
 ]

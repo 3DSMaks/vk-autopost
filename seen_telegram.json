@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144236/",
-  "skip:https://deadline.com/2026/11/quentin-tarantino-popinjay-cavalier-cast-1237229997/",
-  "https://kg-portal.ru/comments/135873-milosh-bikovich-iroman-kurcyn-snimajutsja-vkriminalnoj-drame-banda-otrezhissera-bumera/",
-  "title:Милош Бикович и Роман Курцын снимаются в криминальной драме \"Банда\" от режиссёра \"Бумера\"",
-  "https://www.kinonews.ru/news_144240/",
   "title:Культовый лук Китнисс из \"Голодных игр\" мог быть украден",
   "skip:https://gamemag.ru/news/202238/stellar-blade-blood-rain-ai-help",
   "skip:https://stopgame.ru/newsdata/73576/sluh_remeyk_star_wars_knights_of_the_old_republic_zanovo_predstavyat_na_tga_2026",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/payday_3/news/avtory_payday_3_vypustili_v_fortnite_prodolzhenie_svoego_rezhima_ob_ogrableniyah_spustya_vsego_4_mesyatsa-1895482#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
   "https://www.playground.ru/fallout_76/news/pitomtsy_v_fallout_76_smogut_soprovozhdat_igrokov_v_puteshestviyah_po_pustoshi_vyshel_trejler_world_pets-1895485#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Питомцы в Fallout 76 смогут сопровождать игроков в путешествиях по пустоши - вышел трейлер World Pets"
+  "title:Питомцы в Fallout 76 смогут сопровождать игроков в путешествиях по пустоши - вышел трейлер World Pets",
+  "skip:https://stopgame.ru/newsdata/73701/smi_xbox_nashla_pokupatelya_dlya_arkane_lyon_eto_ne_ubisoft",
+  "skip:https://www.igromania.ru/news/170357/doki-doki-literature-club-plus-i-there-are-no-ghosts-at-the-grand-skoro-dobavyat-v-xbox-game-pass/",
+  "skip:https://gamemag.ru/news/202374/xbox-finds-a-way-forward-for-its-blade-game-and-arkane",
+  "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027",
+  "title:After Multiple Delays and 14 Years of Development, Skyblivion Team Says the Fan-Made Remaster Will Be Ready Early 2027"
 ]

@@ -1,11 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202227/rockstar-says-ps5-pro-cant-handle-gta-6-at-60-fps",
-  "skip:https://www.ign.com/articles/gta-6-doesnt-let-players-pick-up-prostitutes-but-rockstar-has-a-logical-reason-for-it",
-  "skip:https://gamemag.ru/news/202221/gta-6-xbox-series-s-performance-analysis-admires-the-effort-but-says-significant-frame-drops-are-a-p",
-  "https://www.igromania.ru/news/170078/prodazhi-gta-6-po-predzakazam-prevyisili-19-millionov-kopij-analitiki/",
-  "title:Продажи GTA 6 по предзаказам превысили 19 миллионов копий — аналитики",
-  "https://deadline.com/2026/11/the-day-of-the-jackal-season-2-teaser-eddie-redmayne-1237228950/",
-  "title:‘The Day Of The Jackal’ Season 2 Teaser: Eddie Redmayne Leaps Back Into Action In Peacock/Sky Series",
   "skip:https://www.film.ru/news/kakimi-budut-transformery-8",
   "skip:https://kg-portal.ru/comments/135854-solovej-trejler/",
   "https://www.film.ru/news/unesennyh-prizrakami-pokazhut-v-rossii",
@@ -998,5 +991,12 @@
   "skip:https://www.kinonews.ru/news_144415/",
   "skip:https://www.film.ru/news/tizer-vtoroy-kinostudii",
   "https://www.film.ru/news/uillem-defo-vozglavit-zhyuri-berlinale-2027",
-  "title:Уиллем Дефо возглавит жюри Берлинале-2027"
+  "title:Уиллем Дефо возглавит жюри Берлинале-2027",
+  "skip:https://www.playground.ru/payday_3/news/avtory_payday_3_vypustili_v_fortnite_prodolzhenie_svoego_rezhima_ob_ogrableniyah_spustya_vsego_4_mesyatsa-1895482#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202374/xbox-finds-a-way-forward-for-its-blade-game-and-arkane",
+  "skip:https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
+  "skip:https://www.igromania.ru/news/170356/microsoft-blizka-k-zaversheniyu-sdelki-po-prodazhe-studii-arkane-smi/",
+  "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
+  "https://www.igromania.ru/news/170355/prodazhi-gta-6-prevyisili-57-mln-kopij-analitiki/",
+  "title:Продажи GTA 6 превысили 57 млн копий — аналитики"
 ]

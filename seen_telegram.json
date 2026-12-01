@@ -1,11 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/youtube-government-request-remove-russell-brand-video-investigate-1236952944/",
-  "skip:https://www.kinonews.ru/news_144217/",
-  "skip:https://www.film.ru/news/novyy-treyler-iskusstvennogo-intellekta",
-  "https://www.kinonews.ru/news_144219/",
-  "title:Создатель хоррора \"Прочь\" Джордан Пил может вернуть Фредди Крюгера",
-  "skip:https://www.playground.ru/gta_6/news/burger_king_vypustila_burger_heartwhopper_v_chest_gta_6_parodiruya_igrovoe_menyu_burger_shot-1892093#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/burger-king-parodies-gtas-heart-stopper-burger-with-real-life-7-patty-heartwhopper",
   "skip:https://stopgame.ru/newsdata/73551/build_a_rocket_boy_podaet_v_sud_na_sabotazhnikov_radi_pogasheniya_dolgov",
   "https://gamemag.ru/news/202227/rockstar-says-ps5-pro-cant-handle-gta-6-at-60-fps",
   "title:PlayStation 5 Pro не хватает мощности процессора для обеспечения 60 FPS в Grand Theft Auto VI",
@@ -998,5 +991,12 @@
   "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
   "title:The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
   "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
-  "title:Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'"
+  "title:Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
+  "skip:https://www.kinonews.ru/news_144405/",
+  "skip:https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/",
+  "skip:https://www.film.ru/news/perehod-bossov-uornerov-v-netflix",
+  "skip:https://deadline.com/2026/11/vin-diesel-meadow-walker-tribute-fast-furious-paul-walker-1237236490/",
+  "skip:https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
+  "https://www.kinonews.ru/news_144406/",
+  "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон"
 ]

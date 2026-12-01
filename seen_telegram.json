@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170086/po-grand-theft-auto-6-vrode-kak-proizoshla-svezhaya-utechka-slili-bild-dlya-xbox-no-s-nyuansom/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/",
-  "skip:https://gamemag.ru/news/202236/oficialno-ubisoft-uvolit-eshche-166-chelovek-na-fone-ubytkov",
   "skip:https://www.ign.com/articles/ubisoft-creates-generative-ai-game-studio-called-motherbrain",
   "skip:https://www.ign.com/articles/gta-6s-jason-and-lucia-actors-break-years-of-silence-with-new-joint-statement",
   "skip:https://stopgame.ru/newsdata/73569/aktery_dzheysona_i_lusii_oficialno_podtverdili_uchastie_v_gta_vi",
@@ -998,5 +995,8 @@
   "https://gamemag.ru/news/202367/developers-of-star-wars-eclipse-reportedly-being-laid-off",
   "title:Quantic Dream начала увольнять разработчиков Star Wars Eclipse",
   "https://www.igromania.ru/news/170345/gejmeryi-uvideli-namyok-na-sikvel-la-noire-v-titrah-gta-6/",
-  "title:Геймеры увидели намёк на сиквел L.A. Noire в титрах GTA 6"
+  "title:Геймеры увидели намёк на сиквел L.A. Noire в титрах GTA 6",
+  "skip:https://kg-portal.ru/comments/136048-voltron-zaschitnik-vselennoj-tizertrejler/",
+  "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/",
+  "title:‘Harry Potter And The Philosopher’s Stone’ TV Series Reveals Premiere Times"
 ]

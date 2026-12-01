@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/columns/gemma-chan-play-bond-girl-fan-casting-1236952719/",
-  "https://www.kinonews.ru/news_144222/",
-  "title:Netflix экранизирует культовый комикс \"Грендель\"",
-  "skip:https://www.kinonews.ru/news_144217/",
   "https://www.kinonews.ru/news_144219/",
   "title:Создатель хоррора \"Прочь\" Джордан Пил может вернуть Фредди Крюгера",
   "skip:https://www.film.ru/news/novyy-treyler-iskusstvennogo-intellekta",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/170348/v-kompanii-razrabotchikov-eve-online-provodyat-sokrascheniya/",
   "skip:https://stopgame.ru/newsdata/73686/kritiki_i_igroki_vysoko_ocenili_warhammer_40_000_dawn_of_war_iv",
   "https://www.playground.ru/cyberpunk_2077/news/veduschij_dizajner_cyberpunk_2077_obyasnil_zachem_prevratil_finalnyj_kvest_phantom_liberty_v_horror-1895360#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор"
+  "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор",
+  "skip:https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
+  "skip:https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/",
+  "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
+  "title:‘The Take’ Trailer: Robert Pattinson, Daisy Edgar-Jones and Denzel Washington Star in Netflix’s Unconventional Heist Thriller"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73570/ubisoft_uvolnyaet_166_chelovek_iz_studiy_v_monreale_i_kvebeke",
-  "skip:https://www.playground.ru/misc/news/ubisoft_uvolnyaet_eschyo_166_sotrudnikov_sokrascheniya_dobralis_do_klyuchevyh_franshiz_kompanii-1892182#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170080/ubisoft-uvolila-166-sotrudnikov-v-kanadskih-otdeleniyah/",
-  "skip:https://www.ign.com/articles/ubisoft-cuts-166-jobs-assassins-creed",
   "skip:https://www.igromania.ru/news/170073/novyie-vladeltsyi-steamdb-rasskazali-o-pervyih-izmeneniyah-servisa/",
   "https://stopgame.ru/newsdata/73569/aktery_dzheysona_i_lusii_oficialno_podtverdili_uchastie_v_gta_vi",
   "title:Актёры Джейсона и Лусии официально подтвердили участие в GTA VI",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144418/",
   "skip:https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
   "https://variety.com/2026/film/news/christopher-nolan-tribute-michael-caine-batman-1236962181/",
-  "title:Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’"
+  "title:Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’",
+  "skip:https://variety.com/2026/film/news/michael-caine-best-films-stream-online-1236962207/",
+  "skip:https://variety.com/2026/film/columns/michael-caine-tribute-charming-cockney-rebel-1236962531/",
+  "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-uk-ireland-box-office-hexed-1236962630/",
+  "title:‘The Hunger Games: Sunrise on the Reaping’ Holds U.K., Ireland Box Office Crown as ‘Focker-In-Law’ and ‘Hexed’ Debut"
 ]

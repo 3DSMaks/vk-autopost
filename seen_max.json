@@ -1,10 +1,4 @@
 [
-  "skip:https://www.film.ru/news/kakimi-budut-transformery-8",
-  "skip:https://kg-portal.ru/comments/135854-solovej-trejler/",
-  "https://www.film.ru/news/unesennyh-prizrakami-pokazhut-v-rossii",
-  "title:«Унесенных призраками» покажут в России",
-  "skip:https://gamemag.ru/news/202229/gta-6-estimated-to-have-reached-20-million-preorders-ahead-of-launch",
-  "skip:https://stopgame.ru/newsdata/73565/crimson_desert_pobedila_v_vosmi_nominaciyah_na_korea_game_awards_2026",
   "https://www.ign.com/articles/resident-evil-requiem-black-friday-deal",
   "title:Resident Evil Requiem Drops to $40 in Amazon’s Black Friday Sale, Hitting New Low Price",
   "skip:https://www.igromania.ru/news/170077/fanatyi-world-of-warcraft-forever-nashli-sekretnogo-pitomtsa-dlya-ohotnikov/",
@@ -998,5 +992,11 @@
   "skip:https://www.igromania.ru/news/170356/microsoft-blizka-k-zaversheniyu-sdelki-po-prodazhe-studii-arkane-smi/",
   "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
   "https://www.igromania.ru/news/170355/prodazhi-gta-6-prevyisili-57-mln-kopij-analitiki/",
-  "title:Продажи GTA 6 превысили 57 млн копий — аналитики"
+  "title:Продажи GTA 6 превысили 57 млн копий — аналитики",
+  "skip:https://deadline.com/2026/12/los-angeles-rain-flooding-mud-1237235606/",
+  "skip:https://variety.com/2026/film/news/christopher-nolan-digger-tom-cruise-1236962098/",
+  "skip:https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/",
+  "skip:https://www.film.ru/news/nolan-hvalit-diggera",
+  "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
+  "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144207/",
-  "skip:https://variety.com/2026/tv/news/elon-musk-invested-skydance-david-ellison-dealbook-conference-1236951800/",
-  "skip:https://www.film.ru/news/onlayn-reliz-skrudzha-s-deppom",
   "https://kg-portal.ru/comments/135847-samyj-bolshoj-sjurpriz-mstitelej-doktor-dum-vozvraschenie-roberta-daunimladshego/",
   "title:Самый большой сюрприз \"Мстителей: Доктор Дум\": возвращение Роберта Дауни-младшего",
   "posted:2026-11-18T21:01:24+00:00",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/john-wayne-name-removed-from-airport-1237234999/",
   "skip:https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
   "https://deadline.com/2026/12/netflix-courtney-cox-evil-genius-1237237420/",
-  "title:Netflix Lands Courteney Cox’s True Crime Thriller ‘Evil Genius’ Following TIFF Premiere"
+  "title:Netflix Lands Courteney Cox’s True Crime Thriller ‘Evil Genius’ Following TIFF Premiere",
+  "posted:2026-12-01T23:01:09+00:00",
+  "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-uk-ireland-box-office-hexed-1236962630/",
+  "title:‘The Hunger Games: Sunrise on the Reaping’ Holds U.K., Ireland Box Office Crown as ‘Focker-In-Law’ and ‘Hexed’ Debut"
 ]

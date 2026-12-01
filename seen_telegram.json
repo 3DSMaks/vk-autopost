@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/sestry-fanning-v-treylere-dramy-solovey",
-  "skip:https://www.film.ru/news/recenzii-kliffa-buta",
-  "https://www.film.ru/news/osnovnoy-treyler-lednikovogo-perioda-6",
   "title:Основной трейлер Ледникового периода 6",
   "skip:https://www.igromania.ru/news/170087/multfilm-lednikovyij-period-tochka-kipeniya-poluchil-novyij-trejler-s-geroyami-v-zateryannom-mire/",
   "skip:https://www.igromania.ru/news/170086/po-grand-theft-auto-6-vrode-kak-proizoshla-svezhaya-utechka-slili-bild-dlya-xbox-no-s-nyuansom/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170348/v-kompanii-razrabotchikov-eve-online-provodyat-sokrascheniya/",
   "skip:https://www.playground.ru/cyberpunk_2077/news/fanaty_prosyat_cdpr_vypustit_vtoroe_dopolnenie_dlya_cyberpunk_2077_iz_za_eyo_neprekraschayuschegosya_uspeha-1895364#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/cyberpunk_2077/news/veduschij_dizajner_cyberpunk_2077_obyasnil_zachem_prevratil_finalnyj_kvest_phantom_liberty_v_horror-1895360#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор"
+  "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор",
+  "skip:https://www.playground.ru/misc/news/rezhissyor_mstitelej_sudnyj_den_poobeschal_shokiruyuschee_nachalo_filma_s_maksimalno_vysokimi_stavkami-1895366#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://gamemag.ru/news/202367/developers-of-star-wars-eclipse-reportedly-being-laid-off",
+  "title:Quantic Dream начала увольнять разработчиков Star Wars Eclipse"
 ]

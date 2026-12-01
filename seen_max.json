@@ -1,9 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144219/",
-  "title:Создатель хоррора \"Прочь\" Джордан Пил может вернуть Фредди Крюгера",
-  "skip:https://www.film.ru/news/novyy-treyler-iskusstvennogo-intellekta",
-  "https://kg-portal.ru/comments/135851-dzhon-travolta-dvazhdy-otkazalsja-ot-bez-lica-2-potomu-chto-sikvel-vo-vsem-proigryval-originalu/",
-  "title:Джон Траволта дважды отказался от \"Без лица 2\", потому что сиквел во всём проигрывал оригиналу",
   "skip:https://www.playground.ru/gta_6/news/burger_king_vypustila_burger_heartwhopper_v_chest_gta_6_parodiruya_igrovoe_menyu_burger_shot-1892093#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/burger-king-parodies-gtas-heart-stopper-burger-with-real-life-7-patty-heartwhopper",
   "https://www.playground.ru/stellar_blade_2/news/razrabotchiki_stellar_blade_blood_rain_sozdayut_novye_mehaniki_boya_i_megapolis_s_nastoyaschej_zhivoj_tolpoj-1892088#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
   "skip:https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/",
   "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
-  "title:‘The Take’ Trailer: Robert Pattinson, Daisy Edgar-Jones and Denzel Washington Star in Netflix’s Unconventional Heist Thriller"
+  "title:‘The Take’ Trailer: Robert Pattinson, Daisy Edgar-Jones and Denzel Washington Star in Netflix’s Unconventional Heist Thriller",
+  "skip:https://deadline.com/2026/12/the-take-trailer-robert-pattinson-netflix-1237236898/",
+  "skip:https://variety.com/2026/film/news/voltron-trailer-henry-cavill-live-action-movie-1236961211/",
+  "skip:https://kg-portal.ru/comments/136048-voltron-zaschitnik-vselennoj-tizertrejler/",
+  "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/",
+  "title:‘Harry Potter And The Philosopher’s Stone’ TV Series Reveals Premiere Times"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202210/resident-evil-creator-shinji-mikami-worried-the-game-would-get-banned-from-sale",
-  "https://www.playground.ru/tom_clancys_the_division_2/news/v_the_division_2_zarabotal_krossplej_mezhdu_pk_i_konsolyami-1892055#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В The Division 2 заработал кроссплей между ПК и консолями",
   "skip:https://www.igromania.ru/news/170072/ispolnitel-roli-aragorna-zakonchil-rabotu-nad-filmom-vlastelin-kolets-ohota-za-gollumom/",
   "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-is-huge-players-have-created-over-15-million-characters-so-far/",
   "title:WoW: Forever is huge: Players have created over 15 million characters so far",
@@ -998,5 +995,8 @@
   "video:2026-12-01:https://kg-portal.ru/comments/136022-aaron-tejlordzhonson-pugaet-volka-v-otryvke-iz-uzhastika-oboroten/",
   "title:Аарон Тейлор-Джонсон пугает волка в отрывке из ужастика \"Оборотень\"",
   "https://variety.com/2026/film/news/vin-diesel-honors-paul-walker-on-anniversary-of-his-death-1236961460/",
-  "title:Vin Diesel Pays Tribute to Paul Walker 13 Years After His Death: ‘I Was Lucky… I Got to Call You My Brother’"
+  "title:Vin Diesel Pays Tribute to Paul Walker 13 Years After His Death: ‘I Was Lucky… I Got to Call You My Brother’",
+  "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+  "https://gamemag.ru/news/202360/nablyudaya-za-kubom-predstavlen-tretiy-tizer-atomic-heart-the-cube",
+  "title:Наблюдая за Кубом: Представлен третий тизер Atomic Heart: The CUBE"
 ]

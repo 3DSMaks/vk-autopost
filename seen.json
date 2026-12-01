@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/razdacha-pochetnyh-oskarov",
-  "https://www.film.ru/news/treyler-bayopika-stalin",
-  "title:Трейлер байопика Сталин",
-  "posted:2026-11-16T13:01:56+00:00",
   "skip:https://kg-portal.ru/comments/135804-u-denni-bojla-est-vse-chtoby-snjat-tretju-chast-zombihorrora-28-let-spustja-no-deneg-ne-dajut/",
   "https://www.kinonews.ru/news_144175/",
   "title:\"Мстители: Судный день\" обгоняет \"Дюну. Часть три\" в десять раз",
@@ -998,5 +994,9 @@
   "title:‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
   "posted:2026-12-01T00:31:04+00:00",
   "https://variety.com/2026/film/news/vin-diesel-honors-paul-walker-on-anniversary-of-his-death-1236961460/",
-  "title:Vin Diesel Pays Tribute to Paul Walker 13 Years After His Death: ‘I Was Lucky… I Got to Call You My Brother’"
+  "title:Vin Diesel Pays Tribute to Paul Walker 13 Years After His Death: ‘I Was Lucky… I Got to Call You My Brother’",
+  "posted:2026-12-01T01:01:16+00:00",
+  "skip:https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/",
+  "https://deadline.com/2026/11/wild-horse-nine-script-martin-mcdonagh-screenplay-1237235115/",
+  "title:‘Wild Horse Nine’: Read The Screenplay For Martin McDonagh’s Latest Tale Rooted In Where It’s Told"
 ]

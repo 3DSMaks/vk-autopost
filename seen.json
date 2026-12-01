@@ -1,9 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135837-golodnye-igry-rassvet-zhatvy-uzhe-sovershenno-ne-originalny-no-ostajutsja-zrelischnymi-neploho-razvlekajut-i-radujut-fanservisom/",
-  "skip:https://www.kinonews.ru/news_144202/",
-  "skip:https://variety.com/2026/film/news/rami-malek-robert-pattinson-james-bond-1236951518/",
-  "https://deadline.com/2026/11/the-satsuma-complex-disney-adapting-bob-mortimer-tv-1237227802/",
-  "title:Disney+ Adapting Bob Mortimer’s Debut Novel ‘The Satsuma Complex’ For TV",
   "posted:2026-11-18T11:01:33+00:00",
   "skip:https://www.kinonews.ru/news_144205/",
   "https://kg-portal.ru/comments/135838-nikomu-ne-prigodivshijsja-alarmistskij-triller-socialnaja-rasplata-skoro-vyhodit-na-cifre/",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/news/agbo-angela-russo-otstot-named-president-cco-1236961505/",
   "skip:https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/",
   "https://deadline.com/feature/lord-of-the-rings-hunt-for-gollum-cast-plot-everything-we-know-1235919922/",
-  "title:‘The Lord Of The Rings: The Hunt For Gollum’: Everything We Know So Far"
+  "title:‘The Lord Of The Rings: The Hunt For Gollum’: Everything We Know So Far",
+  "posted:2026-12-01T19:31:03+00:00",
+  "skip:https://deadline.com/2026/12/new-york-film-critics-2026-winners-1237236684/",
+  "skip:https://deadline.com/2026/12/michael-caine-death-reactions-1237237072/",
+  "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
+  "title:Everything We Know About ‘The Pitt’ Season 3 So Far"
 ]

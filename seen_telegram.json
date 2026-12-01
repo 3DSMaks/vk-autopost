@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-red-dead-redemption-2-same-timeline",
-  "https://www.playground.ru/gta_6/news/avtopark_forza_horizon_6_popolnilsya_klassicheskim_rallijnym_bolidom_nissan_240rs_wrc-1892379#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Автопарк Forza Horizon 6 пополнился классическим раллийным болидом Nissan 240RS WRC",
   "https://www.ign.com/articles/christopher-nolan-the-odyssey-boosts-assassins-creed-odyssey-sales",
   "title:Ubisoft Says Christopher Nolan's The Odyssey Boosted Assassin's Creed Odyssey Sales",
   "skip:https://deadline.com/2026/11/international-insider-robert-pattinson-james-bond-1237229978/",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/",
   "skip:https://www.film.ru/news/nekrolog-maykla-keyna",
   "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-  "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far"
+  "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
+  "skip:https://stopgame.ru/newsdata/73703/sony_otkryla_golosovanie_za_luchshie_igry_dlya_playstation_v_2026_godu",
+  "https://gamemag.ru/news/202370/halo-activision-mw-4-december-2026",
+  "title:Activision привлекла тестировщиков Call of Duty: Modern Warfare 4 к разработке новой Halo — инсайдер"
 ]

@@ -1,14 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/burger_king_vypustila_burger_heartwhopper_v_chest_gta_6_parodiruya_igrovoe_menyu_burger_shot-1892093#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/burger-king-parodies-gtas-heart-stopper-burger-with-real-life-7-patty-heartwhopper",
-  "https://www.playground.ru/stellar_blade_2/news/razrabotchiki_stellar_blade_blood_rain_sozdayut_novye_mehaniki_boya_i_megapolis_s_nastoyaschej_zhivoj_tolpoj-1892088#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики Stellar Blade: Blood Rain создают новые механики боя и мегаполис с настоящей живой толпой",
-  "skip:https://www.igromania.ru/news/170074/dlya-uluchsheniya-proizvoditelnosti-gta-6-na-xbox-series-s-ispolzovali-tehnologiyu-amd/",
-  "https://www.igromania.ru/news/170075/razrabotchiki-gta-6-namerenno-otkazalis-ot-mini-igr-v-polzu-kachalki/",
-  "title:Разработчики GTA 6 намеренно отказались от мини-игр в пользу качалки",
-  "skip:https://www.playground.ru/dreadmoor/news/dreadmoor_prodalas_tirazhom_bolee_100_tysyach_kopij_za_desyat_dnej_razrabotchiki_uzhe_vypustili_sem_patchej-1892110#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/mega_man_dual_override/news/razrabotchiki_mega_man_dual_override_pokazali_shestogo_bossa_igry_robomastera_boat_man-1892091#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170071/lavkraftovskoe-priklyuchenie-dreadmoor-rossijskih-razrabotchikov-privleklo-bolee-100-000-igrokov/",
   "https://stopgame.ru/newsdata/73557/po_motivam_beguschego_po_lezviyu_hotyat_vypustit_aaa_igru",
   "title:По мотивам «Бегущего по лезвию» хотят выпустить AAA-игру",
   "skip:https://www.playground.ru/misc/news/dzhejmi_dornan_zakonchil_rabotu_nad_ohotoj_na_golluma_viggo_mortensen_uzhe_videl_ego_v_roli_aragorna-1892115#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +988,15 @@
   "skip:https://variety.com/2026/film/news/voltron-trailer-henry-cavill-live-action-movie-1236961211/",
   "skip:https://kg-portal.ru/comments/136048-voltron-zaschitnik-vselennoj-tizertrejler/",
   "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/",
-  "title:‘Harry Potter And The Philosopher’s Stone’ TV Series Reveals Premiere Times"
+  "title:‘Harry Potter And The Philosopher’s Stone’ TV Series Reveals Premiere Times",
+  "skip:https://stopgame.ru/newsdata/73694/smi_quantic_dream_sokraschaet_komandu_razrabotchikov_star_wars_eclipse",
+  "skip:https://www.playground.ru/kirby_and_the_world_beyond/news/kirby_and_the_world_beyond_vyjdet_4_marta_2027_goda_eksklyuzivno_na_switch_2-1895412#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73691/miloe_priklyuchenie_kirby_and_the_world_beyond_vyydet_4_marta",
+  "skip:https://www.playground.ru/misc/news/serial_garri_potter_startuet_na_rozhdestvo_srazu_s_dvuh_epizodov_hbo_raskryla_vremya_premery-1895405#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170352/fantasticheskij-film-voltron-s-genri-kavillom-poluchil-pervyij-trejler/",
+  "skip:https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
+  "skip:https://gamemag.ru/news/202368/od-kojima-too-scary-diapers",
+  "skip:https://gamemag.ru/news/202367/developers-of-star-wars-eclipse-reportedly-being-laid-off",
+  "https://www.playground.ru/attack_on_titan_3_a_o_t_3/news/masshtabnye_srazheniya_s_titanami_i_zavershenie_istorii_predstavlen_syuzhetnyj_trejler_attack_on_titan_3-1895422#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Масштабные сражения с титанами и завершение истории: представлен сюжетный трейлер Attack on Titan 3"
 ]

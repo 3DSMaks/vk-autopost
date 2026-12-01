@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202222/clair-obscurs-narrative-lead-has-left-developer-sandfall-interactive",
-  "skip:https://stopgame.ru/newsdata/73560/gta_vi_ne_poluchit_apdeyt_s_podderzhkoy_40_60_fps_zayavila_rockstar",
-  "https://www.igromania.ru/news/170063/crimson-desert-stala-igroj-goda-na-korea-game-awards-na-the-game-awards-ej-dali-odnu-nominatsiyu/",
   "title:Crimson Desert стала «Игрой года» на Korea Game Awards — на The Game Awards ей дали одну номинацию",
   "skip:https://kg-portal.ru/comments/135850-kris-pratt-sygraet-temporalno-nestabilnogo-otca-v-fantasticheskoj-drame/",
   "skip:https://www.kinonews.ru/news_144216/",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144406/",
   "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон",
   "https://www.playground.ru/forza_horizon_6/news/playground_games_vypustila_krupnoe_obnovlenie_dlya_forza_horizon_6_s_novymi_trassami_i_avtomobilyami-1895283#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Playground Games выпустила крупное обновление для Forza Horizon 6 с новыми трассами и автомобилями"
+  "title:Playground Games выпустила крупное обновление для Forza Horizon 6 с новыми трассами и автомобилями",
+  "skip:https://www.kinonews.ru/news_144409/",
+  "https://www.kinonews.ru/news_144408/",
+  "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи"
 ]

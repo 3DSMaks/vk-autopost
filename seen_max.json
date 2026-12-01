@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/robert-pattinson-trolled-by-uk-government-after-bond-reveal-1236951991/",
-  "skip:https://variety.com/2026/film/news/comeback-king-trailer-glen-powell-judd-apatow-1236712505/",
-  "https://variety.com/2026/film/news/the-odyssey-steven-spielberg-christopher-nolan-matt-damon-1236951881/",
-  "title:Steven Spielberg Calls ‘The Odyssey’ a ‘Showstopper’ and ‘One of the Greatest Things’ Matt Damon Has Ever Done",
   "skip:https://www.playground.ru/gta_6/news/rockstar_ostavila_v_gta_vi_krupnye_lokatsii_dlya_buduschego_v_igre_obnaruzhili_zoopark_kladbische_i_zakrytye_kazino-1891889#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73551/build_a_rocket_boy_podaet_v_sud_na_sabotazhnikov_radi_pogasheniya_dolgov",
   "skip:https://www.igromania.ru/news/170045/na-karte-gta-6-est-neaktivnyie-zonyi-na-buduschee-zayavili-v-rockstar/",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/",
   "skip:https://www.kinonews.ru/news_144402/",
   "https://kg-portal.ru/comments/136038-pervyj-trejler-kosmoopery-zvezdnye-vojny-starfajter/",
-  "title:Первый трейлер космооперы \"Звёздные войны: Старфайтер\""
+  "title:Первый трейлер космооперы \"Звёздные войны: Старфайтер\"",
+  "skip:https://www.kinonews.ru/news_144401/",
+  "skip:https://kg-portal.ru/comments/136034-promoart-filma-vlastelin-kolec-ohota-za-gollumom/",
+  "https://www.film.ru/news/tarantino-peredumal-ostanavlivatsya",
+  "title:Тарантино передумал останавливаться"
 ]

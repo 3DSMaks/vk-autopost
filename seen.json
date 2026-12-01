@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/kritiki-o-rassvete-zhatvy",
-  "skip:https://kg-portal.ru/comments/135821-postojannye-perenosy-betmena-2-pozvolili-robertu-pattinsonu-nevypolnjat-kontrakt-natri-filma/",
-  "https://www.film.ru/news/treyler-shestyh-ubiystv-v-odnom-zdanii",
-  "title:Трейлер шестых Убийств в одном здании",
-  "posted:2026-11-18T08:01:24+00:00",
   "skip:https://www.kinonews.ru/news_144201/",
   "skip:https://www.kinonews.ru/news_144197/",
   "skip:https://www.film.ru/news/heteuey-rodila-tretego",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
   "skip:https://www.kinonews.ru/news_144417/",
   "https://www.film.ru/news/tizer-vtoroy-kinostudii",
-  "title:Тизер второй Киностудии"
+  "title:Тизер второй Киностудии",
+  "posted:2026-12-01T18:01:17+00:00",
+  "skip:https://www.film.ru/news/nekrolog-maykla-keyna",
+  "skip:https://www.kinonews.ru/news_144415/",
+  "https://deadline.com/2026/12/adele-lim-deal-hbo-max-warner-bros-television-1237236688/",
+  "title:Adele Lim, ‘Crazy Rich Asians’ TV Series Showrunner & EP, Signs Overall Deal With HBO Max & Warner Bros. Television"
 ]

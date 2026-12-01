@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73551/build_a_rocket_boy_podaet_v_sud_na_sabotazhnikov_radi_pogasheniya_dolgov",
-  "https://gamemag.ru/news/202227/rockstar-says-ps5-pro-cant-handle-gta-6-at-60-fps",
-  "title:PlayStation 5 Pro не хватает мощности процессора для обеспечения 60 FPS в Grand Theft Auto VI",
   "skip:https://www.kinonews.ru/news_144207/",
   "skip:https://www.kinonews.ru/article_144206/",
   "skip:https://kg-portal.ru/comments/135844-vin-dizel-sygraet-kladbischenskogo-storozha-s-temnym-proshlym-v-boevike-kotoryj-zamenit-emu-forsazh/",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/11/vin-diesel-meadow-walker-tribute-fast-furious-paul-walker-1237236490/",
   "skip:https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
   "https://www.kinonews.ru/news_144406/",
-  "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон"
+  "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон",
+  "skip:https://www.kinonews.ru/news_144409/",
+  "https://www.kinonews.ru/news_144408/",
+  "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://www.film.ru/news/tizer-vtoroy-prezumpcii-nevinovnosti",
-  "skip:https://deadline.com/2026/11/presumed-innocent-season-2-release-date-photos-teaser-1237229678/",
-  "https://kg-portal.ru/comments/135877-gambit-mister-fantastik-shanchi-idrugie-nasvezhih-kadrah-izkrossovera-mstiteli-doktor-dum/",
-  "title:Гамбит, Мистер Фантастик, Шан-Чи и другие на свежих кадрах из кроссовера \"Мстители: Доктор Дум\"",
-  "skip:https://deadline.com/2026/11/mobland-season-3-starts-shooting-finale-paramount-1237230065/",
-  "https://www.kinonews.ru/news_144243/",
   "title:Бывшей девушке Бонда Леа Сейду не интересно имя ее преемницы",
   "https://variety.com/2026/film/news/bond-robert-pattinson-screen-test-amazon-execs-1236954194/",
   "title:Robert Pattinson’s Bond Ascent: How Pricey Screen Tests and Amazon Execs Landed a Starry 007",
@@ -998,5 +992,11 @@
   "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го",
   "skip:https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
   "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
-  "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man"
+  "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man",
+  "skip:https://www.playground.ru/misc/news/glava_twitch_den_klensi_pokidaet_post_generalnogo_direktora-1895778#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170392/generalnyij-direktor-twitch-uhodit-v-otstavku-on-stanet-strimerom/",
+  "skip:https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
+  "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
+  "https://gamemag.ru/news/202378/were-keeping-the-new-logo-bethesda-confirms-nostalgic-logo-animation-is-here-to-stay",
+  "title:Bethesda представила свою новую фирменную заставку — появится в The Elder Scrolls VI и других играх"
 ]

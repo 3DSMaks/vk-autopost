@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/nesmotrya_na_ogromnye_razmery_karty_gta_6_pereletet_eyo_na_samolyote_mozhno_vsego_za_4_minuty-1892610#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/igroki_gta_6_nedovolny_eksklyuzivnymi_magazinami_ultimate_edition_rockstar_ne_razreshaet_dazhe_osmotret_ih-1892609#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/nad_gta_6_rabotali_okolo_1000_veteranov_rockstar_prorabotavshih_v_kompanii_pochti_10_let-1892608#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-long-to-fly-across-map/",
   "skip:https://www.ign.com/articles/gta-6-players-react-after-exclusive-shops-greet-non-ultimate-edition-buyers-with-locked-doors",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/21-percent-of-rockstar-staff-have-been-employed-by-the-company-for-over-10-years-which-explains-a-lot-about-gta-6s-record-breaking-launch/",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/the-gilded-age-showrunner-davita-scarlett-season-5-sonja-warfield-1237237787/",
   "title:‘The Gilded Age’ Shakes Up Showrunner Ranks: Davita Scarlett Elevated To Co-Showrunner For Season 5, Sonja Warfield Remains EP On HBO Series",
   "https://www.film.ru/news/gleb-kalyuzhnyy-v-igroke-dostoevskogo",
-  "title:Глеб Калюжный в Игроке Достоевского"
+  "title:Глеб Калюжный в Игроке Достоевского",
+  "skip:https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+  "skip:https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+  "https://www.playground.ru/crysis/news/dlya_crysis_razrabatyvaetsya_mod_s_trassirovkoj_putej_pervye_skrinshoty-1895562#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Для Crysis разрабатывается мод с трассировкой путей - первые скриншоты"
 ]

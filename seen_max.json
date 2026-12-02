@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170100/avtoryi-stellar-blade-posle-kritiki-reshili-delat-vsyo-rukami-ot-nachala-do-kontsa-s-ii-v-seredine/",
-  "skip:https://www.ign.com/articles/gta-6-mandy-serial-killer",
   "skip:https://www.ign.com/articles/ubisoft-creates-generative-ai-game-studio-called-motherbrain",
   "https://www.playground.ru/gta_6/news/avtopark_forza_horizon_6_popolnilsya_klassicheskim_rallijnym_bolidom_nissan_240rs_wrc-1892379#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Автопарк Forza Horizon 6 пополнился классическим раллийным болидом Nissan 240RS WRC",
@@ -998,5 +996,7 @@
   "skip:https://www.kinonews.ru/article_144422/",
   "skip:https://www.kinonews.ru/news_144421/",
   "https://www.kinonews.ru/news_144424/",
-  "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена"
+  "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена",
+  "https://kg-portal.ru/comments/136064-zhena-i-pes-trejler/",
+  "title:Бенедикт Камбербэтч устраивает кровавые разборки в трейлере фильма Гая Ричи \"Жена и пёс\""
 ]

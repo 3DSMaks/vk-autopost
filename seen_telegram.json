@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/guadanino-otkazalsya-ot-amerikanskogo-psihopata",
-  "title:Гуаданьино отказался от «Американского психопата»",
-  "skip:https://kg-portal.ru/comments/135900-snimat-dermovye-filmy-ploho-dlja-zdorovja-i-reputacii-rezhisser-ushedshij-s-novogo-blejda-opjat-unizil-marvel/",
   "https://kg-portal.ru/comments/135910-promoart-filma-rokki-eto-ja/",
   "title:История Сильвестра Сталлоне в фильме \"Рокки — это я\" оказывает на зрителей феноменально редкий эффект",
   "https://deadline.com/2026/11/yellowjackets-creators-ending-show-ahead-five-season-plan-1237231035/",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73724/remaster_thief_the_dark_project_poluchil_hvalebnye_otzyvy_ot_pervyh_zhurnalistov",
   "skip:https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
   "https://gamemag.ru/news/202378/were-keeping-the-new-logo-bethesda-confirms-nostalgic-logo-animation-is-here-to-stay",
-  "title:Bethesda представила свою новую фирменную заставку — появится в The Elder Scrolls VI и других играх"
+  "title:Bethesda представила свою новую фирменную заставку — появится в The Elder Scrolls VI и других играх",
+  "skip:https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/",
+  "https://deadline.com/2026/12/owen-wilson-mobius-loki-avengers-doomsday-1237238669/",
+  "title:Owen Wilson Set To Reprise Mobius Role From ‘Loki’ In ‘Avengers: Doomsday’"
 ]

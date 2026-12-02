@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144233/",
-  "https://www.film.ru/news/sestry-fanning-v-treylere-dramy-solovey",
-  "title:Сестры Фаннинг в трейлере драмы Соловей",
   "https://www.film.ru/news/detali-novoy-pyatnicy-13-e",
   "title:Детали новой Пятницы, 13-е",
   "skip:https://www.igromania.ru/news/170103/fanatyi-gta-6-nashli-vozmozhnost-vklyuchit-kameru-ot-pervogo-litsa/",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/",
   "title:‘South Park’ Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped",
   "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
-  "title:The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy"
+  "title:The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy",
+  "skip:https://www.playground.ru/misc/news/v_mstitelyah_sudnyj_den_stiv_rodzhers_poluchit_silu_odina_tor_usilit_kapitana_ameriku_pered_bitvoj_s_doktorom_dumom-1895610#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://gamemag.ru/news/202377/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-lea",
+  "title:Blizzard создаёт новую команду для развития классических игр и расширения вселенных Warcraft, StarCraft и Diablo"
 ]

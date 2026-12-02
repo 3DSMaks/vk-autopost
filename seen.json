@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144217/",
-  "skip:https://www.kinonews.ru/news_144216/",
-  "skip:https://www.kinonews.ru/news_144221/",
-  "https://www.film.ru/news/kris-pratt-budet-puteshestvovat-vo-vremeni",
   "title:Крис Пратт будет путешествовать во времени",
   "posted:2026-11-19T11:01:45+00:00",
   "skip:https://kg-portal.ru/comments/135813-novye-filmy-2329-nojabrja-2026-goda23-nazvanija-i-drugie-novinki-kino/",
@@ -998,5 +994,9 @@
   "title:Doc Talk Podcast: ‘Frontline’ Chief Raney Aronson-Rath On Oscar Contender ‘One In A Million’ And Turning PBS Series Into YouTube Juggernaut",
   "posted:2026-12-02T03:31:25+00:00",
   "https://variety.com/2026/film/awards/behemoth-score-ineligible-oscars-tony-gilroy-slams-decision-1236962570/",
-  "title:‘Behemoth!’ Score Ruled Ineligible for Oscars; Tony Gilroy Slams ‘Territorial, Fear-Based, Anti-Imaginative’ Verdict (EXCLUSIVE)"
+  "title:‘Behemoth!’ Score Ruled Ineligible for Oscars; Tony Gilroy Slams ‘Territorial, Fear-Based, Anti-Imaginative’ Verdict (EXCLUSIVE)",
+  "posted:2026-12-02T04:02:27+00:00",
+  "skip:https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
+  "https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya",
+  "title:Рекордный трейлер Звездного истребителя"
 ]

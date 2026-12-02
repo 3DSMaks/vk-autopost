@@ -1,9 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-previews-1236953592/",
-  "https://kg-portal.ru/comments/135877-gambit-mister-fantastik-shanchi-idrugie-nasvezhih-kadrah-izkrossovera-mstiteli-doktor-dum/",
-  "title:Гамбит, Мистер Фантастик, Шан-Чи и другие на свежих кадрах из кроссовера \"Мстители: Доктор Дум\"",
-  "skip:https://www.pcgamer.com/hardware/graphics-cards/nyt-report-documents-ex-nvidia-ceo-jensen-huangs-decades-of-berating-employees-he-said-he-would-rip-both-arms-off-a-subordinate-and-beat-the-person-over-the-head-to-death-with-them/",
-  "skip:https://www.playground.ru/misc/news/ya_otorvu_tebe_obe_ruki_i_zabyu_tebya_imi_do_smerti_nyt_raskryla_shokiruyuschie_podrobnosti_metodov_upravleniya_huanga-1892452#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73578/dzhennifer_heyl_hotela_by_chtoby_ea_prodala_prava_na_mass_effect_fanatam",
   "title:Дженнифер Хейл хотела бы, чтобы EA продала права на Mass Effect фанатам",
   "skip:https://stopgame.ru/newsdata/73586/rekord_grand_theft_auto_vi_uzhe_prinesla_sozdatelyam_pochti_4_mlrd_dollarov",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
   "skip:https://gamemag.ru/news/202373/vrag-1-sozdatel-provalnoy-mindseye-pytaetsya-razorit-blogera-cyberboi",
   "https://www.playground.ru/gta_6/news/gta_6_mozhno_projti_bez_ubijstv_igrok_podtverdil_vozmozhnost_polnostyu_neletalnogo_prohozhdeniya-1895540#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA 6 можно пройти без убийств: игрок подтвердил возможность полностью нелетального прохождения"
+  "title:GTA 6 можно пройти без убийств: игрок подтвердил возможность полностью нелетального прохождения",
+  "skip:https://gamemag.ru/news/202376/kirby-and-the-world-beyond-launches-march-4-2027",
+  "skip:https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
+  "https://gamemag.ru/news/202377/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-lea",
+  "video:2026-12-02:https://gamemag.ru/news/202377/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-lea",
+  "title:Blizzard создаёт новую команду для развития классических игр и расширения вселенных Warcraft, StarCraft и Diablo"
 ]

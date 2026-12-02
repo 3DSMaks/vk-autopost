@@ -1,9 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135904-chas-pik-4-sdzheki-chanom-ikrisom-takerom-vyedet-izvechnoj-probki-v2028-godu/",
-  "skip:https://www.kinonews.ru/news_144250/",
-  "https://kg-portal.ru/comments/135915-golodnye-igry-rassvet-zhatvy-zametno-operezhajut-studijnye-prognozy-po-sboram/",
-  "title:\"Голодные игры: Рассвет Жатвы\" заметно опережают студийные прогнозы по сборам",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/comcast-at-peak-gta6-accounted-for-nearly-a-quarter-of-all-internet-traffic/",
   "skip:https://stopgame.ru/newsdata/73592/geymery_unichtozhayut_gta_vi_igra_poluchila_5_6_balla_ot_polzovateley_na_metacritic",
   "https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
   "video:2026-11-22:https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
@@ -998,5 +993,10 @@
   "skip:https://gamemag.ru/news/202387/valve-vpervye-oshtrafovali-v-rf-za-neudalenie-zapreshchennogo-kontenta",
   "skip:https://www.igromania.ru/news/170389/priklyuchenie-marvels-iron-man-o-zheleznom-cheloveke-poluchilo-tizer-trejler-vyijdet-zavtra/",
   "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
-  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го"
+  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го",
+  "skip:https://www.playground.ru/state_of_decay_3/news/razrabotchiki_state_of_decay_3_rasskazali_o_razryve_s_xbox_poiske_izdatelya_i_roli_fanatskogo_soobschestva-1895752#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
+  "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
+  "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
+  "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man"
 ]

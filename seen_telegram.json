@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170124/bioware-kultovaya-igrovaya-studiya-avtorov-mass-effect-i-dragon-age-ofitsialno-zakryita/",
-  "https://www.playground.ru/avowed/news/avowed_vpervye_poluchila_rekordnuyu_skidku_50_v_steam_odna_iz_poslednih_rolevyh_igr_obsidian_stala_znachitelno_dostupnee-1892707#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Avowed впервые получила рекордную скидку 50% в Steam: одна из последних ролевых игр Obsidian стала значительно доступнее",
   "skip:https://gamemag.ru/news/202250/pir-vo-vremya-chumy-microsft-snizila-cenu-na-gears-of-war-e-day-srazu-na-tret",
   "https://www.playground.ru/outer_worlds_2/news/the_outer_worlds_2_vpervye_poluchila_rekordnuyu_skidku_60_v_steam_attraktsion_nevidannoj_schedrosti_prodlitsya_do_2_dekabrya-1892700#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Outer Worlds 2 впервые получила рекордную скидку 60% в Steam: аттракцион невиданной щедрости продлится до 2 декабря",
@@ -998,5 +995,8 @@
   "title:Фанаты Diablo 4 неоднозначно встретили новый сезон «Ставки Тираэля»",
   "https://gamemag.ru/news/202379/insayder-halo-studios-zakroyut-do-konca-2026-goda",
   "video:2026-12-02:https://gamemag.ru/news/202379/insayder-halo-studios-zakroyut-do-konca-2026-goda",
-  "title:Инсайдер: Halo Studios закроют до конца 2026 года"
+  "title:Инсайдер: Halo Studios закроют до конца 2026 года",
+  "skip:https://www.film.ru/news/film-otkrytiya-berlinale-2027",
+  "https://www.kinonews.ru/news_144424/",
+  "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена"
 ]

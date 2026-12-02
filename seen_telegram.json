@@ -1,8 +1,4 @@
 [
-  "https://www.film.ru/news/pribavlenie-v-novom-sobiratele-dush",
-  "title:Прибавление в новом Собирателе душ",
-  "skip:https://deadline.com/feature/hunger-games-sunrise-on-the-reaping-songs-soundtrack-album-1237165820/",
-  "skip:https://kg-portal.ru/comments/135891-poslannik-raja-stolknetsja-s-satanistom-nikolasom-kejdzhem-v-prodolzhenii-uzhastika-sobiratel-dush/",
   "skip:https://kg-portal.ru/comments/135888-vozvraschenie-domoj-makolej-kalkin-iset-rogen-rabotajut-nad-novoj-chastju-odnogo-doma/",
   "https://www.film.ru/news/lui-garrel-u-bena-stillera",
   "title:Луи Гаррель у Бена Стиллера",
@@ -998,5 +994,9 @@
   "title:Второй трейлер Гордости и предубеждения",
   "skip:https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/",
   "https://deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196/",
-  "title:Berlinale: AI-Themed Courtroom Thriller ‘Zoma’ Starring Leonie Benesch Set To Open Festival"
+  "title:Berlinale: AI-Themed Courtroom Thriller ‘Zoma’ Starring Leonie Benesch Set To Open Festival",
+  "skip:https://www.igromania.ru/news/170375/pervyij-tizer-filma-zvyozdnyie-vojnyi-zvyozdnyij-istrebitel-postavil-rekord-dlya-lucasfilm-i-star-wars/",
+  "skip:https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_obyavila_daty_vyhoda_patcha_season_1_reloaded_i_besplatnyh_vyhodnyh_v_call_of_duty_modern_warfare_4-1895647#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Activision объявила даты выхода патча Season 1 Reloaded и бесплатных выходных в Call of Duty: Modern Warfare 4"
 ]

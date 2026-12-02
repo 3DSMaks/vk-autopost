@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/actor-who-plays-mandy-in-gta-6-excitedly-speaks-out-after-character-goes-viral",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/florida-joker-gets-his-wish-hes-a-special-voice-actor-in-grand-theft-auto-6/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-movement-speed-setting-walk-faster/",
   "skip:https://www.ign.com/articles/satoru-gojos-english-voice-actor-didnt-realize-these-wild-lines-he-recorded-were-for-gta-6",
   "skip:https://www.ign.com/articles/sexyy-red-had-the-best-response-to-her-viral-gta-6-moment-with-jason",
   "skip:https://www.ign.com/articles/99-incredible-little-details-in-grand-theft-auto-6",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170362/rannie-skrinshotyi-half-life-3-slili-v-set-versii-do-2013-goda/",
   "skip:https://www.playground.ru/half_life_3/news/datamajnery_opublikovali_vozmozhnye_skrinshoty_half_life_3_kotoruyu_studiya_valve_razrabatyvala_v_2011_godu-1895543#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
-  "title:GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming"
+  "title:GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
+  "skip:https://www.playground.ru/heroes_of_the_storm/news/razrabotchiki_heroes_of_the_storm_namereny_vdohnut_v_igru_novuyu_zhizn_i_vozobnovit_vypusk_kontenta-1895559#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/tomb_raider_1996/news/priklyuchencheskij_ekshen_tomb_raider_legacy_of_atlantis_poluchil_vozrastnoj_rejting_pegi_16-1895572#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Приключенческий экшен Tomb Raider Legacy of Atlantis получил возрастной рейтинг PEGI 16"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144238/",
-  "https://www.film.ru/news/onlayn-reliz-klary-i-solnca",
-  "title:Онлайн-релиз Клары и Солнца",
-  "skip:https://kg-portal.ru/comments/135870-golodnye-igry-rassvet-zhatvy-pokazyvaet-v-prokate-rezultaty-luchshe-chem-odisseja-i-majkl/",
   "https://www.film.ru/news/nolan-o-vyrezannah-scenah-odissei",
   "title:Нолан о вырезаннах сценах Одиссеи",
   "skip:https://www.igromania.ru/news/170102/na-persona-6-vsyo-ne-zakonchitsya-atlus-smotrit-v-buduschee-serii-gde-novyie-igryi-vyihodyat-chasche/",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
   "skip:https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
   "https://www.igromania.ru/news/170354/shuter-metro-2039-ushyol-na-zoloto-igra-vyijdet-4-fevralya/",
-  "title:Шутер Metro 2039 ушёл на золото — игра выйдет 4 февраля"
+  "title:Шутер Metro 2039 ушёл на золото — игра выйдет 4 февраля",
+  "skip:https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/",
+  "skip:https://www.film.ru/news/treyler-zahvata-s-pattinsonom",
+  "https://www.film.ru/news/gleb-kalyuzhnyy-v-igroke-dostoevskogo",
+  "title:Глеб Калюжный в Игроке Достоевского"
 ]

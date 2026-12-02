@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202243/insayder-povtoryy-anons-remeyka-star-wars-knights-of-the-old-republic-sostoitsya-na-tga",
-  "skip:https://gamemag.ru/news/202235/ice-age-boiling-point-trailer",
-  "https://stopgame.ru/newsdata/73580/analitiki_tirazh_gta_vi_za_pervye_sutki_sostavil_bolshe_24_mln_kopiy",
   "title:Аналитики: тираж GTA VI за первые сутки составил больше 24 млн копий",
   "skip:https://www.playground.ru/gta_6/news/v_gta_6_obnaruzhili_dve_sekretnye_radiostantsii_ih_mozhno_razblokirovat_otskanirovav_postery-1892611#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/nesmotrya_na_ogromnye_razmery_karty_gta_6_pereletet_eyo_na_samolyote_mozhno_vsego_za_4_minuty-1892610#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73699/avtory_invincible_vs_pokazali_geympley_za_agenta_pauka",
   "skip:https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
   "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
-  "title:There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal"
+  "title:There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+  "skip:https://www.film.ru/news/treyler-zahvata-s-pattinsonom",
+  "https://deadline.com/2026/12/the-gilded-age-showrunner-davita-scarlett-season-5-sonja-warfield-1237237787/",
+  "title:‘The Gilded Age’ Shakes Up Showrunner Ranks: Davita Scarlett Elevated To Co-Showrunner For Season 5, Sonja Warfield Remains EP On HBO Series"
 ]

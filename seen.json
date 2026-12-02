@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135888-vozvraschenie-domoj-makolej-kalkin-iset-rogen-rabotajut-nad-novoj-chastju-odnogo-doma/",
-  "skip:https://kg-portal.ru/comments/135889-luchshij-drug-chelovekapauka-dzhejkob-batalon-sygraet-vfilme-lilo-istich-2/",
-  "skip:https://deadline.com/2026/11/gta6-first-day-sales-4-billion-1237230465/",
-  "skip:https://www.film.ru/news/novyy-odin-doma-v-rabote",
   "https://variety.com/2026/film/festivals/narnia-white-witches-tilda-swinton-emma-mackey-meet-marrakech-fest-1236954244/",
   "title:‘Narnia’ White Witches Tilda Swinton and Emma Mackey Excited to Meet for the First Time at Marrakech Film Festival: ‘My Absolute Dream’",
   "posted:2026-11-20T23:01:33+00:00",
@@ -998,5 +994,9 @@
   "skip:https://variety.com/2026/film/awards/national-board-of-review-winners-2026-project-hail-mary-1236962977/",
   "skip:https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/",
   "https://deadline.com/2026/12/dga-letter-congress-federal-film-tax-incentive-1237238680/",
-  "title:DGA Pressures Congress To Pass Federal Film Tax Incentive Or Risk “Continued Erosion” Of Hollywood"
+  "title:DGA Pressures Congress To Pass Federal Film Tax Incentive Or Risk “Continued Erosion” Of Hollywood",
+  "posted:2026-12-02T20:01:13+00:00",
+  "skip:https://variety.com/2026/film/news/owen-wilson-mobius-return-avengers-doomsday-1236963464/",
+  "https://deadline.com/2026/12/grant-gustin-usa-network-tv-series-diplomatic-immunity-1237238099/",
+  "title:Grant Gustin To Lead New USA Network Medical Series ‘Diplomatic Immunity’"
 ]

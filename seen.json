@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/hunger-games-jennifer-lawrence-sunrise-on-reaping-1236950893/",
-  "skip:https://www.film.ru/news/recenzii-kliffa-buta",
-  "https://www.film.ru/news/unesennyh-prizrakami-pokazhut-v-rossii",
-  "title:«Унесенных призраками» покажут в России",
   "posted:2026-11-20T03:07:52+00:00",
   "https://www.film.ru/news/osnovnoy-treyler-lednikovogo-perioda-6",
   "title:Основной трейлер Ледникового периода 6",
@@ -998,5 +994,9 @@
   "title:Kornél Mundruczó Wraps Stalin Epic ‘The Revolution According to Kamo,’ Written by Paweł Pawlikowski, as MK2 Films Unveils First-Look Still (EXCLUSIVE)",
   "posted:2026-12-02T11:31:03+00:00",
   "https://deadline.com/2026/12/gong-li-tv-debut-star-producer-youku-mother-son-series-1237238187/",
-  "title:Gong Li To Make TV Debut As Star & Producer Of Youku-Backed Mother & Son Series"
+  "title:Gong Li To Make TV Debut As Star & Producer Of Youku-Backed Mother & Son Series",
+  "posted:2026-12-02T12:01:21+00:00",
+  "skip:https://www.film.ru/news/luchshie-filmy-goda-sight-sound",
+  "https://www.kinonews.ru/news_144424/",
+  "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена"
 ]

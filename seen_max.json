@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/kogda-vyydet-vtoroy-den-shakala",
-  "https://www.film.ru/news/osnovnoy-treyler-lednikovogo-perioda-6",
-  "title:Основной трейлер Ледникового периода 6",
-  "skip:https://kg-portal.ru/comments/135852-sestry-vachovski-mogut-polnostju-ostanovit-razrabotku-matricy-5/",
-  "skip:https://www.film.ru/news/dzhennifer-lopes-o-razvode-s-afflekom",
   "skip:https://www.kinonews.ru/news_144218/",
   "https://www.film.ru/news/recenzii-kliffa-buta",
   "title:Рецензии Клиффа Бута",
@@ -998,5 +993,10 @@
   "title:‘The Hunger Games: Sunrise on the Reaping’ Holds U.K., Ireland Box Office Crown as ‘Focker-In-Law’ and ‘Hexed’ Debut",
   "skip:https://gamemag.ru/news/201549/voltron-trailer-henry-cavill-live-action-movie",
   "https://www.playground.ru/bioshock_infinite/news/vsya_trilogiya_bioshock_poyavitsya_v_xbox_game_pass_v_dekabre_reliz_mozhet_sovpast_s_the_game_awards-1895547#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Вся трилогия BioShock появится в Xbox Game Pass в декабре, релиз может совпасть с The Game Awards"
+  "title:Вся трилогия BioShock появится в Xbox Game Pass в декабре, релиз может совпасть с The Game Awards",
+  "skip:https://www.igromania.ru/news/170358/subnautica-2-poluchila-krupnoe-obnovlenie-s-novyim-regionom-i-rasshireniem-syuzheta/",
+  "skip:https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+  "skip:https://gamemag.ru/news/202373/vrag-1-sozdatel-provalnoy-mindseye-pytaetsya-razorit-blogera-cyberboi",
+  "https://stopgame.ru/newsdata/73701/smi_xbox_nashla_pokupatelya_dlya_arkane_lyon_eto_ne_ubisoft",
+  "title:СМИ: XBOX нашла покупателя для Arkane Lyon (это не Ubisoft)"
 ]

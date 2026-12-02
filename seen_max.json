@@ -1,9 +1,4 @@
 [
-  "https://www.film.ru/news/nolan-o-vyrezannah-scenah-odissei",
-  "title:Нолан о вырезаннах сценах Одиссеи",
-  "skip:https://www.igromania.ru/news/170102/na-persona-6-vsyo-ne-zakonchitsya-atlus-smotrit-v-buduschee-serii-gde-novyie-igryi-vyihodyat-chasche/",
-  "skip:https://www.playground.ru/persona_6/news/persona_6_ne_konets_atlus_uzhe_dumaet_o_sleduyuschih_igrah_i_hochet_sokratit_ozhidanie_mezhdu_chastyami-1892313#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/gta-6s-jason-and-lucia-actors-break-years-of-silence-with-new-joint-statement",
   "https://www.playground.ru/battlefield_6/news/battlefield_6_potrollila_gta_6_iz_za_30_fps_razrabotchiki_anonsirovali_shutochnyj_rezhim_vice_city_conquest-1892327#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Battlefield 6 потроллила GTA 6 из-за 30 FPS: разработчики анонсировали шуточный режим Vice City Conquest",
   "skip:https://www.kinonews.ru/news_144237/",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/",
   "skip:https://www.film.ru/news/treyler-zahvata-s-pattinsonom",
   "https://www.film.ru/news/gleb-kalyuzhnyy-v-igroke-dostoevskogo",
-  "title:Глеб Калюжный в Игроке Достоевского"
+  "title:Глеб Калюжный в Игроке Достоевского",
+  "skip:https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya",
+  "skip:https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
+  "skip:https://deadline.com/2026/12/michael-caine-baz-bamigboye-tribute-1237237876/",
+  "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
+  "title:Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)"
 ]

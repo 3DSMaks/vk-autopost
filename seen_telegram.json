@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170115/pervoe-krupnoe-obnovlenie-dlya-ekshena-1666-amsterdam-sozdatelya-assassins-creed-vyijdet-v-dekabre/",
-  "https://gamemag.ru/news/202242/gta-6-is-the-last-pre-ai-blockbuster-video-game-of-its-kind-says-former-take-two-ceo",
-  "video:2026-11-21:https://gamemag.ru/news/202242/gta-6-is-the-last-pre-ai-blockbuster-video-game-of-its-kind-says-former-take-two-ceo",
   "title:Бывший глава Take-Two: Grand Theft Auto VI — последний созданный вручную суперблокбастер, дальше не обойтись без ИИ",
   "https://stopgame.ru/newsdata/73583/007_first_light_igra_goda_po_versii_tiga_awards",
   "title:007 First Light — игра года по версии TIGA Awards",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
   "title:Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
   "https://www.igromania.ru/news/170360/bethesda-podelitsya-s-podpischikami-xbox-game-pass-dopolneniyami-k-starfield-doom-i-drugim-igram/",
-  "title:Bethesda поделится с подписчиками Xbox Game Pass дополнениями к Starfield﻿, DOOM и другим играм"
+  "title:Bethesda поделится с подписчиками Xbox Game Pass дополнениями к Starfield﻿, DOOM и другим играм",
+  "skip:https://stopgame.ru/newsdata/73700/game_pass_v_dekabre_chast_1_doki_doki_literature_club_plus_the_precinct_pachka_dlc_ot_bethesda",
+  "https://www.playground.ru/gta_6/news/take_two_udalila_s_github_7800_repozitoriev_s_neofitsialnymi_portami_gta_6_dlya_pk-1895561#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Take-Two удалила с GitHub 7800 репозиториев с неофициальными портами GTA 6 для ПК"
 ]

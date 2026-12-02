@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170073/novyie-vladeltsyi-steamdb-rasskazali-o-pervyih-izmeneniyah-servisa/",
-  "https://stopgame.ru/newsdata/73569/aktery_dzheysona_i_lusii_oficialno_podtverdili_uchastie_v_gta_vi",
-  "title:Актёры Джейсона и Лусии официально подтвердили участие в GTA VI",
   "skip:https://www.film.ru/news/kogda-vyydet-vtoroy-den-shakala",
   "https://www.film.ru/news/osnovnoy-treyler-lednikovogo-perioda-6",
   "title:Основной трейлер Ледникового периода 6",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/michael-caine-best-films-stream-online-1236962207/",
   "skip:https://variety.com/2026/film/columns/michael-caine-tribute-charming-cockney-rebel-1236962531/",
   "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-uk-ireland-box-office-hexed-1236962630/",
-  "title:‘The Hunger Games: Sunrise on the Reaping’ Holds U.K., Ireland Box Office Crown as ‘Focker-In-Law’ and ‘Hexed’ Debut"
+  "title:‘The Hunger Games: Sunrise on the Reaping’ Holds U.K., Ireland Box Office Crown as ‘Focker-In-Law’ and ‘Hexed’ Debut",
+  "skip:https://gamemag.ru/news/201549/voltron-trailer-henry-cavill-live-action-movie",
+  "https://www.playground.ru/bioshock_infinite/news/vsya_trilogiya_bioshock_poyavitsya_v_xbox_game_pass_v_dekabre_reliz_mozhet_sovpast_s_the_game_awards-1895547#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Вся трилогия BioShock появится в Xbox Game Pass в декабре, релиз может совпасть с The Game Awards"
 ]

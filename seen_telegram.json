@@ -1,7 +1,4 @@
 [
-  "title:Луи Гаррель у Бена Стиллера",
-  "skip:https://variety.com/2026/tv/news/princess-kate-cancer-documentary-premiere-dates-1236954745/",
-  "https://www.kinonews.ru/news_144251/",
   "title:Боевик \"Час пик 4\" получил бюджет в 120 миллионов долларов",
   "skip:https://www.playground.ru/misc/news/grustnyj_final_31_letnej_istorii_studiya_bioware_podarivshaya_nam_mass_effect_i_dragon_age_ofitsialno_zakrylas-1892709#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/poslednij_den_suschestvovaniya_bioware_soobschestvo_poproschalos_so_studiej_razdelivshis_vo_mneniyah-1892708#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_obyavila_daty_vyhoda_patcha_season_1_reloaded_i_besplatnyh_vyhodnyh_v_call_of_duty_modern_warfare_4-1895647#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Activision объявила даты выхода патча Season 1 Reloaded и бесплатных выходных в Call of Duty: Modern Warfare 4",
   "https://www.playground.ru/elden_ring/news/dlya_elden_ring_vyshel_besplatnyj_mod_snimayuschij_ogranichenie_fps_i_dobavlyayuschij_podderzhku_dlss_4_5_fsr_4_0_i_xess_2_0-1895665#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Elden Ring вышел бесплатный мод, снимающий ограничение FPS и добавляющий поддержку DLSS 4/5, FSR 4.0 и XeSS 2.0"
+  "title:Для Elden Ring вышел бесплатный мод, снимающий ограничение FPS и добавляющий поддержку DLSS 4/5, FSR 4.0 и XeSS 2.0",
+  "skip:https://www.playground.ru/gta_6/news/take_two_obvinili_v_zloupotreblenii_avtorskim_pravom_posle_udaleniya_neofitsialnyh_pk_portov_gta_vi-1895669#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170374/fanatyi-diablo-4-neodnoznachno-vstretili-novyij-sezon-stavki-tiraelya/",
+  "title:Фанаты Diablo 4 неоднозначно встретили новый сезон «Ставки Тираэля»"
 ]

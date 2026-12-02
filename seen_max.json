@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144236/",
-  "https://variety.com/2026/film/global/kieran-culkin-new-movie-succession-creator-jesse-armstrong-1236954101/",
-  "title:Kieran Culkin Says He’s Starring in New Movie From ‘Succession’ Creator Jesse Armstrong",
-  "skip:https://www.igromania.ru/news/170107/novyie-pohozhdeniya-kliffa-buta-ne-dotyanuli-do-odnazhdyi-v-gollivude-zayavili-kritiki/",
-  "skip:https://stopgame.ru/newsdata/73575/ii_podrazdelenie_uspeh_remeyka_black_flag_i_mnogo_ubytkov_otchet_ubisoft",
   "skip:https://www.igromania.ru/news/170100/avtoryi-stellar-blade-posle-kritiki-reshili-delat-vsyo-rukami-ot-nachala-do-kontsa-s-ii-v-seredine/",
   "skip:https://www.ign.com/articles/gta-6-mandy-serial-killer",
   "skip:https://www.ign.com/articles/ubisoft-creates-generative-ai-game-studio-called-motherbrain",
@@ -998,5 +993,10 @@
   "https://www.igromania.ru/news/170374/fanatyi-diablo-4-neodnoznachno-vstretili-novyij-sezon-stavki-tiraelya/",
   "title:Фанаты Diablo 4 неоднозначно встретили новый сезон «Ставки Тираэля»",
   "https://variety.com/2026/film/global/laika-to-open-stop-motion-animation-studio-at-nfts-1236963018/",
-  "title:Laika to Open Stop-Motion Animation Studio at U.K.’s National Film and TV School (EXCLUSIVE)"
+  "title:Laika to Open Stop-Motion Animation Studio at U.K.’s National Film and TV School (EXCLUSIVE)",
+  "skip:https://www.kinonews.ru/news_144423/",
+  "skip:https://www.kinonews.ru/article_144422/",
+  "skip:https://www.kinonews.ru/news_144421/",
+  "https://www.kinonews.ru/news_144424/",
+  "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73574/atlus_uzhe_planiruet_buduschee_serii_persona_posle_vyhoda_shestoy_chasti",
-  "https://gamemag.ru/news/202238/stellar-blade-blood-rain-ai-help",
-  "title:Скандал с ИИ-трейлером Stellar Blade: Blood Rain заставил Shift Up пересмотреть отношение к нейросетям",
   "skip:https://www.film.ru/news/tizer-vtoroy-prezumpcii-nevinovnosti",
   "skip:https://deadline.com/2026/11/presumed-innocent-season-2-release-date-photos-teaser-1237229678/",
   "https://kg-portal.ru/comments/135877-gambit-mister-fantastik-shanchi-idrugie-nasvezhih-kadrah-izkrossovera-mstiteli-doktor-dum/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170387/shuter-metro-2039-poluchil-18-minutnyij-gejmplejnyij-rolik-s-perestrelkami-i-stelsom/",
   "skip:https://stopgame.ru/newsdata/73710/sud_v_moskve_oshtrafoval_valve_na_6_mln_rubley_za_neudalenie_zapreschennogo_kontenta",
   "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
-  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го"
+  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го",
+  "skip:https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
+  "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
+  "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man"
 ]

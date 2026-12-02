@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144218/",
-  "https://www.film.ru/news/recenzii-kliffa-buta",
-  "title:Рецензии Клиффа Бута",
-  "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-1237229925/",
-  "title:‘Hunger Games: Sunrise On The Reaping’ 2nd Best Franchise Previews With $21M+; Scorches ‘Wicked’ & ‘The Odyssey’ – Box Office",
   "skip:https://www.kinonews.ru/news_144238/",
   "https://www.film.ru/news/onlayn-reliz-klary-i-solnca",
   "title:Онлайн-релиз Клары и Солнца",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
   "skip:https://gamemag.ru/news/202373/vrag-1-sozdatel-provalnoy-mindseye-pytaetsya-razorit-blogera-cyberboi",
   "https://stopgame.ru/newsdata/73701/smi_xbox_nashla_pokupatelya_dlya_arkane_lyon_eto_ne_ubisoft",
-  "title:СМИ: XBOX нашла покупателя для Arkane Lyon (это не Ubisoft)"
+  "title:СМИ: XBOX нашла покупателя для Arkane Lyon (это не Ubisoft)",
+  "skip:https://www.playground.ru/invincible_vs/news/v_fajtinge_invincible_vs_nashli_mrachnuyu_parodiyu_na_znamenituyu_gibel_gven_stejsi_iz_cheloveka_pauka-1895548#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+  "skip:https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+  "https://www.igromania.ru/news/170354/shuter-metro-2039-ushyol-na-zoloto-igra-vyijdet-4-fevralya/",
+  "title:Шутер Metro 2039 ушёл на золото — игра выйдет 4 февраля"
 ]

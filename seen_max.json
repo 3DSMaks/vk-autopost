@@ -1,15 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ubisoft-creates-generative-ai-game-studio-called-motherbrain",
-  "https://www.playground.ru/gta_6/news/avtopark_forza_horizon_6_popolnilsya_klassicheskim_rallijnym_bolidom_nissan_240rs_wrc-1892379#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Автопарк Forza Horizon 6 пополнился классическим раллийным болидом Nissan 240RS WRC",
-  "skip:https://www.pcgamer.com/games/world-of-warcraft/wow-forever-item-designer-wants-to-get-rid-of-bis-encouraging-players-who-want-to-sweatily-optimise-to-bring-unique-sets-of-gear-to-raids/",
-  "skip:https://www.pcgamer.com/games/world-of-warcraft/ive-done-some-stupid-stuff-says-wow-forever-dev-whos-adding-unique-fun-items-to-the-game-theres-a-lot-theyve-not-seen-that-im-very-happy-with/",
-  "skip:https://www.igromania.ru/news/170106/razrabotchiki-world-of-warcraft-forever-hotyat-izbavitsya-ot-sistemyi-luchshih-predmetov-ekipirovki/",
-  "https://stopgame.ru/newsdata/73576/sluh_remeyk_star_wars_knights_of_the_old_republic_zanovo_predstavyat_na_tga_2026",
-  "title:Слух — ремейк Star Wars: Knights of the Old Republic заново представят на TGA 2026",
-  "https://stopgame.ru/newsdata/73573/utechka_avtory_serii_full_of_cats_sozdayut_igru_po_fallout",
-  "title:Утечка: авторы серии Full of Cats создают игру по Fallout",
-  "skip:https://www.playground.ru/gta_6/news/moddery_rasschityvayut_zapustit_gta_6_na_pk_uzhe_v_techenie_nedeli_posle_utechki_xbox_versii_igry-1892413#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/",
   "skip:https://www.ign.com/articles/cyberleek-returns-for-gta-6-launch-to-reportedly-release-a-near-complete-xbox-build-threatens-to-release-the-games-executable-in-days",
   "https://gamemag.ru/news/202237/kazuhisa-wada-p6-is-not-the-end-we-are-working-on-various-things-to-ensure-you-dont-have-to-wait-as",
@@ -998,5 +987,16 @@
   "https://www.kinonews.ru/news_144424/",
   "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена",
   "https://kg-portal.ru/comments/136064-zhena-i-pes-trejler/",
-  "title:Бенедикт Камбербэтч устраивает кровавые разборки в трейлере фильма Гая Ричи \"Жена и пёс\""
+  "title:Бенедикт Камбербэтч устраивает кровавые разборки в трейлере фильма Гая Ричи \"Жена и пёс\"",
+  "skip:https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+  "skip:https://www.playground.ru/misc/news/soosnovatel_rockstar_i_stsenarist_gta_den_hauzer_razrabatyvaet_satiricheskij_aaa_ekshen_s_otkrytym_mirom-1895735#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170386/state-of-decay-3-vyijdet-2-marta-no-tolko-v-rannem-dostupe-na-pc/",
+  "skip:https://www.playground.ru/state_of_decay_3/news/state_of_decay_3_vyjdet_v_rannem_dostupe_uzhe_v_marte_2027_goda_undead_labs_prodolzhit_razrabotku_bez_xbox-1895730#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/sozdatel_gta_i_red_dead_redemption_2_gotovit_satiricheskij_ekshen_novuyu_aaa_igru_dena_hauzera_izdast_smilegate-1895726#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
+  "skip:https://stopgame.ru/newsdata/73711/triumfalnoe_vozvraschenie_chto_pishut_v_reviewah_rayman_legends_retold",
+  "skip:https://www.ign.com/articles/rayman-legends-retold-review",
+  "skip:https://www.igromania.ru/news/170382/rayman-legends-retold-poluchila-otlichnyie-otsenki-zhurnalistov/",
+  "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
+  "title:GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/",
-  "skip:https://www.ign.com/articles/cyberleek-returns-for-gta-6-launch-to-reportedly-release-a-near-complete-xbox-build-threatens-to-release-the-games-executable-in-days",
-  "https://gamemag.ru/news/202237/kazuhisa-wada-p6-is-not-the-end-we-are-working-on-various-things-to-ensure-you-dont-have-to-wait-as",
-  "title:Persona 6 не завершит популярную JRPG-серию — следующие части планируют выпускать быстрее",
-  "skip:https://stopgame.ru/newsdata/73579/goodbye_seoul_pro_seul_pered_stolknoveniem_zemli_s_asteroidom_vyydet_v_nachale_2027_goda",
-  "skip:https://www.igromania.ru/news/170108/atmosfernoe-priklyuchenie-goodbye-seoul-otpravit-igrokov-v-mir-pered-kontsom-sveta/",
   "skip:https://stopgame.ru/newsdata/73574/atlus_uzhe_planiruet_buduschee_serii_persona_posle_vyhoda_shestoy_chasti",
   "https://gamemag.ru/news/202238/stellar-blade-blood-rain-ai-help",
   "title:Скандал с ИИ-трейлером Stellar Blade: Blood Rain заставил Shift Up пересмотреть отношение к нейросетям",
@@ -998,5 +992,11 @@
   "skip:https://www.ign.com/articles/rayman-legends-retold-review",
   "skip:https://www.igromania.ru/news/170382/rayman-legends-retold-poluchila-otlichnyie-otsenki-zhurnalistov/",
   "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
-  "title:GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline"
+  "title:GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+  "skip:https://gamemag.ru/news/202388/geniy-milliarder-pleyboy-ea-povtorno-anonsirovala-marvels-iron-man",
+  "skip:https://www.igromania.ru/news/170389/priklyuchenie-marvels-iron-man-o-zheleznom-cheloveke-poluchilo-tizer-trejler-vyijdet-zavtra/",
+  "skip:https://www.igromania.ru/news/170387/shuter-metro-2039-poluchil-18-minutnyij-gejmplejnyij-rolik-s-perestrelkami-i-stelsom/",
+  "skip:https://stopgame.ru/newsdata/73710/sud_v_moskve_oshtrafoval_valve_na_6_mln_rubley_za_neudalenie_zapreschennogo_kontenta",
+  "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
+  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144237/",
-  "skip:https://kg-portal.ru/comments/135869-rezhisser-originalnogo-pobega-iz-njujorka-dzhon-karpenter-stanet-kompozitorom-remejka-zaka-snajdera/",
-  "skip:https://www.film.ru/articles/novye-filmy-kotorye-uzhe-mozhno-posmotret-onlayn-340",
-  "https://variety.com/2026/film/global/wen-cooper-stars-in-beatles-music-video-in-my-life-1236954057/",
-  "title:‘Adolescence’ Breakout Owen Cooper Stars in New Beatles Music Video for ‘In My Life’",
   "posted:2026-11-20T12:32:45+00:00",
   "skip:https://www.kinonews.ru/news_144236/",
   "skip:https://deadline.com/2026/11/quentin-tarantino-popinjay-cavalier-cast-1237229997/",
@@ -998,5 +993,10 @@
   "posted:2026-12-02T15:01:49+00:00",
   "skip:https://www.film.ru/articles/krov-i-med-recenziya-na-neo-vestern-gnev-ulya-s-mettyu-makkonahi",
   "https://www.film.ru/news/film-otkrytiya-berlinale-2027",
-  "title:Фильм открытия Берлинале-2027"
+  "title:Фильм открытия Берлинале-2027",
+  "posted:2026-12-02T15:31:47+00:00",
+  "skip:https://kg-portal.ru/comments/136064-zhena-i-pes-trejler/",
+  "skip:https://deadline.com/2026/12/wife-dog-trailer-guy-ritchies-benedict-cumberbatch-1237238326/",
+  "https://deadline.com/2026/12/the-ms-pat-show-season-6-premiere-date-photos-guest-stars-1237237844/",
+  "title:‘The Ms. Pat Show’ Reveals Season 6 Premiere Date, First-Look Photos & Guest Stars Including Billy Porter, Tia Mowry & Bert Kreischer"
 ]

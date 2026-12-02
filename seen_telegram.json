@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170121/clive-barkers-hellraiser-revival-stala-igroj-goda-na-the-horror-games-awards-2026/",
-  "https://www.ign.com/articles/gta-6-triggers-busiest-traffic-day-in-comcast-history",
-  "title:GTA 6 Triggers Busiest Traffic Day in Comcast History",
-  "skip:https://deadline.com/feature/presumed-innocent-season-2-news-updates-1236568924/",
-  "skip:https://www.kinonews.ru/news_144249/",
   "skip:https://www.kinonews.ru/news_144246/",
   "https://www.film.ru/news/treyler-korolya-frisko-s-dzheksonom-i-stallone",
   "title:Трейлер Короля Фриско с Джексоном и Сталлоне",
@@ -998,5 +993,10 @@
   "title:Rockstar объяснила отказ от привычного постгейма в Grand Theft Auto 6",
   "skip:https://www.kinonews.ru/article_144422/",
   "https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
-  "title:Новые кадры из Философского камня HBO"
+  "title:Новые кадры из Философского камня HBO",
+  "skip:https://www.kinonews.ru/news_144423/",
+  "skip:https://www.film.ru/news/luchshie-iz-luchshih-po-versii-nyu-yorka",
+  "skip:https://www.kinonews.ru/news_144421/",
+  "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
+  "title:The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy"
 ]

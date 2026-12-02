@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73592/geymery_unichtozhayut_gta_vi_polzovatelskaya_ocenka_igry_na_metacritic_upala_do_5_6_ballov",
-  "skip:https://gamemag.ru/news/202253/goyslop-isteriya-gta-vi-podverglas-revyu-bombingu-na-metacritic",
-  "https://www.ign.com/articles/how-rockstar-made-every-npc-feel-alive-in-gta-6",
-  "title:How Rockstar Made Every NPC Feel Alive in GTA 6",
-  "skip:https://deadline.com/2026/11/john-carpenter-robert-rodriguez-running-helm-escape-new-york-1237231028/",
   "skip:https://kg-portal.ru/comments/135904-chas-pik-4-sdzheki-chanom-ikrisom-takerom-vyedet-izvechnoj-probki-v2028-godu/",
   "skip:https://www.kinonews.ru/news_144250/",
   "https://kg-portal.ru/comments/135915-golodnye-igry-rassvet-zhatvy-zametno-operezhajut-studijnye-prognozy-po-sboram/",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
   "skip:https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/",
   "https://kg-portal.ru/comments/136062-tom-kruz-dokopaetsja-do-novogo-goda-stala-izvestna-data-vyhoda-provalnogo-diggera-na-cifre/",
-  "title:Том Круз докопается до Нового года: стала известна дата выхода провального \"Диггера\" на цифре"
+  "title:Том Круз докопается до Нового года: стала известна дата выхода провального \"Диггера\" на цифре",
+  "skip:https://gamemag.ru/news/202388/geniy-milliarder-pleyboy-ea-povtorno-anonsirovala-marvels-iron-man",
+  "skip:https://gamemag.ru/news/202387/valve-vpervye-oshtrafovali-v-rf-za-neudalenie-zapreshchennogo-kontenta",
+  "skip:https://www.igromania.ru/news/170389/priklyuchenie-marvels-iron-man-o-zheleznom-cheloveke-poluchilo-tizer-trejler-vyijdet-zavtra/",
+  "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
+  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го"
 ]

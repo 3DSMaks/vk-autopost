@@ -1,9 +1,4 @@
 [
-  "video:2026-11-22:https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
-  "title:Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
-  "skip:https://www.igromania.ru/news/170135/shedouhart-iz-baldurs-gate-3-poluchit-roman-prikvel/",
-  "skip:https://www.playground.ru/misc/news/novyj_film_golodnye_igry_ustanovil_rekord_kassy_i_oboshel_odisseyu_nolana-1892870#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.igromania.ru/news/170134/sderzhannost-glavnogo-geroya-gta-6-podcherknuli-v-dannyih-ob-armejskih-rejndzherah-rasskazali-v-rockstar/",
   "title:Сдержанность главного героя GTA 6 подчеркнули в данных об армейских рейнджерах, рассказали в Rockstar",
   "skip:https://www.kinonews.ru/news_144260/",
   "skip:https://deadline.com/2026/11/luca-guadagnino-american-psycho-not-happening-1237231106/",
@@ -998,5 +993,10 @@
   "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
   "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man",
   "https://www.igromania.ru/news/170387/shuter-metro-2039-poluchil-18-minutnyij-gejmplejnyij-rolik-s-perestrelkami-i-stelsom/",
-  "title:Шутер Metro 2039 получил 18-минутный геймплейный ролик с перестрелками и стелсом"
+  "title:Шутер Metro 2039 получил 18-минутный геймплейный ролик с перестрелками и стелсом",
+  "skip:https://www.playground.ru/misc/news/glava_twitch_den_klensi_pokidaet_post_generalnogo_direktora-1895778#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170392/generalnyij-direktor-twitch-uhodit-v-otstavku-on-stanet-strimerom/",
+  "skip:https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
+  "https://stopgame.ru/newsdata/73721/gta_vi_zanyala_bolee_40_igrovogo_vremeni_na_ps5_i_xbox_v_pervuyu_nedelyu_posle_reliza",
+  "title:GTA VI заняла более 40 % игрового времени на PS5 и Xbox в первую неделю после релиза"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/99-incredible-little-details-in-grand-theft-auto-6",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/",
-  "https://www.playground.ru/gears_of_war_e_day/news/gears_of_war_e_day_poluchila_pervuyu_skidku_v_steam_i_srazu_30_hotya_s_momenta_vyhoda_igry_proshlo_vsego_poltora_mesyatsa-1892633#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Gears of War: E-Day получила первую скидку в Steam - и сразу 30%, хотя с момента выхода игры прошло всего полтора месяца",
   "skip:https://www.igromania.ru/news/170123/chyo-kogda-gta-7-izdatelya-grand-theft-auto-6-uzhe-sprashivayut-o-prodolzhenii/",
   "skip:https://www.ign.com/articles/gta-6-has-only-been-out-for-a-day-and-people-are-already-asking-take-twos-boss-about-gta-7",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/tomb_raider_1996/news/priklyuchencheskij_ekshen_tomb_raider_legacy_of_atlantis_poluchil_vozrastnoj_rejting_pegi_16-1895572#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Приключенческий экшен Tomb Raider Legacy of Atlantis получил возрастной рейтинг PEGI 16",
   "https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya",
-  "title:Рекордный трейлер Звездного истребителя"
+  "title:Рекордный трейлер Звездного истребителя",
+  "skip:https://www.igromania.ru/news/170367/fanat-gta-6-smog-projti-igru-bez-ubijstv/",
+  "skip:https://www.igromania.ru/news/170365/fallout-76-poluchila-masshtabnoe-obnovlenie-world-pets/",
+  "https://www.playground.ru/resident_evil_code_veronica_x/news/v_resident_evil_code_veronica_avtory_sdelali_stavku_na_poluotkrytyj_mir_remejk_budet_masshtabnee_requiem-1895579#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В Resident Evil Code: Veronica авторы сделали ставку на полуоткрытый мир - ремейк будет масштабнее Requiem"
 ]

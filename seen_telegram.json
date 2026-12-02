@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-long-to-fly-across-map/",
-  "skip:https://www.ign.com/articles/gta-6-players-react-after-exclusive-shops-greet-non-ultimate-edition-buyers-with-locked-doors",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/21-percent-of-rockstar-staff-have-been-employed-by-the-company-for-over-10-years-which-explains-a-lot-about-gta-6s-record-breaking-launch/",
   "https://www.igromania.ru/news/170118/gta-6-poluchila-ot-igrokov-54-balla-na-metacritic-revyu-bombing-ili-chestnyie-gejmeryi/",
   "title:GTA 6 получила от игроков 5,4 балла на Metacritic — «ревью-бомбинг» или честные геймеры?",
   "skip:https://www.igromania.ru/news/170115/pervoe-krupnoe-obnovlenie-dlya-ekshena-1666-amsterdam-sozdatelya-assassins-creed-vyijdet-v-dekabre/",
@@ -998,5 +995,8 @@
   "skip:https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
   "skip:https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
   "https://www.playground.ru/crysis/news/dlya_crysis_razrabatyvaetsya_mod_s_trassirovkoj_putej_pervye_skrinshoty-1895562#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Crysis разрабатывается мод с трассировкой путей - первые скриншоты"
+  "title:Для Crysis разрабатывается мод с трассировкой путей - первые скриншоты",
+  "skip:https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/",
+  "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
+  "title:Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)"
 ]

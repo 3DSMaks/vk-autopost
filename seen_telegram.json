@@ -1,10 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73602/bolshe_tak_ne_delay_sud_osvobodil_hakera_vzlomavshego_rockstar_games",
-  "skip:https://gamemag.ru/news/202268/po-stopam-sema-altmana-djensen-huang-vosstanovlen-v-kachestve-glavy-nvidia",
-  "https://gamemag.ru/news/202277/the-witcher-iv-physical-release-will-happen",
-  "title:«Ведьмак 4» точно выйдет в коробках — наличие диска под вопросом",
-  "skip:https://www.kinonews.ru/news_144305/",
-  "https://www.film.ru/news/iz-mortal-kombat-v-naruto",
   "title:Из Мортал Комбат в Наруто",
   "skip:https://deadline.com/2026/11/bifas-craft-awards-ink-the-magic-faraway-tree-1237232480/",
   "https://kg-portal.ru/comments/135948-vozrastnaja-diskriminacija-sorvigolove-charli-koksu-otkazali-v-probah-na-dzhejmsa-bonda-hotja-on-odnogo-vozrasta-s-robertom-pattinsonom/",
@@ -998,5 +992,11 @@
   "skip:https://www.playground.ru/misc/news/activision_priobrela_methodical_games_dlya_razrabotki_novoj_halo-1896054#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
   "https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
-  "title:Marvel’s Iron Man выйдет в 2027 году — смотрите дебютный трейлер"
+  "title:Marvel’s Iron Man выйдет в 2027 году — смотрите дебютный трейлер",
+  "skip:https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
+  "skip:https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
+  "skip:https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
+  "skip:https://stopgame.ru/newsdata/73737/sluh_fromsoftware_anonsiruet_novuyu_igru_na_the_game_awards_2026",
+  "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
+  "title:Halo's New Developer Announced by Activision"
 ]

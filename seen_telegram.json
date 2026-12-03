@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202273/debora-enn-uoll-vernetsya-k-roli-jeny-kratosa-v-ekranizacii-god-of-war",
-  "skip:https://www.pcgamer.com/games/cyberpunk-2-creative-director-says-hes-suffering-from-gta-6-induced-open-world-game-dev-depression-jokes-that-cyberpunk-2-is-cancelled/",
-  "skip:https://gamemag.ru/news/202278/windows-central-xbox-helix-was-reportedly-going-to-kill-paid-multiplayer-and-embrace-steam-but-that",
   "https://www.playground.ru/gta_6/news/v_gta_6_nashli_sekretnuyu_otsylku_k_bratyam_mario_dzhejson_i_lyusiya_mogut_primerit_shapki_znamenityh_vodoprovodchikov-1893420#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В GTA 6 нашли секретную отсылку к братьям Марио - Джейсон и Люсия могут примерить шапки знаменитых водопроводчиков",
   "skip:https://www.igromania.ru/news/170182/sportivnyij-serial-ted-lasso-tochno-poluchit-pyatyij-sezon/",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202399/fromsoftware-ghostlights-game-awards-rumor",
   "https://www.playground.ru/helldivers_2/news/v_helldivers_2_pokazali_zagadochnoe_oruzhie_na_fronte_terminidov-1895979#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "video:2026-12-03:https://www.playground.ru/helldivers_2/news/v_helldivers_2_pokazali_zagadochnoe_oruzhie_na_fronte_terminidov-1895979#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Helldivers 2 показали загадочное оружие на фронте Терминидов"
+  "title:В Helldivers 2 показали загадочное оружие на фронте Терминидов",
+  "skip:https://stopgame.ru/newsdata/73734/v_rockstar_rassmatrivali_ideyu_vvesti_treh_protagonistov_v_gta_vi",
+  "https://www.playground.ru/witcher_4/news/the_witcher_4_poyavitsya_na_the_game_awards_2026_dzheff_kili_podtverdil_eto_tizerom-1895989#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:The Witcher 4 появится на The Game Awards 2026 - Джефф Кили подтвердил это тизером"
 ]

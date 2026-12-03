@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144262/",
-  "skip:https://kg-portal.ru/comments/135932-hejli-stejnfild-povtorila-rol-kejt-bishop-vkrossovere-mstiteli-doktor-dum/",
-  "skip:https://www.kinonews.ru/news_144276/",
-  "https://www.film.ru/news/mosgaz-vyshel-v-okko",
   "title:Мосгаз вышел в Okko",
   "https://www.film.ru/news/lica-novoy-intuicii",
   "title:Лица новой Интуиции",
@@ -998,5 +994,9 @@
   "https://www.igromania.ru/news/170397/v-pervyih-obzorah-the-outer-worlds-2-side-effects-guaranteed-nazyivayut-korotkim-priyatnyim-dlc/",
   "title:В первых обзорах The Outer Worlds 2: Side Effects Guaranteed называют коротким приятным DLC",
   "https://www.igromania.ru/news/170398/fanatam-hitman-i-dishonored-prismotretsya-remaster-thief-the-dark-project-poluchaet-horoshie-otsenki/",
-  "title:Фанатам Hitman и Dishonored присмотреться — ремастер Thief: The Dark Project получает хорошие оценки"
+  "title:Фанатам Hitman и Dishonored присмотреться — ремастер Thief: The Dark Project получает хорошие оценки",
+  "skip:https://variety.com/2026/film/news/dune-3-first-reactions-chalamet-zendaya-villeneuve-1236961067/",
+  "skip:https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+  "https://www.kinonews.ru/news_144439/",
+  "title:Первые зрители назвали \"Дюну: Часть третья\" самым противоречивым фильмом трилогии"
 ]

@@ -1,9 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144277/",
-  "title:Дженнифер Лопес и Джейн Фонда готовят сиквел комедии \"Если свекровь - монстр\"",
-  "https://www.kinonews.ru/news_144282/",
-  "title:Финальный трейлер \"Мстителей: Судный день\" вернул Циклопу культовую реплику",
-  "skip:https://kg-portal.ru/comments/135934-dlja-finalnogo-trejlera-mstitelej-doktor-dum-sobrali-vseh/",
   "https://www.film.ru/news/doktor-dum-bez-globusa-i-bafta",
   "title:Доктор Дум без Глобуса и BAFTA",
   "skip:https://www.igromania.ru/news/170167/poslednee-dlc-dlya-nioh-3-pod-nazvaniem-krovavyij-myatezh-s-eksklyuzivnyim-rezhimom-vyijdet-17-dekabrya/",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
   "skip:https://www.igromania.ru/news/170418/fromsoftware-anonsiruet-novuyu-igru-na-the-game-awards-2026-zayavil-insajder/",
   "https://www.playground.ru/witcher_3_wild_hunt/news/masshtabnyj_mod_dlya_the_witcher_3_pererabatyvaet_otkrytyj_mir_uluchshaet_boevoj_ii_i_dobavlyaet_novye_vedmachi_kontrakty-1895947#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Масштабный мод для The Witcher 3 перерабатывает открытый мир, улучшает боевой ИИ и добавляет новые ведьмачьи контракты"
+  "title:Масштабный мод для The Witcher 3 перерабатывает открытый мир, улучшает боевой ИИ и добавляет новые ведьмачьи контракты",
+  "skip:https://www.film.ru/news/v-seti-poyavilis-pervye-otzyvy-na-dyunu-3",
+  "skip:https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069/",
+  "skip:https://kg-portal.ru/comments/136078-ouen-uilson-podtverdil-svoe-uchastie-v-krossovere-mstiteli-doktor-dum/",
+  "https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086/",
+  "title:Robert Pattinson Says His ‘Dune 3’ Villain’s Voice Is ‘Lawrence of Arabia’ Mixed With ‘Mrs. Doubtfire’"
 ]

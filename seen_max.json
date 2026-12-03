@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-earned-usd3-79-billion-on-launch-day/",
-  "skip:https://www.ign.com/articles/gta-6-is-the-biggest-entertainment-launch-of-all-time-at-379-billion-on-day-one",
-  "skip:https://gamemag.ru/news/202243/insayder-povtoryy-anons-remeyka-star-wars-knights-of-the-old-republic-sostoitsya-na-tga",
-  "skip:https://gamemag.ru/news/202235/ice-age-boiling-point-trailer",
-  "https://gamemag.ru/news/202242/gta-6-is-the-last-pre-ai-blockbuster-video-game-of-its-kind-says-former-take-two-ceo",
   "title:Бывший глава Take-Two: Grand Theft Auto VI — последний созданный вручную суперблокбастер, дальше не обойтись без ИИ",
   "skip:https://variety.com/2026/film/news/chris-columbus-home-alone-reboot-reaction-catherine-ohara-1236954497/",
   "skip:https://www.kinonews.ru/news_144248/",
@@ -998,5 +993,10 @@
   "https://deadline.com/2026/12/power-origins-teaser-trailer-premiere-window-1237238807/",
   "title:‘Power: Origins’ Teaser Trailer Reveals Ghost & Tommy Are Gunning For Kanan’s Empire; Premiere Window Set",
   "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
-  "title:Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’"
+  "title:Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
+  "skip:https://www.playground.ru/misc/news/pervaya_v_istorii_zvezdnyh_vojn_cherno_belaya_stsena_poyavitsya_v_asoke-1895825#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202394/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later",
+  "skip:https://gamemag.ru/news/202392/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satiri",
+  "https://www.playground.ru/gta_6/news/v_gta_6_mogli_ostatsya_sledy_tretego_geroya_igroki_obnaruzhili_fajly_neizvestnogo_personazha-1895830#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В GTA 6 могли остаться следы третьего героя: игроки обнаружили файлы неизвестного персонажа"
 ]

@@ -1,13 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73588/clive_barkers_hellraiser_revival_vzyala_igru_goda_na_the_horror_game_awards_2026",
-  "skip:https://www.igromania.ru/news/170124/bioware-kultovaya-igrovaya-studiya-avtorov-mass-effect-i-dragon-age-ofitsialno-zakryita/",
-  "https://www.playground.ru/avowed/news/avowed_vpervye_poluchila_rekordnuyu_skidku_50_v_steam_odna_iz_poslednih_rolevyh_igr_obsidian_stala_znachitelno_dostupnee-1892707#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Avowed впервые получила рекордную скидку 50% в Steam: одна из последних ролевых игр Obsidian стала значительно доступнее",
-  "https://kg-portal.ru/comments/135878-uotcovmolodcov-vorujut-detej-vtrejlere-multfilma-tri-bogatyrja-igusilebedi/",
-  "title:У отцов-молодцов воруют детей в трейлере мультфильма \"Три богатыря и гуси-лебеди\"",
-  "skip:https://www.playground.ru/deltarune/news/deltarune_chapter_6_uzhe_prohodima_ot_nachala_do_kontsa_no_klyuchevye_stseny_eschyo_dorabatyvayutsya-1892740#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202248/hellraiser-revival-wins-at-the-horror-game-awards-2026",
-  "skip:https://www.pcgamer.com/games/rpg/deltarune-chapter-6-is-structurally-complete-while-development-has-begun-on-chapter-7-according-to-toby-fox/",
   "skip:https://www.igromania.ru/news/170121/clive-barkers-hellraiser-revival-stala-igroj-goda-na-the-horror-games-awards-2026/",
   "https://www.playground.ru/gta_6/news/nastoyaschej_devushkoj_s_oblozhki_grand_theft_auto_6_okazalas_model_sabi_garsia-1892745#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Настоящей девушкой с обложки Grand Theft Auto 6 оказалась модель Саби Гарсиа",
@@ -998,5 +989,14 @@
   "title:Новый трейлер «Ведьмака 4» с Цири могут показать на The Game Awards 2026",
   "skip:https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
   "https://www.film.ru/news/final-utrennego-shou-data-vyhoda",
-  "title:Финал «Утреннего шоу» дата выхода"
+  "title:Финал «Утреннего шоу» дата выхода",
+  "skip:https://gamemag.ru/news/202406/oficialno-za-razvitiya-halo-budet-otvechat-studiya-methodical-games",
+  "skip:https://www.playground.ru/misc/news/activision_priobrela_methodical_games_dlya_razrabotki_novoj_halo-1896054#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
+  "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_poluchit_otdelnuyu_prezentatsiyu_s_gejmpleem_20_yanvarya_2027_goda-1896038#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202403/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
+  "skip:https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
+  "skip:https://www.igromania.ru/news/170423/ekshen-marvels-iron-man-o-zheleznom-cheloveke-poluchil-pervyij-polnotsennyij-trejler/",
+  "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
+  "title:New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death"
 ]

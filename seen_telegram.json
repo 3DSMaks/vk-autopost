@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144269/",
-  "skip:https://variety.com/2026/film/news/hailee-steinfeld-avengers-doomsday-kate-bishop-1236955585/",
   "skip:https://deadline.com/2026/11/hailee-steinfeld-confirms-avengers-doomsday-1237231382/",
   "https://kg-portal.ru/comments/135927-pervyj-i-navernjaka-poslednij-uzhastik-po-komiksam-dc-klejfejs-v-nachale-dekabrja-vyjdet-na-cifre/",
   "title:Первый и, наверняка, последний ужастик по комиксам DC — \"Клэйфейс\" — в начале декабря выйдет на цифре",
@@ -998,5 +996,7 @@
   "video:2026-12-03:https://deadline.com/2026/12/power-origins-teaser-trailer-premiere-window-1237238807/",
   "title:‘Power: Origins’ Teaser Trailer Reveals Ghost & Tommy Are Gunning For Kanan’s Empire; Premiere Window Set",
   "https://www.playground.ru/gta_6/news/v_gta_6_mogli_ostatsya_sledy_tretego_geroya_igroki_obnaruzhili_fajly_neizvestnogo_personazha-1895830#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В GTA 6 могли остаться следы третьего героя: игроки обнаружили файлы неизвестного персонажа"
+  "title:В GTA 6 могли остаться следы третьего героя: игроки обнаружили файлы неизвестного персонажа",
+  "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
+  "title:Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’"
 ]

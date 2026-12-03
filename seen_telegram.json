@@ -1,7 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144278/",
-  "title:У фильма \"Годзилла: Минус ноль\" будет черно-белая версия",
-  "skip:https://www.film.ru/news/rassvet-zhatvy-zahvatyvaet-prokat",
   "https://www.film.ru/news/treyler-korolya-kambeka-s-glenom-pauellom",
   "title:Трейлер Короля камбэка с Гленом Пауэллом",
   "skip:https://www.film.ru/news/uvidet-vse-sobral-100-mln-dollarov",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/diablo_4/news/blizzard_zablokirovala_populyarnuyu_lazejku_dlya_bystroj_prokachki_na_starte_16_go_sezona_diablo_4-1895829#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/pervaya_v_istorii_zvezdnyh_vojn_cherno_belaya_stsena_poyavitsya_v_asoke-1895825#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73726/smilegate_izdast_satiricheskiy_aaa_boevik_ot_dena_hauzera",
-  "title:Smilegate издаст сатирический AAA-боевик от Дэна Хаузера"
+  "title:Smilegate издаст сатирический AAA-боевик от Дэна Хаузера",
+  "skip:https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
+  "https://www.playground.ru/gta_6/news/aktyor_iz_gta_6_pyat_let_skryval_svoyu_rol_ot_semi_iz_za_kontrakta_s_rockstar_i_snyal_reaktsiyu_syna_na_video-1895826#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Актёр из GTA 6 пять лет скрывал свою роль от семьи из-за контракта с Rockstar и снял реакцию сына на видео"
 ]

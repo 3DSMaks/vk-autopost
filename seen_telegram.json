@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202282/nioh-vpervye-vyhodit-na-xbox-anonsirovano-polnoe-izdanie-tretey-chasti-dlya-ps5-xbox-series-xs-i-pc",
-  "https://gamemag.ru/news/202297/oficialno-cd-projekt-red-budet-prodvigat-igru-vedmak-4-sovmestno-s-playstation",
-  "title:Официально: CD Projekt RED будет продвигать игру «Ведьмак 4» совместно с PlayStation",
   "skip:https://variety.com/2026/film/awards/oscars-visual-effects-top-20-shortlist-disney-dune-odyssey-1236957450/",
   "skip:https://kg-portal.ru/comments/135956-robert-pattinson-planiruet-zlodejstvo-vnovom-tizere-djuny-chast-tretja/",
   "https://www.kinonews.ru/news_144329/",
@@ -998,5 +995,8 @@
   "title:Джей Джей Абрамс может снять фильм про самое волшебное место в Голливуде",
   "skip:https://variety.com/2026/tv/news/disney-board-former-walmart-ceo-doug-mcmillon-bob-iger-exit-1236964891/",
   "https://deadline.com/2026/12/toy-story-5-script-read-the-screenplay-1237239559/",
-  "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age"
+  "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
+  "skip:https://www.playground.ru/gta_6/news/v_gta_6_bolshe_33_tysyach_unikalnyh_npc_rockstar_rasskazala_kak_sozdavalis_zhiteli_leonidy-1896145#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/the_talos_principle_3/news/the_talos_principle_3_poluchila_datu_vyhoda_i_novyj_trejler_golovolomka_vyjdet_11_marta_2027_goda-1896135#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:The Talos Principle 3 получила дату выхода и новый трейлер - головоломка выйдет 11 марта 2027 года"
 ]

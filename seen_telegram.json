@@ -1,6 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever/",
-  "skip:https://www.ign.com/articles/call-of-dutys-player-count-dropped-by-over-40-following-gta-6s-release-according-to-analysts",
   "https://stopgame.ru/newsdata/73610/v_dekabre_vyydet_vtoroe_dlc_dlya_nioh_3_a_v_yanvare_igra_poyavitsya_na_xbox_series",
   "title:В декабре выйдет второе DLC для Nioh 3, а в январе игра появится на Xbox Series",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-players-found-a-60-fps-glitch-but-its-too-unstable-to-stop-me-from-wishing-it-was-on-pc-already/",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/170424/strategiya-warhammer-40000-dawn-of-war-4-vyishla-v-steam-dlya-vseh-kto-kupil-igru/",
   "skip:https://www.playground.ru/strange_antiquities/news/v_epic_games_store_startovala_razdacha_okkultnogo_detektiva_strange_antiquities_i_nachalsya_otschet_do_tajnoj_igry-1896027#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170417/litsenzirovanie-muzyiki-dlya-grand-theft-auto-6-moglo-stoit-rockstar-do-16-mln-dollarov/",
-  "title:Лицензирование музыки для Grand Theft Auto 6 могло стоить Rockstar до 16 млн долларов"
+  "title:Лицензирование музыки для Grand Theft Auto 6 могло стоить Rockstar до 16 млн долларов",
+  "https://www.film.ru/news/final-utrennego-shou-data-vyhoda",
+  "title:Финал «Утреннего шоу» дата выхода"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/articles/recenziya-na-rozhdestvenskiy-horror-skrudzh-dzhonni-depp-na-puti-iskupleniya",
-  "https://www.film.ru/news/pervyy-vzglyad-na-golicyna-s-kozlovskim",
-  "title:Первый взгляд на Голицына с Козловским",
   "skip:https://www.film.ru/articles/recenziya-na-film-nezhnyy-monstr-pesni-i-podozreniya-lea-seydu",
   "https://deadline.com/2026/11/pepijn-kuyper-rotterdam-managing-director-1237231512/",
   "title:Rotterdam Hires Pepijn Kuyper As Managing Director",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/gta_6/news/rockstar_obyasnila_pochemu_v_gta_6_pochti_net_aktualnyh_memov_razrabotchiki_hoteli_sdelat_yumor_vne_vremeni-1895919#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Rockstar объяснила, почему в GTA 6 почти нет актуальных мемов: разработчики хотели сделать юмор вне времени",
   "https://www.film.ru/news/zhestokaya-noch-2-poluchila-pervye-otzyvy-kritikov",
-  "title:«Жестокая ночь 2» получила первые отзывы критиков"
+  "title:«Жестокая ночь 2» получила первые отзывы критиков",
+  "skip:https://stopgame.ru/newsdata/73731/shrayer_rabotniki_rockstar_otkazalis_priznavat_profsoyuz_iz_za_straha_lishitsya_bonusov_za_gta_vi",
+  "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
+  "title:Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL"
 ]

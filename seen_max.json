@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144249/",
-  "skip:https://kg-portal.ru/comments/135881-zvezdnyj-duejn-dzhonson-sprodjusiruet-dlja-myshinogo-doma-fentezi-meduza-pro-okamenjajuschuju-vzgljadom/",
-  "https://variety.com/2026/film/global/robert-pattinson-bond-movie-shoot-pinewood-studios-1236954829/",
-  "title:Robert Pattinson’s 007 Movie in Talks to Shoot at Pinewood as Studio Says ‘We’re the Home of Bond’",
   "https://kg-portal.ru/comments/135897-santaklaus-arnold-shvarcenegger-vor-alan-richson-ielfijka-akvafina-nanovyh-kadrah-izkomedii-chelovek-smeshkom/",
   "title:Санта-Клаус Арнольд Шварценеггер, вор Алан Ричсон и эльфийка Аквафина на новых кадрах из комедии \"Человек с мешком\"",
   "skip:https://www.playground.ru/gta_6/news/grand_theft_auto_6_privlekla_bolee_50_aktivnyh_igrokov_ps5_i_xbox_v_ssha_na_zapuske-1892693#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "https://www.kinonews.ru/news_144438/",
   "title:Сериал \"Тело\" продлен на второй сезон",
   "https://kg-portal.ru/comments/136072-cherez-god-korzhik-karamelka-i-kompot-popadut-v-realnyj-mir-v-filme-tri-kota-novoe-izmerenie/",
-  "title:Через год Коржик, Карамелька и Компот попадут в реальный мир в фильме \"Три кота. Новое измерение\""
+  "title:Через год Коржик, Карамелька и Компот попадут в реальный мир в фильме \"Три кота. Новое измерение\"",
+  "skip:https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
+  "skip:https://gamemag.ru/news/202397/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhe",
+  "https://www.playground.ru/gta_6/news/rockstar_obyasnila_pochemu_v_gta_6_pochti_net_aktualnyh_memov_razrabotchiki_hoteli_sdelat_yumor_vne_vremeni-1895919#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Rockstar объяснила, почему в GTA 6 почти нет актуальных мемов: разработчики хотели сделать юмор вне времени"
 ]

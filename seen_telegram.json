@@ -1,12 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144291/",
-  "title:Киллиан Мерфи и Джесси Бакли возглавят вестерн Стивена Спилберга",
-  "skip:https://gamemag.ru/news/202269/ko-mne-moi-lyudi-iks-finalnyy-treyler-filma-mstiteli-doktor-dum",
-  "https://stopgame.ru/newsdata/73612/reliz_gta_vi_stal_samym_masshtabnym_v_istorii_playstation_bolee_39_mln_chelovek_na_ps5",
-  "title:Релиз GTA VI стал самым масштабным в истории PlayStation — более 39 млн человек на PS5",
-  "skip:https://www.playground.ru/misc/news/valve_vypustila_proton_11_0_3_podderzhka_eschyo_15_igr_ispravlenie_crysis_na_novyh_protsessorah_amd_i_uluchsheniya_steam_deck-1893441#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/dead_or_alive_6/news/dead_or_alive_6_last_round_poluchila_besplatnyj_yubilejnyj_kontent_v_chest_30_letiya_serii-1893436#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170181/v-dead-or-alive-6-dobavili-besplatnuyu-kosmetiku-v-chest-30-letiya-serii/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever/",
   "skip:https://www.ign.com/articles/call-of-dutys-player-count-dropped-by-over-40-following-gta-6s-release-according-to-analysts",
   "https://stopgame.ru/newsdata/73610/v_dekabre_vyydet_vtoroe_dlc_dlya_nioh_3_a_v_yanvare_igra_poyavitsya_na_xbox_series",
@@ -998,5 +990,13 @@
   "skip:https://stopgame.ru/newsdata/73736/the_outer_worlds_2_poluchila_pervoe_dopolnenie_side_effects_guaranteed",
   "skip:https://www.igromania.ru/news/170421/novyij-trejler-vedmaka-4-s-tsiri-mogut-pokazat-na-the-game-awards-2026/",
   "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
-  "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей"
+  "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей",
+  "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_poluchit_otdelnuyu_prezentatsiyu_s_gejmpleem_20_yanvarya_2027_goda-1896038#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202403/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
+  "skip:https://www.igromania.ru/news/170425/golovolomku-strange-antiquities-nachali-besplatno-otdavat-v-epic-games-store/",
+  "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/sostoyalsya_obschedostupnyj_reliz_warhammer_40_000_dawn_of_war_4_na_pk_seriya_vozvraschaetsya_spustya_pochti_desyat_let-1896028#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170424/strategiya-warhammer-40000-dawn-of-war-4-vyishla-v-steam-dlya-vseh-kto-kupil-igru/",
+  "skip:https://www.playground.ru/strange_antiquities/news/v_epic_games_store_startovala_razdacha_okkultnogo_detektiva_strange_antiquities_i_nachalsya_otschet_do_tajnoj_igry-1896027#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170417/litsenzirovanie-muzyiki-dlya-grand-theft-auto-6-moglo-stoit-rockstar-do-16-mln-dollarov/",
+  "title:Лицензирование музыки для Grand Theft Auto 6 могло стоить Rockstar до 16 млн долларов"
 ]

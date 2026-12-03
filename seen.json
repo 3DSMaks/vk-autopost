@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144262/",
-  "https://www.film.ru/news/kogda-vyydet-novyy-strayk",
-  "title:Когда выйдет новый «Страйк»",
-  "posted:2026-11-22T23:33:07+00:00",
   "skip:https://deadline.com/2026/11/mahershala-ali-2-oscars-doesnt-matter-getting-cast-1237231259/",
   "skip:https://www.film.ru/news/uvidet-vse-sobral-100-mln-dollarov",
   "skip:https://www.film.ru/news/rassvet-zhatvy-zahvatyvaet-prokat",
@@ -998,5 +994,9 @@
   "title:25 Best Movie Performances of 2026: Robert Pattinson, Inde Navarrette and More",
   "posted:2026-12-03T15:01:52+00:00",
   "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
-  "title:‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast"
+  "title:‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
+  "posted:2026-12-03T15:33:17+00:00",
+  "skip:https://deadline.com/2026/12/netflix-house-las-vegas-willy-wonka-chocolate-factory-squid-game-1237239474/",
+  "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
+  "title:David Jonsson And Paul Dano To Star In Psychological Horror Pic ‘I Am The River’; Jonsson To Also Produce"
 ]

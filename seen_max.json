@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144247/",
-  "skip:https://www.film.ru/news/novyy-odin-doma-v-rabote",
   "skip:https://kg-portal.ru/comments/135889-luchshij-drug-chelovekapauka-dzhejkob-batalon-sygraet-vfilme-lilo-istich-2/",
   "https://deadline.com/2026/11/aaron-pierre-future-lanterns-safran-gunn-dc-studios-exit-1237230759/",
   "title:‘Lanterns’ Star Aaron Pierre On DCU Future After Safran & Gunn’s DC Studios Exit: “I’m Very At Peace”",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
   "skip:https://stopgame.ru/newsdata/73723/byvshie_razrabotchiki_id_software_nazvali_massovye_uvolneniya_v_studii_shokom_sokraschat_bylo_nekogo",
   "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-  "title:GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs"
+  "title:GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
+  "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+  "title:‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73589/dzhensena_huanga_obvinili_v_mnogoletnih_izdevatelstvah_nad_sotrudnikami_nvidia",
-  "skip:https://www.playground.ru/misc/news/aktsii_nvidia_ruhnuli_na_42_na_fone_soobschenij_o_kitajskoj_razvedke_i_uhode_dzhensena_huanga-1892730#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/total_war_warhammer_40_000/news/v_total_war_warhammer_40_000_reputatsiya_kosmodesanta_opredelit_naskolko_ohotno_im_budut_pomogat_mestnye_zhiteli-1892768#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Total War: Warhammer 40,000 репутация Космодесанта определит, насколько охотно им будут помогать местные жители",
-  "https://www.pcgamer.com/games/rpg/seven-years-on-since-persona-5-royal-atlus-says-people-wont-have-to-wait-as-long-as-they-have-previously-for-the-next-game-after-persona-6/",
   "title:Seven years on since Persona 5 Royal, Atlus says 'people won't have to wait as long as they have previously' for the next game after Persona 6",
   "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-of-the-reaping-opening-day-1236954987/",
   "title:Box Office: ‘The Hunger Games: Sunrise on the Reaping’ Scores $56 Million on Friday, ‘I Play Rocky’ Follows With $3.8 Million",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73737/sluh_fromsoftware_anonsiruet_novuyu_igru_na_the_game_awards_2026",
   "skip:https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
   "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
-  "title:Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More"
+  "title:Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
+  "skip:https://deadline.com/2026/12/disney-walmart-doug-mcmillon-board-directors-bob-iger-exits-1237240170/",
+  "skip:https://www.kinonews.ru/news_144467/",
+  "skip:https://www.kinonews.ru/news_144466/",
+  "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
+  "title:Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135952-basta-nachalo-igry-trejler/",
-  "https://www.film.ru/news/na-prime-video-vyshel-begushchiy-po-lezviyu-2099",
-  "title:На Prime Video вышел Бегущий по лезвию 2099",
-  "skip:https://www.film.ru/news/makoley-kalkin-i-a24",
   "https://www.kinonews.ru/news_144326/",
   "title:Lionsgate готова снять новые \"Голодные игры\"",
   "skip:https://www.kinonews.ru/news_144322/",
@@ -998,5 +994,9 @@
   "skip:https://stopgame.ru/newsdata/73732/den_klensi_uhodit_s_posta_gendirektora_twitch",
   "https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
   "video:2026-12-04:https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
-  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition"
+  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition",
+  "skip:https://www.playground.ru/misc/news/vosstanovlennye_ps5_postupyat_v_prodazhu_18_dekabrya_sony_nazvala_tseny-1896166#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202410/sony-playstation-5-refurbished-preorders",
+  "https://www.playground.ru/doom_the_dark_ages/news/doom_the_dark_ages_poluchila_hotfiks_1_2_dlya_rezhima_slaughter_mode-1896167#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:DOOM: The Dark Ages получила хотфикс 1.2 для режима Slaughter Mode"
 ]

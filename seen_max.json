@@ -1,11 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/99-incredible-little-details-in-grand-theft-auto-6",
-  "skip:https://www.pcgamer.com/gaming-industry/gamestop-boss-calls-for-return-of-physical-discs-just-as-gta-6-does-digital-gangbusters/",
-  "https://www.playground.ru/misc/news/neuralink_pokazala_kak_patsient_s_mozgovym_implantom_igraet_v_gta_vi_siloj_mysli_bez_gejmpada_i_srazu_posle_reliza-1892690#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Neuralink показала, как пациент с мозговым имплантом играет в GTA VI силой мысли - без геймпада и сразу после релиза",
-  "skip:https://deadline.com/2026/11/real-time-bill-maher-gta-vi-james-bond-cast-1237230827/",
-  "https://www.kinonews.ru/news_144251/",
-  "title:Боевик \"Час пик 4\" получил бюджет в 120 миллионов долларов",
   "skip:https://kg-portal.ru/comments/135898-ljudi-iks-fantasticheskaja-chetverka-idrugie-nanovyh-promo-blokbastera-mstiteli-doktor-dum/",
   "skip:https://deadline.com/2026/11/kate-middleton-documentary-heal-release-date-trailer-1237230712/",
   "https://www.film.ru/news/lui-garrel-u-bena-stillera",
@@ -998,5 +991,12 @@
   "skip:https://www.kinonews.ru/news_144440/",
   "skip:https://kg-portal.ru/comments/136078-ouen-uilson-podtverdil-svoe-uchastie-v-krossovere-mstiteli-doktor-dum/",
   "https://www.film.ru/news/chto-pokazali-v-novoy-scene-cheloveka-pauka",
-  "title:Что показали в новой сцене «Человека-паука»"
+  "title:Что показали в новой сцене «Человека-паука»",
+  "skip:https://gamemag.ru/news/202399/fromsoftware-ghostlights-game-awards-rumor",
+  "skip:https://www.playground.ru/resident_evil_requiem/news/razrabotka_dopolneniya_dlya_resident_evil_requiem_idyot_po_planu_soobschil_prodyuser-1895970#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170420/rabota-nad-dopolneniem-dlya-resident-evil-requiem-idyot-horosho-zayavil-prodyuser-igryi/",
+  "skip:https://www.igromania.ru/news/170418/fromsoftware-anonsiruet-novuyu-igru-na-the-game-awards-2026-zayavil-insajder/",
+  "skip:https://stopgame.ru/newsdata/73731/shrayer_rabotniki_rockstar_otkazalis_priznavat_profsoyuz_iz_za_straha_lishitsya_bonusov_za_gta_vi",
+  "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
+  "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей"
 ]

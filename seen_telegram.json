@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170192/rolevaya-igra-gothic-3-classic-vyishla-na-ps5-i-xbox-series/",
-  "https://www.playground.ru/witcher_3_wild_hunt/news/cdpr_otchitalas_za_3_j_kvartal_2026_goda_remaster_the_witcher_3_i_drugie_proekty_prinesli_51_mln_dollarov-1893547#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CDPR отчиталась за 3-й квартал 2026 года - ремастер The Witcher 3 и другие проекты принесли 51 млн долларов",
   "skip:https://kg-portal.ru/comments/135968-absoljutno-netipichnoe-povedenie-finalnogo-trejlera-mstitelej-doktor-dum/",
   "skip:https://www.film.ru/news/rekordnyy-treyler-doktora-duma",
   "https://www.film.ru/news/svezhiy-tizer-dyuny-3-0",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170426/007-first-light-crimson-desert-i-pragmata-ostayutsya-pretendentami-na-pobedu-v-nominatsii-golos-igrokov-na-tga-2026/",
   "skip:https://www.igromania.ru/news/170411/playstation-pohvastalas-novyim-rekordom-ginnessa-vnov-samyij-prodavaemyij-brend-domashnih-igrovyih-konsolej/",
   "https://stopgame.ru/newsdata/73735/arc_raiders_crimson_desert_i_re_requiem_urvali_glavnyy_priz_na_playstation_partner_awards_2026",
-  "title:ARC Raiders, Crimson Desert и RE Requiem урвали главный приз на PlayStation Partner Awards 2026"
+  "title:ARC Raiders, Crimson Desert и RE Requiem урвали главный приз на PlayStation Partner Awards 2026",
+  "skip:https://www.kinonews.ru/news_144466/",
+  "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
+  "title:Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’"
 ]

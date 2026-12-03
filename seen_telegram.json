@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144307/",
-  "skip:https://kg-portal.ru/comments/135942-skazka-ospjaschej-carevne-isemi-bogatyrjah-sarika-andreasjana-otsnjata/",
-  "skip:https://kg-portal.ru/comments/135943-stiven-spilberg-ustroit-killianu-merfi-i-dzhessi-bakli-veseluju-zhizn-v-svoem-vesterne/",
-  "https://kg-portal.ru/comments/135949-devid-fincher-do-sih-por-uveren-chto-sjuzhet-chuzhogo-3-byl-otlichnym-hotja-by-na-urovne-idei/",
-  "video:2026-11-24:https://kg-portal.ru/comments/135949-devid-fincher-do-sih-por-uveren-chto-sjuzhet-chuzhogo-3-byl-otlichnym-hotja-by-na-urovne-idei/",
-  "title:Дэвид Финчер до сих пор уверен, что сюжет \"Чужого 3\" был отличным хотя бы на уровне идеи",
   "https://www.kinonews.ru/news_144291/",
   "title:Киллиан Мерфи и Джесси Бакли возглавят вестерн Стивена Спилберга",
   "skip:https://gamemag.ru/news/202269/ko-mne-moi-lyudi-iks-finalnyy-treyler-filma-mstiteli-doktor-dum",
@@ -998,5 +992,11 @@
   "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
   "title:‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
   "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
-  "title:‘Iron Man’ Video Game Trailer: Marvel, Electronic Arts Reveal Tony Stark’s New Story Ahead of 2027 Release"
+  "title:‘Iron Man’ Video Game Trailer: Marvel, Electronic Arts Reveal Tony Stark’s New Story Ahead of 2027 Release",
+  "skip:https://www.playground.ru/new_iron_man/news/ea_predstavila_pervyj_polnotsennyj_trejler_marvels_iron_man_ekshen_o_zheleznom_cheloveke_vyjdet_v_2027_godu-1896026#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170423/ekshen-marvels-iron-man-o-zheleznom-cheloveke-poluchil-pervyij-polnotsennyij-trejler/",
+  "skip:https://stopgame.ru/newsdata/73736/the_outer_worlds_2_poluchila_pervoe_dopolnenie_side_effects_guaranteed",
+  "skip:https://www.igromania.ru/news/170421/novyij-trejler-vedmaka-4-s-tsiri-mogut-pokazat-na-the-game-awards-2026/",
+  "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
+  "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей"
 ]

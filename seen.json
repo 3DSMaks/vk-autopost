@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/princ-garri-o-novom-bonde",
-  "skip:https://www.kinonews.ru/news_144252/",
-  "https://deadline.com/2026/11/percy-jackson-season-3-walker-scobell-leah-jeffries-percabeth-1237230405/",
-  "title:‘Percy Jackson’: How A Quest To Save Annabeth Makes Everyone Reevaluate Their Relationships In Season 3",
-  "posted:2026-11-21T18:01:29+00:00",
   "skip:https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-of-the-reaping-opening-day-1236954987/",
   "skip:https://kg-portal.ru/comments/135908-fantasticheskij-proval-klara-isolnce-sdzhennoj-ortegoj-poluchil-datu-vyhoda-vcifre/",
   "skip:https://kg-portal.ru/comments/135900-snimat-dermovye-filmy-ploho-dlja-zdorovja-i-reputacii-rezhisser-ushedshij-s-novogo-blejda-opjat-unizil-marvel/",
@@ -998,5 +993,10 @@
   "title:‘Scrubs’: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore",
   "posted:2026-12-03T03:02:14+00:00",
   "https://variety.com/2026/film/features/netflix-michael-de-luca-pam-abdy-warner-bros-1236963470/",
-  "title:Michael De Luca and Pam Abdy Ride Again: How Netflix Brought Ousted Warner Bros. Chiefs Into the Algorithm"
+  "title:Michael De Luca and Pam Abdy Ride Again: How Netflix Brought Ousted Warner Bros. Chiefs Into the Algorithm",
+  "posted:2026-12-03T03:32:08+00:00",
+  "skip:https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+  "skip:https://variety.com/2026/film/news/new-tubi-movies-tv-shows-1236046975/",
+  "https://deadline.com/2026/12/behemoth-tony-gilroy-la-chamber-orchestra-2027-gala-honoree-1237238806/",
+  "title:‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees"
 ]

@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/doktor-dum-bez-globusa-i-bafta",
-  "title:Доктор Дум без Глобуса и BAFTA",
-  "skip:https://www.igromania.ru/news/170167/poslednee-dlc-dlya-nioh-3-pod-nazvaniem-krovavyij-myatezh-s-eksklyuzivnyim-rezhimom-vyijdet-17-dekabrya/",
   "skip:https://gamemag.ru/news/202266/final-fantasy-vii-revelation-poluchila-vozrastnoy-reyting-13",
   "https://gamemag.ru/news/202280/max-payne-news-update",
   "video:2026-11-24:https://gamemag.ru/news/202280/max-payne-news-update",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069/",
   "skip:https://kg-portal.ru/comments/136078-ouen-uilson-podtverdil-svoe-uchastie-v-krossovere-mstiteli-doktor-dum/",
   "https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086/",
-  "title:Robert Pattinson Says His ‘Dune 3’ Villain’s Voice Is ‘Lawrence of Arabia’ Mixed With ‘Mrs. Doubtfire’"
+  "title:Robert Pattinson Says His ‘Dune 3’ Villain’s Voice Is ‘Lawrence of Arabia’ Mixed With ‘Mrs. Doubtfire’",
+  "skip:https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
+  "https://www.igromania.ru/news/170420/rabota-nad-dopolneniem-dlya-resident-evil-requiem-idyot-horosho-zayavil-prodyuser-igryi/",
+  "title:Работа над дополнением для Resident Evil Requiem идёт хорошо, заявил продюсер игры"
 ]

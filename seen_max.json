@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170123/chyo-kogda-gta-7-izdatelya-grand-theft-auto-6-uzhe-sprashivayut-o-prodolzhenii/",
-  "skip:https://www.ign.com/articles/how-a-6-beer-in-gta-6-sent-me-into-a-spiral-of-crime-and-anxiety",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
   "skip:https://www.ign.com/articles/actor-who-plays-mandy-in-gta-6-excitedly-speaks-out-after-character-goes-viral",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-long-to-fly-across-map/",
   "skip:https://www.ign.com/articles/gta-6-players-react-after-exclusive-shops-greet-non-ultimate-edition-buyers-with-locked-doors",
@@ -998,5 +995,8 @@
   "title:Rockstar объяснила, почему в GTA 6 почти нет актуальных мемов: разработчики хотели сделать юмор вне времени",
   "skip:https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_poluchila_krupnyj_patch_s_uluchshennoj_registratsiej_popadanij_i_ispravleniem_oshibok_grafiki-1895938#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/misc/news/sluh_fromsoftware_predstavit_na_the_game_awards_2026_novuyu_odinochnuyu_igru_ghostlights_smes_dark_souls_i_armored_core-1895930#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Слух: FromSoftware представит на The Game Awards 2026 новую одиночную игру GHOSTLIGHTS - смесь Dark Souls и Armored Core"
+  "title:Слух: FromSoftware представит на The Game Awards 2026 новую одиночную игру GHOSTLIGHTS - смесь Dark Souls и Armored Core",
+  "skip:https://www.igromania.ru/news/170417/litsenzirovanie-muzyiki-dlya-grand-theft-auto-6-moglo-stoit-rockstar-do-16-mln-dollarov/",
+  "https://www.playground.ru/witcher_3_wild_hunt/news/masshtabnyj_mod_dlya_the_witcher_3_pererabatyvaet_otkrytyj_mir_uluchshaet_boevoj_ii_i_dobavlyaet_novye_vedmachi_kontrakty-1895947#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Масштабный мод для The Witcher 3 перерабатывает открытый мир, улучшает боевой ИИ и добавляет новые ведьмачьи контракты"
 ]

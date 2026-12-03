@@ -1,7 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/v_gta_6_nashli_sekretnuyu_otsylku_k_bratyam_mario_dzhejson_i_lyusiya_mogut_primerit_shapki_znamenityh_vodoprovodchikov-1893420#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В GTA 6 нашли секретную отсылку к братьям Марио - Джейсон и Люсия могут примерить шапки знаменитых водопроводчиков",
-  "skip:https://www.igromania.ru/news/170182/sportivnyij-serial-ted-lasso-tochno-poluchit-pyatyij-sezon/",
   "skip:https://stopgame.ru/newsdata/73604/debora_enn_uoll_vernetsya_k_roli_fey_v_seriale_po_god_of_war",
   "https://gamemag.ru/news/202270/gta-vi-success-secret",
   "video:2026-11-24:https://gamemag.ru/news/202270/gta-vi-success-secret",
@@ -998,5 +995,8 @@
   "title:В Helldivers 2 показали загадочное оружие на фронте Терминидов",
   "skip:https://stopgame.ru/newsdata/73734/v_rockstar_rassmatrivali_ideyu_vvesti_treh_protagonistov_v_gta_vi",
   "https://www.playground.ru/witcher_4/news/the_witcher_4_poyavitsya_na_the_game_awards_2026_dzheff_kili_podtverdil_eto_tizerom-1895989#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:The Witcher 4 появится на The Game Awards 2026 - Джефф Кили подтвердил это тизером"
+  "title:The Witcher 4 появится на The Game Awards 2026 - Джефф Кили подтвердил это тизером",
+  "skip:https://www.film.ru/articles/kakim-my-zapomnim-sera-maykla-keyna-vyhodec-iz-nizov-stavshiy-rycarem-britanskoy-imperii",
+  "https://www.film.ru/news/chto-pokazali-v-novoy-scene-cheloveka-pauka",
+  "title:Что показали в новой сцене «Человека-паука»"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/awards/oscars-visual-effects-top-20-shortlist-disney-dune-odyssey-1236957450/",
-  "skip:https://kg-portal.ru/comments/135956-robert-pattinson-planiruet-zlodejstvo-vnovom-tizere-djuny-chast-tretja/",
-  "https://www.kinonews.ru/news_144329/",
-  "title:Бюджет сиквела \"Супермена\" оценили в 330 миллионов долларов",
-  "skip:https://www.film.ru/news/osnovnoy-treyler-basta-nachalo-igry",
-  "skip:https://kg-portal.ru/comments/135954-komne-komanda-iks-russkij-trejler-filma-mstiteli-doktor-dum/",
   "skip:https://kg-portal.ru/comments/135952-basta-nachalo-igry-trejler/",
   "https://www.film.ru/news/na-prime-video-vyshel-begushchiy-po-lezviyu-2099",
   "title:На Prime Video вышел Бегущий по лезвию 2099",
@@ -998,5 +992,11 @@
   "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
   "skip:https://www.playground.ru/gta_6/news/v_gta_6_bolshe_33_tysyach_unikalnyh_npc_rockstar_rasskazala_kak_sozdavalis_zhiteli_leonidy-1896145#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/the_talos_principle_3/news/the_talos_principle_3_poluchila_datu_vyhoda_i_novyj_trejler_golovolomka_vyjdet_11_marta_2027_goda-1896135#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:The Talos Principle 3 получила дату выхода и новый трейлер - головоломка выйдет 11 марта 2027 года"
+  "title:The Talos Principle 3 получила дату выхода и новый трейлер - головоломка выйдет 11 марта 2027 года",
+  "skip:https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake",
+  "skip:https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+  "skip:https://stopgame.ru/newsdata/73732/den_klensi_uhodit_s_posta_gendirektora_twitch",
+  "https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
+  "video:2026-12-04:https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
+  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition"
 ]

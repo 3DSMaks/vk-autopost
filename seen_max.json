@@ -1,12 +1,4 @@
 [
-  "https://www.film.ru/news/lui-garrel-u-bena-stillera",
-  "title:Луи Гаррель у Бена Стиллера",
-  "skip:https://gamemag.ru/news/202250/pir-vo-vremya-chumy-microsft-snizila-cenu-na-gears-of-war-e-day-srazu-na-tret",
-  "https://www.ign.com/articles/shadowheart-baldurs-gate-3-prequel-novel-revealed",
-  "title:Shadowheart Baldur's Gate 3 Prequel Novel Revealed",
-  "skip:https://www.playground.ru/gta_6/news/rockstar_obyasnila_kak_sdelala_npc_v_gta_6_zhivymi_personazhami_s_sobstvennymi_istoriyami_i_privychkami-1892723#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202246/v-razrabotku-zapushchen-sikvel-odin-doma-makoley-kalkin-vernetsya-k-roli-kevina-makkallistera",
-  "skip:https://www.ign.com/articles/how-rockstar-made-every-npc-feel-alive-in-gta-6",
   "skip:https://www.playground.ru/misc/news/grustnyj_final_31_letnej_istorii_studiya_bioware_podarivshaya_nam_mass_effect_i_dragon_age_ofitsialno_zakrylas-1892709#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/poslednij_den_suschestvovaniya_bioware_soobschestvo_poproschalos_so_studiej_razdelivshis_vo_mneniyah-1892708#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/clive_barkers_hellraiser_revival/news/clive_barkers_hellraiser_revival_stala_igroj_goda_na_the_horror_game_awards_obojdya_resident_evil_requiem-1892705#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +990,13 @@
   "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
   "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей",
   "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
-  "title:‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast"
+  "title:‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
+  "skip:https://www.playground.ru/misc/news/amd_tiho_perezapustila_chip_ryzen_z2_a_dlya_portativnyh_konsolej_pod_imenem_ryzen_5_7525u_dlya_noutbukov-1896010#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/gta_6/news/igroki_nashli_v_staryh_skrinshotah_gta_6_namyok_na_vazhnyj_syuzhetnyj_povorot-1896003#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73736/the_outer_worlds_2_poluchila_pervoe_dopolnenie_side_effects_guaranteed",
+  "skip:https://stopgame.ru/newsdata/73734/v_rockstar_rassmatrivali_ideyu_vvesti_treh_protagonistov_v_gta_vi",
+  "skip:https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
+  "skip:https://www.igromania.ru/news/170411/playstation-pohvastalas-novyim-rekordom-ginnessa-vnov-samyij-prodavaemyij-brend-domashnih-igrovyih-konsolej/",
+  "https://www.igromania.ru/news/170421/novyij-trejler-vedmaka-4-s-tsiri-mogut-pokazat-na-the-game-awards-2026/",
+  "title:Новый трейлер «Ведьмака 4» с Цири могут показать на The Game Awards 2026"
 ]

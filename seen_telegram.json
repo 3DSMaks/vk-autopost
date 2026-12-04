@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/9-12-nedel-v-rossii",
-  "title:«9 1/2 недель» в России",
-  "skip:https://www.playground.ru/world_of_warcraft/news/blizzard_uprostila_odin_iz_samyh_utomitelnyh_endgejm_kvestov_v_world_of_warcraft_forever-1894097#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sposob_ispravit_pogodu_na_ps5_posle_patcha_rockstar-1894096#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/ya_ne_mogu_perevesti_otkrovennyj_kontent_igroki_v_nedoumenii_ot_stsen_18_v_muv_luv_girls_garden-1894095#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/ps5-workaround-weather-gta-6",
@@ -998,5 +995,8 @@
   "title:Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
   "skip:https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/",
   "https://www.film.ru/news/treyler-panikuyte-ostorozhno",
-  "title:Трейлер Паникуйте осторожно"
+  "title:Трейлер Паникуйте осторожно",
+  "skip:https://kg-portal.ru/comments/136099-panikujte-ostorozhno-tizer/",
+  "https://variety.com/2026/film/global/matt-damon-not-worried-ai-replacing-actors-slop-1236966116/",
+  "title:Matt Damon Says He’s ‘Not Worried’ About AI ‘Replacing’ Actors or Directors: It ‘Will Be a Tool We Use’"
 ]

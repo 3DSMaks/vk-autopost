@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202304/gta-6-has-more-framerate-drops-on-ps5-than-xbox-series-x-according-to-analysis",
-  "https://www.igromania.ru/news/170222/ekspertyi-sravnili-gta-6-na-raznyih-platformah-i-rasskazali-gde-luchshe-igrat/",
-  "title:Эксперты сравнили GTA 6 на разных платформах и рассказали, где лучше играть",
   "https://www.playground.ru/gta_6/news/starshij_dizajner_rockstar_uveren_chto_na_poisk_vseh_tajn_v_gta_6_u_igrokov_ujdut_mnogie_gody-1893983#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Старший дизайнер Rockstar уверен, что на поиск всех тайн в GTA 6 у игроков уйдут многие годы",
   "skip:https://kg-portal.ru/comments/135979-vlastelin-kolec-ohota-za-gollumom-zavershenie-semok/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/halo_3/news/fanaty_halo_predpolozhili_chto_activision_sobiraetsya_perezapustit_seriyu_posle_halo_3-1896355#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026",
   "https://www.igromania.ru/news/170443/vojna-mirov-sibir-poluchila-syuzhetnyij-trejler-s-pobegom-iz-petrograda/",
-  "title:«Война Миров: Сибирь» получила сюжетный трейлер с побегом из Петрограда"
+  "title:«Война Миров: Сибирь» получила сюжетный трейлер с побегом из Петрограда",
+  "skip:https://gamemag.ru/news/202415/baldurs-gate-3-linear-game-divinitys-world-design-reshape",
+  "https://www.playground.ru/gta_6/news/neofitsialnyj_pk_port_gta_6_dostig_30_fps_na_geforce_rtx_5080_v_1440p_bez_trassirovki_luchej_i_generatsii_kadrov-1896374#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Неофициальный ПК-порт GTA 6 достиг 30 FPS на GeForce RTX 5080 в 1440p без трассировки лучей и генерации кадров"
 ]

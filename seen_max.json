@@ -1,10 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170130/fanatov-yaponskih-uzhastikov-i-siren-zhdyot-zhutkaya-ugly-within-novyij-horror-na-vyizhivanie-ot-3-go-litsa/",
-  "https://www.playground.ru/resident_evil/news/sindzi_mikami_obyasnil_kak_nehvatka_boepripasov_i_gejmplej_formirovali_syuzhet_v_pervoj_resident_evil-1892866#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Синдзи Миками объяснил, как нехватка боеприпасов и геймплей формировали сюжет в первой Resident Evil",
-  "skip:https://www.playground.ru/misc/news/prodyusery_chasa_pik_4_dogovorilis_s_dzheki_chanom_i_natselilis_vypustit_film_v_2028_godu-1892864#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.igromania.ru/news/170137/odnim-iz-sekretov-uspeha-gta-6-stala-stabilnost-komandyi-v-rockstar-zayavil-zhurnalist/",
-  "title:Одним из секретов успеха GTA 6 стала стабильность команды в Rockstar, заявил журналист",
   "skip:https://www.kinonews.ru/news_144260/",
   "skip:https://deadline.com/2026/11/luca-guadagnino-american-psycho-not-happening-1237231106/",
   "skip:https://www.kinonews.ru/news_144259/",
@@ -998,5 +992,11 @@
   "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/",
   "title:Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple",
   "https://www.film.ru/news/tizer-seriala-kennedi-s-fassbenderom",
-  "title:Тизер сериала Кеннеди с Фассбендером"
+  "title:Тизер сериала Кеннеди с Фассбендером",
+  "skip:https://www.playground.ru/exodus/news/exodus_pokazhut_na_the_game_awards_2026_opublikovany_novye_arty_glavnogo_geroya-1896206#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake",
+  "skip:https://gamemag.ru/news/202407/ten-games-advance-to-round-2-in-the-game-awards-2026-players-voice-vote",
+  "skip:https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+  "https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
+  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition"
 ]

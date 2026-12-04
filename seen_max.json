@@ -1,13 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144260/",
-  "skip:https://deadline.com/2026/11/luca-guadagnino-american-psycho-not-happening-1237231106/",
-  "skip:https://www.kinonews.ru/news_144259/",
-  "https://www.film.ru/news/guadanino-otkazalsya-ot-amerikanskogo-psihopata",
-  "title:Гуаданьино отказался от «Американского психопата»",
-  "skip:https://kg-portal.ru/comments/135915-golodnye-igry-rassvet-zhatvy-zametno-operezhajut-studijnye-prognozy-po-sboram/",
-  "skip:https://kg-portal.ru/comments/135910-promoart-filma-rokki-eto-ja/",
-  "skip:https://kg-portal.ru/comments/135904-chas-pik-4-sdzheki-chanom-ikrisom-takerom-vyedet-izvechnoj-probki-v2028-godu/",
-  "https://deadline.com/2026/11/john-carpenter-robert-rodriguez-running-helm-escape-new-york-1237231028/",
   "title:John Carpenter Reveals Robert Rodriguez Back In Running To Helm ‘Escape from New York’ Reimagining",
   "skip:https://kg-portal.ru/comments/135899-zvezda-riverdejla-lili-rejnhart-mozhet-sygrat-vfilme-pro-kukol-polli-poket-otproizvoditelja-barbi/",
   "https://www.kinonews.ru/news_144261/",
@@ -998,5 +989,14 @@
   "skip:https://gamemag.ru/news/202407/ten-games-advance-to-round-2-in-the-game-awards-2026-players-voice-vote",
   "skip:https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
   "https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
-  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition"
+  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition",
+  "skip:https://deadline.com/2026/12/trump-concerned-uk-force-netflix-subscribers-fund-bbc-1237240500/",
+  "skip:https://www.kinonews.ru/news_144469/",
+  "skip:https://www.film.ru/news/stenli-tuchchi-v-gangsterlende",
+  "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
+  "skip:https://www.film.ru/news/vtoroy-sezon-tela-netflix",
+  "skip:https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny",
+  "skip:https://kg-portal.ru/comments/136095-neverojatno-no-fakt-dlja-sledujuschej-trilogii-zvezdnyh-vojn-ischut-tradicionnuju-paru-personazhej-parnja-i-devushku/",
+  "https://www.kinonews.ru/news_144470/",
+  "title:Джей Джей Абрамс снимет фильм о знаменитом голливудском клубе иллюзионистов"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73628/servery_boevika_s_dinozavrami_exoprimal_otklyuchat_v_sentyabre_2027_go",
-  "https://gamemag.ru/news/202293/rockstar-games-otkryta-k-sozdaniyu-ekranizacii-red-dead-redemption",
-  "video:2026-11-25:https://gamemag.ru/news/202293/rockstar-games-otkryta-k-sozdaniyu-ekranizacii-red-dead-redemption",
-  "title:Rockstar Games открыта к созданию экранизации Red Dead Redemption — СМИ",
-  "skip:https://www.ign.com/articles/the-witcher-4-and-all-cd-projekts-upcoming-games-remain-multiplatform-despite-playstation-marketing-deal-cd-projekt-boss-reassures",
-  "skip:https://gamemag.ru/news/202302/cdpr-claims-leap-to-witcher-4-is-comparable-to-leap-from-gta-5-to-gta-6",
   "skip:https://www.ign.com/articles/take-two-appears-to-be-trying-to-scrub-gta-6-pc-ports-from-the-internet-as-vibecoders-race-toward-controversial-world-first",
   "skip:https://stopgame.ru/newsdata/73627/take_two_prikryla_razrabotku_project_leonida_neoficialnogo_pk_porta_gta_vi",
   "skip:https://www.ign.com/articles/max-verstappen-spent-40-hours-playing-gta-6-and-still-won-the-las-vegas-grand-prix",
@@ -998,5 +992,11 @@
   "skip:https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
   "skip:https://www.igromania.ru/news/170434/top-samyih-ozhidaemyih-igr-s-pc-gaming-show-vozglavili-divinity-i-vedmak-4-v-etot-raz-bez-gta-6/",
   "https://www.playground.ru/gta_san_andreas/news/gta_san_andreas_poluchila_teni_i_otrazheniya_s_trassirovkoj_luchej_podderzhku_dlss_fsr_xess_i_generatsiyu_kadrov-1896337#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA: San Andreas получила тени и отражения с трассировкой лучей, поддержку DLSS, FSR, XeSS и генерацию кадров"
+  "title:GTA: San Andreas получила тени и отражения с трассировкой лучей, поддержку DLSS, FSR, XeSS и генерацию кадров",
+  "skip:https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
+  "skip:https://kg-portal.ru/comments/136095-neverojatno-no-fakt-dlja-sledujuschej-trilogii-zvezdnyh-vojn-ischut-tradicionnuju-paru-personazhej-parnja-i-devushku/",
+  "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
+  "skip:https://kg-portal.ru/comments/136096-do-vakandy-devid-dzhonsson-poznaet-drevnie-uzhasy-dzhunglej-vetnama/",
+  "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
+  "title:Chris Hemsworth Charged at by Man During ‘Avengers: Doomsday’ Event in Australia"
 ]

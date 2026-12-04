@@ -1,9 +1,4 @@
 [
-  "title:«Леон» вновь покажут в России",
-  "skip:https://www.kinonews.ru/news_144343/",
-  "skip:https://www.film.ru/news/tretiy-sezon-pitt-poluchil-datu-premery",
-  "https://www.kinonews.ru/news_144345/",
-  "title:Семейные ценности в новом трейлере фильма \"Чебурашка 3\"",
   "skip:https://www.igromania.ru/news/170245/geroyam-gta-6-sozdali-po-3-varianta-animatsii-dlya-kazhdogo-vzaimodejstviya-s-predmetami/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
   "skip:https://www.ign.com/articles/gta-6-animation-director-reveals-rockstar-made-3-animations-for-each-item-interaction",
@@ -998,5 +993,10 @@
   "title:‘The Odyssey’ Earns Record Breaking 19 Nominations To Lead Critic Choice Awards; ‘East Of Eden’ And ‘The Diplomat’ Lead TV List",
   "skip:https://www.film.ru/news/kollinz-oficialno-sygraet-hepbern",
   "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/",
-  "title:Shawn Levy on Breaking ‘Star Wars’ ‘Rules’ With ‘Starfighter’ and How Ryan Gosling’s On-Set Improv Shaped His ‘Audacious’ Character"
+  "title:Shawn Levy on Breaking ‘Star Wars’ ‘Rules’ With ‘Starfighter’ and How Ryan Gosling’s On-Set Improv Shaped His ‘Audacious’ Character",
+  "skip:https://deadline.com/2026/12/john-wayne-airport-name-trump-sean-duffy-1237240864/",
+  "skip:https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/",
+  "skip:https://www.kinonews.ru/news_144473/",
+  "https://variety.com/2026/film/columns/harrison-ford-avengers-doomsday-better-red-than-dead-1236965489/",
+  "title:Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’"
 ]

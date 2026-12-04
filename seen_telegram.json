@@ -1,10 +1,4 @@
 [
-  "title:Отрывок Вервульфа Роберта Эггерса",
-  "skip:https://www.kinonews.ru/news_144328/",
-  "https://kg-portal.ru/comments/135972-surovyj-mir-kejpopa-vtrejlere-filma-kpop-debjut/",
-  "title:Суровый мир кей-попа в трейлере фильма \"K-Pop: Дебют\"",
-  "skip:https://www.playground.ru/misc/news/hideki_kamiya_gotov_sozdat_dlya_konami_po_nastoyaschemu_bezumnuyu_castlevania-1893760#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170218/sozdatel-resident-evil-2-hotel-byi-sdelat-novuyu-bezumnuyu-castlevania/",
   "skip:https://www.pcgamer.com/games/fps/marathons-new-runner-shell-is-a-jet-propelled-robot-samurai-who-wants-to-hurt-you/",
   "https://stopgame.ru/newsdata/73625/vyhod_lords_of_the_fallen_ii_sdvinuli_na_aprel_2027_goda",
   "title:Выход Lords of the Fallen II сдвинули на апрель 2027 года",
@@ -998,5 +992,11 @@
   "skip:https://www.film.ru/news/stenli-tuchchi-v-gangsterlende",
   "skip:https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny",
   "https://www.film.ru/news/pervyy-treyler-moshennika-s-zulkarnaevym",
-  "title:Первый трейлер Мошенника с Зулькарнаевым"
+  "title:Первый трейлер Мошенника с Зулькарнаевым",
+  "skip:https://www.igromania.ru/news/170440/dopolnenie-dlya-cronos-the-new-dawn-sozdatelej-remejka-silent-hill-2-pohvalili-i-porugali/",
+  "skip:https://www.igromania.ru/news/170436/dzharvis-ne-delaj-eschyo-odnu-rosomahu-pervyij-trejler-marvels-iron-man-ne-voznenavideli/",
+  "skip:https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
+  "skip:https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
+  "https://www.playground.ru/fable_2026/news/avtory_fable_predstavili_region_oukfild_selskuyu_zhitnitsu_albiona_s_deshevym_zhilem_i_kriminalom-1896295#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Авторы Fable представили регион Оукфилд - сельскую \"житницу Альбиона\" с дешевым жильем и криминалом"
 ]

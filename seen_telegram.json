@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/vyshel-vtoroy-sezon-dorogushi",
-  "title:Вышел второй сезон «Дорогуши»",
-  "skip:https://www.kinonews.ru/news_144346/",
   "https://www.film.ru/news/vyshel-treyler-seriala-kamenskaya-perezagruzka",
   "title:Вышел трейлер сериала «Каменская. Перезагрузка»",
   "skip:https://www.kinonews.ru/news_144337/",
@@ -998,5 +995,8 @@
   "title:Разработка DLC для Resident Evil Requiem продвигается уверенно, заявил продюсер",
   "skip:https://deadline.com/2026/12/dunesday-denis-villeneuve-dune-part-three-avengers-doomsday-releases-1237240958/",
   "https://www.film.ru/news/stallone-i-pochetnyy-zolotoy-globus",
-  "title:Сталлоне и почетный Золотой глобус"
+  "title:Сталлоне и почетный Золотой глобус",
+  "skip:https://variety.com/2026/film/news/tomi-adeyemi-apologizes-children-of-blood-and-bone-movie-criticisms-1236965976/",
+  "https://deadline.com/2026/12/tomi-adeyemi-praises-children-of-blood-bone-adaptation-apologizes-1237241059/",
+  "title:Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”"
 ]

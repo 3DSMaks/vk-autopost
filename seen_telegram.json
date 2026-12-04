@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170213/kitajskij-ekshen-pro-postapokalipsis-v-ssha-showa-american-story-perenesli-na-28-oktyabrya-2027-goda/",
-  "skip:https://stopgame.ru/newsdata/73619/reliz_showa_american_story_pereehal_na_osen_2027_go",
-  "https://gamemag.ru/news/202291/insayder-soobshchil-sroki-vyhoda-intergalactic-the-heretic-prophet-ot-naughty-dog",
-  "video:2026-11-25:https://gamemag.ru/news/202291/insayder-soobshchil-sroki-vyhoda-intergalactic-the-heretic-prophet-ot-naughty-dog",
   "title:Инсайдер раскрыл сроки выхода PS5-эксклюзива Intergalactic: The Heretic Prophet от Naughty Dog",
   "https://www.kinonews.ru/news_144330/",
   "title:Звезда \"Одного дома\" Маколей Калкин возвращается в кино",
@@ -998,5 +994,9 @@
   "title:Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped ",
   "skip:https://www.film.ru/news/tizer-seriala-kennedi-s-fassbenderom",
   "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/",
-  "title:Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple"
+  "title:Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple",
+  "skip:https://variety.com/2026/film/news/robert-pattinson-quit-acting-furniture-designer-1236964902/",
+  "skip:https://www.kinonews.ru/news_144462/",
+  "https://deadline.com/2026/12/robert-pattinson-almost-quit-acting-design-furniture-1237240363/",
+  "title:Robert Pattinson Says He Almost Quit Acting To Design Furniture Because He “Wasn’t Getting Jobs” After Covid"
 ]

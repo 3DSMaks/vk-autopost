@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170245/geroyam-gta-6-sozdali-po-3-varianta-animatsii-dlya-kazhdogo-vzaimodejstviya-s-predmetami/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
   "skip:https://www.ign.com/articles/gta-6-animation-director-reveals-rockstar-made-3-animations-for-each-item-interaction",
   "skip:https://stopgame.ru/newsdata/73637/ps_v_dekabre_amnesia_the_bunker_dragon_ball_xenoverse_2_i_tony_hawk_s_pro_skater_3_4",
   "skip:https://www.ign.com/articles/sony-confirms-playstation-plus-monthly-games-for-december-2026",
@@ -998,5 +996,7 @@
   "skip:https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/",
   "skip:https://www.kinonews.ru/news_144473/",
   "https://variety.com/2026/film/columns/harrison-ford-avengers-doomsday-better-red-than-dead-1236965489/",
-  "title:Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’"
+  "title:Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’",
+  "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
+  "title:‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73626/cdpr_zaklyuchila_marketingovoe_soglashenie_s_sony_po_the_witcher_iv_i_drugoe_iz_otcheta_studii",
-  "skip:https://www.ign.com/articles/yes-there-was-one-thing-cut-from-gta-6-for-australia-nz",
-  "skip:https://www.ign.com/articles/cyberpunk-2-is-still-a-ways-out-but-cd-projekt-red-says-its-rpgs-will-come-out-faster-in-the-future",
-  "skip:https://www.ign.com/articles/playstation-secures-marketing-agreement-for-the-witcher-4",
   "https://www.playground.ru/warhammer_40000_space_marine_2/news/bolshe_oruzhiya_novyj_vrag_i_pvp_sobytiya_raskryty_podrobnosti_patcha_16_dlya_warhammer_40_000_space_marine_2-1893742#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Больше оружия, новый враг и PvP-события: раскрыты подробности патча 16 для Warhammer 40,000: Space Marine 2",
   "skip:https://www.ign.com/articles/gta-6-analysis-shows-ps5-version-suffers-substantially-more-frequent-frame-rate-drops-than-xbox-series-x-version-sparking-debate-about-sonys-plays-best-on-ps5-marketing",
@@ -998,5 +994,9 @@
   "video:2026-12-04:https://gamemag.ru/news/202404/xbox-uk-sales-surge-263-in-november-gta-vi-ocarina-of-time",
   "title:Есть ещё порох: После выхода Grand Theft Auto VI продажи Xbox Series X|S в Великобритании выросли на 263%",
   "https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957/",
-  "title:‘Star Wars’ Screen Tests A Go In Bay Area – The Dish"
+  "title:‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
+  "skip:https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+  "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
+  "video:2026-12-04:https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
+  "title:Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped "
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135988-cheburashka-3-trejler/",
-  "skip:https://www.kinonews.ru/news_144349/",
   "skip:https://variety.com/2026/film/global/pirates-of-the-caribbean-secret-cinema-video-1236958835/",
   "https://www.film.ru/news/chelovek-pauk-poboretsya-za-zolotoy-globus",
   "title:«Человек-паук» поборется за «Золотой глобус»",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
   "skip:https://www.igromania.ru/news/170445/marvels-wolverine-poluchila-obnovlenie-s-hardkornyim-rezhimom-smert-rosomahi/",
   "https://gamemag.ru/news/202419/gta-6s-jason-and-lucia-were-an-a-ha-moment-for-rockstar-which-considered-3-protagonists",
-  "title:Rockstar Games изначально задумывала Grand Theft Auto VI с тремя главными героями"
+  "title:Rockstar Games изначально задумывала Grand Theft Auto VI с тремя главными героями",
+  "https://stopgame.ru/newsdata/73751/razrabotka_dlc_dlya_resident_evil_requiem_prodvigaetsya_uverenno_zayavil_prodyuser",
+  "title:Разработка DLC для Resident Evil Requiem продвигается уверенно, заявил продюсер"
 ]

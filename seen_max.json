@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/novyy-rezhisser-remeyka-pobega-iz-nyu-yorka",
-  "skip:https://www.film.ru/news/deni-vilnyov-snimet-kino-o-yadernoy-voyne",
-  "https://www.film.ru/news/bayopik-maykla-dzheksona-ne-poluchit-bafta",
-  "title:Байопик Майкла Джексона не получит BAFTA",
   "https://www.pcgamer.com/games/grand-theft-auto/jasons-stoic-character-in-grand-theft-auto-6-was-inspired-by-steve-mcqueen-and-research-into-army-veterans-these-guys-typically-arent-running-their-mouths/",
   "title:Jason's stoic character in Grand Theft Auto 6 was inspired by Steve McQueen and research into Army veterans: 'These guys typically aren't running thei",
   "https://www.igromania.ru/news/170142/uvelichit-fps-v-gta-6-mozhno-no-tolko-na-xbox-series-x-i-s-nyuansami/",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519/",
   "title:Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner & CEO",
   "https://www.playground.ru/resident_evil_requiem/news/gejmdirektor_resident_evil_requiem_nameren_razvivat_seriyu_v_storonu_klassicheskogo_horrora-1896348#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Геймдиректор Resident Evil Requiem намерен развивать серию в сторону классического хоррора"
+  "title:Геймдиректор Resident Evil Requiem намерен развивать серию в сторону классического хоррора",
+  "skip:https://www.playground.ru/war_of_the_worlds_siberia/news/vojna_mirov_sibir_poluchit_publichnuyu_demoversiyu_v_steam_14_dekabrya-1896362#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202413/voyna-mirov-sibir-poluchila-syujetnyy-treyler-anonsirovano-testirovanie",
+  "https://www.igromania.ru/news/170437/rolevoj-ekshen-exodus-v-duhe-mass-effect-poluchil-posteryi-s-glavnyim-geroem-igra-vernyotsya-na-tga/",
+  "title:Ролевой боевик Exodus в духе Mass Effect получил постеры с главным героем — игра вернётся на TGA"
 ]

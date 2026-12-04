@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/pirates-of-the-caribbean-secret-cinema-video-1236958835/",
-  "https://www.film.ru/news/chelovek-pauk-poboretsya-za-zolotoy-globus",
-  "title:«Человек-паук» поборется за «Золотой глобус»",
   "https://www.film.ru/news/vyshel-vtoroy-sezon-dorogushi",
   "title:Вышел второй сезон «Дорогуши»",
   "skip:https://www.kinonews.ru/news_144346/",
@@ -998,5 +995,8 @@
   "https://gamemag.ru/news/202419/gta-6s-jason-and-lucia-were-an-a-ha-moment-for-rockstar-which-considered-3-protagonists",
   "title:Rockstar Games изначально задумывала Grand Theft Auto VI с тремя главными героями",
   "https://stopgame.ru/newsdata/73751/razrabotka_dlc_dlya_resident_evil_requiem_prodvigaetsya_uverenno_zayavil_prodyuser",
-  "title:Разработка DLC для Resident Evil Requiem продвигается уверенно, заявил продюсер"
+  "title:Разработка DLC для Resident Evil Requiem продвигается уверенно, заявил продюсер",
+  "skip:https://deadline.com/2026/12/dunesday-denis-villeneuve-dune-part-three-avengers-doomsday-releases-1237240958/",
+  "https://www.film.ru/news/stallone-i-pochetnyy-zolotoy-globus",
+  "title:Сталлоне и почетный Золотой глобус"
 ]

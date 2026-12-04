@@ -1,9 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144344/",
-  "title:Лили Джеймс возглавит триллер по бестселлеру \"Охотничья вечеринка\"",
-  "skip:https://www.igromania.ru/news/170240/vedmak-4-vyijdet-odnovremenno-na-ps5-xbox-series-i-pc-rasskazali-v-studii/",
-  "skip:https://www.igromania.ru/news/170237/razrabotchiki-gta-6-podtalkivayut-igrokov-k-uhodu-ot-prestupnosti-cherez-igrovyie-mehaniki/",
-  "skip:https://www.ign.com/articles/rockstar-explains-why-it-added-consequences-to-gta-6s-violence-and-crimes",
   "skip:https://stopgame.ru/newsdata/73636/v_ea_sports_fc_27_dobavyat_ii_versiyu_umershego_kommentatora_dzhona_motsona",
   "https://www.ign.com/articles/gta-6-doesnt-let-you-replay-missions-and-rockstar-says-theres-a-good-reason-for-that",
   "title:GTA 6 Doesn't Let You Replay Missions, and Rockstar Says There's a Good Reason for That",
@@ -998,5 +993,10 @@
   "title:Monster Hunter Wilds показала охоту в одиночку и компании друзей: монстры не дадут расслабиться ни одному охотнику",
   "skip:https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
   "https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740/",
-  "title:‘Practical Magical 2’ Sets HBO Max Streaming Release Date"
+  "title:‘Practical Magical 2’ Sets HBO Max Streaming Release Date",
+  "skip:https://deadline.com/2026/12/bo-bragason-joins-in-the-olympic-village-apple-1237240632/",
+  "skip:https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
+  "skip:https://www.kinonews.ru/news_144472/",
+  "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
+  "title:Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’"
 ]

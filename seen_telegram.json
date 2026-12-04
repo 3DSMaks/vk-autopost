@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/cyberpunk_2/news/cd_projekt_red_pereshla_k_parallelnoj_razrabotke_igr_chtoby_izbezhat_mnogoletnih_pauz_mezhdu_relizami-1893751#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/rockstar_vnesla_nebolshoe_izmenenie_v_avstralijskuyu_versiyu_gta_6_radi_vozrastnogo_rejtinga-1893749#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73626/cdpr_zaklyuchila_marketingovoe_soglashenie_s_sony_po_the_witcher_iv_i_drugoe_iz_otcheta_studii",
   "skip:https://www.ign.com/articles/yes-there-was-one-thing-cut-from-gta-6-for-australia-nz",
   "skip:https://www.ign.com/articles/cyberpunk-2-is-still-a-ways-out-but-cd-projekt-red-says-its-rpgs-will-come-out-faster-in-the-future",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/170416/zhurnalist-vyiyasnil-skolko-nintendo-tratit-na-sozdanie-kartridzhej-i-klyuch-kar/",
   "https://gamemag.ru/news/202404/xbox-uk-sales-surge-263-in-november-gta-vi-ocarina-of-time",
   "video:2026-12-04:https://gamemag.ru/news/202404/xbox-uk-sales-surge-263-in-november-gta-vi-ocarina-of-time",
-  "title:Есть ещё порох: После выхода Grand Theft Auto VI продажи Xbox Series X|S в Великобритании выросли на 263%"
+  "title:Есть ещё порох: После выхода Grand Theft Auto VI продажи Xbox Series X|S в Великобритании выросли на 263%",
+  "https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957/",
+  "title:‘Star Wars’ Screen Tests A Go In Bay Area – The Dish"
 ]

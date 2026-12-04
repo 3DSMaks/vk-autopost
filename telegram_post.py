@@ -158,13 +158,23 @@ def check_channel():
 
 
 # ---------- Gemini: общий вызов с JSON-ответом ----------
+# Модели с исчерпанной суточной квотой (общий набор с post.py, если он обновлён; иначе свой — чтобы файлы не зависели друг от друга).
+GEMINI_DAY_EXHAUSTED = getattr(news, 'GEMINI_DAY_EXHAUSTED', set())
+
+
+def quota_per_day(body):
+    """True, если ответ Gemini 429 говорит про суточный лимит (а не про лимит в минуту, который проходит сам)."""
+    text = body.decode('utf-8', 'replace') if isinstance(body, bytes) else str(body)
+    return 'PerDay' in text or 'per day' in text.lower()
+
+
 def gemini_json(parts, schema, timeout=90):
     """Запрос к Gemini (текст и картинки) со строгой схемой ответа. Возвращает dict или бросает RuntimeError."""
     body = json.dumps({'contents': [{'parts': parts}],
                        'generationConfig': {'responseMimeType': 'application/json', 'responseSchema': schema}}).encode()
     last = None
     for attempt, model in enumerate(m for m in news.GEMINI_MODELS for _ in range(3)):
-        if model in news.GEMINI_DAY_EXHAUSTED:
+        if model in GEMINI_DAY_EXHAUSTED:
             last = f'{model}: суточная квота исчерпана'
             continue
         try:
@@ -175,10 +185,10 @@ def gemini_json(parts, schema, timeout=90):
             text = ''.join(p.get('text', '') for p in got if not p.get('thought'))
             return json.loads(re.search(r'\{[\s\S]*\}', text).group(0))
         except urllib.error.HTTPError as exc:
-            body = exc.read()
+            err_body = exc.read()
             last = f'{model}: HTTP {exc.code}'
-            if exc.code == 429 and news.quota_per_day(body):
-                news.GEMINI_DAY_EXHAUSTED.add(model)
+            if exc.code == 429 and quota_per_day(err_body):
+                GEMINI_DAY_EXHAUSTED.add(model)
                 print(f'  ! {model}: суточная квота исчерпана — пропускаю модель до конца запуска')
             elif exc.code in (429, 500, 503):
                 time.sleep(20 * (attempt % 3 + 1))

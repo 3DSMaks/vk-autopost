@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/max-verstappen-spent-40-hours-playing-gta-6-and-still-won-the-las-vegas-grand-prix",
-  "https://www.igromania.ru/news/170217/golos-etsio-iz-assassins-creed-gotov-vernutsya-k-rabote-nad-remejkami/",
-  "title:Голос Эцио из Assassinʼs Creed готов вернуться к работе над ремейками",
-  "skip:https://www.igromania.ru/news/170225/amnesia-the-bunker-i-tony-hawks-pro-skater-34-vojdut-v-dekabrskuyu-podborku-ps-plus/",
-  "skip:https://www.playground.ru/misc/news/tony_hawks_pro_skater_3_4_dragon_ball_xenoverse_2_i_amnesia_the_bunker_stanut_igrami_ps_plus_dekabrya-1893836#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73634/digital_foundry_gta_vi_stabilnee_rabotaet_na_xbox_series_x_chem_na_bazovoy_ps5",
   "skip:https://gamemag.ru/news/202304/gta-6-has-more-framerate-drops-on-ps5-than-xbox-series-x-according-to-analysis",
   "https://www.igromania.ru/news/170222/ekspertyi-sravnili-gta-6-na-raznyih-platformah-i-rasskazali-gde-luchshe-igrat/",
   "title:Эксперты сравнили GTA 6 на разных платформах и рассказали, где лучше играть",
@@ -998,5 +992,11 @@
   "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
   "title:Chris Hemsworth Charged at by Man During ‘Avengers: Doomsday’ Event in Australia",
   "https://www.film.ru/news/vtoroy-sezon-tela-netflix",
-  "title:Второй сезон Тела Netflix"
+  "title:Второй сезон Тела Netflix",
+  "skip:https://www.playground.ru/war_of_the_worlds_siberia/news/vojna_mirov_sibir_poluchit_publichnuyu_demoversiyu_v_steam_14_dekabrya-1896362#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202413/voyna-mirov-sibir-poluchila-syujetnyy-treyler-anonsirovano-testirovanie",
+  "skip:https://www.playground.ru/halo_3/news/fanaty_halo_predpolozhili_chto_activision_sobiraetsya_perezapustit_seriyu_posle_halo_3-1896355#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026",
+  "https://www.igromania.ru/news/170443/vojna-mirov-sibir-poluchila-syuzhetnyij-trejler-s-pobegom-iz-petrograda/",
+  "title:«Война Миров: Сибирь» получила сюжетный трейлер с побегом из Петрограда"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-animation-director-reveals-rockstar-made-3-animations-for-each-item-interaction",
-  "skip:https://stopgame.ru/newsdata/73637/ps_v_dekabre_amnesia_the_bunker_dragon_ball_xenoverse_2_i_tony_hawk_s_pro_skater_3_4",
-  "skip:https://www.ign.com/articles/sony-confirms-playstation-plus-monthly-games-for-december-2026",
-  "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/",
-  "title:Deceased BBC football commentator resurrected with AI for EA Sports FC: The family says it's a 'touching tribute' but some fans call it 'gross' and 'b",
-  "skip:https://www.kinonews.ru/news_144350/",
   "skip:https://kg-portal.ru/comments/135988-cheburashka-3-trejler/",
   "skip:https://www.kinonews.ru/news_144349/",
   "skip:https://variety.com/2026/film/global/pirates-of-the-caribbean-secret-cinema-video-1236958835/",
@@ -998,5 +992,11 @@
   "https://variety.com/2026/film/columns/harrison-ford-avengers-doomsday-better-red-than-dead-1236965489/",
   "title:Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’",
   "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
-  "title:‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges"
+  "title:‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
+  "skip:https://stopgame.ru/newsdata/73758/marvels_wolverine_poluchila_apdeyt_s_novymi_ispytaniyami_sposobnostyami_i_nastroykami",
+  "skip:https://www.igromania.ru/news/170446/novyij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-zamok/",
+  "skip:https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
+  "skip:https://www.igromania.ru/news/170445/marvels-wolverine-poluchila-obnovlenie-s-hardkornyim-rezhimom-smert-rosomahi/",
+  "https://gamemag.ru/news/202419/gta-6s-jason-and-lucia-were-an-a-ha-moment-for-rockstar-which-considered-3-protagonists",
+  "title:Rockstar Games изначально задумывала Grand Theft Auto VI с тремя главными героями"
 ]

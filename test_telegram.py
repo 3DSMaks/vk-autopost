@@ -467,3 +467,25 @@ def quiet():
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class GeminiRetryPayloadTest(unittest.TestCase):
+    def test_retry_after_error_resends_original_payload(self):
+        import io
+        import urllib.error
+        from unittest.mock import patch
+        import post as news
+        sent = []
+
+        def fake_http(url, data=None, headers=None, timeout=20):
+            sent.append(data)
+            if len(sent) == 1:
+                raise urllib.error.HTTPError(url, 503, 'x', {}, io.BytesIO(b'{"error": {"code": 503}}'))
+            return b'{"candidates": [{"content": {"parts": [{"text": "{\\"ok\\": 1}"}]}}]}'
+
+        with patch.object(news, 'http', side_effect=fake_http), patch('time.sleep'), \
+             patch.dict('os.environ', {'GEMINI_API_KEY': 'k'}):
+            self.assertEqual(tg.gemini_json([{'text': 'hi'}], {'type': 'OBJECT'}), {'ok': 1})
+        self.assertEqual(len(sent), 2)
+        self.assertEqual(sent[0], sent[1])
+        self.assertNotIn(b'"error"', sent[1])

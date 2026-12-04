@@ -196,10 +196,10 @@ def write_post(cands):
             tags = " ".join(tags) if isinstance(tags, list) else tags
             return pick, "\n\n".join(x for x in (headline, post_body, tags, "Источник: " + pick["link"]) if x)
         except urllib.error.HTTPError as e:
-            body = e.read()
-            last = f"{model}: HTTP {e.code} {body[:300]!r}"
+            err_body = e.read()
+            last = f"{model}: HTTP {e.code} {err_body[:300]!r}"
             print("  ! Gemini", last)
-            if e.code == 429 and quota_per_day(body):
+            if e.code == 429 and quota_per_day(err_body):
                 GEMINI_DAY_EXHAUSTED.add(model)
                 print("  ! суточная квота этой модели исчерпана — пропускаю её")
             elif e.code in (429, 500, 503):

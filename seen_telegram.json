@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/diablo-4-season-16-fixes-one-of-the-biggest-problems-with-helltide",
-  "https://gamemag.ru/news/202301/cyberpunk-2s-development-team-has-grown-with-plans-to-get-even-bigger-next-year",
-  "video:2026-11-25:https://gamemag.ru/news/202301/cyberpunk-2s-development-team-has-grown-with-plans-to-get-even-bigger-next-year",
-  "title:Команда разработчиков Cyberpunk 2 выросла почти до 200 человек — CD Projekt RED довольна прогрессом",
   "skip:https://www.playground.ru/hollow_knight_silksong/news/team_cherry_pokazhet_besplatnoe_dopolnenie_sea_of_sorrow_dlya_hollow_knight_silksong_uzhe_27_noyabrya-1893817#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202305/hollow-knight-presentation-nov-27",
   "skip:https://www.igromania.ru/news/170224/sozdateli-hollow-knight-silksong-rasskazhut-o-besplatnom-dopolnenii-sea-of-sorrow-v-etu-pyatnitsu/",
@@ -998,5 +994,9 @@
   "skip:https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch",
   "skip:https://www.igromania.ru/news/170435/dlya-dispatch-anonsirovali-prodolzhenie-resheniya-iz-pervogo-sezona-povliyayut-na-sobyitiya-vtorogo/",
   "https://www.igromania.ru/news/170437/rolevoj-ekshen-exodus-v-duhe-mass-effect-poluchil-posteryi-s-glavnyim-geroem-igra-vernyotsya-na-tga/",
-  "title:Ролевой боевик Exodus в духе Mass Effect получил постеры с главным героем — игра вернётся на TGA"
+  "title:Ролевой боевик Exodus в духе Mass Effect получил постеры с главным героем — игра вернётся на TGA",
+  "skip:https://www.playground.ru/divinity_original_sin_3/news/avtory_novoj_divinity_rasskazali_kak_resheniya_odnogo_igroka_smogut_isportit_plany_druzej_v_kooperative-1896324#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170432/divinity-sozdatelej-baldurs-gate-3-iz-larian-studios-poluchila-nebolshuyu-zakulisnuyu-dokumentalku/",
+  "https://www.igromania.ru/news/170431/za-novuyu-igru-halo-beryotsya-methodical-games-studiya-veteranov-call-of-duty-titanfall-gears-of-war/",
+  "title:За новую игру Halo берётся Methodical Games — студия ветеранов Call of Duty, Titanfall, Gears of War"
 ]

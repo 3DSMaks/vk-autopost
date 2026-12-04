@@ -1,10 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135952-basta-nachalo-igry-trejler/",
-  "https://www.film.ru/news/na-prime-video-vyshel-begushchiy-po-lezviyu-2099",
-  "title:На Prime Video вышел Бегущий по лезвию 2099",
-  "posted:2026-11-25T11:01:15+00:00",
-  "skip:https://www.kinonews.ru/news_144330/",
-  "https://www.kinonews.ru/news_144329/",
   "title:Бюджет сиквела \"Супермена\" оценили в 330 миллионов долларов",
   "posted:2026-11-25T13:05:40+00:00",
   "skip:https://kg-portal.ru/comments/135970-volshebnik-izumrudnogo-goroda-velikij-i-uzhasnyj-tretij-trejler/",
@@ -998,5 +992,11 @@
   "title:Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)",
   "posted:2026-12-04T14:31:40+00:00",
   "https://www.kinonews.ru/news_144444/",
-  "title:В Москве стартовал фестиваль Comic Con Игромир 2026"
+  "title:В Москве стартовал фестиваль Comic Con Игромир 2026",
+  "posted:2026-12-04T16:33:29+00:00",
+  "skip:https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+  "skip:https://www.kinonews.ru/news_144472/",
+  "skip:https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
+  "https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740/",
+  "title:‘Practical Magical 2’ Sets HBO Max Streaming Release Date"
 ]

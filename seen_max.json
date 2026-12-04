@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-bf-bandito-location/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-la-cascara-motel-safe-code/",
-  "skip:https://www.ign.com/articles/gta-6s-weirdest-cow-shows-why-you-should-pause-the-story-early-to-explore-its-vast-map",
-  "skip:https://www.ign.com/articles/gta-6-players-are-running-into-npcs-who-fight-back-so-hard-you-probably-should-just-leave-them-alone",
   "https://www.igromania.ru/news/170141/gta-6-s-tekuschej-optimizatsiej-ne-pojdyot-v-60-fps-dazhe-na-pc-uveren-razrabotchik-dungeon-souls/",
   "title:GTA 6 с текущей оптимизацией не пойдёт в 60 FPS даже на PC, уверен разработчик Dungeon Souls",
   "skip:https://www.film.ru/news/novyy-rezhisser-remeyka-pobega-iz-nyu-yorka",
@@ -998,5 +993,10 @@
   "title:Авторы Fable представили регион Оукфилд - сельскую \"житницу Альбиона\" с дешевым жильем и криминалом",
   "skip:https://stopgame.ru/newsdata/73732/den_klensi_uhodit_s_posta_gendirektora_twitch",
   "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-  "title:While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 "
+  "title:While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 ",
+  "skip:https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
+  "skip:https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
+  "skip:https://www.film.ru/news/kris-kolambus-na-allee-slavy",
+  "https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519/",
+  "title:Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner & CEO"
 ]

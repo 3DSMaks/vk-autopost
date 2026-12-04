@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170135/shedouhart-iz-baldurs-gate-3-poluchit-roman-prikvel/",
-  "skip:https://www.playground.ru/misc/news/drama_ya_igrayu_rokki_poluchila_vysshuyu_otsenku_zritelej_a_na_cinemascore-1892877#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/misc/news/novyj_film_golodnye_igry_ustanovil_rekord_kassy_i_oboshel_odisseyu_nolana-1892870#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://stopgame.ru/newsdata/73592/geymery_unichtozhayut_gta_vi_igra_poluchila_5_6_balla_ot_polzovateley_na_metacritic",
   "title:Геймеры уничтожают GTA VI — игра получила 5,6 балла от пользователей на Metacritic",
   "skip:https://gamemag.ru/news/202251/anonsirovan-zloveshchiy-yaponskiy-horror-ugly-within",
   "skip:https://www.igromania.ru/news/170130/fanatov-yaponskih-uzhastikov-i-siren-zhdyot-zhutkaya-ugly-within-novyij-horror-na-vyizhivanie-ot-3-go-litsa/",
@@ -998,5 +994,9 @@
   "title:‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
   "skip:https://www.kinonews.ru/news_144452/",
   "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270/",
-  "title:‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”"
+  "title:‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”",
+  "skip:https://deadline.com/2026/12/robert-pattinson-almost-quit-acting-design-furniture-1237240363/",
+  "skip:https://variety.com/2026/film/news/robert-pattinson-quit-acting-furniture-designer-1236964902/",
+  "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/",
+  "title:Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple"
 ]

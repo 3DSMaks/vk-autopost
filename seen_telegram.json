@@ -1,6 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/take-two-appears-to-be-trying-to-scrub-gta-6-pc-ports-from-the-internet-as-vibecoders-race-toward-controversial-world-first",
-  "skip:https://stopgame.ru/newsdata/73627/take_two_prikryla_razrabotku_project_leonida_neoficialnogo_pk_porta_gta_vi",
   "skip:https://www.ign.com/articles/max-verstappen-spent-40-hours-playing-gta-6-and-still-won-the-las-vegas-grand-prix",
   "https://www.igromania.ru/news/170217/golos-etsio-iz-assassins-creed-gotov-vernutsya-k-rabote-nad-remejkami/",
   "title:Голос Эцио из Assassinʼs Creed готов вернуться к работе над ремейками",
@@ -998,5 +996,7 @@
   "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
   "skip:https://kg-portal.ru/comments/136096-do-vakandy-devid-dzhonsson-poznaet-drevnie-uzhasy-dzhunglej-vetnama/",
   "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
-  "title:Chris Hemsworth Charged at by Man During ‘Avengers: Doomsday’ Event in Australia"
+  "title:Chris Hemsworth Charged at by Man During ‘Avengers: Doomsday’ Event in Australia",
+  "https://www.film.ru/news/vtoroy-sezon-tela-netflix",
+  "title:Второй сезон Тела Netflix"
 ]

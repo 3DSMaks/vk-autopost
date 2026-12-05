@@ -1,8 +1,4 @@
 [
-  "video:2026-11-27:https://kg-portal.ru/comments/135957-maglkachok-pokazyvaet-mosch-vtizere-komedii-magija-imuskuly-svajbami-garri-pottera/",
-  "title:Магл-качок показывает мощь в тизере комедии \"Магия и мускулы\" с вайбами \"Гарри Поттера\"",
-  "skip:https://www.playground.ru/hark_the_ghoul/news/hark_the_ghoul_dungeon_crawler_pro_cheloveka_motylka_v_mrachnom_goticheskom_gorode_reliz_21_yanvarya_2027_goda-1894322#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170272/v-xbox-poobeschali-aktivnee-privyazyivat-svoj-brend-k-igram-na-fone-kritiki-i-sravnenij-s-playstation/",
   "skip:https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
   "skip:https://gamemag.ru/news/202327/ot-call-of-duty-do-diablo-i-the-elder-scrolls-microsoft-nachnet-aktivnee-prodvigat-xbox-svoimi",
   "https://gamemag.ru/news/202321/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement",
@@ -998,5 +994,9 @@
   "https://www.igromania.ru/news/170458/atomic-heart-the-cube-poluchila-pyatyij-tizer-v-kotorom-zemlya-uhodit-iz-pod-nog/",
   "title:Atomic Heart: The Cube получила пятый тизер, в котором земля уходит из-под ног",
   "https://www.playground.ru/misc/news/vyshel_mod_generatsii_kadrov_dlya_gta_6_versii_0_9_vladeltsy_obychnoj_ps5_uzhe_soobschayut_o_plavnyh_60_fps-1896640#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Вышел мод генерации кадров для GTA 6 версии 0.9: владельцы обычной PS5 уже сообщают о плавных 60 FPS"
+  "title:Вышел мод генерации кадров для GTA 6 версии 0.9: владельцы обычной PS5 уже сообщают о плавных 60 FPS",
+  "skip:https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+  "skip:https://www.igromania.ru/news/170457/gejmdirektor-crusader-kings-3-ispolzoval-ii-dlya-napisaniya-somnitelnogo-teksta-v-silk-and-silver/",
+  "https://stopgame.ru/newsdata/73750/folk_horror_novyy_dvizhok_i_bolee_znachimye_vybory_kak_larian_razrabatyvaet_divinity",
+  "title:Фолк-хоррор, новый движок и более значимые выборы — как Larian разрабатывает Divinity"
 ]

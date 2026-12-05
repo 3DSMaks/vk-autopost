@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73652/warhammer_40_000_dawn_of_war_iv_poluchila_demo_s_pokraskoy_yunitov",
-  "skip:https://www.igromania.ru/news/170262/zloveschie-lesa-i-styopka-rastryopka-vyishel-pervyij-tizer-novogo-seriala-sonnental-sozdatelej-tmyi/",
-  "https://www.igromania.ru/news/170264/sozdateli-alien-isolation-2-pokazali-gejmplejnyie-kadryi-horrora-v-novom-intervyu/",
   "title:Создатели Alien: Isolation 2 показали геймплейные кадры хоррора в новом интервью",
   "https://kg-portal.ru/comments/135957-maglkachok-pokazyvaet-mosch-vtizere-komedii-magija-imuskuly-svajbami-garri-pottera/",
   "video:2026-11-27:https://kg-portal.ru/comments/135957-maglkachok-pokazyvaet-mosch-vtizere-komedii-magija-imuskuly-svajbami-garri-pottera/",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73762/studiya_sozdatelya_pubg_brendana_grina_obyavila_o_bankrotstve",
   "skip:https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
   "https://www.playground.ru/gta_6/news/gta_6_lishilas_pervogo_mesta_v_rejtinge_luchshih_igr_vseh_vremen_iz_za_odnoj_novoj_retsenzii_na_80_100-1896611#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA 6 лишилась первого места в рейтинге лучших игр всех времен из-за одной новой рецензии на 80/100"
+  "title:GTA 6 лишилась первого места в рейтинге лучших игр всех времен из-за одной новой рецензии на 80/100",
+  "skip:https://gamemag.ru/news/202424/novyy-treyler-shutera-atomic-heart-the-cube-predstavyat-na-tga-2026",
+  "https://www.igromania.ru/news/170458/atomic-heart-the-cube-poluchila-pyatyij-tizer-v-kotorom-zemlya-uhodit-iz-pod-nog/",
+  "title:Atomic Heart: The Cube получила пятый тизер, в котором земля уходит из-под ног"
 ]

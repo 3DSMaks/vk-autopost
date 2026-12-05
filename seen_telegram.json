@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144355/",
-  "skip:https://www.kinonews.ru/news_144354/",
-  "https://www.kinonews.ru/news_144353/",
   "title:Люк Бессон снял мультфильм с помощью Искусственного Интеллекта",
   "https://www.kinonews.ru/news_144356/",
   "title:Звезду \"Форсажа\" Тайриза Гибсона раскритиковали за шутки о домашнем насилии",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202429/insider-gaming-wb-games-in-trouble-mk-may-be-rebooted-again",
   "skip:https://www.igromania.ru/news/170453/perezapusk-mortal-kombat-pokaz-neskolkih-igr-po-zvyozdnyim-vojnam-na-tga-i-drugie-sluhi-insajderov/",
   "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
-  "title:Bungie не теряет надежды сделать Marathon популярной"
+  "title:Bungie не теряет надежды сделать Marathon популярной",
+  "skip:https://kg-portal.ru/comments/136108-sony-zaplatila-krupnuju-summu-za-nizkobjudzhetnyj-uzhastik-pro-monstraschekotunchika-s-emmoj-majers-iz-uenzdej/",
+  "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
+  "title:Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release"
 ]

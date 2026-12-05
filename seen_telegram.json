@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-thanksgiving-eve-focker-in-law-1236958999/",
-  "skip:https://www.film.ru/articles/ochen-sterilnaya-revolyuciya-kakim-poluchilsya-novyy-film-po-knige-syuzen-kollinz-golodnye",
-  "https://www.film.ru/news/mark-eydelshteyn-anonsiroval-sikvel-sta-let-vpered",
   "title:Марк Эйдельштейн анонсировал сиквел \"Ста лет вперед\"",
   "skip:https://www.playground.ru/the_cube/news/mundfish_predstavila_vtoroj_tizer_atomic_heart_the_cube_v_kube_mozhno_najti_soyuznikov-1894153#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170254/svezhij-tizer-the-cube-vo-vselennoj-atomic-heart-pokazyivaet-druzhelyubnyih-suschestv/",
@@ -998,5 +995,8 @@
   "title:‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update",
   "https://gamemag.ru/news/202405/oficialno-marvels-iron-man-ot-ea-motive-vyhodit-v-2027-godu",
   "video:2026-12-05:https://gamemag.ru/news/202405/oficialno-marvels-iron-man-ot-ea-motive-vyhodit-v-2027-godu",
-  "title:Официально: Marvel’s Iron Man выйдет на дисках и будет полностью одиночной игрой без микротранзакций"
+  "title:Официально: Marvel’s Iron Man выйдет на дисках и будет полностью одиночной игрой без микротранзакций",
+  "https://gamemag.ru/news/202418/gran-turismo-7-best-selling-gran-turismo-ever-kazunori-yamauchi",
+  "video:2026-12-05:https://gamemag.ru/news/202418/gran-turismo-7-best-selling-gran-turismo-ever-kazunori-yamauchi",
+  "title:Gran Turismo 7 от Sony уже стала самой продаваемой частью серии — или совсем скоро станет"
 ]

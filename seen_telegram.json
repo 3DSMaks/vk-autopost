@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/potencialnyy-sikvel-henkoka",
-  "skip:https://kg-portal.ru/comments/136003-rezhisser-djuny-3-ne-durak-i-ponimaet-chto-konkurirovat-s-mstiteljami-doktor-dum-vrjad-li-poluchitsja/",
-  "https://www.film.ru/news/novyy-tizer-narnii-plemyannik-charodeya",
-  "title:Новый тизер Нарнии: Племянник чародея",
   "skip:https://www.igromania.ru/news/170287/sozdateli-yooka-laylee-and-the-impossible-lair-obyasnili-pochemu-definitive-edition-propustit-xbox/",
   "https://www.playground.ru/silent_hill_3/news/vyshla_silent_hill_3_definitive_edition_fanatskij_remaster_s_directx_12_dlss_fsr_i_trassirovkoj_luchej-1894551#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Вышла Silent Hill 3: Definitive Edition - фанатский ремастер с DirectX 12, DLSS, FSR и трассировкой лучей",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_poluchit_versiyu_dlya_mac_odnovremenno_s_polnym_relizom_11_dekabrya-1896784#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Path of Exile 2 получит версию для Mac одновременно с полным релизом 11 декабря",
   "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/",
-  "title:Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’"
+  "title:Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’",
+  "skip:https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/",
+  "skip:https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
+  "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
+  "title:‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil"
 ]

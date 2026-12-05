@@ -1,6 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/hardware/graphics-cards/nvidia-released-a-hotfix-for-its-driver-hammering-your-ssd-but-it-doesnt-actually-work/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-needed-a-dedicated-team-to-make-sure-all-its-different-body-types-could-share-animations-it-was-a-huge-team-effort/",
   "https://www.igromania.ru/news/170150/razrabotchiki-vedmaka-4-rasskazali-o-preemstvennosti-igryi-i-podhode-k-kvestam/",
   "title:Разработчики «Ведьмака 4» рассказали о преемственности игры и подходе к квестам",
   "skip:https://www.film.ru/news/uvidet-vse-sobral-100-mln-dollarov",
@@ -998,5 +996,7 @@
   "skip:https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
   "skip:https://www.film.ru/news/odisseya-lidiruet-na-critics-choice-2027",
   "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
-  "title:‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says"
+  "title:‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says",
+  "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+  "title:‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update"
 ]

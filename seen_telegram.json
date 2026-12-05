@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170265/hitman-world-of-assassination-odolzhila-u-007-first-light-personazha-lenni-kravitsa-do-24-dekabrya/",
-  "skip:https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
-  "skip:https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/",
-  "skip:https://gamemag.ru/news/202320/disney-podtverdila-vyhod-filma-avatar-4",
-  "skip:https://stopgame.ru/newsdata/73650/v_hitman_navedalsya_bavma_iz_007_first_light",
   "https://www.igromania.ru/news/170266/igru-o-zheleznom-cheloveke-ea-mogut-pokazat-na-the-game-awards-studiya-razrabotchikov-obnovila-sajt/",
   "title:Игру о Железном человеке EA могут показать на The Game Awards — студия разработчиков обновила сайт",
   "skip:https://www.kinonews.ru/news_144341/",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
   "skip:https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
   "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-  "title:Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
+  "title:Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+  "skip:https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/",
+  "skip:https://kg-portal.ru/comments/136103-chelovekpauk-zapredelami-vselennoj-anons-trejlera/",
+  "skip:https://www.film.ru/news/startoval-kasting-v-novye-zvezdnye-voyny",
+  "https://variety.com/2026/artisans/news/toy-story-5-andrew-stanton-jessie-arc-taylor-swift-1236966281/",
+  "title:‘Toy Story 5’ Director Andrew Stanton on Returning to the Franchise, Exploring Jessie’s Arc, and Landing Taylor Swift"
 ]

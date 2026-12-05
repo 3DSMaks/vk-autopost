@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135943-stiven-spilberg-ustroit-killianu-merfi-i-dzhessi-bakli-veseluju-zhizn-v-svoem-vesterne/",
-  "https://www.film.ru/news/doktor-dum-bez-globusa-i-bafta",
-  "title:Доктор Дум без Глобуса и BAFTA",
   "skip:https://www.igromania.ru/news/170177/gejmdirektor-naughty-dog-sravnil-gta-6-s-egipetskimi-piramidami/",
   "skip:https://www.igromania.ru/news/170173/razrabotka-cyberpunk-2-otmenyaetsya-iz-za-vyizvannoj-gta-6-depressii-poshutili-v-cdpr/",
   "skip:https://www.ign.com/articles/gta-6-was-biggest-launch-in-playstation-history",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/gonorar-za-sikvel-zakulisya-realnosti",
   "skip:https://kg-portal.ru/comments/136107-bratja-russo-uzhe-zanjaty-semkami-filma-mstiteli-sekretnye-vojny/",
   "https://www.kinonews.ru/news_144478/",
-  "title:Сильвестр Сталлоне получит почетную премию \"Золотой глобус\""
+  "title:Сильвестр Сталлоне получит почетную премию \"Золотой глобус\"",
+  "skip:https://www.igromania.ru/news/170453/perezapusk-mortal-kombat-pokaz-neskolkih-igr-po-zvyozdnyim-vojnam-na-tga-i-drugie-sluhi-insajderov/",
+  "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+  "title:Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak"
 ]

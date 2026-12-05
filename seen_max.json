@@ -1,10 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/135926-golodnye-igry-rassvet-zhatvy-sobirajut-kak-luchshie-chasti-franchajza/",
-  "skip:https://www.kinonews.ru/news_144279/",
-  "https://www.kinonews.ru/news_144278/",
-  "title:У фильма \"Годзилла: Минус ноль\" будет черно-белая версия",
-  "skip:https://www.igromania.ru/news/170148/bag-s-razblokirovkoj-fps-v-gta-6-ne-rabotaet-zayavil-ekspert-digital-foundry/",
-  "skip:https://www.playground.ru/misc/news/hejli_stejnfeld_vernyotsya_k_roli_kejt_bishop_v_mstitelyah_sudnyj_den-1893123#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/hardware/graphics-cards/nvidia-released-a-hotfix-for-its-driver-hammering-your-ssd-but-it-doesnt-actually-work/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-needed-a-dedicated-team-to-make-sure-all-its-different-body-types-could-share-animations-it-was-a-huge-team-effort/",
   "https://www.igromania.ru/news/170150/razrabotchiki-vedmaka-4-rasskazali-o-preemstvennosti-igryi-i-podhode-k-kvestam/",
@@ -998,5 +992,11 @@
   "https://www.playground.ru/star_wars_jedi_3/news/ea_mozhet_anonsirovat_star_wars_jedi_3_na_the_game_awards_2026-1896484#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:EA может анонсировать Star Wars Jedi 3 на The Game Awards 2026",
   "https://www.playground.ru/fallout_76/news/dlya_fallout_76_vyshlo_obnovlenie_the_slasher-1896492#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Fallout 76 вышло обновление The Slasher"
+  "title:Для Fallout 76 вышло обновление The Slasher",
+  "skip:https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
+  "skip:https://www.film.ru/news/startoval-kasting-v-novye-zvezdnye-voyny",
+  "skip:https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
+  "skip:https://www.film.ru/news/odisseya-lidiruet-na-critics-choice-2027",
+  "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
+  "title:‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says"
 ]

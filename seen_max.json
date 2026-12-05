@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/robert-eggers-ustal-ot-horrora",
-  "skip:https://variety.com/2026/film/news/hunger-games-another-movie-isnt-coming-anytime-soon-1236955499/",
   "skip:https://kg-portal.ru/comments/135926-golodnye-igry-rassvet-zhatvy-sobirajut-kak-luchshie-chasti-franchajza/",
   "skip:https://www.kinonews.ru/news_144279/",
   "https://www.kinonews.ru/news_144278/",
@@ -998,5 +996,7 @@
   "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
   "skip:https://gamemag.ru/news/202421/ubytochnyy-apokalipsis-den-klensi-pokidaet-post-glavy-twitch",
   "https://www.playground.ru/star_wars_jedi_3/news/ea_mozhet_anonsirovat_star_wars_jedi_3_na_the_game_awards_2026-1896484#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:EA может анонсировать Star Wars Jedi 3 на The Game Awards 2026"
+  "title:EA может анонсировать Star Wars Jedi 3 на The Game Awards 2026",
+  "https://www.playground.ru/fallout_76/news/dlya_fallout_76_vyshlo_obnovlenie_the_slasher-1896492#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Для Fallout 76 вышло обновление The Slasher"
 ]

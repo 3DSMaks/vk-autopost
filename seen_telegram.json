@@ -1,7 +1,4 @@
 [
-  "title:Люк Бессон снял мультфильм с помощью Искусственного Интеллекта",
-  "https://www.kinonews.ru/news_144356/",
-  "title:Звезду \"Форсажа\" Тайриза Гибсона раскритиковали за шутки о домашнем насилии",
   "skip:https://stopgame.ru/newsdata/73658/rabotniki_rockstar_games_progolosovali_protiv_priznaniya_profsoyuza_studii",
   "skip:https://stopgame.ru/newsdata/73656/sistemnye_trebovaniya_exodus",
   "skip:https://www.ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue",
@@ -998,5 +995,8 @@
   "title:Bungie не теряет надежды сделать Marathon популярной",
   "skip:https://kg-portal.ru/comments/136108-sony-zaplatila-krupnuju-summu-za-nizkobjudzhetnyj-uzhastik-pro-monstraschekotunchika-s-emmoj-majers-iz-uenzdej/",
   "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
-  "title:Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release"
+  "title:Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
+  "skip:https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/",
+  "https://www.film.ru/news/skolko-zaplatit-youtube-za-oskar",
+  "title:Сколько заплатит YouTube за Оскар"
 ]

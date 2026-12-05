@@ -1,10 +1,4 @@
 [
-  "title:Готовится книга-приквел про Шэдоухарт из Baldur's Gate III",
-  "skip:https://www.playground.ru/gta_6/news/rockstar_opublikovala_spisok_izmenenij_novogo_patcha_dlya_gta_6_ispravleny_vylety_i_rabota_avtosohranenij-1893238#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170160/gta-6-poluchila-obnovlenie-ispravlyayuschee-problemyi-s-vyiletami-i-avtosohraneniyami/",
-  "skip:https://www.pcgamer.com/hardware/graphics-cards/trump-praises-jensen-huangs-reinstatement-as-nvidia-ceo-calls-him-a-great-patriot-and-national-treasure-while-musk-says-the-mistake-has-been-corrected/",
-  "skip:https://gamemag.ru/news/202269/ko-mne-moi-lyudi-iks-finalnyy-treyler-filma-mstiteli-doktor-dum",
-  "skip:https://www.playground.ru/gta_6/news/cyberleek_sderzhal_obeschanie_i_vylozhil_exe_fajl_gta_6_razrabotchiki_pristupyat_k_popytkam_zapustit_xbox_versiyu_igry_na_pk-1893231#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73599/vozvraschenie_kurtki_nvidia_vernula_dzhensena_huanga_na_rol_gendirektora_kompanii",
   "skip:https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment/",
   "skip:https://gamemag.ru/news/202268/po-stopam-sema-altmana-djensen-huang-vosstanovlen-v-kachestve-glavy-nvidia",
@@ -998,5 +992,11 @@
   "https://www.playground.ru/gta_6/news/gta_6_lishilas_pervogo_mesta_v_rejtinge_luchshih_igr_vseh_vremen_iz_za_odnoj_novoj_retsenzii_na_80_100-1896611#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA 6 лишилась первого места в рейтинге лучших игр всех времен из-за одной новой рецензии на 80/100",
   "https://gamemag.ru/news/202424/novyy-treyler-shutera-atomic-heart-the-cube-predstavyat-na-tga-2026",
-  "title:Новый трейлер шутера Atomic Heart: The CUBE представят на TGA 2026"
+  "title:Новый трейлер шутера Atomic Heart: The CUBE представят на TGA 2026",
+  "skip:https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+  "skip:https://www.igromania.ru/news/170458/atomic-heart-the-cube-poluchila-pyatyij-tizer-v-kotorom-zemlya-uhodit-iz-pod-nog/",
+  "skip:https://www.igromania.ru/news/170457/gejmdirektor-crusader-kings-3-ispolzoval-ii-dlya-napisaniya-somnitelnogo-teksta-v-silk-and-silver/",
+  "skip:https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+  "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
+  "title:Bungie не теряет надежды сделать Marathon популярной"
 ]

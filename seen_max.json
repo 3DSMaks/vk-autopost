@@ -1,7 +1,4 @@
 [
-  "https://kg-portal.ru/comments/135927-pervyj-i-navernjaka-poslednij-uzhastik-po-komiksam-dc-klejfejs-v-nachale-dekabrja-vyjdet-na-cifre/",
-  "title:Первый и, наверняка, последний ужастик по комиксам DC — \"Клэйфейс\" — в начале декабря выйдет на цифре",
-  "skip:https://www.kinonews.ru/news_144276/",
   "skip:https://www.film.ru/news/robert-eggers-ustal-ot-horrora",
   "skip:https://variety.com/2026/film/news/hunger-games-another-movie-isnt-coming-anytime-soon-1236955499/",
   "skip:https://kg-portal.ru/comments/135926-golodnye-igry-rassvet-zhatvy-sobirajut-kak-luchshie-chasti-franchajza/",
@@ -998,5 +995,8 @@
   "skip:https://kg-portal.ru/comments/136099-panikujte-ostorozhno-tizer/",
   "skip:https://www.film.ru/news/stallone-i-pochetnyy-zolotoy-globus",
   "https://deadline.com/2026/12/toy-story-5-script-read-the-screenplay-1237239559/",
-  "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age"
+  "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
+  "skip:https://gamemag.ru/news/202421/ubytochnyy-apokalipsis-den-klensi-pokidaet-post-glavy-twitch",
+  "https://www.playground.ru/star_wars_jedi_3/news/ea_mozhet_anonsirovat_star_wars_jedi_3_na_the_game_awards_2026-1896484#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:EA может анонсировать Star Wars Jedi 3 на The Game Awards 2026"
 ]

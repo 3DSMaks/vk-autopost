@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73599/vozvraschenie_kurtki_nvidia_vernula_dzhensena_huanga_na_rol_gendirektora_kompanii",
-  "skip:https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment/",
   "skip:https://gamemag.ru/news/202268/po-stopam-sema-altmana-djensen-huang-vosstanovlen-v-kachestve-glavy-nvidia",
   "skip:https://www.igromania.ru/news/170159/osnovatel-nvidia-dzhensen-huang-vnov-stal-glavoj-kompanii/",
   "skip:https://www.igromania.ru/news/170158/film-mstiteli-doktor-dum-poluchil-finalnyij-trejler-pered-premeroj-v-dekabre/",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/170457/gejmdirektor-crusader-kings-3-ispolzoval-ii-dlya-napisaniya-somnitelnogo-teksta-v-silk-and-silver/",
   "skip:https://www.ign.com/articles/the-game-awards-live-music-gta-6",
   "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
-  "title:Bungie не теряет надежды сделать Marathon популярной"
+  "title:Bungie не теряет надежды сделать Marathon популярной",
+  "https://www.film.ru/news/emma-darsi-v-say-fae-s-zendeey",
+  "title:Эмма Д'Арси в сай-фае с Зендеей"
 ]

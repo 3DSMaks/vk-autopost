@@ -1,10 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170275/sozdateli-remejka-heroes-of-might-and-magic-3-pokazali-chas-gejmpleya-s-zakryitogo-testirovaniya/",
-  "https://www.playground.ru/skate_2025/news/ea_menyaet_kurs_razvitiya_skate_igra_izbavitsya_ot_sezonnyh_propuskov_i_platnyh_lokatsij-1894512#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:EA меняет курс развития Skate: игра избавится от сезонных пропусков и платных локаций",
-  "https://www.playground.ru/final_fantasy_7_part_3/news/azhiotazh_vokrug_final_fantasy_7_revelation_i_kingdom_hearts_4_podstegnul_prodazhi_staryh_igr_square_enix-1894524#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ажиотаж вокруг Final Fantasy 7 Revelation и Kingdom Hearts 4 подстегнул продажи старых игр Square Enix",
-  "skip:https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/",
   "https://www.igromania.ru/news/170281/no-rest-for-the-wicked-gotovyat-k-otkryitomu-beta-testu-sistemyi-klassov-s-17-dekabrya-po-4-yanvarya/",
   "title:No Rest for the Wicked готовят к открытому бета-тесту системы классов с 17 декабря по 4 января",
   "skip:https://www.film.ru/news/potencialnyy-sikvel-henkoka",
@@ -998,5 +992,11 @@
   "title:Крио Архонт и битва за судьбу Тейвата — что ждёт в Genshin Impact версии 7.3",
   "https://gamemag.ru/news/202433/music-of-gta-6-live-game-awards",
   "video:2026-12-06:https://gamemag.ru/news/202433/music-of-gta-6-live-game-awards",
-  "title:Музыка из Grand Theft Auto VI прозвучит вживую на The Game Awards 2026"
+  "title:Музыка из Grand Theft Auto VI прозвучит вживую на The Game Awards 2026",
+  "skip:https://www.playground.ru/thief_the_dark_project/news/avtory_dopolneniya_dlya_remastera_thief_staralis_sohranit_duh_originala_i_harakter_garreta-1896803#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+  "skip:https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+  "skip:https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+  "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_poluchit_versiyu_dlya_mac_odnovremenno_s_polnym_relizom_11_dekabrya-1896784#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Path of Exile 2 получит версию для Mac одновременно с полным релизом 11 декабря"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/gta_6_vossozdala_neobychnye_fioletovye_fonari_kotorymi_osvescheny_ulitsy_nekotoryh_gorodov_floridy-1894102#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-weird-purple-streetlights-because-actual-florida-screwed-up-its-streetlights/",
-  "https://stopgame.ru/newsdata/73644/v_gta_vi_mogli_dobavit_vozmozhnost_polzat_obustraivat_dom_hodit_v_kino_i_drugoe",
   "title:В GTA VI могли добавить возможность ползать, обустраивать дом, ходить в кино и другое",
   "https://www.igromania.ru/news/170243/kollaboratsiya-delta-force-i-metal-gear-solid-delta-snake-eater-startuet-zavtra-eyo-zhdali-pochti-god/",
   "title:Коллаборация Delta Force и Metal Gear Solid Delta: Snake Eater стартует завтра — её ждали почти год",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73759/shrayer_trailer_marvels_iron_man_snyali_s_pokaza_na_tga_iz_za_utechki",
   "https://gamemag.ru/news/202420/marvels-wolverine-update-combat-techniques-nightmare-trials",
   "video:2026-12-05:https://gamemag.ru/news/202420/marvels-wolverine-update-combat-techniques-nightmare-trials",
-  "title:«Смерть Росомахи»: PS5-эксклюзив Marvel's Wolverine получил крупное обновление с хардкорным режимом сложности"
+  "title:«Смерть Росомахи»: PS5-эксклюзив Marvel's Wolverine получил крупное обновление с хардкорным режимом сложности",
+  "skip:https://www.film.ru/news/odisseya-lidiruet-na-critics-choice-2027",
+  "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
+  "title:‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online"
 ]

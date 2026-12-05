@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202268/po-stopam-sema-altmana-djensen-huang-vosstanovlen-v-kachestve-glavy-nvidia",
-  "skip:https://www.igromania.ru/news/170159/osnovatel-nvidia-dzhensen-huang-vnov-stal-glavoj-kompanii/",
-  "skip:https://www.igromania.ru/news/170158/film-mstiteli-doktor-dum-poluchil-finalnyij-trejler-pered-premeroj-v-dekabre/",
-  "skip:https://www.ign.com/articles/gta-6-update-01002002-rolling-out-now-although-there-are-no-patch-notes-yet",
   "https://www.ign.com/articles/assassins-creed-black-flag-resynced-drops-to-30-on-ps5-at-walmart-for-black-friday",
   "title:Assassin's Creed: Black Flag Resynced Drops to $30 on PS5 at Walmart for Black Friday",
   "skip:https://www.film.ru/articles/recenziya-na-film-godzilla-minus-nol-sikvel-oskaronosnogo-yaponskogo-hita",
@@ -998,5 +994,9 @@
   "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
   "title:Bungie не теряет надежды сделать Marathon популярной",
   "https://www.film.ru/news/emma-darsi-v-say-fae-s-zendeey",
-  "title:Эмма Д'Арси в сай-фае с Зендеей"
+  "title:Эмма Д'Арси в сай-фае с Зендеей",
+  "skip:https://www.playground.ru/the_cube/news/mundfish_pokazala_pyatyj_tizer_mmo_shutera_atomic_heart_the_cube-1896664#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202428/ocarina-of-time-has-reclaimed-the-best-reviewed-metacritic-game-of-all-time-over-gta-vi",
+  "https://gamemag.ru/news/202429/insider-gaming-wb-games-in-trouble-mk-may-be-rebooted-again",
+  "title:Mortal Kombat могут снова перезапустить на фоне слабых продаж Mortal Kombat 1 — инсайдер"
 ]

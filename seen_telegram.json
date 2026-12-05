@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
-  "skip:https://gamemag.ru/news/202327/ot-call-of-duty-do-diablo-i-the-elder-scrolls-microsoft-nachnet-aktivnee-prodvigat-xbox-svoimi",
-  "https://gamemag.ru/news/202321/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement",
   "video:2026-11-27:https://gamemag.ru/news/202321/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement",
   "title:«Не оставим за бортом»: Разработчики «Ведьмака 4» успокоили фанатов Xbox после объявления о партнёрстве с Sony",
   "skip:https://www.igromania.ru/news/170259/ispolnitelnitsa-roli-lusii-v-gta-6-poblagodarila-fanatov-igryi-v-trogatelnom-soobschenii/",
@@ -998,5 +995,8 @@
   "skip:https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
   "skip:https://www.igromania.ru/news/170457/gejmdirektor-crusader-kings-3-ispolzoval-ii-dlya-napisaniya-somnitelnogo-teksta-v-silk-and-silver/",
   "https://stopgame.ru/newsdata/73750/folk_horror_novyy_dvizhok_i_bolee_znachimye_vybory_kak_larian_razrabatyvaet_divinity",
-  "title:Фолк-хоррор, новый движок и более значимые выборы — как Larian разрабатывает Divinity"
+  "title:Фолк-хоррор, новый движок и более значимые выборы — как Larian разрабатывает Divinity",
+  "skip:https://kg-portal.ru/comments/136107-bratja-russo-uzhe-zanjaty-semkami-filma-mstiteli-sekretnye-vojny/",
+  "https://kg-portal.ru/comments/136106-zoi-kravic-vo-vtorom-rezhisserskom-filme-posmeetsja-nad-epicheskim-unichtozheniem-chelovechestva/",
+  "title:Зои Кравиц во втором режиссёрском фильме посмеётся над эпическим уничтожением человечества"
 ]

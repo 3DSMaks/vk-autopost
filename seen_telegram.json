@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170242/ne-hochesh-obosnuj-v-ubisoft-yakobyi-trebuyut-argumentirovat-otkaz-ot-ispolzovaniya-generativnogo-ii/",
-  "https://gamemag.ru/news/202314/borba-za-pk-port-gta-vi-take-two-interactive-zachistila-github",
-  "title:Борьба за ПК-порт GTA VI: Take-Two Interactive зачистила GitHub",
   "skip:https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-thanksgiving-eve-focker-in-law-1236958999/",
   "skip:https://www.film.ru/articles/ochen-sterilnaya-revolyuciya-kakim-poluchilsya-novyy-film-po-knige-syuzen-kollinz-golodnye",
   "https://www.film.ru/news/mark-eydelshteyn-anonsiroval-sikvel-sta-let-vpered",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
   "skip:https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/",
   "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
-  "title:‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update"
+  "title:‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update",
+  "https://gamemag.ru/news/202405/oficialno-marvels-iron-man-ot-ea-motive-vyhodit-v-2027-godu",
+  "video:2026-12-05:https://gamemag.ru/news/202405/oficialno-marvels-iron-man-ot-ea-motive-vyhodit-v-2027-godu",
+  "title:Официально: Marvel’s Iron Man выйдет на дисках и будет полностью одиночной игрой без микротранзакций"
 ]

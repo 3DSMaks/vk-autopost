@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202325/anonsirovano-polnoe-izdanie-cronos-the-new-dawn",
-  "https://www.playground.ru/resident_evil_code_veronica_x/news/pervyj_gejmplej_remejka_resident_evil_code_veronica_mogut_pokazat_na_the_game_awards_2026-1894280#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Первый геймплей ремейка Resident Evil Code: Veronica могут показать на The Game Awards 2026",
-  "https://www.film.ru/news/tizer-solnechnoy-doliny-ot-sozdateley-tmy",
   "title:Тизер Солнечной долины от создателей Тьмы",
   "https://deadline.com/2026/11/percy-jackson-courtney-b-vance-doing-late-lance-reddick-1237234178/",
   "title:‘Percy Jackson’s Courtney B. Vance On “Doing Right By” Late Lance Reddick After Taking Over Zeus Role",
@@ -998,5 +994,9 @@
   "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day",
   "title:Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
   "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
-  "title:Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did"
+  "title:Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
+  "skip:https://www.kinonews.ru/news_144476/",
+  "skip:https://www.film.ru/news/gonorar-za-sikvel-zakulisya-realnosti",
+  "https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237/",
+  "title:Meghann Fahy To Headline ‘Smokeshow’ Series Adaptation In Works At Netflix; David E. Kelley To Exec Produce"
 ]

@@ -1,8 +1,4 @@
 [
-  "title:Коллаборация Delta Force и Metal Gear Solid Delta: Snake Eater стартует завтра — её ждали почти год",
-  "skip:https://www.playground.ru/gta_6/news/gta_vi_prinesla_britanskoj_roznitse_32_mln_vsego_za_tri_dnya_uvelichiv_prodazhi_ps5_na_46_a_konsolej_xbox_na_75-1894142#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202318/grand-theft-auto-vi-pokazala-krupneyshiy-start-pokoleniya-v-britanskoy-roznice",
-  "skip:https://www.igromania.ru/news/170252/gta-6-pokazala-otlichnyij-start-na-evropejskih-ryinkah-i-privela-k-sokrascheniyu-igrokov-call-of-duty-fortnite-i-drugih-igr/",
   "skip:https://www.igromania.ru/news/170242/ne-hochesh-obosnuj-v-ubisoft-yakobyi-trebuyut-argumentirovat-otkaz-ot-ispolzovaniya-generativnogo-ii/",
   "https://gamemag.ru/news/202314/borba-za-pk-port-gta-vi-take-two-interactive-zachistila-github",
   "title:Борьба за ПК-порт GTA VI: Take-Two Interactive зачистила GitHub",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
   "title:‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
   "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
-  "title:‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says"
+  "title:‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says",
+  "skip:https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
+  "skip:https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/",
+  "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+  "title:‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update"
 ]

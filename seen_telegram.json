@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73661/rasshirenie_sea_of_sorrow_dlya_silksong_pribudet_11_dekabrya_i_drugie_anonsy_ot_team_cherry",
-  "skip:https://www.ign.com/articles/hollow-knight-silksong-dlc-sea-of-sorrow-release-date",
-  "https://stopgame.ru/newsdata/73654/saber_vypustila_poslednee_obnovlenie_kontenta_dlya_space_marine_ii_v_2026_godu",
-  "title:Saber выпустила последнее обновление контента для Space Marine II в 2026 году",
   "skip:https://variety.com/2026/film/global/denis-villeneuve-disappointed-dune-3-avengers-doomsday-release-same-day-1236959503/",
   "https://www.kinonews.ru/news_144358/",
   "title:Дени Вильнев огорчен соседством \"Мстителей: Судный день\" с \"Дюной: Часть третья\"",
@@ -998,5 +994,9 @@
   "title:Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
   "skip:https://stopgame.ru/newsdata/73767/yarkaya_rpg_pro_myshonka_i_krolchihu_kitaria_fables_2_uvidit_svet_22_aprelya_2027_go",
   "https://www.playground.ru/misc/news/ed_bun_oproverg_sluhi_o_perezapuske_mortal_kombat_sleduyuschaya_chast_prodolzhit_istoriyu_mk1-1896780#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Эд Бун опроверг слухи о перезапуске Mortal Kombat: следующая часть продолжит историю MK1"
+  "title:Эд Бун опроверг слухи о перезапуске Mortal Kombat: следующая часть продолжит историю MK1",
+  "skip:https://www.playground.ru/fortnite/news/fortnite_postavila_rekord_onlajna_v_19_4_mln_igrokov_i_zapustila_obnovlenie_infinite-1896797#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
+  "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73",
+  "title:Крио Архонт и битва за судьбу Тейвата — что ждёт в Genshin Impact версии 7.3"
 ]

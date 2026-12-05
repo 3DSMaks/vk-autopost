@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73658/rabotniki_rockstar_games_progolosovali_protiv_priznaniya_profsoyuza_studii",
-  "skip:https://stopgame.ru/newsdata/73656/sistemnye_trebovaniya_exodus",
   "skip:https://www.ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue",
   "skip:https://www.igromania.ru/news/170270/dlya-exodus-duhovnogo-naslednika-mass-effect-ukazali-minimalnyie-i-drugie-sistemnyie-trebovaniya/",
   "skip:https://www.igromania.ru/news/170263/sozdateli-gta-6-ne-obedinyatsya-v-profsoyuz-75-progolosovalo-protiv-rockstar-gorditsya-komandoj/",
@@ -998,5 +996,7 @@
   "title:Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
   "skip:https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/",
   "https://www.film.ru/news/skolko-zaplatit-youtube-za-oskar",
-  "title:Сколько заплатит YouTube за Оскар"
+  "title:Сколько заплатит YouTube за Оскар",
+  "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
+  "title:Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien"
 ]

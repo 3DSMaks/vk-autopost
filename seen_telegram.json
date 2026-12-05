@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/sotrudniki_rockstar_games_progolosovali_protiv_priznaniya_profsoyuza_kompaniya_vystupila_s_zayavleniem-1894143#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://stopgame.ru/newsdata/73647/150_tysyach_ozvuchennyh_replik_i_vedmak_3_kak_orientir_podrobnosti_o_fable",
-  "title:150 тысяч озвученных реплик и «Ведьмак 3» как ориентир — подробности о Fable",
-  "skip:https://www.film.ru/news/vyshel-bolshoy-treyler-cheburashki-3",
-  "https://variety.com/2026/film/global/danny-boyle-backs-jack-oconnell-as-bond-villain-1236958935/",
   "title:Danny Boyle Backs Jack O’Connell as a Bond Villain, but Says He ‘Would Have Been Great’ as 007",
   "skip:https://www.film.ru/news/avatar-4-ostaetsya-v-rabote",
   "skip:https://deadline.com/2026/11/gerald-r-molen-dies-schindlers-list-producer-1237234182/",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/new_iron_man/news/gejmery_raskritikovali_marvels_iron_man_i_sravnivayut_eyo_s_marvels_avengers_ot_square_enix-1896525#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/gta_6_na_pk_novye_optimizatsii_pozvolyayut_dostich_do_45_fps_na_rtx_5060-1896523#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/stalker_2/news/250_mln_chasov_99_mln_butylok_vodki_razrabotchiki_s_t_a_l_k_e_r_2_opublikovali_statistiku_vyzhivaniya_v_zone_za_dva_goda-1896527#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:250 млн часов, 99 млн бутылок водки - разработчики S.T.A.L.K.E.R. 2 опубликовали статистику выживания в Зоне за два года"
+  "title:250 млн часов, 99 млн бутылок водки - разработчики S.T.A.L.K.E.R. 2 опубликовали статистику выживания в Зоне за два года",
+  "skip:https://www.kinonews.ru/news_144478/",
+  "skip:https://www.film.ru/news/emma-darsi-v-say-fae-s-zendeey",
+  "skip:https://www.film.ru/news/serial-sparta-ot-netflix",
+  "https://www.film.ru/news/treyler-horrora-vizit-s-oliviey-kuk",
+  "title:Трейлер хоррора Визит с Оливией Кук"
 ]

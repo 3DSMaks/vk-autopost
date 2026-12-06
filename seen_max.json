@@ -1,9 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/rockstar_izuchala_realnye_avarii_i_uchastvovala_v_gonkah_chtoby_uluchshit_fiziku_transporta_v_gta_vi-1893453#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Rockstar изучала реальные аварии и участвовала в гонках, чтобы улучшить физику транспорта в GTA VI",
-  "skip:https://stopgame.ru/newsdata/73604/debora_enn_uoll_vernetsya_k_roli_fey_v_seriale_po_god_of_war",
-  "https://gamemag.ru/news/202274/doom-the-dark-ages-was-originally-planned-as-xbox-exclusive",
-  "title:DOOM: The Dark Ages задумывалась в качестве консольного эксклюзива Xbox Series X|S",
   "skip:https://variety.com/2026/film/global/bifa-awards-craft-winners-announced-1236956841/",
   "skip:https://kg-portal.ru/comments/135942-skazka-ospjaschej-carevne-isemi-bogatyrjah-sarika-andreasjana-otsnjata/",
   "https://kg-portal.ru/comments/135949-devid-fincher-do-sih-por-uveren-chto-sjuzhet-chuzhogo-3-byl-otlichnym-hotja-by-na-urovne-idei/",
@@ -998,5 +993,10 @@
   "title:Path of Exile 2 получит версию для Mac одновременно с полным релизом 11 декабря",
   "skip:https://kg-portal.ru/comments/136114-postery-filma-dom-u-dorogi-2/",
   "https://kg-portal.ru/comments/136112-dzheffri-din-morgan-soglasilsja-usugubit-stradanija-denzela-vashingtona-v-novom-trillere/",
-  "title:Джеффри Дин Морган согласился усугубить страдания Дензела Вашингтона в новом триллере"
+  "title:Джеффри Дин Морган согласился усугубить страдания Дензела Вашингтона в новом триллере",
+  "skip:https://www.igromania.ru/news/170467/resident-evil-veronica-pokazhut-na-the-game-awards-2026/",
+  "skip:https://www.igromania.ru/news/170466/originalnaya-the-legend-of-zelda-ocarina-of-time-smestila-gta-6-s-pervogo-mesta-rejtinga-na-metacritic/",
+  "skip:https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+  "https://www.playground.ru/persona_3_reload/news/tirazh_persona_3_reloaded_prevysil_4_milliona_kopij-1896865#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Тираж Persona 3: Reloaded превысил 4 миллиона копий"
 ]

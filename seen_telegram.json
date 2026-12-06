@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/neofitsialnyj_patch_dlya_gta_6_na_ps5_dobavil_vid_ot_pervogo_litsa_i_ogranichenie_v_40_fps-1894618#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Неофициальный патч для GTA 6 на PS5 добавил вид от первого лица и ограничение в 40 FPS",
-  "https://kg-portal.ru/comments/136009-glava-disney-iznachalno-ne-sobiralsja-snimat-zvezdnye-vojny-po-planu-dzhordzha-lukasa-idei-sozdatelja-sagi-emu-srazu-ne-ponravilis/",
-  "title:Глава Disney изначально не собирался снимать \"Звёздные войны\" по плану Джорджа Лукаса — идеи создателя саги ему сразу не понравились",
   "https://kg-portal.ru/comments/136008-sledujuschij-gollivudskij-film-dzhonni-deppa-predlozhit-nam-krovavoe-nasilie-grjaznye-vyrazhenija-i-nemnozhko-veschestv/",
   "title:Следующий голливудский фильм Джонни Деппа предложит нам кровавое насилие, грязные выражения и немножко веществ",
   "https://gamemag.ru/news/202338/reliz-grand-theft-auto-vi-sprovociroval-deficit-playstation-5-i-xbox-series-xs-v-raznyh-stranah-mira",
@@ -998,5 +994,9 @@
   "title:Смертельно больной фанат смог протестировать The Elder Scrolls VI: Sentinel и остался в восторге",
   "skip:https://www.kinonews.ru/news_144495/",
   "https://www.kinonews.ru/news_144493/",
-  "title:Приквел \"Пацанов\" получил первый трейлер и дату премьеры"
+  "title:Приквел \"Пацанов\" получил первый трейлер и дату премьеры",
+  "skip:https://www.film.ru/news/vyshel-tizer-fantastiki-veselchak-u",
+  "skip:https://www.film.ru/news/vyshel-pervyy-treyler-prikvela-pacanov",
+  "https://www.film.ru/news/vyshel-tizer-chelovek-pauk-za-predelami-vselennoy",
+  "title:Вышел тизер «Человек-паук: За пределами Вселенной»"
 ]

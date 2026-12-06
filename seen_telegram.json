@@ -1,7 +1,4 @@
 [
-  "https://www.igromania.ru/news/170282/polagayu-stoit-ozhidat-poyavleniya-kapitana-prajsa-rezhissyor-filma-po-call-of-duty/",
-  "title:«Полагаю, стоит ожидать появления капитана Прайса» — тизерит режиссёр фильма по Call of Duty",
-  "skip:https://www.igromania.ru/news/170280/sboryi-filma-golodnyie-igryi-rassvet-zhatvyi-v-rossii-za-pervyie-sutki-prevyisili-100-mln-rublej/",
   "https://www.playground.ru/gta_6/news/neofitsialnyj_patch_dlya_gta_6_na_ps5_dobavil_vid_ot_pervogo_litsa_i_ogranichenie_v_40_fps-1894618#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Неофициальный патч для GTA 6 на PS5 добавил вид от первого лица и ограничение в 40 FPS",
   "https://kg-portal.ru/comments/136009-glava-disney-iznachalno-ne-sobiralsja-snimat-zvezdnye-vojny-po-planu-dzhordzha-lukasa-idei-sozdatelja-sagi-emu-srazu-ne-ponravilis/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/persona_3_reload/news/tirazh_persona_3_reloaded_prevysil_4_milliona_kopij-1896865#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Тираж Persona 3: Reloaded превысил 4 миллиона копий",
   "https://www.igromania.ru/news/170461/smertelno-bolnoj-fanat-smog-protestirovat-the-elder-scrolls-vi-sentinel-i-ostalsya-v-vostorge/",
-  "title:Смертельно больной фанат смог протестировать The Elder Scrolls VI: Sentinel и остался в восторге"
+  "title:Смертельно больной фанат смог протестировать The Elder Scrolls VI: Sentinel и остался в восторге",
+  "skip:https://www.kinonews.ru/news_144495/",
+  "https://www.kinonews.ru/news_144493/",
+  "title:Приквел \"Пацанов\" получил первый трейлер и дату премьеры"
 ]

@@ -1,7 +1,4 @@
 [
-  "https://www.igromania.ru/news/170286/v-lords-of-the-fallen-2-ne-pridyotsya-chitat-opisaniya-predmetov-chtobyi-ponyat-osnovnoj-syuzhet/",
-  "title:В Lords of the Fallen 2 не придётся читать описания предметов, чтобы понять основной сюжет",
-  "https://www.playground.ru/doom_2016/news/igrat_v_call_of_duty_s_demonami_eto_veselo_eks_programmist_id_software_vspomnil_otmenyonnuyu_doom_4-1894587#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:\"Играть в Call of Duty с демонами - это весело\": экс-программист id Software вспомнил отменённую Doom 4",
   "skip:https://www.kinonews.ru/news_144368/",
   "https://kg-portal.ru/comments/136007-uill-smit-uzhe-rassylaet-kljuchevym-uchastnikam-henkoka-otlichnyj-i-smeshnoj-scenarij-sikvela/",
@@ -998,5 +995,8 @@
   "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
   "title:Гейм-директор Crusader Kings III признался, что использовал ИИ для написания текстов",
   "https://gamemag.ru/news/202432/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026",
-  "title:СМИ: Star Wars Eclipse глубоко увязла в производственном аду, но фанатам «Звёздных войн» скучать не придётся"
+  "title:СМИ: Star Wars Eclipse глубоко увязла в производственном аду, но фанатам «Звёздных войн» скучать не придётся",
+  "skip:https://kg-portal.ru/comments/136111-zhestokaja-noch-2-proigryvaet-po-sboram-lideru-prokata-i-dazhe-pervomu-filmu/",
+  "https://www.kinonews.ru/news_144490/",
+  "title:Александр Петров представил \"Весельчака У\" на третий день Comic Con Игромир 2026"
 ]

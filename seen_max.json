@@ -1,7 +1,4 @@
 [
-  "title:Пятый сезон Теда Лассо",
-  "skip:https://www.kinonews.ru/news_144291/",
-  "skip:https://www.film.ru/news/merfi-i-bakli-v-vesterne-spilberga",
   "https://www.film.ru/news/tizer-vtorogo-sezona-voyny",
   "title:Тизер второго сезона Войны",
   "skip:https://www.playground.ru/dead_or_alive_6/news/dead_or_alive_6_last_round_poluchila_besplatnyj_yubilejnyj_kontent_v_chest_30_letiya_serii-1893436#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/",
   "title:Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’",
   "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
-  "title:‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil"
+  "title:‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
+  "skip:https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/",
+  "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
+  "title:‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil"
 ]

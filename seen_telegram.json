@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/vyshel-novyy-tizer-shreka-5",
-  "https://www.kinonews.ru/news_144372/",
-  "title:Новый тизер \"Шрека 5\" показал возвращение Драконихи и Осла",
   "skip:https://www.film.ru/news/adam-drayver-i-dzhenna-ortega-u-leosa-karaksa",
   "https://www.film.ru/news/karri-barker-rasskazal-o-sikvele-obsessii",
   "title:Карри Баркер рассказал о сиквеле «Обсессии»",
@@ -998,5 +995,8 @@
   "title:‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
   "skip:https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
   "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/",
-  "title:Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”"
+  "title:Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
+  "skip:https://www.film.ru/news/golodnye-igry-prodolzhayut-pokoryat-prokat",
+  "https://deadline.com/2026/12/david-corenswet-addresses-superman-future-dc-studios-shakeup-1237241958/",
+  "title:David Corenswet Addresses Superman’s Future Amid DC Studios Shakeup: “I’m The Last One To Find Out”"
 ]

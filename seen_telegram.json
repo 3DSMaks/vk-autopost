@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/deni-vilnev-pro-tradicii-bonda",
-  "title:Дени Вильнев про традиции Бонда",
-  "skip:https://www.playground.ru/gta_6/news/reliz_gta_vi_usugubil_defitsit_ps5_i_xbox_v_neskolkih_stranah_perekupschiki_trebuyut_za_ps5_pro_do_1900-1894574#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/sony_india_priznala_problemu_s_vyletami_gta_vi_na_ps5_s_oshibkoj_ce_108255_1_i_nachala_rassledovanie-1894561#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202333/gta-vi-prevrashchaet-konsoli-xbox-i-playstation-v-jarenye-kirpichi",
   "skip:https://stopgame.ru/newsdata/73657/gta_vi_uvelichila_prodazhi_fizicheskih_igr_v_velikobritanii_na_409",
@@ -998,5 +995,8 @@
   "video:2026-12-06:https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/",
   "title:‘Frisco King’: Samuel L. Jackson & Sylvester Stallone In New Clip For Paramount+ Series From Taylor Sheridan",
   "https://kg-portal.ru/comments/136112-dzheffri-din-morgan-soglasilsja-usugubit-stradanija-denzela-vashingtona-v-novom-trillere/",
-  "title:Джеффри Дин Морган согласился усугубить страдания Дензела Вашингтона в новом триллере"
+  "title:Джеффри Дин Морган согласился усугубить страдания Дензела Вашингтона в новом триллере",
+  "skip:https://www.kinonews.ru/news_144480/",
+  "https://deadline.com/2026/12/kate-hudson-how-to-lose-a-guy-in-10-days-sequel-cooking-1237241763/",
+  "title:Kate Hudson Teases ‘How to Lose a Guy in 10 Days’ Sequel Is “Cooking”"
 ]

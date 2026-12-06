@@ -1,7 +1,4 @@
 [
-  "https://www.igromania.ru/news/170292/razrabotchiki-final-fantasy-xv-pokazali-rolik-k-desyatiletiyu-igryi/",
-  "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры",
-  "skip:https://www.igromania.ru/news/170299/v-lords-of-the-fallen-2-poyavitsya-zhurnal-zadanij/",
   "skip:https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
   "https://www.playground.ru/witcher_4/news/vedmak_4_mozhet_poyavitsya_na_tga_2026_rezhisser_igry_opublikoval_zagadochnyj_tizer_s_tsiri-1894795#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
   "title:Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
   "https://stopgame.ru/newsdata/73772/ed_bun_oproverg_sluhi_ob_ocherednom_perezapuske_mortal_kombat",
-  "title:Эд Бун опроверг слухи об очередном перезапуске Mortal Kombat"
+  "title:Эд Бун опроверг слухи об очередном перезапуске Mortal Kombat",
+  "skip:https://deadline.com/2026/12/box-office-sunrise-on-the-reaping-sings-focker-in-law-1237241911/",
+  "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
+  "title:‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality"
 ]

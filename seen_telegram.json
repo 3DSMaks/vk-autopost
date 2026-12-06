@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73665/avtory_subnautica_2_predstavili_trailer_masshtabnogo_obnovleniya_tar_trek",
-  "skip:https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-  "skip:https://www.igromania.ru/news/170303/todd-govard-rasskazal-o-the-elder-scrolls-vi-sentinel-myi-tam-gde-planirovali-byit/",
   "skip:https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
   "skip:https://www.igromania.ru/news/170296/kritik-mindseye-mozhet-poteryat-dom-iz-za-sudebnyih-razbiratelstv-s-razrabotchikami/",
   "https://www.playground.ru/red_dead_redemption_2/news/red_dead_redemption_2_obnovila_rekord_onlajna_v_steam_sobrav_105_tysyach_igrokov-1894873#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/gta_6/news/razrabotchiki_gta_6_rasskazali_pochemu_v_igre_vazhny_otnosheniya_dzhejsona_i_lusii-1897098#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/devid_korensvet_prokommentiroval_neopredelyonnost_vokrug_svoego_buduschego_v_roli_supermena-1897093#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73774/kadzuhisa_vada_obyasnil_prichinu_zaderzhki_switch_2_versii_persona_4_revival",
-  "title:Кадзухиса Вада объяснил причину задержки Switch 2-версии Persona 4 Revival"
+  "title:Кадзухиса Вада объяснил причину задержки Switch 2-версии Persona 4 Revival",
+  "skip:https://www.kinonews.ru/news_144510/",
+  "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
+  "title:Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’"
 ]

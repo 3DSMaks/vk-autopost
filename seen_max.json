@@ -1,10 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/bifa-awards-craft-winners-announced-1236956841/",
-  "skip:https://kg-portal.ru/comments/135942-skazka-ospjaschej-carevne-isemi-bogatyrjah-sarika-andreasjana-otsnjata/",
-  "https://kg-portal.ru/comments/135949-devid-fincher-do-sih-por-uveren-chto-sjuzhet-chuzhogo-3-byl-otlichnym-hotja-by-na-urovne-idei/",
-  "title:Дэвид Финчер до сих пор уверен, что сюжет \"Чужого 3\" был отличным хотя бы на уровне идеи",
-  "skip:https://www.kinonews.ru/news_144290/",
-  "skip:https://www.film.ru/news/razgrom-novogo-znakomstva-s-fakerami",
   "https://www.film.ru/news/vtoroy-sezon-baby-yagi",
   "title:Второй сезон Бабы-яги",
   "skip:https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
@@ -998,5 +992,11 @@
   "skip:https://www.igromania.ru/news/170466/originalnaya-the-legend-of-zelda-ocarina-of-time-smestila-gta-6-s-pervogo-mesta-rejtinga-na-metacritic/",
   "skip:https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
   "https://www.playground.ru/persona_3_reload/news/tirazh_persona_3_reloaded_prevysil_4_milliona_kopij-1896865#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Тираж Persona 3: Reloaded превысил 4 миллиона копий"
+  "title:Тираж Persona 3: Reloaded превысил 4 миллиона копий",
+  "skip:https://www.film.ru/news/vyshel-tizer-chelovek-pauk-za-predelami-vselennoy",
+  "skip:https://www.film.ru/news/vyshel-pervyy-treyler-prikvela-pacanov",
+  "skip:https://www.kinonews.ru/news_144495/",
+  "skip:https://www.kinonews.ru/news_144493/",
+  "https://www.kinonews.ru/news_144496/",
+  "title:Ханс Циммер хотел отказаться от работы над \"Дюной 3\""
 ]

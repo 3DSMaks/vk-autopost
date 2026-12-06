@@ -1,9 +1,4 @@
 [
-  "https://gamemag.ru/news/202339/final-fantasy-resonance-devs-designed-the-game-with-old-school-ff-fans-in-mind-but-the-game",
-  "title:Реакция игроков на Final Fantasy Resonance превзошла все ожидания Square Enix — разработчики приятно удивлены",
-  "skip:https://www.playground.ru/phantom_blade_zero/news/phantom_blade_zero_poluchila_patch_razmerom_7_gb_snizheno_ispolzovanie_videopamyati_i_ozu-1894637#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170283/v-phantom-blade-zero-snizili-potreblenie-pamyati-i-uluchshili-proizvoditelnost-patch-vesit-7-gb/",
-  "https://www.playground.ru/warframe/news/pokazali_gejmplej_syuzhetnoj_glavy_warframe_tau-1894649#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Показали геймплей сюжетной главы Warframe: Tau",
   "https://www.playground.ru/rayman_legends/news/rayman_4_stal_blizhe_k_realnosti_fizicheskoe_izdanie_legends_retold_rasprodali_eschyo_do_vyhoda-1894648#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Rayman 4 стал ближе к реальности: физическое издание Legends Retold распродали ещё до выхода",
@@ -998,5 +993,10 @@
   "title:Первый взгляд на мод с трассировкой пути для Final Fantasy 7 Rebirth",
   "skip:https://kg-portal.ru/comments/136114-postery-filma-dom-u-dorogi-2/",
   "https://www.kinonews.ru/news_144496/",
-  "title:Ханс Циммер хотел отказаться от работы над \"Дюной 3\""
+  "title:Ханс Циммер хотел отказаться от работы над \"Дюной 3\"",
+  "skip:https://www.igromania.ru/news/170472/serial-rassvet-vought-vo-vselennoj-patsanov-poluchil-trejler-i-datu-reliza-3-marta/",
+  "skip:https://www.igromania.ru/news/170471/zvezda-mstitelej-nazval-rabotu-nad-betmenom-metta-rivza-samoj-slozhnoj-v-karere/",
+  "skip:https://www.playground.ru/batman_arkham_knight/news/rocksteady_vozmozhno_gotovit_novuyu_batman_arkham_k_2028_godu_a_wb_games_montreal_igru_pro_supermena-1896921#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170469/trejler-marvels-iron-man-pokazali-ranshe-vremeni-iz-za-utechek-zayavil-dzhejson-shrajer/",
+  "title:Трейлер Marvelʼs Iron Man показали раньше времени из-за утечек, заявил Джейсон Шрайер"
 ]

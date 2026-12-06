@@ -1,7 +1,4 @@
 [
-  "https://gamemag.ru/news/202282/nioh-vpervye-vyhodit-na-xbox-anonsirovano-polnoe-izdanie-tretey-chasti-dlya-ps5-xbox-series-xs-i-pc",
-  "title:Nioh впервые выходит на Xbox: Анонсировано полное издание третьей части для PlayStation 5, Xbox Series X|S и PC",
-  "skip:https://stopgame.ru/newsdata/73625/vyhod_lords_of_the_fallen_ii_sdvinuli_na_aprel_2026_goda",
   "https://www.ign.com/articles/cyberpunk-2-is-still-a-ways-out-but-cd-projekt-red-says-its-rpgs-will-come-out-faster-in-the-future",
   "title:Cyberpunk 2 Is Still a Ways Out, but CD Projekt Red Says Its RPGs Will Come Out Faster in the Future",
   "skip:https://www.igromania.ru/news/170210/osnovannaya-v-2020-godu-studiya-veteranov-call-of-duty-i-titanfall-ostalas-bez-finansirovaniya/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170463/zvezda-hodyachih-mertvetsov-rasskazala-o-rabote-nad-gta-6/",
   "skip:https://www.igromania.ru/news/170461/smertelno-bolnoj-fanat-smog-protestirovat-the-elder-scrolls-vi-sentinel-i-ostalsya-v-vostorge/",
   "https://www.igromania.ru/news/170465/zapusk-fortnite-beskonechnost-privlyok-rekordnoe-kolichestvo-igrokov/",
-  "title:Запуск Fortnite «Бесконечность» привлёк рекордное количество игроков"
+  "title:Запуск Fortnite «Бесконечность» привлёк рекордное количество игроков",
+  "skip:https://www.film.ru/news/nazvana-data-vyhoda-sikvela-doma-u-dorogi",
+  "https://www.film.ru/news/detali-novogo-filma-uesa-andersona",
+  "title:Детали нового фильма Уэса Андерсона"
 ]

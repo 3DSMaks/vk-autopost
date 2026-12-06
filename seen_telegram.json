@@ -1,7 +1,4 @@
 [
-  "https://www.playground.ru/red_dead_redemption_2/news/red_dead_redemption_2_obnovila_rekord_onlajna_v_steam_sobrav_105_tysyach_igrokov-1894873#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Red Dead Redemption 2 обновила рекорд онлайна в Steam, собрав 105 тысяч игроков",
-  "skip:https://stopgame.ru/newsdata/73668/supermassive_games_rabotaet_nad_psihologicheskim_horror_priklyucheniem_v_partnerstve_s_krupnym_izdatelem",
   "skip:https://www.igromania.ru/news/170300/supermassive-games-mozhet-rabotat-nad-neanonsirovannyim-horrorom/",
   "https://www.playground.ru/lords_of_the_fallen_2/news/lords_of_the_fallen_ii_poluchit_polnotsennyj_zhurnal_zadanij_i_tri_kontsovki-1894882#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Lords of the Fallen II получит полноценный журнал заданий и три концовки",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
   "title:Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
   "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
-  "title:Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch"
+  "title:Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+  "skip:https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/",
+  "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/",
+  "title:Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Thought It Handled Monica’s Death In “Really Beautiful Way”"
 ]

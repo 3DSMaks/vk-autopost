@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136015-disneevskij-multfilm-billi-i-mir-magii-silno-proigryvaet-golodnym-igram-rassvet-zhatvy/",
-  "skip:https://www.kinonews.ru/news_144370/",
-  "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
   "title:‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)",
   "skip:https://www.playground.ru/gta_6/news/dazhe_razrabotchiki_gta_vi_ne_verili_chto_den_reliza_kogda_nibud_nastupit_v_rockstar_rasskazali_o_svoih_emotsiyah-1894740#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202059/creative-assembly-rasskazali-o-razrabotke-alien-isolation-2-nad-igroy-rabotayu-poklonniki-pervoy",
@@ -998,5 +995,8 @@
   "title:Старый охотник Уиллем Дефо на новом кадре из хоррора \"Вервульф\"",
   "skip:https://www.igromania.ru/news/170474/prodazhi-persona-3-reload-perevalili-za-otmetku-v-4-mln-kopij/",
   "https://www.igromania.ru/news/170473/obladatel-emmi-stiven-rut-zapisal-dlya-gta-6-okolo-15-tyisyach-dopolnitelnyih-replik/",
-  "title:Обладатель «Эмми» Стивен Рут записал для GTA 6 около 15 тысяч дополнительных реплик"
+  "title:Обладатель «Эмми» Стивен Рут записал для GTA 6 около 15 тысяч дополнительных реплик",
+  "skip:https://www.film.ru/news/nazvana-data-vyhoda-sikvela-doma-u-dorogi",
+  "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
+  "title:‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film"
 ]

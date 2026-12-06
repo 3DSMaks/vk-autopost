@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202291/insayder-soobshchil-sroki-vyhoda-intergalactic-the-heretic-prophet-ot-naughty-dog",
-  "https://www.igromania.ru/news/170200/mrachnyij-rolevoj-ekshen-lords-of-the-fallen-2-vyijdet-v-aprele-2027-goda-datu-obyavyat-v-dekabre/",
-  "title:Мрачный ролевой экшен Lords of the Fallen 2 выйдет в апреле 2027 года — дату объявят в декабре",
   "skip:https://www.igromania.ru/news/170204/razrabotchiki-vedmaka-4-obeschayut-sdelat-skachok-kak-ot-gta-5-k-gta-6/",
   "skip:https://gamemag.ru/news/202297/oficialno-cd-projekt-red-budet-prodvigat-igru-vedmak-4-sovmestno-s-playstation",
   "skip:https://www.pcgamer.com/games/the-witcher/the-difference-between-the-witcher-3-and-witcher-4-will-be-comparable-to-that-of-gta-5-and-gta-6-cd-projekt-boss-says-i-mean-its-been-11-years/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170470/sluhi-o-perezapuske-mortal-kombat-oproverg-tvorcheskij-direktor-netherrealm/",
   "skip:https://www.igromania.ru/news/170469/trejler-marvels-iron-man-pokazali-ranshe-vremeni-iz-za-utechek-zayavil-dzhejson-shrajer/",
   "https://www.playground.ru/elden_ring/news/elden_ring_poluchila_masshtabnuyu_modifikatsiyu_the_age_of_night_s_bossami_iz_nightreign_i_povyshennoj_slozhnostyu-1896950#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Elden Ring получила масштабную модификацию The Age of Night с боссами из Nightreign и повышенной сложностью"
+  "title:Elden Ring получила масштабную модификацию The Age of Night с боссами из Nightreign и повышенной сложностью",
+  "skip:https://www.igromania.ru/news/170474/prodazhi-persona-3-reload-perevalili-za-otmetku-v-4-mln-kopij/",
+  "https://www.igromania.ru/news/170468/razrabotchiki-overwatch-pokazali-gejmplejnyij-trejler-hadsona/",
+  "title:Разработчики Overwatch показали геймплейный трейлер Хадсона"
 ]

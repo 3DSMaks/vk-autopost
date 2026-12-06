@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/",
-  "skip:https://www.ign.com/articles/over-half-of-gta-6-watch-time-came-from-viewers-under-25-years-old",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
   "skip:https://www.ign.com/articles/gta-6-gets-officially-licensed-trading-cards-based-on-in-game-collectibles",
   "skip:https://stopgame.ru/newsdata/73619/reliz_showa_american_story_pereehal_na_osen_2027_go",
   "skip:https://gamemag.ru/news/202283/take-two-interactive-nachala-ohotu-za-pk-portami-gta-vi",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/misc/news/devid_korensvet_prokommentiroval_neopredelyonnost_vokrug_svoego_buduschego_v_roli_supermena-1897093#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73770/remeyk_resident_evil_code_veronica_zasvetitsya_na_tga_2026",
   "https://www.playground.ru/gta_6/news/razrabotchiki_gta_6_rasskazali_pochemu_v_igre_vazhny_otnosheniya_dzhejsona_i_lusii-1897098#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики GTA 6 рассказали, почему в игре важны отношения Джейсона и Лусии"
+  "title:Разработчики GTA 6 рассказали, почему в игре важны отношения Джейсона и Лусии",
+  "skip:https://www.kinonews.ru/news_144510/",
+  "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
+  "title:Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
-  "skip:https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
-  "skip:https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
   "skip:https://kg-portal.ru/comments/136015-disneevskij-multfilm-billi-i-mir-magii-silno-proigryvaet-golodnym-igram-rassvet-zhatvy/",
   "skip:https://www.kinonews.ru/news_144370/",
   "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/detali-novogo-filma-uesa-andersona",
   "title:Детали нового фильма Уэса Андерсона",
   "https://kg-portal.ru/comments/136117-staryj-ohotnik-uillem-defo-na-novom-kadre-iz-horrora-vervulf/",
-  "title:Старый охотник Уиллем Дефо на новом кадре из хоррора \"Вервульф\""
+  "title:Старый охотник Уиллем Дефо на новом кадре из хоррора \"Вервульф\"",
+  "skip:https://www.igromania.ru/news/170474/prodazhi-persona-3-reload-perevalili-za-otmetku-v-4-mln-kopij/",
+  "https://www.igromania.ru/news/170473/obladatel-emmi-stiven-rut-zapisal-dlya-gta-6-okolo-15-tyisyach-dopolnitelnyih-replik/",
+  "title:Обладатель «Эмми» Стивен Рут записал для GTA 6 около 15 тысяч дополнительных реплик"
 ]

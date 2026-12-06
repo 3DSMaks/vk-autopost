@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/tizer-vtorogo-sezona-voyny",
-  "title:Тизер второго сезона Войны",
-  "skip:https://www.playground.ru/dead_or_alive_6/news/dead_or_alive_6_last_round_poluchila_besplatnyj_yubilejnyj_kontent_v_chest_30_letiya_serii-1893436#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73612/reliz_gta_vi_stal_samym_masshtabnym_v_istorii_playstation_bolee_39_mln_chelovek_na_ps5",
   "skip:https://www.igromania.ru/news/170183/sportivnyij-serial-ted-lasso-tochno-poluchit-pyatyij-sezon/",
   "skip:https://www.igromania.ru/news/170182/sportivnyij-serial-ted-lasso-tochno-poluchit-pyatyij-sezon/",
@@ -998,5 +995,8 @@
   "title:‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
   "skip:https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/",
   "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
-  "title:‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil"
+  "title:‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil",
+  "skip:https://www.playground.ru/misc/news/rassvet_vought_poluchil_datu_premery_i_novyj_trejler-1896814#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://gamemag.ru/news/202433/music-of-gta-6-live-game-awards",
+  "title:Музыка из Grand Theft Auto VI прозвучит вживую на The Game Awards 2026"
 ]

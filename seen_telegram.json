@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/cyberpunk_2077/news/priyatno_videt_novyh_chumb_cdpr_otreagirovali_na_to_chto_cyberpunk_2077_vozglavil_top_prodazh_steam_vo_vremya_rasprodazhi-1894835#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Приятно видеть новых чумб\": CDPR отреагировали на то, что Cyberpunk 2077 возглавил ТОП продаж Steam во время распродажи",
-  "https://www.playground.ru/elder_scrolls_6/news/todd_govard_zayavil_chto_bolshaya_chast_bethesda_game_studios_rabotaet_nad_the_elder_scrolls_vi_sentinel-1894851#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Тодд Говард заявил, что большая часть Bethesda Game Studios работает над The Elder Scrolls VI: Sentinel",
   "https://kg-portal.ru/comments/136019-pavel-tabakov-igraet-killeraprofi-v-boevike-gildija-ubijc-s-vajbami-dzhona-uika/",
   "title:Павел Табаков играет киллера-профи в боевике \"Гильдия убийц\" с вайбами \"Джона Уика\"",
   "https://kg-portal.ru/comments/136021-oboroten-aaron-tejlordzhonson-zlitsja-na-svezhem-kadre-iz-horrora-ot-rezhissera-nosferatu/",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/robert-richardson-documentary-interview-1237238557/",
   "title:Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In ‘White Devil’ Pic – Contenders Documentary",
   "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-  "title:Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026"
+  "title:Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
+  "skip:https://www.playground.ru/thief_the_dark_project/news/opyt_raboty_nad_remasterom_system_shock_2_silno_pomog_nightdive_studios_pri_sozdanii_pereizdaniya_thief-1897042#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+  "https://www.playground.ru/gta_6/news/v_rockstar_rasskazali_kak_popytalis_izmenit_privychnuyu_formulu_gta_6_radi_bolee_glubokoj_istorii-1897046#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В Rockstar рассказали, как попытались изменить привычную формулу GTA 6 ради более глубокой истории"
 ]

@@ -1,8 +1,4 @@
 [
-  "https://www.film.ru/news/vtoroy-sezon-baby-yagi",
-  "title:Второй сезон Бабы-яги",
-  "skip:https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-monday-1237231975/",
-  "https://kg-portal.ru/comments/135954-komne-komanda-iks-russkij-trejler-filma-mstiteli-doktor-dum/",
   "title:\"Ко мне, команда Икс\": русский трейлер фильма \"Мстители: Доктор Дум\"",
   "skip:https://www.igromania.ru/news/170195/sozdateli-atomic-heart-predstavili-tizer-shutera-the-cube-s-robo-cherepahami-i-letayuschim-kubom/",
   "skip:https://www.playground.ru/the_cube/news/razrabotchiki_atomic_heart_opublikovali_novyj_tizer_mmo_shutera_the_cube-1893546#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144495/",
   "skip:https://www.kinonews.ru/news_144493/",
   "https://www.kinonews.ru/news_144496/",
-  "title:Ханс Циммер хотел отказаться от работы над \"Дюной 3\""
+  "title:Ханс Циммер хотел отказаться от работы над \"Дюной 3\"",
+  "skip:https://www.film.ru/news/vyshel-tizer-fantastiki-veselchak-u",
+  "skip:https://www.kinonews.ru/news_144490/",
+  "https://kg-portal.ru/comments/136117-staryj-ohotnik-uillem-defo-na-novom-kadre-iz-horrora-vervulf/",
+  "title:Старый охотник Уиллем Дефо на новом кадре из хоррора \"Вервульф\""
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73612/reliz_gta_vi_stal_samym_masshtabnym_v_istorii_playstation_bolee_39_mln_chelovek_na_ps5",
-  "skip:https://www.igromania.ru/news/170183/sportivnyij-serial-ted-lasso-tochno-poluchit-pyatyij-sezon/",
-  "skip:https://www.igromania.ru/news/170182/sportivnyij-serial-ted-lasso-tochno-poluchit-pyatyij-sezon/",
-  "skip:https://www.igromania.ru/news/170181/v-dead-or-alive-6-dobavili-besplatnuyu-kosmetiku-v-chest-30-letiya-serii/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever/",
-  "https://gamemag.ru/news/202271/rockstar-games-vypustila-pervoe-obnovlenie-grand-theft-auto-vi",
   "title:Rockstar Games выпустила первое обновление Grand Theft Auto VI",
   "https://kg-portal.ru/comments/135948-vozrastnaja-diskriminacija-sorvigolove-charli-koksu-otkazali-v-probah-na-dzhejmsa-bonda-hotja-on-odnogo-vozrasta-s-robertom-pattinsonom/",
   "title:Возрастная дискриминация: Сорвиголове Чарли Коксу отказали в пробах на Джеймса Бонда, хотя он одного возраста с Робертом Паттинсоном",
@@ -998,5 +992,11 @@
   "title:‘Road House 2’ Gets Release Date Ahead Of Teaser, Plus First Look At Jake Gyllenhaal’s Bloody, Shirtless Return — CCXP Brazil",
   "skip:https://www.playground.ru/misc/news/rassvet_vought_poluchil_datu_premery_i_novyj_trejler-1896814#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202433/music-of-gta-6-live-game-awards",
-  "title:Музыка из Grand Theft Auto VI прозвучит вживую на The Game Awards 2026"
+  "title:Музыка из Grand Theft Auto VI прозвучит вживую на The Game Awards 2026",
+  "skip:https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+  "skip:https://www.playground.ru/fortnite/news/fortnite_postavila_rekord_onlajna_v_19_4_mln_igrokov_i_zapustila_obnovlenie_infinite-1896797#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
+  "skip:https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+  "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73",
+  "title:Крио Архонт и битва за судьбу Тейвата — что ждёт в Genshin Impact версии 7.3"
 ]

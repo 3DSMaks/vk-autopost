@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-gets-officially-licensed-trading-cards-based-on-in-game-collectibles",
-  "skip:https://stopgame.ru/newsdata/73619/reliz_showa_american_story_pereehal_na_osen_2027_go",
-  "skip:https://gamemag.ru/news/202283/take-two-interactive-nachala-ohotu-za-pk-portami-gta-vi",
-  "https://stopgame.ru/newsdata/73626/cdpr_zaklyuchila_marketingovoe_soglashenie_s_sony_po_the_witcher_iv_i_drugoe_iz_otcheta_studii",
-  "title:CDPR заключила маркетинговое соглашение с Sony по The Witcher IV — и другое из отчёта студии",
-  "https://www.film.ru/news/svezhiy-tizer-dyuny-3-0",
   "title:Свежий тизер Дюны 3",
   "skip:https://www.igromania.ru/news/170218/sozdatel-resident-evil-2-hotel-byi-sdelat-novuyu-bezumnuyu-castlevania/",
   "skip:https://stopgame.ru/newsdata/73625/vyhod_lords_of_the_fallen_ii_sdvinuli_na_aprel_2027_goda",
@@ -998,5 +992,11 @@
   "title:Разработчики GTA 6 рассказали, почему в игре важны отношения Джейсона и Лусии",
   "skip:https://www.kinonews.ru/news_144510/",
   "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
-  "title:Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’"
+  "title:Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
+  "skip:https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+  "skip:https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+  "skip:https://gamemag.ru/news/202439/vought-rising-first-trailer",
+  "skip:https://stopgame.ru/newsdata/73771/the_elder_scrolls_vi_poluchila_vostorzhennyy_otzyv_ot_smertelno_bolnogo_fanata",
+  "https://gamemag.ru/news/202442/rocksteady-new-arkham-game-targeting-2028-release-date",
+  "title:Инсайдер: Новая игра про Бэтмена от Rocksteady Studios может выйти в 2028 году"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/",
-  "skip:https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
-  "https://kg-portal.ru/comments/136023-prikvel-golodnye-igry-rassvet-zhatvy-sobral-polmilliarda-rublej-v-rossijskom-prokate/",
-  "title:Приквел \"Голодные игры: Рассвет Жатвы\" собрал полмиллиарда рублей в российском прокате",
   "https://kg-portal.ru/comments/136006-bajkersha-rys-vspominaet-barsa-v-tizere-melodramy-po-oskolkam-tvoego-serdca/",
   "video:2026-11-29:https://kg-portal.ru/comments/136006-bajkersha-rys-vspominaet-barsa-v-tizere-melodramy-po-oskolkam-tvoego-serdca/",
   "title:Байкерша Рысь вспоминает Барса в тизере мелодрамы \"По осколкам твоего сердца\"",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/bifas-2026-winners-1237242104/",
   "title:British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List",
   "https://www.kinonews.ru/news_144509/",
-  "title:Comic Con Игромир 2026 завершился презентациями новых проектов"
+  "title:Comic Con Игромир 2026 завершился презентациями новых проектов",
+  "skip:https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+  "skip:https://gamemag.ru/news/202441/ed-boon-next-mortal-kombat-not-a-reboot",
+  "https://www.playground.ru/gta_6/news/modder_vzlomal_kameru_v_zombi_arkade_iz_gta_6_i_progulyalsya_po_eyo_ulitsam_za_dzhejsona-1897101#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Моддер взломал камеру в зомби-аркаде из GTA 6 и прогулялся по её улицам за Джейсона"
 ]

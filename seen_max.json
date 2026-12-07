@@ -1,11 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170245/geroyam-gta-6-sozdali-po-3-varianta-animatsii-dlya-kazhdogo-vzaimodejstviya-s-predmetami/",
-  "https://www.playground.ru/gta_6/news/tak_proishodyaschee_obretaet_smysl_rockstar_obyasnila_novuyu_sistemu_prestuplenij_v_gta_6-1894037#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Так происходящее обретает смысл\": Rockstar объяснила новую систему преступлений в GTA 6",
-  "skip:https://www.playground.ru/gta_6/news/bolshe_ne_bessmertnyj_igroki_gta_6_raskryli_slabost_zhutkogo_stalkera_i_prevratili_ego_v_istochnik_legkih_deneg-1894038#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
-  "https://stopgame.ru/newsdata/73637/ps_v_dekabre_amnesia_the_bunker_dragon_ball_xenoverse_2_i_tony_hawk_s_pro_skater_3_4",
-  "title:PS+ в декабре — Amnesia: The Bunker, Dragon Ball Xenoverse 2 и Tony Hawk’s Pro Skater 3 + 4",
   "skip:https://www.kinonews.ru/news_144345/",
   "https://www.film.ru/news/chelovek-pauk-poboretsya-za-zolotoy-globus",
   "title:«Человек-паук» поборется за «Золотой глобус»",
@@ -998,5 +991,12 @@
   "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру",
   "skip:https://stopgame.ru/newsdata/73781/soavtor_halo_gotov_pomoch_v_razrabotke_novoy_chasti_serii",
   "https://www.playground.ru/resident_evil_requiem/news/po_sluham_syuzhetnoe_dlc_dlya_resident_evil_requiem_planirovali_vypustit_v_kontse_2027_go-1897308#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:По слухам, сюжетное DLC для Resident Evil Requiem планировали выпустить в конце 2027-го"
+  "title:По слухам, сюжетное DLC для Resident Evil Requiem планировали выпустить в конце 2027-го",
+  "skip:https://www.igromania.ru/news/170493/v-marvels-iron-man-budet-tekstovyij-perevod-na-russkij-yazyik/",
+  "skip:https://www.playground.ru/hell_let_loose_vietnam/news/hell_let_loose_vietnam_poluchila_obnovlenie_2_0_s_kartoj_khe_sanh_i_silami_anzac-1897320#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/new_iron_man/news/stranitsa_ekshena_marvels_iron_man_poyavilas_v_steam_v_igre_budut_russkie_subtitry-1897312#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+  "skip:https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
+  "https://gamemag.ru/news/202448/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
+  "title:Продажи Grand Theft Auto VI приближаются к 60 миллионам копий, выручка превысила $5 миллиардов — аналитики"
 ]

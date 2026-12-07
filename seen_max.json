@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/11/south-park-gta-vi-outages-zombie-kenny-season-29-finale-1237233874/",
-  "skip:https://kg-portal.ru/comments/135979-vlastelin-kolec-ohota-za-gollumom-zavershenie-semok/",
-  "https://www.film.ru/news/leon-vnov-pokazhut-v-rossii",
   "title:«Леон» вновь покажут в России",
   "https://www.film.ru/news/vyshel-treyler-seriala-kamenskaya-perezagruzka",
   "title:Вышел трейлер сериала «Каменская. Перезагрузка»",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170483/film-golodnyie-igryi-rassvet-zhatvyi-sobral-pochti-milliard-rublej-v-rossijskom-prokate/",
   "skip:https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
   "https://www.playground.ru/fallout/news/novyj_rolik_hd_remastera_pervogo_fallout_pokazal_pritselnye_vystrely_i_zhestokie_smerti-1897270#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Новый ролик HD-ремастера первого Fallout показал прицельные выстрелы и жестокие смерти"
+  "title:Новый ролик HD-ремастера первого Fallout показал прицельные выстрелы и жестокие смерти",
+  "skip:https://gamemag.ru/news/202445/spyro-a-realm-beyond-pre-orders-the-game-awards-2026",
+  "https://www.playground.ru/crimson_desert/news/crimson_desert_razoshlas_tirazhom_bolee_7_millionov_kopij_po_vsemu_miru-1897292#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру"
 ]

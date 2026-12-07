@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/cifrovoy-reliz-diggera",
-  "title:Цифровой релиз Диггера",
-  "skip:https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
   "skip:https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
   "https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
   "title:Продюсер Persona 6 назвал её кульминацией работы студии",
@@ -998,5 +995,8 @@
   "https://kg-portal.ru/comments/136137-dom-u-dorogi-2-tizer/",
   "title:В тизере боевика \"Дом у дороги 2\" Джейк Джилленхол с помощью Ильи Найшуллера выходит наружу",
   "https://variety.com/2026/film/news/marvel-studios-kevin-feige-comments-ai-1236967631/",
-  "title:Marvel Studios Has ‘No Interest in AI’ Acting or Scripts but Might Use It for ‘Creative Tools,’ Says Kevin Feige: ‘We Haven’t Figured That Out’ Yet"
+  "title:Marvel Studios Has ‘No Interest in AI’ Acting or Scripts but Might Use It for ‘Creative Tools,’ Says Kevin Feige: ‘We Haven’t Figured That Out’ Yet",
+  "skip:https://gamemag.ru/news/202445/spyro-a-realm-beyond-pre-orders-the-game-awards-2026",
+  "https://www.playground.ru/crimson_desert/news/crimson_desert_razoshlas_tirazhom_bolee_7_millionov_kopij_po_vsemu_miru-1897292#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру"
 ]

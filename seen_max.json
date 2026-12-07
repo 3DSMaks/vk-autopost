@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fps/marathons-new-runner-shell-is-a-jet-propelled-robot-samurai-who-wants-to-hurt-you/",
-  "https://www.playground.ru/diablo_4/news/diablo_4_poluchit_sezon_stavki_tiraelya_1_dekabrya_s_dvojnoj_ugrozoj_zhnetsov_i_novymi_drevami_voennyh_planov-1893786#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Diablo 4 получит сезон \"Ставки Тираэля\" 1 декабря - с двойной угрозой жнецов и новыми древами военных планов",
-  "https://kg-portal.ru/comments/135964-samyj-tjazhelyj-den-nedeli-stal-rekordnym-dlja-golodnyh-igr-rassvet-zhatvy/",
   "title:Самый тяжёлый день недели стал рекордным для \"Голодных игр: Рассвет жатвы\"",
   "skip:https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
   "skip:https://kg-portal.ru/comments/135956-robert-pattinson-planiruet-zlodejstvo-vnovom-tizere-djuny-chast-tretja/",
@@ -998,5 +994,9 @@
   "skip:https://www.film.ru/news/itogi-goda-ot-kinokritikov-los-andzhelesa",
   "skip:https://www.film.ru/movies/bezymyannyy-triller-s-denzelom-vashingtonom",
   "https://deadline.com/2026/12/california-on-location-awards-2026-winners-list-1237241140/",
-  "title:‘Cliff Booth,’ ‘Fallout’ California On Location Awards 2026 Winners Revealed"
+  "title:‘Cliff Booth,’ ‘Fallout’ California On Location Awards 2026 Winners Revealed",
+  "skip:https://www.igromania.ru/news/170476/razrabotchiki-fortnite-pokazali-trejler-rezhima-s-vidom-ot-pervogo-litsa/",
+  "skip:https://stopgame.ru/newsdata/73772/ed_bun_oproverg_sluhi_ob_ocherednom_perezapuske_mortal_kombat",
+  "https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
+  "title:В честь героя «Ведьмака» Геральта из Ривии хотят назвать улицу рядом с офисом CD Projekt RED в Варшаве"
 ]

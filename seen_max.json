@@ -1,9 +1,4 @@
 [
-  "https://www.ign.com/articles/gta-6-animation-director-reveals-rockstar-made-3-animations-for-each-item-interaction",
-  "title:GTA 6 Animation Director Reveals Rockstar Made 3 Animations for Each Item Interaction",
-  "skip:https://www.kinonews.ru/news_144343/",
-  "skip:https://www.film.ru/news/tretiy-sezon-pitt-poluchil-datu-premery",
-  "skip:https://www.kinonews.ru/news_144344/",
   "skip:https://deadline.com/2026/11/south-park-gta-vi-outages-zombie-kenny-season-29-finale-1237233874/",
   "skip:https://kg-portal.ru/comments/135979-vlastelin-kolec-ohota-za-gollumom-zavershenie-semok/",
   "https://www.film.ru/news/leon-vnov-pokazhut-v-rossii",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73775/hayp_trailer_ceremonii_the_game_awards_2026",
   "skip:https://gamemag.ru/news/202443/geoff-keighleys-the-game-awards-2026-hype-trailer",
   "https://www.igromania.ru/news/170479/podrobnosti-o-spyro-a-realm-beyond-raskryil-insajder/",
-  "title:Подробности о Spyro: A Realm Beyond раскрыл инсайдер"
+  "title:Подробности о Spyro: A Realm Beyond раскрыл инсайдер",
+  "skip:https://stopgame.ru/newsdata/73778/power_rangers_battle_for_the_grid_snimayut_s_prodazhi_spustya_7_let",
+  "skip:https://www.igromania.ru/news/170483/film-golodnyie-igryi-rassvet-zhatvyi-sobral-pochti-milliard-rublej-v-rossijskom-prokate/",
+  "skip:https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+  "https://www.playground.ru/fallout/news/novyj_rolik_hd_remastera_pervogo_fallout_pokazal_pritselnye_vystrely_i_zhestokie_smerti-1897270#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Новый ролик HD-ремастера первого Fallout показал прицельные выстрелы и жестокие смерти"
 ]

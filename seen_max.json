@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144345/",
-  "https://www.film.ru/news/chelovek-pauk-poboretsya-za-zolotoy-globus",
-  "title:«Человек-паук» поборется за «Золотой глобус»",
-  "skip:https://www.kinonews.ru/news_144349/",
-  "https://www.kinonews.ru/news_144350/",
   "title:\"Дюна: Часть третья\" может стартовать в прокате хуже второй части",
   "skip:https://variety.com/2026/film/global/pirates-of-the-caribbean-secret-cinema-video-1236958835/",
   "https://kg-portal.ru/comments/135988-cheburashka-3-trejler/",
@@ -998,5 +993,10 @@
   "skip:https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
   "skip:https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
   "https://gamemag.ru/news/202448/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
-  "title:Продажи Grand Theft Auto VI приближаются к 60 миллионам копий, выручка превысила $5 миллиардов — аналитики"
+  "title:Продажи Grand Theft Auto VI приближаются к 60 миллионам копий, выручка превысила $5 миллиардов — аналитики",
+  "skip:https://www.film.ru/news/treyler-doma-u-dorogi-2",
+  "skip:https://kg-portal.ru/comments/136137-dom-u-dorogi-2-tizer/",
+  "skip:https://kg-portal.ru/comments/136139-mstiteli-doktor-dum-tizer-ciklop/",
+  "https://deadline.com/2026/12/janet-mcteer-maggie-smith-costume-harry-potter-hbo-1237240556/",
+  "title:Janet McTeer Had Cloth From Maggie Smith’s Blouse Sewn Into Her Professor McGonagall Costume For ‘Harry Potter’ Series"
 ]

@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/fatal_fury_city_of_the_wolves/news/v_fatal_fury_city_of_the_wolves_pokazali_rejnu_iz_tekken_8-1894898#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Fatal Fury: City of the Wolves показали Рейну из Tekken 8",
-  "skip:https://kg-portal.ru/comments/136026-golodnye-igry-rassvet-zhatvy-za-10-dnej-zarabotali-bolshe-chem-ballada-o-pevchih-pticah-i-zmejah-za-ves-prokat/",
-  "skip:https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/",
   "skip:https://www.kinonews.ru/news_144380/",
   "skip:https://www.kinonews.ru/news_144379/",
   "https://www.film.ru/news/trilogiya-kornetto-mozhet-byt-prodolzhena",
@@ -998,5 +994,9 @@
   "skip:https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
   "https://gamemag.ru/news/202442/rocksteady-new-arkham-game-targeting-2028-release-date",
   "video:2026-12-07:https://gamemag.ru/news/202442/rocksteady-new-arkham-game-targeting-2028-release-date",
-  "title:Инсайдер: Новая игра про Бэтмена от Rocksteady Studios может выйти в 2028 году"
+  "title:Инсайдер: Новая игра про Бэтмена от Rocksteady Studios может выйти в 2028 году",
+  "skip:https://www.igromania.ru/news/170475/hajp-trejler-the-game-awards-2026-pokazyivaet-gta-6-resident-evil-requiem-the-legend-of-zelda-i-drugie-otlichnyie-igryi-goda/",
+  "https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
+  "video:2026-12-07:https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
+  "title:В честь героя «Ведьмака» Геральта из Ривии хотят назвать улицу рядом с офисом CD Projekt RED в Варшаве"
 ]

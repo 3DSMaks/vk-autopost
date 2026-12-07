@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/svezhij_patch_dlya_gta_6_ubral_populyarnyj_bag_s_vidom_ot_pervogo_litsa_igroki_nedovolny-1895083#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
-  "skip:https://www.ign.com/articles/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts-of-the-game",
   "https://www.playground.ru/elder_scrolls_5_skyrim/news/gejmdizajner_skyrim_obyasnil_zachem_v_rpg_nuzhen_put_zlodeya_dazhe_esli_igroki_pochti_nikogda_ego_ne_vybirayut-1895082#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Геймдизайнер Skyrim объяснил, зачем в RPG нужен путь злодея, даже если игроки почти никогда его не выбирают",
   "skip:https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/treyler-doma-u-dorogi-2",
   "skip:https://kg-portal.ru/comments/136139-mstiteli-doktor-dum-tizer-ciklop/",
   "https://deadline.com/2026/12/new-the-simpsons-movie-unveils-trailer-title-1237242975/",
-  "title:New ‘Simpsons’ Movie Unveils Title, Teaser Parodying ‘Avengers: Endgame’"
+  "title:New ‘Simpsons’ Movie Unveils Title, Teaser Parodying ‘Avengers: Endgame’",
+  "skip:https://www.igromania.ru/news/170497/avtoryi-overwatch-tizeryat-kollaboratsiyu-s-fallout-v-reliznom-trejlere-6-sezona/",
+  "https://www.igromania.ru/news/170489/marathon-poluchila-kinematografichnyij-trejler-obnovleniya-simbioz/",
+  "title:Marathon получила кинематографичный трейлер обновления «Симбиоз»"
 ]

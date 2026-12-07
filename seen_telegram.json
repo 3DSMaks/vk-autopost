@@ -1,7 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136024-promoart-filma-narnija-plemjannik-charodeja/",
-  "title:Модный Аслан в озвучке Мэрил Стрип на постере \"Нарнии: Племянник чародея\"",
-  "https://www.kinonews.ru/news_144381/",
   "title:Гильермо Дель Торо рассказал о влиянии \"Блэйда 2\" на его карьеру",
   "https://www.film.ru/news/treyler-vtorogo-sezona-krasnoy-polyany",
   "title:Трейлер второго сезона Красной Поляны",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144512/",
   "skip:https://www.film.ru/news/kto-sygraet-v-seriale-voshititelnaya",
   "https://www.kinonews.ru/news_144517/",
-  "title:Дэниел Рэдклифф навестил парализованного на съемках \"Гарри Поттера\" каскадера"
+  "title:Дэниел Рэдклифф навестил парализованного на съемках \"Гарри Поттера\" каскадера",
+  "skip:https://variety.com/2026/film/global/elijah-wood-next-lord-of-the-rings-movie-gollum-psyche-1236967520/",
+  "https://www.kinonews.ru/news_144515/",
+  "title:Прогнозы стартовых сборов фильма \"Мстители: Судный день\" увеличены"
 ]

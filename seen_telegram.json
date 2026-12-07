@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
-  "https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
-  "title:Продюсер Persona 6 назвал её кульминацией работы студии",
   "https://www.film.ru/news/data-i-treyler-chetvertogo-sezona-triggera",
   "title:Дата и трейлер четвертого сезона Триггера",
   "skip:https://www.igromania.ru/news/170317/ispolnitelnitsa-pesni-run-away-with-me-iz-gta-6-gotova-stat-gejmerom-iz-za-naplyiva-fanatov/",
@@ -998,5 +995,8 @@
   "title:Marvel Studios Has ‘No Interest in AI’ Acting or Scripts but Might Use It for ‘Creative Tools,’ Says Kevin Feige: ‘We Haven’t Figured That Out’ Yet",
   "skip:https://gamemag.ru/news/202445/spyro-a-realm-beyond-pre-orders-the-game-awards-2026",
   "https://www.playground.ru/crimson_desert/news/crimson_desert_razoshlas_tirazhom_bolee_7_millionov_kopij_po_vsemu_miru-1897292#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру"
+  "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру",
+  "skip:https://gamemag.ru/news/202448/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
+  "https://www.playground.ru/new_iron_man/news/stranitsa_ekshena_marvels_iron_man_poyavilas_v_steam_v_igre_budut_russkie_subtitry-1897312#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Страница экшена Marvel's Iron Man появилась в Steam - в игре будут русские субтитры"
 ]

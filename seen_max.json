@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202299/capcom-zakryvaet-exoprimal-podderjka-shutera-s-dinozavrami-prekratitsya-v-2027-godu",
-  "skip:https://www.playground.ru/gta_6/news/aktyor_sygravshij_raulya_bautistu_v_gta_6_kupil_ps5_spetsialno_radi_igry-1893775#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73628/servery_boevika_s_dinozavrami_exoprimal_otklyuchat_v_sentyabre_2027_go",
-  "skip:https://www.ign.com/articles/raul-bautista-actor-manny-perez-playing-gta-6",
-  "skip:https://stopgame.ru/newsdata/73627/take_two_prikryla_razrabotku_project_leonida_neoficialnogo_pk_porta_gta_vi",
   "skip:https://www.pcgamer.com/games/fps/marathons-new-runner-shell-is-a-jet-propelled-robot-samurai-who-wants-to-hurt-you/",
   "https://www.playground.ru/diablo_4/news/diablo_4_poluchit_sezon_stavki_tiraelya_1_dekabrya_s_dvojnoj_ugrozoj_zhnetsov_i_novymi_drevami_voennyh_planov-1893786#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Diablo 4 получит сезон \"Ставки Тираэля\" 1 декабря - с двойной угрозой жнецов и новыми древами военных планов",
@@ -998,5 +993,10 @@
   "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/",
   "title:Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be Wh",
   "https://deadline.com/2026/12/the-gilded-age-jack-trotter-wealth-season-4-ben-ahlers-1237242160/",
-  "title:‘The Gilded Age’ Star Ben Ahlers Hopes Jack Trotter Can Represent “A New Sort Of Wealth” While Maintaining “Center We All Love Him For”"
+  "title:‘The Gilded Age’ Star Ben Ahlers Hopes Jack Trotter Can Represent “A New Sort Of Wealth” While Maintaining “Center We All Love Him For”",
+  "skip:https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317/",
+  "skip:https://www.film.ru/news/itogi-goda-ot-kinokritikov-los-andzhelesa",
+  "skip:https://www.film.ru/movies/bezymyannyy-triller-s-denzelom-vashingtonom",
+  "https://deadline.com/2026/12/california-on-location-awards-2026-winners-list-1237241140/",
+  "title:‘Cliff Booth,’ ‘Fallout’ California On Location Awards 2026 Winners Revealed"
 ]

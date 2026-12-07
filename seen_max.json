@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202314/borba-za-pk-port-gta-vi-take-two-interactive-zachistila-github",
-  "skip:https://www.ign.com/articles/ps5-workaround-weather-gta-6",
-  "skip:https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
-  "skip:https://www.igromania.ru/news/170241/bolshe-tryoh-tyisyach-repozitoriev-s-pc-portami-gta-6-zablokirovali-na-github/",
   "skip:https://www.pcgamer.com/games/visual-novel/the-latest-adult-game-in-the-muv-luv-series-has-some-woeful-ai-translation-and-players-arent-happy-about-it/",
   "https://stopgame.ru/newsdata/73644/v_gta_vi_mogli_dobavit_vozmozhnost_polzat_obustraivat_dom_hodit_v_kino_i_drugoe",
   "title:В GTA VI могли добавить возможность ползать, обустраивать дом, ходить в кино и другое",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136141-jura-borisov-poluchil-nominaciju-na-zolotoj-globus-2027/",
   "skip:https://www.kinonews.ru/news_144537/",
   "https://deadline.com/2026/12/toy-story-5-golden-globes-nominations-interview-1237243153/",
-  "title:‘Toy Story 5’ Director Kenna Harris & Producer Lindsey Collins On Golden Globe Nominations: “Jessie Deserves The Greatest Movie Ever”; ‘Toy Story 6’ P"
+  "title:‘Toy Story 5’ Director Kenna Harris & Producer Lindsey Collins On Golden Globe Nominations: “Jessie Deserves The Greatest Movie Ever”; ‘Toy Story 6’ P",
+  "skip:https://gamemag.ru/news/202451/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-ma",
+  "skip:https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+  "https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
+  "title:BlizzCon пройдёт в Калифорнии в ноябре 2028 года. В 2027-м выставки не будет"
 ]

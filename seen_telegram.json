@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/11/star-wars-starfighter-first-trailer-1237235390/",
-  "skip:https://www.film.ru/news/treyler-zvezdnyh-voyn-s-rayanom-goslingom",
-  "https://variety.com/2026/artisans/news/the-art-and-soul-of-dune-part-three-book-1236960891/",
-  "title:‘Dune: Part Three’ Art Book Offers Real Sandworm Prop, Behind-the-Scenes Secrets and More (EXCLUSIVE)",
   "skip:https://gamemag.ru/news/202361/gosling-pytaetsya-spasti-lucasfilm-v-tizere-filma-zvezdnye-voyny-zvezdnyy-istrebitel",
   "skip:https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
   "https://gamemag.ru/news/202357/gta-6-pushes-the-dualsenses-battery-life-to-its-limit-on-ps5-and-ps5-pro",
@@ -998,5 +994,9 @@
   "skip:https://www.playground.ru/persona_4_revival/news/avtory_persona_4_revival_predstavili_komandu_rassledovaniya-1897385#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202457/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breat",
   "video:2026-12-08:https://gamemag.ru/news/202457/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breat",
-  "title:Larian Studios сделает мир Divinity гораздо интерактивнее по сравнению с Baldur’s Gate 3"
+  "title:Larian Studios сделает мир Divinity гораздо интерактивнее по сравнению с Baldur’s Gate 3",
+  "skip:https://kg-portal.ru/comments/136142-simpsony-v-kino-2-tizer/",
+  "skip:https://www.film.ru/news/tizer-simpsonov-v-kino-2",
+  "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/",
+  "title:How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’"
 ]

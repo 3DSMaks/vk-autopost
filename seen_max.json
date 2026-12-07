@@ -1,11 +1,4 @@
 [
-  "https://www.playground.ru/xenoblade_chronicles_3/news/nintendo_vypustit_xenoblade_chronicles_3_dlya_switch_2_uzhe_3_dekabrya-1894053#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Nintendo выпустит Xenoblade Chronicles 3 для Switch 2 уже 3 декабря",
-  "skip:https://gamemag.ru/news/202310/playstation-plus-essential-dekabr-2026-goda",
-  "skip:https://gamemag.ru/news/202306/vsego-odin-udar-razrabotchiki-marathon-vypustili-treyler-bishopa",
-  "skip:https://www.igromania.ru/news/170246/veteran-call-of-duty-prizval-razrabotchikov-ne-idti-v-igrovuyu-industriyu/",
-  "skip:https://stopgame.ru/newsdata/73641/novyy_kompanon_i_ne_tolko_v_reviewnom_trailere_switch_2_versii_xenoblade_chronicles_3",
-  "https://www.playground.ru/witcher_3_wild_hunt/news/the_witcher_3_wild_hunt_remastered_poluchila_patch_5_02_uluchsheniya_trassirovki_luchej_balans_i_ispravleniya-1894085#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Witcher 3: Wild Hunt Remastered получила патч 5.02 - улучшения трассировки лучей, баланс и исправления",
   "skip:https://www.playground.ru/world_of_warcraft/news/blizzard_uprostila_odin_iz_samyh_utomitelnyh_endgejm_kvestov_v_world_of_warcraft_forever-1894097#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sposob_ispravit_pogodu_na_ps5_posle_patcha_rockstar-1894096#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +991,12 @@
   "skip:https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry",
   "skip:https://www.igromania.ru/news/170494/gta-6-resident-evil-pragmata-the-legend-of-zelda-finalistyi-v-nominatsii-golos-igrokov-na-tga-2026/",
   "https://www.playground.ru/assassins_creed_4_black_flag/news/assassins_creed_black_flag_resynced_poluchit_obnovlenie_1_0_9_s_ispravleniyami_bystrogo_peremescheniya_i_fotorezhima-1897351#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Assassin's Creed Black Flag Resynced получит обновление 1.0.9 с исправлениями быстрого перемещения и фоторежима"
+  "title:Assassin's Creed Black Flag Resynced получит обновление 1.0.9 с исправлениями быстрого перемещения и фоторежима",
+  "skip:https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
+  "skip:https://www.igromania.ru/news/170495/sleduyuschij-blizzcon-projdyot-tolko-v-2028-godu/",
+  "skip:https://www.ign.com/articles/blizzcon-is-skipping-2027-will-return-in-2028",
+  "skip:https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+  "skip:https://gamemag.ru/news/202444/tim-sweeney-epic-games-all-in-on-ai-fortnite-battle-pass-backlash",
+  "https://gamemag.ru/news/202447/beyond-good-and-evil-2-still-in-development-christophe-heral",
+  "title:«Мы верим в неё»: Разработчики Beyond Good & Evil 2 намерены довести игру до релиза"
 ]

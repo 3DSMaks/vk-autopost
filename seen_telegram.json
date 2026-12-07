@@ -1,13 +1,4 @@
 [
-  "https://www.playground.ru/baldurs_gate_3/news/baldurs_gate_3_poluchila_krupnoe_obnovlenie_russkoj_nejroozvuchki_3_0_0_igru_zanovo_ozvuchili_na_novoj_modeli-1895017#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Baldur's Gate 3 получила крупное обновление русской нейроозвучки 3.0.0 - игру заново озвучили на новой модели",
-  "skip:https://www.kinonews.ru/news_144383/",
-  "https://www.kinonews.ru/news_144382/",
-  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\"",
-  "https://www.playground.ru/playerunknowns_battlegrounds/news/pubg_battlegrounds_poluchit_analog_rezhima_s_bomboj_iz_counter_strike_2-1895016#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
-  "skip:https://www.kinonews.ru/news_144384/",
-  "skip:https://www.film.ru/news/pochemu-dikaprio-ne-snyalsya-v-kliffe-bute",
   "https://kg-portal.ru/comments/136024-promoart-filma-narnija-plemjannik-charodeja/",
   "title:Модный Аслан в озвучке Мэрил Стрип на постере \"Нарнии: Племянник чародея\"",
   "https://www.kinonews.ru/news_144381/",
@@ -998,5 +989,14 @@
   "https://gamemag.ru/news/202061/remeyki-klassiki-mogut-stat-vajnoy-chastyu-igrovogo-kataloga-nintendo",
   "title:Ремейки классики и новые игры одинаково важны для Nintendo",
   "https://www.igromania.ru/news/170484/menshe-10-fanatov-gta-6-proshli-chetvyortuyu-glavu-zayavili-zhurnalistyi/",
-  "title:Меньше 10% игроков GTA 6 прошли четвёртую главу, заявили журналисты"
+  "title:Меньше 10% игроков GTA 6 прошли четвёртую главу, заявили журналисты",
+  "skip:https://variety.com/2026/film/news/spider-man-beyond-spider-verse-trailer-miles-morales-1235942460/",
+  "skip:https://www.film.ru/news/osnovnoy-treyler-cheloveka-pauka-za-predelami-vselennoy",
+  "skip:https://www.kinonews.ru/news_144516/",
+  "skip:https://kg-portal.ru/comments/136125-bessmertnye-tochno-dozhdutsja-gorec-s-genri-kavillom-mozhet-ne-vyjti-v-2027-godu/",
+  "skip:https://kg-portal.ru/comments/136132-chelovekpauk-zapredelami-vselennoj-trejler/",
+  "skip:https://www.kinonews.ru/news_144512/",
+  "skip:https://www.film.ru/news/kto-sygraet-v-seriale-voshititelnaya",
+  "https://www.kinonews.ru/news_144517/",
+  "title:Дэниел Рэдклифф навестил парализованного на съемках \"Гарри Поттера\" каскадера"
 ]

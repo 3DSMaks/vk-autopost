@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144380/",
-  "skip:https://www.kinonews.ru/news_144379/",
-  "https://www.film.ru/news/trilogiya-kornetto-mozhet-byt-prodolzhena",
   "title:Трилогия Корнетто может быть продолжена",
   "skip:https://www.film.ru/news/golodnye-igry-zahvatili-prokat",
   "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170475/hajp-trejler-the-game-awards-2026-pokazyivaet-gta-6-resident-evil-requiem-the-legend-of-zelda-i-drugie-otlichnyie-igryi-goda/",
   "https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
   "video:2026-12-07:https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
-  "title:В честь героя «Ведьмака» Геральта из Ривии хотят назвать улицу рядом с офисом CD Projekt RED в Варшаве"
+  "title:В честь героя «Ведьмака» Геральта из Ривии хотят назвать улицу рядом с офисом CD Projekt RED в Варшаве",
+  "https://gamemag.ru/news/202437/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle",
+  "video:2026-12-07:https://gamemag.ru/news/202437/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle",
+  "title:Новая Halo от Activision и Methodical Games сохранит ключевые особенности классических частей серии"
 ]

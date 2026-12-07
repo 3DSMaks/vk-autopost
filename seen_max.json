@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/rockstar_games_obyasnila_otsutstvie_funktsii_povtora_missij_v_grand_theft_auto_6-1894003#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170237/razrabotchiki-gta-6-podtalkivayut-igrokov-k-uhodu-ot-prestupnosti-cherez-igrovyie-mehaniki/",
-  "skip:https://www.ign.com/articles/rockstar-explains-why-it-added-consequences-to-gta-6s-violence-and-crimes",
-  "skip:https://www.ign.com/articles/gta-6-doesnt-let-you-replay-missions-and-rockstar-says-theres-a-good-reason-for-that",
-  "skip:https://stopgame.ru/newsdata/73636/v_ea_sports_fc_27_dobavyat_ii_versiyu_umershego_kommentatora_dzhona_motsona",
   "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/",
   "title:Deceased BBC football commentator resurrected with AI for EA Sports FC: The family says it's a 'touching tribute' but some fans call it 'gross' and 'b",
   "skip:https://www.playground.ru/mouse_pi_for_hire/news/pervoe_dopolnenie_dlya_mouse_p_i_for_hire_predstavyat_uzhe_na_sleduyuschej_nedele-1894000#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/halo_combat_evolved/news/odin_iz_sozdatelej_halo_predlozhil_pomosch_novoj_studii_kotoraya_zajmyotsya_buduschim_serii-1897219#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
   "https://www.playground.ru/resident_evil_2/news/v_remejke_resident_evil_2_mogli_poyavitsya_fiksirovannaya_kamera_i_vozmozhnost_dobivat_zombi-1897225#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В ремейке Resident Evil 2 могли появиться фиксированная камера и возможность добивать зомби"
+  "title:В ремейке Resident Evil 2 могли появиться фиксированная камера и возможность добивать зомби",
+  "skip:https://www.kinonews.ru/news_144518/",
+  "skip:https://www.film.ru/news/osnovnoy-treyler-cheloveka-pauka-za-predelami-vselennoy",
+  "skip:https://variety.com/2026/film/global/elijah-wood-next-lord-of-the-rings-movie-gollum-psyche-1236967520/",
+  "https://www.kinonews.ru/news_144515/",
+  "title:Прогнозы стартовых сборов фильма \"Мстители: Судный день\" увеличены"
 ]

@@ -1,9 +1,4 @@
 [
-  "title:Завершились съемки Охоты на Голлума",
-  "skip:https://www.igromania.ru/news/170242/ne-hochesh-obosnuj-v-ubisoft-yakobyi-trebuyut-argumentirovat-otkaz-ot-ispolzovaniya-generativnogo-ii/",
-  "skip:https://www.playground.ru/misc/news/ubisoft_po_sluham_trebuet_ot_svoih_razrabotchikov_podrobno_obyasnyat_otkaz_ot_ispolzovaniya_generativnogo_ii-1894006#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170240/vedmak-4-vyijdet-odnovremenno-na-ps5-xbox-series-i-pc-rasskazali-v-studii/",
-  "skip:https://www.playground.ru/misc/news/lionsgate_ne_sobiraetsya_snimat_spin_offy_golodnyh_igr_bez_knizhnogo_pervoistochnika-1894005#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/rockstar_games_obyasnila_otsutstvie_funktsii_povtora_missij_v_grand_theft_auto_6-1894003#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170237/razrabotchiki-gta-6-podtalkivayut-igrokov-k-uhodu-ot-prestupnosti-cherez-igrovyie-mehaniki/",
   "skip:https://www.ign.com/articles/rockstar-explains-why-it-added-consequences-to-gta-6s-violence-and-crimes",
@@ -998,5 +993,10 @@
   "skip:https://kg-portal.ru/comments/136132-chelovekpauk-zapredelami-vselennoj-trejler/",
   "skip:https://www.kinonews.ru/news_144512/",
   "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-1237242402/",
-  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer: Miles Morales Returns In Animated Threequel"
+  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer: Miles Morales Returns In Animated Threequel",
+  "skip:https://www.igromania.ru/news/170485/veteran-halo-gotov-pomoch-methodical-games-v-sozdanii-novoj-igryi/",
+  "skip:https://www.playground.ru/halo_combat_evolved/news/odin_iz_sozdatelej_halo_predlozhil_pomosch_novoj_studii_kotoraya_zajmyotsya_buduschim_serii-1897219#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+  "https://www.playground.ru/resident_evil_2/news/v_remejke_resident_evil_2_mogli_poyavitsya_fiksirovannaya_kamera_i_vozmozhnost_dobivat_zombi-1897225#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В ремейке Resident Evil 2 могли появиться фиксированная камера и возможность добивать зомби"
 ]

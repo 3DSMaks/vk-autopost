@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-  "skip:https://gamemag.ru/news/202344/ubisoft-wants-rayman-to-become-the-next-global-transmedia-game-character",
-  "https://www.playground.ru/misc/news/semki_seriala_assassins_creed_ot_netflix_ofitsialno_zavershilis_raskryty_istoricheskie_lokatsii_v_shou-1895006#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Съемки сериала Assassin's Creed от Netflix официально завершились - раскрыты исторические локации в шоу",
   "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
   "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170478/fanatyi-mortal-kombat-v-zameshatelstve-posle-novyih-vyiskazyivanij-tvorcheskogo-direktora-netherrealm/",
   "skip:https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
   "https://www.playground.ru/tom_clancys_splinter_cell/news/insajder_nameknul_na_skoruyu_prezentatsiyu_pervogo_trejlera_remejka_splinter_cell-1897167#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Инсайдер намекнул на скорую презентацию первого трейлера ремейка Splinter Cell"
+  "title:Инсайдер намекнул на скорую презентацию первого трейлера ремейка Splinter Cell",
+  "skip:https://www.igromania.ru/news/170481/multfilm-chelovek-pauk-za-predelami-vselennoj-poluchil-pervyij-trejler/",
+  "https://www.igromania.ru/news/170476/razrabotchiki-fortnite-pokazali-trejler-rezhima-s-vidom-ot-pervogo-litsa/",
+  "title:Разработчики Fortnite показали трейлер режима с видом от первого лица"
 ]

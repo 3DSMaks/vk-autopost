@@ -1,10 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73680/red_dead_redemption_2_ustanovila_rekord_onlayna_v_steam_na_fone_vyhoda_gta_vi",
-  "title:Red Dead Redemption 2 установила рекорд онлайна в Steam на фоне выхода GTA VI",
-  "https://www.kinonews.ru/news_144403/",
-  "title:Звезда \"Чужестранки\" Сэм Юэн сыграет одного из последних жителей Лихолесья",
-  "skip:https://stopgame.ru/newsdata/73681/saundtrek_gta_vi_vozglavil_chart_billboard_200_i_ustanovil_istoricheskiy_rekord",
-  "https://stopgame.ru/newsdata/73682/proizvodstvo_the_elder_scrolls_vi_idet_po_planu_zaveril_todd_govard",
   "title:Производство The Elder Scrolls VI идёт по плану, заверил Тодд Говард",
   "skip:https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
   "https://deadline.com/2026/11/dune-part-three-world-premiere-postponed-weather-1237235610/",
@@ -998,5 +992,11 @@
   "https://www.film.ru/news/klara-i-solnce-poyavilsya-v-seti",
   "title:Клара и Солнце появился в Сети",
   "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night",
-  "title:GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song"
+  "title:GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
+  "skip:https://www.kinonews.ru/news_144547/",
+  "skip:https://www.kinonews.ru/news_144544/",
+  "skip:https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna",
+  "skip:https://www.film.ru/news/devid-harbor-v-novom-horrore-ot-sozdatelya-obsessii",
+  "https://deadline.com/2026/12/harrison-ford-retiring-acting-1237243936/",
+  "title:Harrison Ford On Leaving Acting: “When I’m Gone, I’ll Be Retired”"
 ]

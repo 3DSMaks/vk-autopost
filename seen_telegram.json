@@ -1,10 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-  "https://www.playground.ru/world_of_warcraft/news/holli_longdejl_pokinula_post_ispolnitelnogo_prodyusera_wow_radi_razvitiya_vselennyh_blizzard-1895233#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Холли Лонгдейл покинула пост исполнительного продюсера WoW ради развития вселенных Blizzard",
-  "skip:https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-  "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
-  "title:The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
   "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
   "title:Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
   "skip:https://www.kinonews.ru/news_144405/",
@@ -998,5 +992,11 @@
   "skip:https://stopgame.ru/newsdata/73798/esche_odin_proval_veteranov_blizzard_studiya_bonfire_zakryvaetsya_posle_reliza_arkheron",
   "skip:https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
   "https://www.playground.ru/fallout_shelter/news/prime_video_pokazala_trejler_realiti_shou_fallout_shelter_the_experiment_s_prizom_v_million_dollarov-1897641#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Prime Video показала трейлер реалити-шоу Fallout Shelter: The Experiment с призом в миллион долларов"
+  "title:Prime Video показала трейлер реалити-шоу Fallout Shelter: The Experiment с призом в миллион долларов",
+  "skip:https://www.playground.ru/warhammer_40000_rogue_trader/news/dlya_warhammer_40_000_rogue_trader_vyshlo_poslednee_dopolnenie_processional_of_the_damned-1897643#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
+  "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
+  "skip:https://stopgame.ru/newsdata/73797/draki_tyuning_i_drugoe_v_8_minutnom_geympleynom_trailere_ananta",
+  "https://www.igromania.ru/news/170522/v-warhammer-40000-space-marine-2-podpravili-balans-oruzhiya-v-pve-i-dorabotali-avangard/",
+  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»"
 ]

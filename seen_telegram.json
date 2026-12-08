@@ -1,9 +1,4 @@
 [
-  "https://gamemag.ru/news/202357/gta-6-pushes-the-dualsenses-battery-life-to-its-limit-on-ps5-and-ps5-pro",
-  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense",
-  "skip:https://www.kinonews.ru/news_144401/",
-  "skip:https://kg-portal.ru/comments/136038-pervyj-trejler-kosmoopery-zvezdnye-vojny-starfajter/",
-  "skip:https://kg-portal.ru/comments/136034-promoart-filma-vlastelin-kolec-ohota-za-gollumom/",
   "https://variety.com/2026/film/festivals/naomi-watts-sam-worthington-george-miller-tropfest-2027-jury-1236960663/",
   "title:Naomi Watts, Sam Worthington and George Miller Join Rose Byrne on Australia’s Tropfest 2027 Jury (EXCLUSIVE)",
   "skip:https://stopgame.ru/newsdata/73679/otkrylos_golosovanie_v_kategorii_golos_igrokov_na_the_game_awards_2026",
@@ -998,5 +993,10 @@
   "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/",
   "title:How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’",
   "https://www.film.ru/news/data-reliza-oruzheynogo-barona-v-rf",
-  "title:Дата релиза Оружейного барона в РФ"
+  "title:Дата релиза Оружейного барона в РФ",
+  "skip:https://www.playground.ru/misc/news/dzho_russo_razveyal_sluhi_ob_uchastii_killiana_myorfi_v_roli_doktora_duma_v_mstitelyah_sudnyj_den-1897409#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
+  "https://gamemag.ru/news/202452/the-game-awards-2026-players-voice-round-3-final",
+  "video:2026-12-08:https://gamemag.ru/news/202452/the-game-awards-2026-players-voice-round-3-final",
+  "title:Сразу две игры Capcom вышли в финал народного голосования The Game Awards 2026"
 ]

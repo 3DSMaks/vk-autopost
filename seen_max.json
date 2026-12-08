@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170272/v-xbox-poobeschali-aktivnee-privyazyivat-svoj-brend-k-igram-na-fone-kritiki-i-sravnenij-s-playstation/",
-  "skip:https://gamemag.ru/news/202327/ot-call-of-duty-do-diablo-i-the-elder-scrolls-microsoft-nachnet-aktivnee-prodvigat-xbox-svoimi",
-  "skip:https://gamemag.ru/news/202320/disney-podtverdila-vyhod-filma-avatar-4",
-  "https://gamemag.ru/news/202321/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement",
-  "title:«Не оставим за бортом»: Разработчики «Ведьмака 4» успокоили фанатов Xbox после объявления о партнёрстве с Sony",
   "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/dlya_warhammer_40_000_dawn_of_war_iv_vypustili_besplatnyj_redaktor_armij_svoi_raskraski_mozhno_perenesti_v_polnuyu_igru-1894306#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73652/warhammer_40_000_dawn_of_war_iv_poluchila_demo_s_pokraskoy_yunitov",
   "https://www.igromania.ru/news/170264/sozdateli-alien-isolation-2-pokazali-gejmplejnyie-kadryi-horrora-v-novom-intervyu/",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
   "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
   "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
-  "title:Геймплей Until Dawn 2 покажут 12 декабря"
+  "title:Геймплей Until Dawn 2 покажут 12 декабря",
+  "skip:https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+  "skip:https://stopgame.ru/newsdata/73799/v_set_popali_screenshots_iz_otmenennoy_versii_remeyka_star_wars_knights_of_the_old_republic",
+  "skip:https://stopgame.ru/newsdata/73798/esche_odin_proval_veteranov_blizzard_studiya_bonfire_zakryvaetsya_posle_reliza_arkheron",
+  "https://www.playground.ru/ghost_of_tsushima/news/pervyj_trejler_anime_ghost_of_tsushima_legends_pokazal_demonov_i_srazheniya_s_mongolami-1897698#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Первый трейлер аниме Ghost of Tsushima: Legends показал демонов и сражения с монголами"
 ]

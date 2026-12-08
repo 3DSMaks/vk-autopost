@@ -1,7 +1,4 @@
 [
-  "title:Для The Witcher 3: Wild Hunt анонсировали кроссплатформенную поддержку модов",
-  "skip:https://stopgame.ru/newsdata/73654/saber_vypustila_poslednee_obnovlenie_kontenta_dlya_space_marine_ii_v_2026_godu",
-  "skip:https://stopgame.ru/newsdata/73653/v_dekabre_sostoitsya_reliz_polnogo_izdaniya_cronos_the_new_dawn",
   "skip:https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
   "skip:https://gamemag.ru/news/202325/anonsirovano-polnoe-izdanie-cronos-the-new-dawn",
   "skip:https://stopgame.ru/newsdata/73650/v_hitman_navedalsya_bavma_iz_007_first_light",
@@ -998,5 +995,8 @@
   "title:Для GTA 6 вышло свежее обновление, которое решает проблемы с продвижением в некоторых миссиях",
   "skip:https://www.playground.ru/gta_6/news/po_dannym_analitikov_tolko_za_minuvshie_vyhodnye_bylo_prodano_1_million_kopij_gta_6-1897581#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170528/dlya-cyberpunk-2077-vyipustili-obnovlenie-s-izmeneniem-legendarnogo-oruzhiya/",
-  "title:Для Cyberpunk 2077 выпустили обновление с изменением культового оружия"
+  "title:Для Cyberpunk 2077 выпустили обновление с изменением культового оружия",
+  "skip:https://stopgame.ru/newsdata/73794/svezhiy_patch_dlya_gta_vi_pochinil_avtosohraneniya_i_bagi_v_missiyah",
+  "https://www.igromania.ru/news/170522/v-warhammer-40000-space-marine-2-podpravili-balans-oruzhiya-v-pve-i-dorabotali-avangard/",
+  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»"
 ]

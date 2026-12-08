@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/cyberpunk_2077/news/fanaty_prosyat_cdpr_vypustit_vtoroe_dopolnenie_dlya_cyberpunk_2077_iz_za_eyo_neprekraschayuschegosya_uspeha-1895364#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/cyberpunk_2077/news/veduschij_dizajner_cyberpunk_2077_obyasnil_zachem_prevratil_finalnyj_kvest_phantom_liberty_v_horror-1895360#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор",
-  "skip:https://www.playground.ru/misc/news/rezhissyor_mstitelej_sudnyj_den_poobeschal_shokiruyuschee_nachalo_filma_s_maksimalno_vysokimi_stavkami-1895366#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202367/developers-of-star-wars-eclipse-reportedly-being-laid-off",
   "title:Quantic Dream начала увольнять разработчиков Star Wars Eclipse",
   "https://www.igromania.ru/news/170345/gejmeryi-uvideli-namyok-na-sikvel-la-noire-v-titrah-gta-6/",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202062/stranger-than-heaven-ot-avtorov-yakuza-aktivno-privlekaet-novuyu-auditoriyusega-dovolna",
   "skip:https://www.igromania.ru/news/170536/ekshen-stranger-than-heaven-sozdatelej-yakuza-ushyol-na-zoloto-chtobyi-vyijti-15-yanvarya/",
   "https://www.playground.ru/gta_6/news/grand_theft_auto_6_stala_igroj_goda_po_versii_gamespot-1897767#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Grand Theft Auto 6 стала игрой года по версии GameSpot"
+  "title:Grand Theft Auto 6 стала игрой года по версии GameSpot",
+  "skip:https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
+  "skip:https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
+  "https://www.kinonews.ru/news_144556/",
+  "title:Конг стал угрозой для Годзиллы в трейлере \"Годзилла и Конг: Супернова\""
 ]

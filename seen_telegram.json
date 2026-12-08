@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73679/otkrylos_golosovanie_v_kategorii_golos_igrokov_na_the_game_awards_2026",
-  "skip:https://gamemag.ru/news/202363/golosovanie-nachalos-organizatory-the-game-awards-2026-predlojili-igrokam-vybrat-luchshuyu-igru-goda",
-  "skip:https://stopgame.ru/newsdata/73678/sluh_ubisoft_otmenila_remeyk_odnoy_iz_assassin_s_creed",
-  "skip:https://gamemag.ru/news/202362/raznoobrazie-posporilo-s-balansom-pervye-ocenki-warhammer-40000-dawn-of-war-iv",
-  "skip:https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
   "skip:https://www.igromania.ru/news/170322/onlajn-warhammer-40000-dawn-of-war-iv-v-steam-uzhe-prevyisil-rekordnyie-37-tyisyach-igrokov/",
   "skip:https://www.igromania.ru/news/170321/strategiyu-warhammer-40000-dawn-of-war-iv-otsenili-v-srednem-na-8-iz-10-igra-vyishla-dlya-vladeltsev-dorogo-izdaniya/",
   "skip:https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
@@ -998,5 +993,10 @@
   "video:2026-12-08:https://gamemag.ru/news/202452/the-game-awards-2026-players-voice-round-3-final",
   "title:Сразу две игры Capcom вышли в финал народного голосования The Game Awards 2026",
   "https://gamemag.ru/news/202458/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says",
-  "title:Сложно, но возможно: Atlus может взяться за создание ремейков Persona и Persona 2"
+  "title:Сложно, но возможно: Atlus может взяться за создание ремейков Persona и Persona 2",
+  "skip:https://www.igromania.ru/news/170498/v-ekshen-valor-mortis-sozdatelej-ghostrunner-dobavyat-novuyu-igru-v-obnovlenii-10-dekabrya/",
+  "skip:https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru",
+  "https://gamemag.ru/news/202454/xbox-announces-two-new-ways-to-create-and-sign-into-accounts",
+  "video:2026-12-08:https://gamemag.ru/news/202454/xbox-announces-two-new-ways-to-create-and-sign-into-accounts",
+  "title:Аша Шарма упростила регистрацию в экосистеме Xbox и Minecraft"
 ]

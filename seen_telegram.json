@@ -1,8 +1,4 @@
 [
-  "title:Уиллем Дефо возглавит жюри Берлинале-2027",
-  "skip:https://gamemag.ru/news/202368/od-kojima-too-scary-diapers",
-  "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/warhammer_40_000_dawn_of_war_4_poluchila_ochen_polozhitelnye_otzyvy_v_steam_posle_zapuska_rannego_dostupa-1895357#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170348/v-kompanii-razrabotchikov-eve-online-provodyat-sokrascheniya/",
   "skip:https://www.playground.ru/cyberpunk_2077/news/fanaty_prosyat_cdpr_vypustit_vtoroe_dopolnenie_dlya_cyberpunk_2077_iz_za_eyo_neprekraschayuschegosya_uspeha-1895364#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/cyberpunk_2077/news/veduschij_dizajner_cyberpunk_2077_obyasnil_zachem_prevratil_finalnyj_kvest_phantom_liberty_v_horror-1895360#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор",
@@ -998,5 +994,9 @@
   "title:Helldivers II: апдейт с нападением автоматонов и коллаборация с «Дюной»",
   "skip:https://gamemag.ru/news/202474/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-rest",
   "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-  "title:Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'"
+  "title:Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+  "skip:https://gamemag.ru/news/202062/stranger-than-heaven-ot-avtorov-yakuza-aktivno-privlekaet-novuyu-auditoriyusega-dovolna",
+  "skip:https://www.igromania.ru/news/170536/ekshen-stranger-than-heaven-sozdatelej-yakuza-ushyol-na-zoloto-chtobyi-vyijti-15-yanvarya/",
+  "https://www.playground.ru/gta_6/news/grand_theft_auto_6_stala_igroj_goda_po_versii_gamespot-1897767#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Grand Theft Auto 6 стала игрой года по версии GameSpot"
 ]

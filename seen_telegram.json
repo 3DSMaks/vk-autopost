@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73684/dlya_phantom_blade_zero_anonsirovali_novyy_geympleynyy_kontent",
-  "https://www.playground.ru/gta_6/news/karta_gta_6_mozhet_rasshiritsya_posle_reliza_rockstar_zaranee_ostavila_mesto_dlya_novyh_territorij-1895333#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Карта GTA 6 может расшириться после релиза - Rockstar заранее оставила место для новых территорий",
-  "skip:https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
   "skip:https://www.igromania.ru/news/170339/pokazali-pervyie-kadryi-filma-voltron-so-zvezdoj-vedmaka-i-cheloveka-iz-stali-genri-kavillom/",
   "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
   "title:GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
@@ -998,5 +994,9 @@
   "skip:https://www.film.ru/news/treyler-godzilla-i-kong-sverhnovaya",
   "skip:https://www.film.ru/news/nekrolog-frenka-millera",
   "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-record-1237244519/",
-  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer Sets All-Time Record For Animated Pic With 272M+ Views In First 24-Hours"
+  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer Sets All-Time Record For Animated Pic With 272M+ Views In First 24-Hours",
+  "skip:https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+  "skip:https://stopgame.ru/newsdata/73808/patch_251_dlya_cyberpunk_2077_uluchshaet_podderzhku_modifikaciy_i_ne_tolko",
+  "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
+  "title:Геймплей Until Dawn 2 покажут 12 декабря"
 ]

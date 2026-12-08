@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
-  "skip:https://gamemag.ru/news/202325/anonsirovano-polnoe-izdanie-cronos-the-new-dawn",
-  "skip:https://stopgame.ru/newsdata/73650/v_hitman_navedalsya_bavma_iz_007_first_light",
-  "https://www.playground.ru/gta_6/news/fiziku_vozhdeniya_gta_6_pomogal_sozdavat_uchastnik_gran_turismo_world_series_on_rabotal_v_rockstar_tri_s_polovinoj_goda-1894244#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Физику вождения GTA 6 помогал создавать участник Gran Turismo World Series - он работал в Rockstar три с половиной года",
   "skip:https://www.kinonews.ru/news_144341/",
   "skip:https://www.film.ru/news/fincher-ispolzoval-iskusstvennyy-intellekt-v-kliffe-bute",
   "skip:https://deadline.com/2026/11/gerald-r-molen-dies-schindlers-list-producer-1237234182/",
@@ -998,5 +993,10 @@
   "title:Для Cyberpunk 2077 выпустили обновление с изменением культового оружия",
   "skip:https://stopgame.ru/newsdata/73794/svezhiy_patch_dlya_gta_vi_pochinil_avtosohraneniya_i_bagi_v_missiyah",
   "https://www.igromania.ru/news/170522/v-warhammer-40000-space-marine-2-podpravili-balans-oruzhiya-v-pve-i-dorabotali-avangard/",
-  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»"
+  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»",
+  "skip:https://www.kinonews.ru/news_144547/",
+  "skip:https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna",
+  "skip:https://kg-portal.ru/comments/136142-simpsony-v-kino-2-tizer/",
+  "https://deadline.com/2026/12/harry-potter-showrunners-respond-chris-columbus-hbo-1237234023/",
+  "title:‘Harry Potter’ Chiefs Respond To Chris Columbus’ “What’s The Point?” Question About HBO Series: “A Good Story Is Always Worth A Retell”"
 ]

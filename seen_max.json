@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/gta_6_vossozdala_neobychnye_fioletovye_fonari_kotorymi_osvescheny_ulitsy_nekotoryh_gorodov_floridy-1894102#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-weird-purple-streetlights-because-actual-florida-screwed-up-its-streetlights/",
-  "https://www.igromania.ru/news/170244/glava-razrabotki-fable-rasskazal-ob-ozvuchke-istochnikah-vdohnoveniya-i-umenshenii-masshtabov-igryi/",
   "title:Глава разработки Fable рассказал об озвучке, источниках вдохновения и уменьшении масштабов игры",
   "https://www.igromania.ru/news/170252/gta-6-pokazala-otlichnyij-start-na-evropejskih-ryinkah-i-privela-k-sokrascheniyu-igrokov-call-of-duty-fortnite-i-drugih-igr/",
   "title:GTA 6 показала отличный старт на европейских рынках и привела к сокращению игроков Call of Duty, Fortnite и других игр",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144542/",
   "title:Фильм \"Дюна: Часть третья\" проигнорировали в номинациях \"Золотого глобуса 2027\"",
   "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/",
-  "title:How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’"
+  "title:How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’",
+  "skip:https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
+  "https://gamemag.ru/news/202457/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breat",
+  "title:Larian Studios сделает мир Divinity гораздо интерактивнее по сравнению с Baldur’s Gate 3"
 ]

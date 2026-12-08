@@ -1,10 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170322/onlajn-warhammer-40000-dawn-of-war-iv-v-steam-uzhe-prevyisil-rekordnyie-37-tyisyach-igrokov/",
-  "skip:https://www.igromania.ru/news/170321/strategiyu-warhammer-40000-dawn-of-war-iv-otsenili-v-srednem-na-8-iz-10-igra-vyishla-dlya-vladeltsev-dorogo-izdaniya/",
-  "skip:https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
-  "skip:https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
-  "skip:https://stopgame.ru/newsdata/73673/dlya_jurassic_world_evolution_3_anonsirovali_novoe_dopolnenie",
-  "skip:https://www.igromania.ru/news/170319/sozdateli-jurassic-world-evolution-3-anonsirovali-novoe-dopolnenie-o-pomoschi-dinozavram/",
   "skip:https://gamemag.ru/news/202354/insider-gaming-ubisoft-otmenila-novyy-remeyk-assassins-creed",
   "skip:https://www.igromania.ru/news/170310/skrinshotyi-konkurenta-gta-last-sentinel-utekli-v-set/",
   "https://stopgame.ru/newsdata/73680/red_dead_redemption_2_ustanovila_rekord_onlayna_v_steam_na_fone_vyhoda_gta_vi",
@@ -998,5 +992,11 @@
   "skip:https://stopgame.ru/newsdata/73785/v_valor_mortis_skoro_vvedut_novuyu_igru",
   "https://gamemag.ru/news/202454/xbox-announces-two-new-ways-to-create-and-sign-into-accounts",
   "video:2026-12-08:https://gamemag.ru/news/202454/xbox-announces-two-new-ways-to-create-and-sign-into-accounts",
-  "title:Аша Шарма упростила регистрацию в экосистеме Xbox и Minecraft"
+  "title:Аша Шарма упростила регистрацию в экосистеме Xbox и Minecraft",
+  "skip:https://www.kinonews.ru/news_144545/",
+  "skip:https://deadline.com/2026/12/chris-hemsworth-pivotal-speech-avengers-doomsday-1237243797/",
+  "skip:https://www.film.ru/news/ocherednoy-tizer-doktora-duma",
+  "skip:https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450/",
+  "https://www.film.ru/news/klara-i-solnce-poyavilsya-v-seti",
+  "title:Клара и Солнце появился в Сети"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73656/sistemnye_trebovaniya_exodus",
-  "skip:https://www.igromania.ru/news/170270/dlya-exodus-duhovnogo-naslednika-mass-effect-ukazali-minimalnyie-i-drugie-sistemnyie-trebovaniya/",
-  "https://www.playground.ru/gta_6/news/gta_6_razryazhaet_gejmpad_dualsense_vdvoe_bystree_obychnyh_igr_testy_pokazali_menshe_4_chasov_raboty_na_versii_edge-1894329#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA 6 разряжает геймпад DualSense вдвое быстрее обычных игр - тесты показали меньше 4 часов работы на версии Edge",
   "skip:https://gamemag.ru/news/202330/call-of-duty-stala-glavnoy-jertvoy-reliza-gta-vi",
   "https://www.playground.ru/fable_2026/news/razrabotchiki_fable_4_prodemonstrirovali_sistemu_nedvizhimosti_na_primere_osobnyaka_dlya_bogachej-1894349#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Разработчики Fable 4 продемонстрировали систему недвижимости на примере особняка для богачей",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202465/barak-obama-zaymetsya-ekranizaciey-provalnoy-igry-south-of-midnight",
   "skip:https://stopgame.ru/newsdata/73808/patch_251_dlya_cyberpunk_2077_uluchshaet_podderzhku_modifikaciy_i_ne_tolko",
   "https://www.playground.ru/witcher/news/cd_projekt_red_sosredotochitsya_na_remejke_pervogo_vedmaka_posle_reliza_the_witcher_4_ispolzuya_ego_tehnologii-1897762#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CD Projekt RED сосредоточится на ремейке первого \"Ведьмака\" после релиза The Witcher 4, используя его технологии"
+  "title:CD Projekt RED сосредоточится на ремейке первого \"Ведьмака\" после релиза The Witcher 4, используя его технологии",
+  "skip:https://www.kinonews.ru/news_144556/",
+  "skip:https://kg-portal.ru/comments/136156-godzilla-i-kong-sverhnovaja-tizertrejler/",
+  "https://kg-portal.ru/comments/136158-hudozhnik-trejler/",
+  "title:Создатели \"Джона Уика\" и \"Заложницы\" показывают в трейлере экшена \"Художник\" очередной боевик с главной героиней"
 ]

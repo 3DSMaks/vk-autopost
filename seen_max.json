@@ -1,12 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/gerald-r-molen-dead-schindlers-list-producer-1236959200/",
-  "skip:https://kg-portal.ru/comments/135996-zvezda-skalolaz-2-budet-rassledovat-ubijstvo-v-zasnezhennoj-glushi/",
-  "https://www.film.ru/news/scenariy-shan-chi-2-v-razrabotke",
-  "title:Сценарий Шан-Чи 2 в разработке",
-  "https://www.film.ru/news/avatar-4-ostaetsya-v-rabote",
-  "title:Аватар 4 остается в работе",
-  "https://kg-portal.ru/comments/135997-mstiteli-doktor-dum-tizer-trejlera/",
-  "title:Магнето пытается сорвать маску с главного злодея в тизере \"Мстителей: Доктор Дум\"",
   "skip:https://www.igromania.ru/news/170272/v-xbox-poobeschali-aktivnee-privyazyivat-svoj-brend-k-igram-na-fone-kritiki-i-sravnenij-s-playstation/",
   "skip:https://gamemag.ru/news/202327/ot-call-of-duty-do-diablo-i-the-elder-scrolls-microsoft-nachnet-aktivnee-prodvigat-xbox-svoimi",
   "skip:https://gamemag.ru/news/202320/disney-podtverdila-vyhod-filma-avatar-4",
@@ -998,5 +990,13 @@
   "title:‘Harry Potter’ Chiefs Respond To Chris Columbus’ “What’s The Point?” Question About HBO Series: “A Good Story Is Always Worth A Retell”",
   "skip:https://www.kinonews.ru/news_144545/",
   "https://www.kinonews.ru/news_144550/",
-  "title:Дэвид Коренсвет ничего не знает о будущем Супермена"
+  "title:Дэвид Коренсвет ничего не знает о будущем Супермена",
+  "skip:https://www.igromania.ru/news/170533/garri-potter-i-filosofskij-kamen-poluchil-finalnyij-trejler-s-pivzom-trollem-i-pushkom/",
+  "skip:https://gamemag.ru/news/202463/rojdestvo-v-hogvartse-finalnyy-treyler-seriala-garri-potter-i-filosofskiy-kamen",
+  "skip:https://www.playground.ru/misc/news/hbo_vypustila_finalnyj_trejler_garri_pottera_pokazali_pivza_pushka_i_novye_stseny_v_hogvartse-1897672#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73804/owlcat_vypustila_poslednee_dopolnenie_dlya_warhammer_40_000_rogue_trader",
+  "skip:https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
+  "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
+  "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
+  "title:Геймплей Until Dawn 2 покажут 12 декабря"
 ]

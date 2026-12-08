@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170262/zloveschie-lesa-i-styopka-rastryopka-vyishel-pervyij-tizer-novogo-seriala-sonnental-sozdatelej-tmyi/",
-  "skip:https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
   "https://www.playground.ru/assassins_creed_4_black_flag/news/ubisoft_zapustila_ohotu_za_sokrovischami_po_motivam_assassins_creed_black_flag_resynced_priz_otsenivaetsya_v_500_tysyach-1894304#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ubisoft запустила охоту за сокровищами по мотивам Assassin's Creed Black Flag Resynced - приз оценивается в $500 тысяч",
   "skip:https://kg-portal.ru/comments/136001-devid-fincher-pozhalovalsja-na-vozrastnuju-smenu-prioritetov-ustalost-studijnuju-sistemu-i-netflix/",
@@ -998,5 +996,7 @@
   "skip:https://www.film.ru/news/nekrolog-frenka-millera",
   "skip:https://www.kinonews.ru/news_144548/",
   "https://www.film.ru/news/finalnyy-treyler-garri-pottera",
-  "title:Финальный трейлер Гарри Поттера"
+  "title:Финальный трейлер Гарри Поттера",
+  "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-record-1237244519/",
+  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer Sets All-Time Record For Animated Pic With 272M+ Views In First 24 Hours"
 ]

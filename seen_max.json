@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/dlya_warhammer_40_000_dawn_of_war_iv_vypustili_besplatnyj_redaktor_armij_svoi_raskraski_mozhno_perenesti_v_polnuyu_igru-1894306#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73652/warhammer_40_000_dawn_of_war_iv_poluchila_demo_s_pokraskoy_yunitov",
-  "https://www.igromania.ru/news/170264/sozdateli-alien-isolation-2-pokazali-gejmplejnyie-kadryi-horrora-v-novom-intervyu/",
-  "title:Создатели Alien: Isolation 2 показали геймплейные кадры хоррора в новом интервью",
-  "https://www.film.ru/news/tizer-solnechnoy-doliny-ot-sozdateley-tmy",
   "title:Тизер Солнечной долины от создателей Тьмы",
   "https://www.igromania.ru/news/170266/igru-o-zheleznom-cheloveke-ea-mogut-pokazat-na-the-game-awards-studiya-razrabotchikov-obnovila-sajt/",
   "title:Игру о Железном человеке EA могут показать на The Game Awards — студия разработчиков обновила сайт",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73799/v_set_popali_screenshots_iz_otmenennoy_versii_remeyka_star_wars_knights_of_the_old_republic",
   "skip:https://stopgame.ru/newsdata/73798/esche_odin_proval_veteranov_blizzard_studiya_bonfire_zakryvaetsya_posle_reliza_arkheron",
   "https://www.playground.ru/ghost_of_tsushima/news/pervyj_trejler_anime_ghost_of_tsushima_legends_pokazal_demonov_i_srazheniya_s_mongolami-1897698#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Первый трейлер аниме Ghost of Tsushima: Legends показал демонов и сражения с монголами"
+  "title:Первый трейлер аниме Ghost of Tsushima: Legends показал демонов и сражения с монголами",
+  "skip:https://www.playground.ru/guild_wars_2/news/arenanet_dobavila_v_guild_wars_2_zal_monumentov_s_nagradami_dlya_guild_wars_3-1897720#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170535/anime-prizrak-tsusimyi-legendyi-po-ghost-of-tsushima-poluchil-trejler-s-vtorzheniem-mongolov/",
+  "skip:https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+  "https://gamemag.ru/news/202469/oficialno-gta-vi-dostupna-dlya-prohojdeniya-na-televizorah-samsung",
+  "title:Официально: GTA VI стала доступна на телевизорах Samsung"
 ]

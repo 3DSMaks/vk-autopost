@@ -1,8 +1,4 @@
 [
-  "title:Skyblivion выйдет в первом квартале 2027 года - точную дату объявят в декабре",
-  "skip:https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/",
-  "skip:https://www.kinonews.ru/news_144402/",
-  "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
   "video:2026-12-01:https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
   "title:Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore",
   "skip:https://www.film.ru/news/tarantino-peredumal-ostanavlivatsya",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-1236968561/",
   "title:Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get",
   "https://www.igromania.ru/news/170528/dlya-cyberpunk-2077-vyipustili-obnovlenie-s-izmeneniem-legendarnogo-oruzhiya/",
-  "title:Для Cyberpunk 2077 выпустили обновление с изменением культового оружия"
+  "title:Для Cyberpunk 2077 выпустили обновление с изменением культового оружия",
+  "skip:https://stopgame.ru/newsdata/73794/svezhiy_patch_dlya_gta_vi_pochinil_avtosohraneniya_i_bagi_v_missiyah",
+  "skip:https://www.igromania.ru/news/170525/dlya-gta-6-vyishlo-svezhee-obnovlenie-kotoroe-reshaet-problemyi-s-prodvizheniem-v-nekotoryih-missiyah/",
+  "https://stopgame.ru/newsdata/73789/v_baze_steamdb_zametili_stranicu_zakrytogo_beta_testa_back_4_blood_2",
+  "title:В базе SteamDB заметили страницу закрытого бета-теста Back 4 Blood 2"
 ]

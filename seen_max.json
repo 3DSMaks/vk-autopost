@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202318/grand-theft-auto-vi-pokazala-krupneyshiy-start-pokoleniya-v-britanskoy-roznice",
-  "https://www.ign.com/articles/warhammer-40000-space-marine-2-patch-160-goes-live-expands-vanguard-class-makes-big-balance-changes-and-much-more",
-  "title:Warhammer 40,000: Space Marine 2 Patch 16.0 Goes Live, Expands Vanguard Class, Makes Big Balance Changes, and Much More",
-  "skip:https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-thanksgiving-eve-focker-in-law-1236958999/",
-  "https://www.film.ru/news/charli-koks-okazalsya-slishkom-starym-dlya-dzheymsa-bonda",
   "title:Чарли Кокс оказался \"слишком старым\" для Джеймса Бонда",
   "skip:https://www.playground.ru/warhammer_40000_space_marine_2/news/dlya_space_marine_2_vyshlo_obnovlenie_decimation_s_novym_pvp_rezhimom_i_pererabotkoj_avangarda-1894157#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73647/150_tysyach_ozvuchennyh_replik_i_vedmak_3_kak_orientir_podrobnosti_o_fable",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/crossfire_2026/news/shuter_crossfire_ot_studii_thats_no_moon_pokazhut_na_tseremonii_the_game_awards-1897509#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170511/takticheskij-shuter-crossfire-veteranov-naughty-dog-pokazhut-na-the-game-awards-2026/",
   "https://stopgame.ru/newsdata/73788/gta_vi_vozglavila_noyabrskiy_chart_zagruzok_ps_store",
-  "title:GTA VI возглавила ноябрьский чарт загрузок PS Store"
+  "title:GTA VI возглавила ноябрьский чарт загрузок PS Store",
+  "skip:https://www.igromania.ru/news/170519/atmosfernyij-simulyator-larek-na-ulitse-lenina-vyijdet-22-yanvarya-2027-goda-v-steam/",
+  "skip:https://www.igromania.ru/news/170518/v-rayman-legends-retold-nashli-poslanie-protiv-iskusstvennogo-intellekta/",
+  "skip:https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+  "https://www.playground.ru/dark_souls_3/news/sluh_remejk_dark_souls_3_stanet_ispytatelnoj_ploschadkoj_dlya_novogo_dvizhka_fromsoftware-1897539#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Слух: ремейк Dark Souls 3 станет испытательной площадкой для нового движка FromSoftware"
 ]

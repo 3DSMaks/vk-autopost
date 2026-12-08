@@ -1,9 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/gerard-depardieu-trial-rape-charges-failed-appeal-1236958940/",
-  "skip:https://deadline.com/2026/11/gerard-depardieu-rape-case-trial-criminal-court-arnould-1237234012/",
-  "https://www.film.ru/news/mark-eydelshteyn-anonsiroval-sikvel-sta-let-vpered",
-  "title:Марк Эйдельштейн анонсировал сиквел \"Ста лет вперед\"",
-  "skip:https://www.playground.ru/gta_6/news/gta_vi_prinesla_britanskoj_roznitse_32_mln_vsego_za_tri_dnya_uvelichiv_prodazhi_ps5_na_46_a_konsolej_xbox_na_75-1894142#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202318/grand-theft-auto-vi-pokazala-krupneyshiy-start-pokoleniya-v-britanskoy-roznice",
   "https://www.ign.com/articles/warhammer-40000-space-marine-2-patch-160-goes-live-expands-vanguard-class-makes-big-balance-changes-and-much-more",
   "title:Warhammer 40,000: Space Marine 2 Patch 16.0 Goes Live, Expands Vanguard Class, Makes Big Balance Changes, and Much More",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/silver_pines/news/horror_metroidvaniya_silver_pines_prodalas_tirazhom_bolee_200_tysyach_kopij_za_dva_mesyatsa-1897474#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170505/tirazh-mrachnoj-silver-pines-v-duhe-tvin-piks-prevyisil-200-tyisyach-kopij/",
   "https://gamemag.ru/news/202458/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says",
-  "title:Сложно, но возможно: Atlus может взяться за создание ремейков Persona и Persona 2"
+  "title:Сложно, но возможно: Atlus может взяться за создание ремейков Persona и Persona 2",
+  "skip:https://www.playground.ru/misc/news/sostoyalsya_ofitsialnyj_tsifrovoj_reliz_glinolikogo-1897514#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/crossfire_2026/news/shuter_crossfire_ot_studii_thats_no_moon_pokazhut_na_tseremonii_the_game_awards-1897509#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170511/takticheskij-shuter-crossfire-veteranov-naughty-dog-pokazhut-na-the-game-awards-2026/",
+  "https://stopgame.ru/newsdata/73788/gta_vi_vozglavila_noyabrskiy_chart_zagruzok_ps_store",
+  "title:GTA VI возглавила ноябрьский чарт загрузок PS Store"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170339/pokazali-pervyie-kadryi-filma-voltron-so-zvezdoj-vedmaka-i-cheloveka-iz-stali-genri-kavillom/",
-  "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
-  "title:GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
   "https://stopgame.ru/newsdata/73686/kritiki_i_igroki_vysoko_ocenili_warhammer_40_000_dawn_of_war_iv",
   "title:Критики и игроки высоко оценили Warhammer 40,000: Dawn of War IV",
   "skip:https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/",
@@ -998,5 +995,8 @@
   "skip:https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
   "skip:https://stopgame.ru/newsdata/73808/patch_251_dlya_cyberpunk_2077_uluchshaet_podderzhku_modifikaciy_i_ne_tolko",
   "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
-  "title:Геймплей Until Dawn 2 покажут 12 декабря"
+  "title:Геймплей Until Dawn 2 покажут 12 декабря",
+  "skip:https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
+  "https://www.playground.ru/witcher/news/cd_projekt_red_sosredotochitsya_na_remejke_pervogo_vedmaka_posle_reliza_the_witcher_4_ispolzuya_ego_tehnologii-1897762#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:CD Projekt RED сосредоточится на ремейке первого \"Ведьмака\" после релиза The Witcher 4, используя его технологии"
 ]

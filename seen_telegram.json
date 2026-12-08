@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/",
-  "skip:https://variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744/",
-  "https://www.film.ru/news/uillem-defo-vozglavit-zhyuri-berlinale-2027",
   "title:Уиллем Дефо возглавит жюри Берлинале-2027",
   "skip:https://gamemag.ru/news/202368/od-kojima-too-scary-diapers",
   "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/warhammer_40_000_dawn_of_war_4_poluchila_ochen_polozhitelnye_otzyvy_v_steam_posle_zapuska_rannego_dostupa-1895357#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/witcher/news/cd_projekt_red_sosredotochitsya_na_remejke_pervogo_vedmaka_posle_reliza_the_witcher_4_ispolzuya_ego_tehnologii-1897762#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:CD Projekt RED сосредоточится на ремейке первого \"Ведьмака\" после релиза The Witcher 4, используя его технологии",
   "https://stopgame.ru/newsdata/73809/helldivers_ii_apdeyt_s_napadeniem_avtomatonov_i_kollaboraciya_s_dyunoy",
-  "title:Helldivers II: апдейт с нападением автоматонов и коллаборация с «Дюной»"
+  "title:Helldivers II: апдейт с нападением автоматонов и коллаборация с «Дюной»",
+  "skip:https://gamemag.ru/news/202474/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-rest",
+  "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+  "title:Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'"
 ]

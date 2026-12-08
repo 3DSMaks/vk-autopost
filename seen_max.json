@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144341/",
-  "skip:https://www.film.ru/news/fincher-ispolzoval-iskusstvennyy-intellekt-v-kliffe-bute",
-  "skip:https://deadline.com/2026/11/gerald-r-molen-dies-schindlers-list-producer-1237234182/",
   "skip:https://variety.com/2026/film/news/gerald-r-molen-dead-schindlers-list-producer-1236959200/",
   "skip:https://kg-portal.ru/comments/135996-zvezda-skalolaz-2-budet-rassledovat-ubijstvo-v-zasnezhennoj-glushi/",
   "https://www.film.ru/news/scenariy-shan-chi-2-v-razrabotke",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna",
   "skip:https://kg-portal.ru/comments/136142-simpsony-v-kino-2-tizer/",
   "https://deadline.com/2026/12/harry-potter-showrunners-respond-chris-columbus-hbo-1237234023/",
-  "title:‘Harry Potter’ Chiefs Respond To Chris Columbus’ “What’s The Point?” Question About HBO Series: “A Good Story Is Always Worth A Retell”"
+  "title:‘Harry Potter’ Chiefs Respond To Chris Columbus’ “What’s The Point?” Question About HBO Series: “A Good Story Is Always Worth A Retell”",
+  "skip:https://www.kinonews.ru/news_144545/",
+  "https://www.kinonews.ru/news_144550/",
+  "title:Дэвид Коренсвет ничего не знает о будущем Супермена"
 ]

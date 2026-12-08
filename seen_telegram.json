@@ -1,7 +1,4 @@
 [
-  "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
-  "title:Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
-  "skip:https://www.kinonews.ru/news_144405/",
   "skip:https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/",
   "skip:https://www.film.ru/news/perehod-bossov-uornerov-v-netflix",
   "skip:https://deadline.com/2026/11/vin-diesel-meadow-walker-tribute-fast-furious-paul-walker-1237236490/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
   "skip:https://stopgame.ru/newsdata/73797/draki_tyuning_i_drugoe_v_8_minutnom_geympleynom_trailere_ananta",
   "https://www.igromania.ru/news/170522/v-warhammer-40000-space-marine-2-podpravili-balans-oruzhiya-v-pve-i-dorabotali-avangard/",
-  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»"
+  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»",
+  "skip:https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+  "https://www.kinonews.ru/news_144550/",
+  "title:Дэвид Коренсвет ничего не знает о будущем Супермена"
 ]

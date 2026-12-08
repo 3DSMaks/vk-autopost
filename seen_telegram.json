@@ -1,14 +1,4 @@
 [
-  "skip:https://deadline.com/2026/11/vin-diesel-meadow-walker-tribute-fast-furious-paul-walker-1237236490/",
-  "skip:https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
-  "https://www.kinonews.ru/news_144406/",
-  "title:Сериал \"Плохая обезьяна\" с Винсом Воном продлен на третий сезон",
-  "skip:https://www.kinonews.ru/news_144409/",
-  "https://www.kinonews.ru/news_144408/",
-  "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи",
-  "skip:https://variety.com/2026/film/global/cannes-marche-du-film-launch-creator-economy-forum-may-2027-1236961696/",
-  "skip:https://deadline.com/2026/12/cannes-market-first-creator-economy-forum-2027-1237236707/",
-  "https://www.kinonews.ru/news_144404/",
   "title:Netflix приютил уволенных руководителей Warner Bros.",
   "skip:https://variety.com/2026/film/news/universal-studios-hollywood-close-los-angeles-weather-1236961601/",
   "https://www.film.ru/news/nolan-hvalit-diggera",
@@ -998,5 +988,15 @@
   "https://www.kinonews.ru/news_144550/",
   "title:Дэвид Коренсвет ничего не знает о будущем Супермена",
   "https://variety.com/gallery/dune-3-world-press-tour-looks-zendaya-photos/",
-  "title:‘Dune: 3’ World Press Tour: All the Wild Looks From Zendaya, Anya Taylor-Joy, Timothée Chalamet and More (PHOTOS)"
+  "title:‘Dune: 3’ World Press Tour: All the Wild Looks From Zendaya, Anya Taylor-Joy, Timothée Chalamet and More (PHOTOS)",
+  "skip:https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+  "skip:https://www.playground.ru/guild_wars_2/news/arenanet_dobavila_v_guild_wars_2_zal_monumentov_s_nagradami_dlya_guild_wars_3-1897720#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202465/barak-obama-zaymetsya-ekranizaciey-provalnoy-igry-south-of-midnight",
+  "skip:https://www.ign.com/articles/south-of-midnight-gets-tv-series-produced-by-barack-and-michelles-obama-higher-ground-studio",
+  "skip:https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
+  "skip:https://www.igromania.ru/news/170533/garri-potter-i-filosofskij-kamen-poluchil-finalnyij-trejler-s-pivzom-trollem-i-pushkom/",
+  "skip:https://gamemag.ru/news/202463/rojdestvo-v-hogvartse-finalnyy-treyler-seriala-garri-potter-i-filosofskiy-kamen",
+  "skip:https://www.igromania.ru/news/170532/simulyator-skalolazaniya-cairn-vyijdet-na-xbox-series-vesnoj-2027-goda/",
+  "https://gamemag.ru/news/202469/oficialno-gta-vi-dostupna-dlya-prohojdeniya-na-televizorah-samsung",
+  "title:Официально: GTA VI стала доступна на телевизорах Samsung"
 ]

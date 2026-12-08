@@ -1,9 +1,4 @@
 [
-  "title:Тизер Солнечной долины от создателей Тьмы",
-  "https://www.igromania.ru/news/170266/igru-o-zheleznom-cheloveke-ea-mogut-pokazat-na-the-game-awards-studiya-razrabotchikov-obnovila-sajt/",
-  "title:Игру о Железном человеке EA могут показать на The Game Awards — студия разработчиков обновила сайт",
-  "skip:https://www.playground.ru/hark_the_ghoul/news/hark_the_ghoul_dungeon_crawler_pro_cheloveka_motylka_v_mrachnom_goticheskom_gorode_reliz_21_yanvarya_2027_goda-1894322#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/rockstar-north-boss-knew-some-gta-6-players-would-reject-new-systems-like-criminal-profiles-but-insists-you-can-still-do-whatever-you-wanted-to-do-before",
   "skip:https://www.igromania.ru/news/170262/zloveschie-lesa-i-styopka-rastryopka-vyishel-pervyij-tizer-novogo-seriala-sonnental-sozdatelej-tmyi/",
   "skip:https://stopgame.ru/newsdata/73651/danzhen_krouler_hark_the_ghoul_obrel_datu_reliza_v_svezhem_trailere",
   "https://www.playground.ru/assassins_creed_4_black_flag/news/ubisoft_zapustila_ohotu_za_sokrovischami_po_motivam_assassins_creed_black_flag_resynced_priz_otsenivaetsya_v_500_tysyach-1894304#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170535/anime-prizrak-tsusimyi-legendyi-po-ghost-of-tsushima-poluchil-trejler-s-vtorzheniem-mongolov/",
   "skip:https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
   "https://gamemag.ru/news/202469/oficialno-gta-vi-dostupna-dlya-prohojdeniya-na-televizorah-samsung",
-  "title:Официально: GTA VI стала доступна на телевизорах Samsung"
+  "title:Официально: GTA VI стала доступна на телевизорах Samsung",
+  "skip:https://www.film.ru/news/treyler-godzilla-i-kong-sverhnovaya",
+  "skip:https://www.film.ru/news/nekrolog-frenka-millera",
+  "skip:https://www.kinonews.ru/news_144548/",
+  "https://www.film.ru/news/finalnyy-treyler-garri-pottera",
+  "title:Финальный трейлер Гарри Поттера"
 ]

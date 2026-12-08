@@ -1,9 +1,4 @@
 [
-  "title:Netflix приютил уволенных руководителей Warner Bros.",
-  "skip:https://variety.com/2026/film/news/universal-studios-hollywood-close-los-angeles-weather-1236961601/",
-  "https://www.film.ru/news/nolan-hvalit-diggera",
-  "title:Нолан хвалит Диггера",
-  "https://variety.com/2026/film/news/avengers-doomsday-opening-scene-highest-stakes-secret-war-1236961587/",
   "title:‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies Afte",
   "https://kg-portal.ru/comments/136047-kadry-iz-filma-voltron-zaschitnik-vselennoj/",
   "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\"",
@@ -998,5 +993,10 @@
   "skip:https://gamemag.ru/news/202463/rojdestvo-v-hogvartse-finalnyy-treyler-seriala-garri-potter-i-filosofskiy-kamen",
   "skip:https://www.igromania.ru/news/170532/simulyator-skalolazaniya-cairn-vyijdet-na-xbox-series-vesnoj-2027-goda/",
   "https://gamemag.ru/news/202469/oficialno-gta-vi-dostupna-dlya-prohojdeniya-na-televizorah-samsung",
-  "title:Официально: GTA VI стала доступна на телевизорах Samsung"
+  "title:Официально: GTA VI стала доступна на телевизорах Samsung",
+  "skip:https://stopgame.ru/newsdata/73813/razrabotchiki_rayman_legends_retold_spryatali_v_igre_poslanie_protiv_ii",
+  "skip:https://stopgame.ru/newsdata/73806/amazon_predstavila_sorevnovatelnoe_realiti_shou_fallout_shelter_the_experiment",
+  "skip:https://gamemag.ru/news/202462/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game",
+  "https://www.igromania.ru/news/170534/novyij-trejler-marvel-rivals-posvyatili-drakule/",
+  "title:Новый трейлер Marvel Rivals посвятили Дракуле — герой появится в игре 11 декабря"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/serial_garri_potter_startuet_na_rozhdestvo_srazu_s_dvuh_epizodov_hbo_raskryla_vremya_premery-1895405#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
   "https://www.igromania.ru/news/170350/onimusha-way-of-the-sword-i-gta-6-poluchili-bolshe-vsego-nominatsij-na-luchshie-igryi-2026-goda-po-versii-playstation-blog/",
   "title:Onimusha: Way of the Sword и GTA 6 получили больше всего номинаций на лучшие игры 2026 года по версии PlayStation Blog",
   "skip:https://www.playground.ru/misc/news/dzhensen_huang_vystupil_v_zaschitu_nvidia_pered_kongressom_ssha_prizvav_konkurirovat_s_kitaem_vmesto_usileniya_ogranichenij-1895416#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "skip:https://kg-portal.ru/comments/136164-krik-8-obrel-novyh-rezhisserov-i-vernet-izabel-mej-v-roli-docheri-sidni-preskott/",
   "skip:https://www.film.ru/news/rezhissery-dlya-krika-8",
   "https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
-  "title:Старт нового фильма Джордана Пила"
+  "title:Старт нового фильма Джордана Пила",
+  "https://kg-portal.ru/comments/136165-stoilo-prognat-dzhejmsa-ganna-s-rukovodjaschej-dolzhnosti-kak-tut-zhe-rezhisser-betmena-mett-rivz-vozobnovil-sotrudnichestvo-so-studiej/",
+  "title:Стоило прогнать Джеймса Ганна с руководящей должности, как тут же режиссёр \"Бэтмена\" Мэтт Ривз возобновил сотрудничество со студией"
 ]

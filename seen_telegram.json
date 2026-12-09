@@ -1,13 +1,4 @@
 [
-  "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
-  "title:Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
-  "https://www.igromania.ru/news/170360/bethesda-podelitsya-s-podpischikami-xbox-game-pass-dopolneniyami-k-starfield-doom-i-drugim-igram/",
-  "title:Bethesda поделится с подписчиками Xbox Game Pass дополнениями к Starfield﻿, DOOM и другим играм",
-  "skip:https://stopgame.ru/newsdata/73700/game_pass_v_dekabre_chast_1_doki_doki_literature_club_plus_the_precinct_pachka_dlc_ot_bethesda",
-  "https://www.playground.ru/gta_6/news/take_two_udalila_s_github_7800_repozitoriev_s_neofitsialnymi_portami_gta_6_dlya_pk-1895561#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Take-Two удалила с GitHub 7800 репозиториев с неофициальными портами GTA 6 для ПК",
-  "skip:https://www.igromania.ru/news/170362/rannie-skrinshotyi-half-life-3-slili-v-set-versii-do-2013-goda/",
-  "skip:https://www.playground.ru/half_life_3/news/datamajnery_opublikovali_vozmozhnye_skrinshoty_half_life_3_kotoruyu_studiya_valve_razrabatyvala_v_2011_godu-1895543#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
   "title:GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
   "skip:https://www.playground.ru/heroes_of_the_storm/news/razrabotchiki_heroes_of_the_storm_namereny_vdohnut_v_igru_novuyu_zhizn_i_vozobnovit_vypusk_kontenta-1895559#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +989,14 @@
   "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
   "title:Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
   "https://deadline.com/2026/12/bunker-script-read-the-screenplay-florian-zeller-1237245279/",
-  "title:‘Bunker’: Read The Screenplay For Florian Zeller’s Marriage Drama Written For Penélope Cruz And Javier Bardem"
+  "title:‘Bunker’: Read The Screenplay For Florian Zeller’s Marriage Drama Written For Penélope Cruz And Javier Bardem",
+  "skip:https://www.ign.com/articles/twin-peaks-game-announcement",
+  "skip:https://gamemag.ru/news/202483/playstations-game-of-the-year-winner-is-coming-to-playstation-plus",
+  "skip:https://gamemag.ru/news/202064/twin-peaks-video-game-announced-set-between-s2-and-s3-vgc",
+  "skip:https://gamemag.ru/news/202481/sonic-the-hedgehog-4-trailer",
+  "skip:https://stopgame.ru/newsdata/73832/katalog_ps_v_dekabre_astro_bot_mass_effect_legendary_edition_the_alters",
+  "skip:https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+  "skip:https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins",
+  "https://stopgame.ru/newsdata/73835/vyshla_a_wasteland_full_of_cats_milaya_advenchura_po_motivam_fallout",
+  "title:Вышла A Wasteland Full of Cats — милая адвенчура по мотивам Fallout"
 ]

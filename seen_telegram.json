@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136048-genri-kavill-uchit-podrostkov-sobiratsja-v-gigantskogo-robota-v-tizertrejlere-voltron-zaschitnik-vselennoj/",
-  "https://variety.com/2026/film/global/olivia-colman-wants-to-play-m-in-robert-pattinson-bond-film-1236961930/",
-  "title:Olivia Colman Wants to Play M in Robert Pattinson’s Bond Movie: ‘I’ve Been Begging’ for the ‘Last 20 Years’",
-  "skip:https://www.playground.ru/marvels_blade/news/smi_microsoft_nashla_pokupatelya_dlya_arkane_lyon_reliz_marvels_blade_perenesli_na_2028_god_no_igru_ne_otmenyat-1895443#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170356/microsoft-blizka-k-zaversheniyu-sdelki-po-prodazhe-studii-arkane-smi/",
   "skip:https://stopgame.ru/newsdata/73697/v_tretem_tizere_atomic_heart_the_cube_pokazali_mehanicheskogo_pauka",
   "skip:https://www.playground.ru/metro_4/news/metro_2039_ushla_na_zoloto_reliz_4_fevralya_2027_goda-1895432#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
   "skip:https://gamemag.ru/news/202471/capcom-more-than-resident-evil-veronica-the-game-awards-surprises",
   "https://stopgame.ru/newsdata/73815/v_magazine_xbox_poyavilas_stranica_the_witcher_iv",
-  "title:В магазине XBOX появилась страница The Witcher IV"
+  "title:В магазине XBOX появилась страница The Witcher IV",
+  "skip:https://www.kinonews.ru/news_144560/",
+  "https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
+  "video:2026-12-09:https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
+  "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\""
 ]

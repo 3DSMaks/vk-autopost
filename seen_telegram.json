@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/metro_4/news/metro_2039_ushla_na_zoloto_reliz_4_fevralya_2027_goda-1895432#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170354/shuter-metro-2039-ushyol-na-zoloto-igra-vyijdet-4-fevralya/",
-  "https://www.ign.com/articles/gta-6-new-first-person-glitch-post-patch",
-  "title:Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
   "skip:https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
   "skip:https://www.kinonews.ru/news_144417/",
   "skip:https://www.kinonews.ru/news_144415/",
@@ -998,5 +994,9 @@
   "video:2026-12-09:https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
   "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\"",
   "https://www.film.ru/news/milliard-rubley-rassveta-zhatvy",
-  "title:Миллиард рублей Рассвета Жатвы"
+  "title:Миллиард рублей Рассвета Жатвы",
+  "skip:https://www.igromania.ru/news/170562/zvyozdyi-ono-i-pauk-nuar-strelyayut-i-vzryivayut-v-trejlere-oruzhejnogo-barona-2-v-rossii-s-4-fevralya/",
+  "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+  "video:2026-12-09:https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+  "title:Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch"
 ]

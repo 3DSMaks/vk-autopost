@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202330/call-of-duty-stala-glavnoy-jertvoy-reliza-gta-vi",
-  "https://www.playground.ru/fable_2026/news/razrabotchiki_fable_4_prodemonstrirovali_sistemu_nedvizhimosti_na_primere_osobnyaka_dlya_bogachej-1894349#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики Fable 4 продемонстрировали систему недвижимости на примере особняка для богачей",
   "https://variety.com/2026/film/global/luc-besson-terminator-1236959275/",
   "title:Luc Besson Jokes That He Could Make the Next ‘Terminator,’ but Only if the Terminator ‘Sat Down and Said He Missed His Mom’",
   "https://www.kinonews.ru/news_144355/",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144556/",
   "skip:https://kg-portal.ru/comments/136156-godzilla-i-kong-sverhnovaja-tizertrejler/",
   "https://kg-portal.ru/comments/136158-hudozhnik-trejler/",
-  "title:Создатели \"Джона Уика\" и \"Заложницы\" показывают в трейлере экшена \"Художник\" очередной боевик с главной героиней"
+  "title:Создатели \"Джона Уика\" и \"Заложницы\" показывают в трейлере экшена \"Художник\" очередной боевик с главной героиней",
+  "skip:https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
+  "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
+  "title:Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73660/smi_new_radical_games_otmenila_neanonsirovannuyu_igru_vozmozhno_remeyk_the_simpsons_hit_and_run",
-  "https://www.igromania.ru/news/170283/v-phantom-blade-zero-snizili-potreblenie-pamyati-i-uluchshili-proizvoditelnost-patch-vesit-7-gb/",
-  "title:В Phantom Blade Zero снизили потребление памяти и улучшили производительность — патч весит 7 ГБ",
   "https://kg-portal.ru/comments/136009-glava-disney-iznachalno-ne-sobiralsja-snimat-zvezdnye-vojny-po-planu-dzhordzha-lukasa-idei-sozdatelja-sagi-emu-srazu-ne-ponravilis/",
   "title:Глава Disney изначально не собирался снимать \"Звёздные войны\" по плану Джорджа Лукаса — идеи создателя саги ему сразу не понравились",
   "https://stopgame.ru/newsdata/73663/ubisoft_nazvala_slova_o_aaaa_statuse_skull_and_bones_reklamnym_preuvelicheniem",
@@ -998,5 +995,8 @@
   "https://www.igromania.ru/news/170573/spyro-a-realm-beyond-mozhet-vyijti-4-aprelya-govorit-insajder/",
   "title:Spyro: A Realm Beyond может выйти 4 апреля, говорит инсайдер",
   "https://www.playground.ru/dying_light_the_beast/news/techland_prodolzhaet_radovat_igrokov_dying_light_the_beast_mozhno_priobresti_v_steam_so_skidkoj_55-1898111#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Techland продолжает радовать игроков: Dying Light: The Beast можно приобрести в Steam со скидкой 55%"
+  "title:Techland продолжает радовать игроков: Dying Light: The Beast можно приобрести в Steam со скидкой 55%",
+  "skip:https://www.kinonews.ru/news_144573/",
+  "https://www.film.ru/news/samye-razyskivaemye-filmy-i-serialy-google",
+  "title:Самые разыскиваемые фильмы и сериалы Google"
 ]

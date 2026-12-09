@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/survival-crafting/subnautica-2-tar-graphene-location/",
-  "skip:https://www.pcgamer.com/games/survival-crafting/subnautica-2-tadpole-depth-module-mk-2-location/",
-  "skip:https://www.ign.com/articles/subnautica-2-tar-trek-is-its-biggest-update-yet-and-adds-several-new-biomes-and-a-very-scary-squid",
   "https://www.playground.ru/monster_hunter_wilds/news/dopolnenie_ascendance_dlya_monster_hunter_wilds_bez_lishnih_anonsov_uluchshit_grafiku_v_staryh_lokatsiyah-1895505#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Дополнение Ascendance для Monster Hunter Wilds без лишних анонсов улучшит графику в старых локациях",
   "skip:https://www.kinonews.ru/news_144418/",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/",
   "skip:https://kg-portal.ru/comments/136157-rezhisser-uzhastika-cikl-zverja-snimet-ekranizaciju-odnoj-iz-samyh-populjarnyh-horrorvideoigr-na-roblox/",
   "https://www.film.ru/news/vybor-baraka-obamy-2026",
-  "title:Выбор Барака Обамы-2026"
+  "title:Выбор Барака Обамы-2026",
+  "skip:https://www.film.ru/news/prosba-bratev-russo-pered-doktorom-dumom",
+  "https://www.film.ru/news/osnovnoy-treyler-sleygraund",
+  "title:Основной трейлер Слэйграунд"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144421/",
-  "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
-  "title:Shah Rukh Khan’s ‘King’ Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE)",
-  "posted:2026-12-02T08:31:59+00:00",
   "skip:https://variety.com/2026/film/features/the-muppet-christmas-carol-michael-caine-brian-henson-ebenezer-scrooge-1236962992/",
   "skip:https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/",
   "skip:https://www.kinonews.ru/article_144422/",
@@ -998,5 +994,9 @@
   "posted:2026-12-09T16:08:10+00:00",
   "skip:https://deadline.com/2026/12/russo-brothers-avengers-doomsday-spoilers-1237245517/",
   "https://deadline.com/2026/12/sonic-the-hedgehog-4-trailer-jim-carrey-paramount-1237245540/",
-  "title:‘Sonic The Hedgehog 4’ Trailer: Jim Carrey, Ben Schwartz & Kristen Bell Return To Animated Series"
+  "title:‘Sonic The Hedgehog 4’ Trailer: Jim Carrey, Ben Schwartz & Kristen Bell Return To Animated Series",
+  "posted:2026-12-09T16:32:23+00:00",
+  "skip:https://www.kinonews.ru/news_144567/",
+  "https://www.film.ru/news/osnovnoy-treyler-sleygraund",
+  "title:Основной трейлер Слэйграунд"
 ]

@@ -1,7 +1,4 @@
 [
-  "title:Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Rules With $11.6 Million, ‘Focker-in-Law’ Follows With $7.7 Million",
-  "skip:https://www.film.ru/news/kogda-znakomstvo-s-fakerami-4-vyydet-onlayn",
-  "skip:https://www.film.ru/news/golodnye-igry-lidiruyut-v-rossii",
   "https://www.film.ru/news/fincher-o-zavershenii-karery",
   "title:Финчер о завершении карьеры",
   "skip:https://www.kinonews.ru/news_144368/",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
   "title:Мстители и Бэтмен в Национальном реестре США",
   "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
-  "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’"
+  "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
+  "skip:https://www.kinonews.ru/news_144554/",
+  "https://deadline.com/2026/12/the-wanted-man-trailer-apple-hugh-laurie-thandiwe-newton-1237245391/",
+  "title:Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series"
 ]

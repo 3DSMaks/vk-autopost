@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/gta_6_mozhno_projti_bez_ubijstv_igrok_podtverdil_vozmozhnost_polnostyu_neletalnogo_prohozhdeniya-1895540#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA 6 можно пройти без убийств: игрок подтвердил возможность полностью нелетального прохождения",
-  "skip:https://gamemag.ru/news/202376/kirby-and-the-world-beyond-launches-march-4-2027",
-  "skip:https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
   "https://gamemag.ru/news/202377/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-lea",
   "video:2026-12-02:https://gamemag.ru/news/202377/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-lea",
   "title:Blizzard создаёт новую команду для развития классических игр и расширения вселенных Warcraft, StarCraft и Diablo",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
   "skip:https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
   "https://www.playground.ru/misc/news/sony_raskryla_dekabrskuyu_podborku_ps_plus_extra_i_premium_astro_bot_trilogiya_mass_effect_i_eschyo_sem_igr-1898046#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Sony раскрыла декабрьскую подборку PS Plus Extra и Premium - Astro Bot, трилогия Mass Effect и ещё семь игр"
+  "title:Sony раскрыла декабрьскую подборку PS Plus Extra и Premium - Astro Bot, трилогия Mass Effect и ещё семь игр",
+  "skip:https://www.igromania.ru/news/170576/mass-effect-legendary-edition-i-the-alters-voshli-v-dekabrskuyu-podborku-dlya-vladeltsev-rasshirennyih-playstation-plus/",
+  "skip:https://gamemag.ru/news/202477/netherrealms-next-game-leaked-key-art-screenshots-spoilers",
+  "https://gamemag.ru/news/202479/witcher-4-ru-confirmed",
+  "title:«Ведьмак 4» выйдет на русском языке"
 ]

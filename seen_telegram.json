@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/hbo_predstavil_novye_kadry_seriala_po_garri_potteru_s_prepodavatelyami_i_uchenikami_hogvartsa-1895521#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://stopgame.ru/newsdata/73704/subnautica_2_obnovilas_do_versii_20_s_relizom_apdeyta_tar_trek",
-  "title:Subnautica 2 обновилась до версии 2.0 с релизом апдейта Tar Trek",
-  "skip:https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-  "skip:https://gamemag.ru/news/202373/vrag-1-sozdatel-provalnoy-mindseye-pytaetsya-razorit-blogera-cyberboi",
   "https://www.playground.ru/gta_6/news/gta_6_mozhno_projti_bez_ubijstv_igrok_podtverdil_vozmozhnost_polnostyu_neletalnogo_prohozhdeniya-1895540#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA 6 можно пройти без убийств: игрок подтвердил возможность полностью нелетального прохождения",
   "skip:https://gamemag.ru/news/202376/kirby-and-the-world-beyond-launches-march-4-2027",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73821/drunken_goddess_reflux_pro_alkogolnuyu_russkuyu_ruletku_s_demonicey_kupili_500_000_raz_za_sutki",
   "skip:https://www.igromania.ru/news/170561/v-steam-novyij-hit-prodazhi-pukey-goddess-shot-trick-o-pyanke-s-demonitsej-prevyisili-polmilliona/",
   "https://www.ign.com/articles/cyberpunk-2077-no-more-expansions",
-  "title:CD Projekt Once Again Rules Out More Cyberpunk 2077 Expansions"
+  "title:CD Projekt Once Again Rules Out More Cyberpunk 2077 Expansions",
+  "skip:https://www.igromania.ru/news/170575/koshachij-fallout-a-wasteland-full-of-cats-vyishel-na-pc-i-prizyivaet-najti-spryatavshihsya-kotikov/",
+  "skip:https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
+  "skip:https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+  "https://www.playground.ru/misc/news/sony_raskryla_dekabrskuyu_podborku_ps_plus_extra_i_premium_astro_bot_trilogiya_mass_effect_i_eschyo_sem_igr-1898046#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Sony раскрыла декабрьскую подборку PS Plus Extra и Premium - Astro Bot, трилогия Mass Effect и ещё семь игр"
 ]

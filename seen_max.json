@@ -1,9 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73657/gta_vi_uvelichila_prodazhi_fizicheskih_igr_v_velikobritanii_na_409",
-  "title:GTA VI увеличила продажи физических игр в Великобритании на 409 %",
-  "https://www.playground.ru/spider-man_3_the_game/news/najdennyj_na_garazhnoj_rasprodazhe_prototip_spider_man_3_dlya_xbox_360_i_ishodnyj_kod_dlya_ps3_okazalis_v_otkrytom_dostupe-1894388#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Найденный на гаражной распродаже прототип Spider-Man 3 для Xbox 360 и исходный код для PS3 оказались в открытом доступе",
-  "skip:https://www.pcgamer.com/games/action/silksong-is-getting-a-free-expansion-its-first-content-update-since-launch-in-2-weeks/",
   "skip:https://stopgame.ru/newsdata/73661/rasshirenie_sea_of_sorrow_dlya_silksong_pribudet_11_dekabrya_i_drugie_anonsy_ot_team_cherry",
   "skip:https://www.ign.com/articles/hollow-knight-silksong-dlc-sea-of-sorrow-release-date",
   "https://www.igromania.ru/news/170259/ispolnitelnitsa-roli-lusii-v-gta-6-poblagodarila-fanatov-igryi-v-trogatelnom-soobschenii/",
@@ -998,5 +993,10 @@
   "skip:https://kg-portal.ru/comments/136165-stoilo-prognat-dzhejmsa-ganna-s-rukovodjaschej-dolzhnosti-kak-tut-zhe-rezhisser-betmena-mett-rivz-vozobnovil-sotrudnichestvo-so-studiej/",
   "skip:https://www.kinonews.ru/news_144560/",
   "https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
-  "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\""
+  "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\"",
+  "skip:https://stopgame.ru/newsdata/73817/anime_ghost_of_tsushima_legends_obzavelos_debyutnym_trailerom",
+  "skip:https://www.igromania.ru/news/170562/zvyozdyi-ono-i-pauk-nuar-strelyayut-i-vzryivayut-v-trejlere-oruzhejnogo-barona-2-v-rossii-s-4-fevralya/",
+  "skip:https://gamemag.ru/news/202456/spider-man-beyond-the-spider-verse-trailer",
+  "https://www.playground.ru/injustice_3/news/raskryty_pervye_podrobnosti_syuzheta_injustice_3_igra_stanet_kulminatsiej_serii_fajtingov_netherrealm-1897923#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm"
 ]

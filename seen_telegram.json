@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ign-awards-2026-winners",
-  "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
-  "https://www.playground.ru/metro_4/news/deep_silver_predlozhila_vladeltsam_predyduschih_chastej_metro_skidku_10_na_predzakaz_metro_2039_digital_deluxe_edition-1895471#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Deep Silver предложила владельцам предыдущих частей Metro скидку 10% на предзаказ Metro 2039 Digital Deluxe Edition",
   "skip:https://www.playground.ru/payday_3/news/avtory_payday_3_vypustili_v_fortnite_prodolzhenie_svoego_rezhima_ob_ogrableniyah_spustya_vsego_4_mesyatsa-1895482#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
   "https://www.playground.ru/fallout_76/news/pitomtsy_v_fallout_76_smogut_soprovozhdat_igrokov_v_puteshestviyah_po_pustoshi_vyshel_trejler_world_pets-1895485#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136170-studija-universal-zhdet-chto-rezhisser-uzhastikov-my-i-proch-zajmetsja-svoimi-prjamymi-objazannostjami-letom-2027-goda/",
   "skip:https://kg-portal.ru/comments/136169-est-1-milliard-rublej-boevik-golodnye-igry-rassvet-zhatvy-preodolel-novuju-kassovuju-otmetku/",
   "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
-  "title:‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation"
+  "title:‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
+  "skip:https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
+  "skip:https://www.film.ru/news/chernyy-spisok-gollivudskih-scenariev-2026",
+  "https://deadline.com/2026/12/denise-gough-signs-hamilton-hodell-narnia-andor-1237245345/",
+  "title:‘Andor’ & ‘Narnia’ Star Denise Gough Signs With Hamilton Hodell"
 ]

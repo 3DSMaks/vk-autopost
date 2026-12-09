@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73661/rasshirenie_sea_of_sorrow_dlya_silksong_pribudet_11_dekabrya_i_drugie_anonsy_ot_team_cherry",
-  "skip:https://www.ign.com/articles/hollow-knight-silksong-dlc-sea-of-sorrow-release-date",
-  "https://www.igromania.ru/news/170259/ispolnitelnitsa-roli-lusii-v-gta-6-poblagodarila-fanatov-igryi-v-trogatelnom-soobschenii/",
-  "title:Исполнительница роли Лусии в GTA 6 поблагодарила фанатов игры в трогательном сообщении",
-  "skip:https://www.kinonews.ru/news_144358/",
   "skip:https://variety.com/2026/film/global/denis-villeneuve-disappointed-dune-3-avengers-doomsday-release-same-day-1236959503/",
   "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-reaping-thanksgiving-1236959537/",
   "title:Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Rules With $11.6 Million, ‘Focker-in-Law’ Follows With $7.7 Million",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170562/zvyozdyi-ono-i-pauk-nuar-strelyayut-i-vzryivayut-v-trejlere-oruzhejnogo-barona-2-v-rossii-s-4-fevralya/",
   "skip:https://gamemag.ru/news/202456/spider-man-beyond-the-spider-verse-trailer",
   "https://www.playground.ru/injustice_3/news/raskryty_pervye_podrobnosti_syuzheta_injustice_3_igra_stanet_kulminatsiej_serii_fajtingov_netherrealm-1897923#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm"
+  "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm",
+  "skip:https://kg-portal.ru/comments/136170-studija-universal-zhdet-chto-rezhisser-uzhastikov-my-i-proch-zajmetsja-svoimi-prjamymi-objazannostjami-letom-2027-goda/",
+  "skip:https://kg-portal.ru/comments/136169-est-1-milliard-rublej-boevik-golodnye-igry-rassvet-zhatvy-preodolel-novuju-kassovuju-otmetku/",
+  "skip:https://www.film.ru/news/milliard-rubley-rassveta-zhatvy",
+  "https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
+  "title:Мстители и Бэтмен в Национальном реестре США"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
-  "https://www.playground.ru/crysis/news/dlya_crysis_razrabatyvaetsya_mod_s_trassirovkoj_putej_pervye_skrinshoty-1895562#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Для Crysis разрабатывается мод с трассировкой путей - первые скриншоты",
   "skip:https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/",
   "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
@@ -998,5 +996,7 @@
   "skip:https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/",
   "skip:https://kg-portal.ru/comments/136174-kosmicheskie-jajca-novye-tizertrejler/",
   "https://www.film.ru/news/treyler-kriminala-s-charli-hannemom",
-  "title:Трейлер Криминала с Чарли Ханнэмом"
+  "title:Трейлер Криминала с Чарли Ханнэмом",
+  "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
+  "title:Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’"
 ]

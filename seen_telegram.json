@@ -1,9 +1,4 @@
 [
-  "https://www.ign.com/articles/dragon-age-the-veilguard-trilogy-rook",
-  "title:Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
-  "skip:https://stopgame.ru/newsdata/73694/smi_quantic_dream_sokraschaet_komandu_razrabotchikov_star_wars_eclipse",
-  "skip:https://www.playground.ru/kirby_and_the_world_beyond/news/kirby_and_the_world_beyond_vyjdet_4_marta_2027_goda_eksklyuzivno_na_switch_2-1895412#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73691/miloe_priklyuchenie_kirby_and_the_world_beyond_vyydet_4_marta",
   "skip:https://www.playground.ru/misc/news/serial_garri_potter_startuet_na_rozhdestvo_srazu_s_dvuh_epizodov_hbo_raskryla_vremya_premery-1895405#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
   "https://www.igromania.ru/news/170350/onimusha-way-of-the-sword-i-gta-6-poluchili-bolshe-vsego-nominatsij-na-luchshie-igryi-2026-goda-po-versii-playstation-blog/",
@@ -998,5 +993,10 @@
   "skip:https://gamemag.ru/news/202456/spider-man-beyond-the-spider-verse-trailer",
   "skip:https://gamemag.ru/news/202467/yavlenie-kosmogodzilly-pervyy-tizer-filma-godzilla-i-kong-sverhnovaya",
   "https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards",
-  "title:GTA VI лидирует по числу упоминаний в лонг-листе BAFTA Games Awards"
+  "title:GTA VI лидирует по числу упоминаний в лонг-листе BAFTA Games Awards",
+  "skip:https://www.kinonews.ru/news_144557/",
+  "skip:https://kg-portal.ru/comments/136164-krik-8-obrel-novyh-rezhisserov-i-vernet-izabel-mej-v-roli-docheri-sidni-preskott/",
+  "skip:https://www.film.ru/news/rezhissery-dlya-krika-8",
+  "https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
+  "title:Старт нового фильма Джордана Пила"
 ]

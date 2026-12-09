@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/articles/recenziya-na-film-ulichnyy-boec-kitchevuyu-ekranizaciyu-kultovoy-serii-videoigr-capcom",
-  "https://kg-portal.ru/comments/136050-zahvat-tizer/",
-  "title:Роберт Паттинсон и Дензел Вашингтон готовятся к эффектному ограблению банка в тизере фильма \"Захват\"",
-  "skip:https://stopgame.ru/newsdata/73698/bioware_planirovala_novuyu_trilogiyu_dragon_age_s_protagonistom_iz_the_veilguard_v_glavnoy_roli",
   "skip:https://www.ign.com/articles/ign-awards-2026-winners",
   "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
   "https://www.playground.ru/metro_4/news/deep_silver_predlozhila_vladeltsam_predyduschih_chastej_metro_skidku_10_na_predzakaz_metro_2039_digital_deluxe_edition-1895471#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://stopgame.ru/newsdata/73818/smi_sony_prekratit_prinimat_zakazy_na_diski_dlya_playstation_s_1_dekabrya_2027_go",
   "skip:https://gamemag.ru/news/202464/rumour-sony-sets-final-deadline-for-physical-ps5-game-production",
   "https://www.playground.ru/injustice_3/news/raskryty_pervye_podrobnosti_syuzheta_injustice_3_igra_stanet_kulminatsiej_serii_fajtingov_netherrealm-1897923#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm"
+  "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm",
+  "skip:https://kg-portal.ru/comments/136170-studija-universal-zhdet-chto-rezhisser-uzhastikov-my-i-proch-zajmetsja-svoimi-prjamymi-objazannostjami-letom-2027-goda/",
+  "skip:https://kg-portal.ru/comments/136169-est-1-milliard-rublej-boevik-golodnye-igry-rassvet-zhatvy-preodolel-novuju-kassovuju-otmetku/",
+  "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
+  "title:‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation"
 ]

@@ -1,9 +1,4 @@
 [
-  "title:Вся трилогия BioShock появится в Xbox Game Pass в декабре, релиз может совпасть с The Game Awards",
-  "skip:https://www.playground.ru/misc/news/smi_singapurskaya_megaspeed_zaklyuchila_kontrakty_na_chipy_nvidia_na_summu_svyshe_13_milliardov_dollarov-1895539#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73699/avtory_invincible_vs_pokazali_geympley_za_agenta_pauka",
-  "skip:https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
-  "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
   "title:There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
   "skip:https://www.film.ru/news/treyler-zahvata-s-pattinsonom",
   "https://deadline.com/2026/12/the-gilded-age-showrunner-davita-scarlett-season-5-sonja-warfield-1237237787/",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/gta_6/news/obladateli_playstation_vybrali_gta_6_luchshej_igroj_noyabrya_2026_goda-1898057#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170574/gta-6-ozhidaemo-stala-luchshej-igroj-noyabrya-po-versii-playstation-blog/",
   "https://www.playground.ru/mortal_kombat_2011/news/insajder_soobschil_o_razrabotke_remastera_mortal_kombat_9_i_o_myagkom_perezapuske_injustice-1898063#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Инсайдер сообщил о разработке ремастера Mortal Kombat 9 и о мягком перезапуске Injustice"
+  "title:Инсайдер сообщил о разработке ремастера Mortal Kombat 9 и о мягком перезапуске Injustice",
+  "skip:https://www.kinonews.ru/news_144571/",
+  "skip:https://www.kinonews.ru/news_144567/",
+  "skip:https://www.film.ru/news/novyy-tizer-neyromanta",
+  "https://www.film.ru/news/treyler-sonika-4-v-kino",
+  "title:Трейлер Соника 4 в кино"
 ]

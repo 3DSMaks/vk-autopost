@@ -1,14 +1,4 @@
 [
-  "https://www.film.ru/news/fincher-o-zavershenii-karery",
-  "title:Финчер о завершении карьеры",
-  "skip:https://www.kinonews.ru/news_144368/",
-  "https://www.film.ru/news/novyy-tizer-narnii-plemyannik-charodeya",
-  "title:Новый тизер Нарнии: Племянник чародея",
-  "https://www.film.ru/news/deni-vilnev-pro-tradicii-bonda",
-  "title:Дени Вильнев про традиции Бонда",
-  "https://www.film.ru/news/potencialnyy-sikvel-henkoka",
-  "title:Потенциальный сиквел Хэнкока",
-  "https://www.kinonews.ru/news_144367/",
   "title:Дени Вильнев раскритиковал Фрэнка Герберта за образ Чани в \"Дюне\"",
   "https://www.film.ru/news/yanvarskiy-final-zolotogo-dna",
   "title:Январский финал Золотого дна",
@@ -998,5 +988,15 @@
   "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
   "skip:https://www.kinonews.ru/news_144554/",
   "https://deadline.com/2026/12/the-wanted-man-trailer-apple-hugh-laurie-thandiwe-newton-1237245391/",
-  "title:Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series"
+  "title:Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series",
+  "skip:https://gamemag.ru/news/202477/netherrealms-next-game-leaked-key-art-screenshots-spoilers",
+  "skip:https://stopgame.ru/newsdata/73826/puteshestvie_vo_vremeni_i_metal_sonik_smotrite_trailer_sonika_4_v_kino",
+  "skip:https://www.igromania.ru/news/170572/sonik-4-v-kino-poluchil-trejler-s-puteshestviyami-v-proshloe-i-buduschee/",
+  "skip:https://www.igromania.ru/news/170570/dalnobojschiki-3-v-zolotom-izdanii-domchalis-do-steam/",
+  "skip:https://www.igromania.ru/news/170568/opisanie-injustice-3-poyavilos-v-seti-vsled-za-skrinshotami/",
+  "skip:https://stopgame.ru/newsdata/73819/pohozhe_v_seti_okazalis_screenshots_i_klyuchevoy_art_injustice_3",
+  "skip:https://www.ign.com/articles/injustice-3-screenshots-reportedly-leak-on-eve-of-the-game-awards-2026",
+  "skip:https://gamemag.ru/news/202475/ohota-na-jukov-onlayn-marathon-podskochil-v-10-raz-posle-vyhoda-pve-rejima",
+  "https://www.playground.ru/metro_4/news/vozvraschenie_v_tunneli_to_chto_bylo_nuzhno_serii_portal_kotaku_podelilsya_pervym_prevyu_metro_2039-1898006#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:\"Возвращение в туннели - то, что было нужно серии\": портал Kotaku поделился первым превью Metro 2039"
 ]

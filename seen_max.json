@@ -1,10 +1,4 @@
 [
-  "skip:https://www.playground.ru/hollow_knight_silksong/news/hollow_knight_silksong_poluchit_besplatnoe_dopolnenie_sea_of_sorrow_11_dekabrya_igrokov_zhdut_novye_bossy_i_lokatsii-1894384#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170274/hollow-knight-silksong-poluchit-besplatnoe-dopolnenie-sea-of-sorrow-uzhe-11-dekabrya/",
-  "skip:https://www.playground.ru/gta_6/news/po_dannym_analitikov_gta_6_razoshlas_tirazhom_v_53_mln_kopij_za_pervuyu_nedelyu_igra_zarabotala_4_7_mlrd_dollarov-1894379#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170273/prodazhi-gta-6-prevyisili-54-milliona-kopij-analitiki/",
-  "skip:https://www.ign.com/articles/excitement-builds-for-hollow-knight-silksong-news-ahead-of-cherry-time-special-presentation",
-  "skip:https://www.igromania.ru/news/170271/studii-razrabotchikov-prototype-i-simpsons-hit-and-run-prishlos-otmenit-neanonsirovannuyu-igru/",
   "https://stopgame.ru/newsdata/73657/gta_vi_uvelichila_prodazhi_fizicheskih_igr_v_velikobritanii_na_409",
   "title:GTA VI увеличила продажи физических игр в Великобритании на 409 %",
   "https://www.playground.ru/spider-man_3_the_game/news/najdennyj_na_garazhnoj_rasprodazhe_prototip_spider_man_3_dlya_xbox_360_i_ishodnyj_kod_dlya_ps3_okazalis_v_otkrytom_dostupe-1894388#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +992,11 @@
   "skip:https://gamemag.ru/news/202474/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-rest",
   "skip:https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards",
   "https://stopgame.ru/newsdata/73815/v_magazine_xbox_poyavilas_stranica_the_witcher_iv",
-  "title:В магазине XBOX появилась страница The Witcher IV"
+  "title:В магазине XBOX появилась страница The Witcher IV",
+  "skip:https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
+  "skip:https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
+  "skip:https://kg-portal.ru/comments/136165-stoilo-prognat-dzhejmsa-ganna-s-rukovodjaschej-dolzhnosti-kak-tut-zhe-rezhisser-betmena-mett-rivz-vozobnovil-sotrudnichestvo-so-studiej/",
+  "skip:https://www.kinonews.ru/news_144560/",
+  "https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
+  "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\""
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170356/microsoft-blizka-k-zaversheniyu-sdelki-po-prodazhe-studii-arkane-smi/",
-  "skip:https://stopgame.ru/newsdata/73697/v_tretem_tizere_atomic_heart_the_cube_pokazali_mehanicheskogo_pauka",
   "skip:https://www.playground.ru/metro_4/news/metro_2039_ushla_na_zoloto_reliz_4_fevralya_2027_goda-1895432#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170354/shuter-metro-2039-ushyol-na-zoloto-igra-vyijdet-4-fevralya/",
   "https://www.ign.com/articles/gta-6-new-first-person-glitch-post-patch",
@@ -998,5 +996,7 @@
   "skip:https://www.kinonews.ru/news_144560/",
   "https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
   "video:2026-12-09:https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
-  "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\""
+  "title:Николас Кейдж и Билл Скарсгард продают Америке орудия возмездия в трейлере фильма \"Оружейный барон 2\"",
+  "https://www.film.ru/news/milliard-rubley-rassveta-zhatvy",
+  "title:Миллиард рублей Рассвета Жатвы"
 ]

@@ -1,9 +1,4 @@
 [
-  "https://www.playground.ru/resident_evil_code_veronica_x/news/v_resident_evil_code_veronica_avtory_sdelali_stavku_na_poluotkrytyj_mir_remejk_budet_masshtabnee_requiem-1895579#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Resident Evil Code: Veronica авторы сделали ставку на полуоткрытый мир - ремейк будет масштабнее Requiem",
-  "skip:https://www.playground.ru/gta_6/news/avtor_pk_porta_gta_vi_foxhound_priznalsya_chto_rabotaet_v_odinochku_s_pomoschyu_ii_i_teper_opasaetsya_iska_take_two-1895612#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/gta_6/news/rockstar_obyasnila_otkaz_ot_privychnogo_postgejma_v_grand_theft_auto_6-1895623#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Rockstar объяснила отказ от привычного постгейма в Grand Theft Auto 6",
   "skip:https://www.kinonews.ru/article_144422/",
   "https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
   "title:Новые кадры из Философского камня HBO",
@@ -998,5 +993,10 @@
   "title:Spyro: A Realm Beyond может выйти 4 апреля, говорит инсайдер",
   "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
   "video:2026-12-10:https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
-  "title:‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey"
+  "title:‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
+  "skip:https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+  "skip:https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
+  "https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
+  "video:2026-12-10:https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
+  "title:ПК-геймеры могут столкнуться с резкими просадками в GTA VI даже на самых мощных компьютерах — разработчик"
 ]

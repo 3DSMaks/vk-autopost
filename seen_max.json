@@ -1,12 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/former-gran-turismo-world-series-competitor-helped-tune-gta-6-car-physics",
-  "skip:https://www.igromania.ru/news/170263/sozdateli-gta-6-ne-obedinyatsya-v-profsoyuz-75-progolosovalo-protiv-rockstar-gorditsya-komandoj/",
-  "skip:https://www.pcgamer.com/games/fps/vermintide-2-mod-tools-get-a-public-release-and-the-games-90-percent-off-on-steam-too/",
-  "https://www.playground.ru/marvel_1943_rise_of_hydra/news/ya_lichno_igral_v_neyo_aktyor_ozvuchki_chyornoj_pantery_oproverg_sluhi_ob_odnoknopochnoj_boyovke_marvel_1943-1894376#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Я лично играл в неё\": актёр озвучки Чёрной Пантеры опроверг слухи об однокнопочной боёвке Marvel 1943",
-  "https://www.film.ru/news/kit-vo-tme-glubin-poluchil-datu-cifrovogo-reliza",
-  "title:Кит. Во тьме глубин получил дату цифрового релиза",
-  "skip:https://stopgame.ru/newsdata/73661/rasshirenie_sea_of_sorrow_dlya_hollow_knight_silksong_startuet_11_dekabrya",
   "skip:https://www.playground.ru/hollow_knight_silksong/news/hollow_knight_silksong_poluchit_besplatnoe_dopolnenie_sea_of_sorrow_11_dekabrya_igrokov_zhdut_novye_bossy_i_lokatsii-1894384#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170274/hollow-knight-silksong-poluchit-besplatnoe-dopolnenie-sea-of-sorrow-uzhe-11-dekabrya/",
   "skip:https://www.playground.ru/gta_6/news/po_dannym_analitikov_gta_6_razoshlas_tirazhom_v_53_mln_kopij_za_pervuyu_nedelyu_igra_zarabotala_4_7_mlrd_dollarov-1894379#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +990,13 @@
   "skip:https://www.film.ru/news/rezhissery-dlya-krika-8",
   "skip:https://www.kinonews.ru/news_144557/",
   "https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
-  "title:Старт нового фильма Джордана Пила"
+  "title:Старт нового фильма Джордана Пила",
+  "skip:https://stopgame.ru/newsdata/73816/south_of_midnight_poluchit_serialnuyu_adaptaciyu",
+  "skip:https://www.igromania.ru/news/170558/gta-6-lidiruet-po-chislu-nominatsij-v-long-liste-bafta-games-awards-premiya-govorit-ok-igram-s-ii/",
+  "skip:https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
+  "skip:https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
+  "skip:https://gamemag.ru/news/202474/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-rest",
+  "skip:https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards",
+  "https://stopgame.ru/newsdata/73815/v_magazine_xbox_poyavilas_stranica_the_witcher_iv",
+  "title:В магазине XBOX появилась страница The Witcher IV"
 ]

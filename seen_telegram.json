@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/heroes_of_the_storm/news/razrabotchiki_heroes_of_the_storm_namereny_vdohnut_v_igru_novuyu_zhizn_i_vozobnovit_vypusk_kontenta-1895559#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/tomb_raider_1996/news/priklyuchencheskij_ekshen_tomb_raider_legacy_of_atlantis_poluchil_vozrastnoj_rejting_pegi_16-1895572#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Приключенческий экшен Tomb Raider Legacy of Atlantis получил возрастной рейтинг PEGI 16",
-  "https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya",
   "title:Рекордный трейлер Звездного истребителя",
   "skip:https://www.igromania.ru/news/170367/fanat-gta-6-smog-projti-igru-bez-ubijstv/",
   "skip:https://www.igromania.ru/news/170365/fallout-76-poluchila-masshtabnoe-obnovlenie-world-pets/",
@@ -998,5 +994,9 @@
   "https://stopgame.ru/newsdata/73835/vyshla_a_wasteland_full_of_cats_milaya_advenchura_po_motivam_fallout",
   "title:Вышла A Wasteland Full of Cats — милая адвенчура по мотивам Fallout",
   "https://www.playground.ru/gta_6/news/effekt_lyusii_populyarnost_gta_na_pornhub_za_god_vzletela_na_rekordnye_8631-1898114#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Эффект Люсии: популярность GTA на Pornhub за год взлетела на рекордные 8631%"
+  "title:Эффект Люсии: популярность GTA на Pornhub за год взлетела на рекордные 8631%",
+  "skip:https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
+  "skip:https://www.igromania.ru/news/170578/atmosfernyij-vestern-call-of-juarez-gunslinger-besplatno-otdayut-v-steam/",
+  "https://www.igromania.ru/news/170573/spyro-a-realm-beyond-mozhet-vyijti-4-aprelya-govorit-insajder/",
+  "title:Spyro: A Realm Beyond может выйти 4 апреля, говорит инсайдер"
 ]

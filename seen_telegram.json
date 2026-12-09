@@ -1,8 +1,4 @@
 [
-  "title:‘Harry Potter And The Philosopher’s Stone’ TV Series Reveals Premiere Times",
-  "skip:https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027/",
-  "skip:https://www.igromania.ru/news/170352/fantasticheskij-film-voltron-s-genri-kavillom-poluchil-pervyij-trejler/",
-  "skip:https://stopgame.ru/newsdata/73688/kodzima_dumal_dobavit_podguzniki_v_osoboe_izdanie_od_nastolko_igra_pugayuschaya",
   "https://www.ign.com/articles/dragon-age-the-veilguard-trilogy-rook",
   "title:Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
   "skip:https://stopgame.ru/newsdata/73694/smi_quantic_dream_sokraschaet_komandu_razrabotchikov_star_wars_eclipse",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/scream-8-isabel-may-returns-1237244976/",
   "https://kg-portal.ru/comments/136158-hudozhnik-trejler/",
   "video:2026-12-09:https://kg-portal.ru/comments/136158-hudozhnik-trejler/",
-  "title:Создатели \"Джона Уика\" и \"Заложницы\" показывают в трейлере экшена \"Художник\" очередной боевик с главной героиней"
+  "title:Создатели \"Джона Уика\" и \"Заложницы\" показывают в трейлере экшена \"Художник\" очередной боевик с главной героиней",
+  "skip:https://gamemag.ru/news/202456/spider-man-beyond-the-spider-verse-trailer",
+  "skip:https://gamemag.ru/news/202467/yavlenie-kosmogodzilly-pervyy-tizer-filma-godzilla-i-kong-sverhnovaya",
+  "https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards",
+  "title:GTA VI лидирует по числу упоминаний в лонг-листе BAFTA Games Awards"
 ]

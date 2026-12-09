@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73701/smi_xbox_nashla_pokupatelya_dlya_arkane_lyon_eto_ne_ubisoft",
-  "skip:https://www.igromania.ru/news/170357/doki-doki-literature-club-plus-i-there-are-no-ghosts-at-the-grand-skoro-dobavyat-v-xbox-game-pass/",
   "skip:https://gamemag.ru/news/202374/xbox-finds-a-way-forward-for-its-blade-game-and-arkane",
   "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027",
   "title:After Multiple Delays and 14 Years of Development, Skyblivion Team Says the Fan-Made Remaster Will Be Ready Early 2027",
@@ -998,5 +996,7 @@
   "skip:https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
   "skip:https://deadline.com/2026/12/jk-rowling-yet-to-meet-harry-potter-cast-1237245341/",
   "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/",
-  "title:Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’"
+  "title:Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’",
+  "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
+  "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’"
 ]

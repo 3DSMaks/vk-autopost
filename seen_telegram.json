@@ -1,14 +1,4 @@
 [
-  "https://www.playground.ru/monster_hunter_wilds/news/dopolnenie_ascendance_dlya_monster_hunter_wilds_bez_lishnih_anonsov_uluchshit_grafiku_v_staryh_lokatsiyah-1895505#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Дополнение Ascendance для Monster Hunter Wilds без лишних анонсов улучшит графику в старых локациях",
-  "skip:https://www.kinonews.ru/news_144418/",
-  "skip:https://kg-portal.ru/comments/136054-glava-disney-ne-ponimal-zachem-toni-stark-tak-mnogo-shutit-v-pervyh-mstiteljah-pochemu-tor-ne-ischet-dzhejn-i-hotel-dorabotat-zhenskih-personazhej/",
-  "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
-  "title:Christopher Nolan Pays Tribute To Michael Caine: “He Was My Lucky Charm”",
-  "skip:https://deadline.com/2026/12/john-wayne-name-removed-from-airport-1237234999/",
-  "skip:https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
-  "skip:https://variety.com/2026/film/news/christopher-nolan-tribute-michael-caine-batman-1236962181/",
-  "https://deadline.com/2026/12/netflix-courtney-cox-evil-genius-1237237420/",
   "title:Netflix Lands Courtney Cox’s True Crime Thriller ‘Evil Genius’ Following TIFF Premiere",
   "skip:https://variety.com/2026/film/columns/michael-caine-tribute-charming-cockney-rebel-1236962531/",
   "https://deadline.com/2026/12/christopher-nolan-defends-digger-tom-cruise-box-office-1237237729/",
@@ -998,5 +988,15 @@
   "title:Выбор Барака Обамы-2026",
   "skip:https://www.film.ru/news/prosba-bratev-russo-pered-doktorom-dumom",
   "https://www.film.ru/news/osnovnoy-treyler-sleygraund",
-  "title:Основной трейлер Слэйграунд"
+  "title:Основной трейлер Слэйграунд",
+  "skip:https://gamemag.ru/news/202480/ft-saudovskaya-araviya-gotovit-sliyanie-ea-i-savy-games",
+  "skip:https://stopgame.ru/newsdata/73827/onlayn_marathon_rezko_podskochil_s_relizom_globalnogo_obnovleniya_simbioz",
+  "skip:https://stopgame.ru/newsdata/73826/puteshestvie_vo_vremeni_i_metal_sonik_smotrite_trailer_sonika_4_v_kino",
+  "skip:https://www.igromania.ru/news/170572/sonik-4-v-kino-poluchil-trejler-s-puteshestviyami-v-proshloe-i-buduschee/",
+  "skip:https://stopgame.ru/newsdata/73824/v_steam_vyshlo_zolotoe_izdanie_dalnoboyschikov_3",
+  "skip:https://www.igromania.ru/news/170570/dalnobojschiki-3-v-zolotom-izdanii-domchalis-do-steam/",
+  "skip:https://www.igromania.ru/news/170565/sliyanie-electronic-arts-i-savvy-games-group-mogut-zavershit-v-blizhajshee-vremya/",
+  "skip:https://gamemag.ru/news/202475/ohota-na-jukov-onlayn-marathon-podskochil-v-10-raz-posle-vyhoda-pve-rejima",
+  "https://www.playground.ru/metro_4/news/vozvraschenie_v_tunneli_to_chto_bylo_nuzhno_serii_portal_kotaku_podelilsya_pervym_prevyu_metro_2039-1898006#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:\"Возвращение в туннели - то, что было нужно серии\": портал Kotaku поделился первым превью Metro 2039"
 ]

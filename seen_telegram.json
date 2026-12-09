@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/payday_3/news/avtory_payday_3_vypustili_v_fortnite_prodolzhenie_svoego_rezhima_ob_ogrableniyah_spustya_vsego_4_mesyatsa-1895482#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
-  "https://www.playground.ru/fallout_76/news/pitomtsy_v_fallout_76_smogut_soprovozhdat_igrokov_v_puteshestviyah_po_pustoshi_vyshel_trejler_world_pets-1895485#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Питомцы в Fallout 76 смогут сопровождать игроков в путешествиях по пустоши - вышел трейлер World Pets",
   "skip:https://stopgame.ru/newsdata/73701/smi_xbox_nashla_pokupatelya_dlya_arkane_lyon_eto_ne_ubisoft",
   "skip:https://www.igromania.ru/news/170357/doki-doki-literature-club-plus-i-there-are-no-ghosts-at-the-grand-skoro-dobavyat-v-xbox-game-pass/",
   "skip:https://gamemag.ru/news/202374/xbox-finds-a-way-forward-for-its-blade-game-and-arkane",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
   "skip:https://www.film.ru/news/chernyy-spisok-gollivudskih-scenariev-2026",
   "https://deadline.com/2026/12/denise-gough-signs-hamilton-hodell-narnia-andor-1237245345/",
-  "title:‘Andor’ & ‘Narnia’ Star Denise Gough Signs With Hamilton Hodell"
+  "title:‘Andor’ & ‘Narnia’ Star Denise Gough Signs With Hamilton Hodell",
+  "skip:https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
+  "skip:https://deadline.com/2026/12/jk-rowling-yet-to-meet-harry-potter-cast-1237245341/",
+  "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/",
+  "title:Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’"
 ]

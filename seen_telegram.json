@@ -1,12 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202374/xbox-finds-a-way-forward-for-its-blade-game-and-arkane",
-  "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027",
-  "title:After Multiple Delays and 14 Years of Development, Skyblivion Team Says the Fan-Made Remaster Will Be Ready Early 2027",
-  "skip:https://variety.com/2026/film/news/christopher-nolan-digger-tom-cruise-1236962098/",
-  "skip:https://deadline.com/2026/12/michael-caine-death-reactions-1237237072/",
-  "skip:https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/",
-  "skip:https://www.film.ru/news/nekrolog-maykla-keyna",
-  "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
   "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
   "skip:https://stopgame.ru/newsdata/73703/sony_otkryla_golosovanie_za_luchshie_igry_dlya_playstation_v_2026_godu",
   "https://gamemag.ru/news/202370/halo-activision-mw-4-december-2026",
@@ -998,5 +990,13 @@
   "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/",
   "title:Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’",
   "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
-  "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’"
+  "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
+  "skip:https://stopgame.ru/newsdata/73823/avtory_batman_arkham_shadow_iz_studii_camouflaj_vnov_stali_nezavisimymi",
+  "skip:https://www.igromania.ru/news/170568/opisanie-injustice-3-poyavilos-v-seti-vsled-za-skrinshotami/",
+  "skip:https://stopgame.ru/newsdata/73819/pohozhe_v_seti_okazalis_screenshots_i_klyuchevoy_art_injustice_3",
+  "skip:https://www.ign.com/articles/injustice-3-screenshots-reportedly-leak-on-eve-of-the-game-awards-2026",
+  "skip:https://www.igromania.ru/news/170566/mezhdu-rezhissyorom-novogo-betmena-i-byivshim-glavoj-dc-studios-dzhejmsom-gannom-mog-byit-konflikt/",
+  "skip:https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
+  "https://stopgame.ru/newsdata/73822/nikakih_perenosov_stranger_than_heaven_ushla_na_zoloto",
+  "title:Никаких переносов — Stranger Than Heaven ушла на золото"
 ]

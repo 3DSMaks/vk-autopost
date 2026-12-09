@@ -1,9 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/christopher-nolan-digger-tom-cruise-1236962098/",
-  "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-  "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
-  "posted:2026-12-01T20:31:08+00:00",
-  "skip:https://deadline.com/2026/12/wicker-directors-new-movie-repossession-black-bear-1237237477/",
   "skip:https://variety.com/2026/film/news/tyler-perry-sexual-assault-accuser-drops-lawsuit-1236962176/",
   "https://deadline.com/2026/12/the-hunting-wives-season-2-premiere-viewership-netflix-1237237527/",
   "title:‘The Hunting Wives’ Season 2 Debuts To 4.2 Million Views Over Thanksgiving Weekend",
@@ -998,5 +993,10 @@
   "posted:2026-12-09T00:31:40+00:00",
   "skip:https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/",
   "https://deadline.com/2026/12/scream-8-isabel-may-returns-1237244976/",
-  "title:‘Scream 8’: Isabel May Is Coming Back; Vanessa & Joseph Winter Directing With Guy Busick Writing"
+  "title:‘Scream 8’: Isabel May Is Coming Back; Vanessa & Joseph Winter Directing With Guy Busick Writing",
+  "posted:2026-12-09T02:31:25+00:00",
+  "skip:https://www.film.ru/news/rezhissery-dlya-krika-8",
+  "skip:https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
+  "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
+  "title:‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom"
 ]

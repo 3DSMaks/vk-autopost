@@ -1,8 +1,4 @@
 [
-  "https://www.film.ru/news/kak-pravilno-smotret-odisseyu-doma",
-  "title:Как правильно смотреть «Одиссею» дома",
-  "skip:https://www.playground.ru/final_fantasy_15/news/final_fantasy_xv_ispolnilos_10_let_square_enix_otmetila_yubilej_muzykalnym_video-1894862#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/elder_scrolls_6/news/todd_govard_zayavil_chto_bolshaya_chast_bethesda_game_studios_rabotaet_nad_the_elder_scrolls_vi_sentinel-1894851#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Тодд Говард заявил, что большая часть Bethesda Game Studios работает над The Elder Scrolls VI: Sentinel",
   "skip:https://stopgame.ru/newsdata/73665/avtory_subnautica_2_predstavili_trailer_masshtabnogo_obnovleniya_tar_trek",
   "skip:https://stopgame.ru/newsdata/73664/v_set_popal_geympley_iz_otmenennoy_star_wars_orca",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/disney-game-leak-appears-to-confirm-trailers-for-the-simpsons-hit-run-kingdom-hearts-4-and-more-at-the-game-awards-2026",
   "skip:https://www.igromania.ru/news/170592/disney-v-preddverii-tga-zaregistrirovala-trejleryi-the-simpsons-hit-and-run-i-eschyo-neskolkih-igr/",
   "https://gamemag.ru/news/202494/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever",
-  "title:Владельцы PlayStation 5 и Xbox Series X|S купили 60 миллионов копий Grand Theft Auto VI — Alinea Analytics"
+  "title:Владельцы PlayStation 5 и Xbox Series X|S купили 60 миллионов копий Grand Theft Auto VI — Alinea Analytics",
+  "skip:https://www.film.ru/news/netflix-prodlil-serial-chernye-golubi",
+  "skip:https://deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671/",
+  "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
+  "title:‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War"
 ]

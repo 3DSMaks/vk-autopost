@@ -1,11 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170300/supermassive-games-mozhet-rabotat-nad-neanonsirovannyim-horrorom/",
-  "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-  "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-  "skip:https://www.igromania.ru/news/170299/v-lords-of-the-fallen-2-poyavitsya-zhurnal-zadanij/",
-  "https://gamemag.ru/news/202340/fable-boss-says-the-witcher-3-and-assassins-creed-reset-player-expectations-of-rpgs-so-only-taking-i",
-  "title:Авторы новой Fable хотят предложить амбициозную RPG с оглядкой на третьего «Ведьмака»",
-  "https://gamemag.ru/news/202065/sega-prodoljaet-razrabotku-novyh-chastey-streets-of-rage-jet-set-radio-i-golden-axe-uje-skoro-ih",
   "title:Возвращение классики в силе: SEGA продолжает работу над новыми Streets of Rage, Jet Set Radio и Golden Axe",
   "skip:https://www.film.ru/news/vyshel-novyy-tizer-shreka-5",
   "https://www.film.ru/news/mstiteli-doktor-dum-pobyut-dyunu-3-v-prokate",
@@ -998,5 +991,12 @@
   "skip:https://www.kinonews.ru/news_144569/",
   "skip:https://www.film.ru/news/empire-nazval-desyat-luchshih-filmov-2026-goda",
   "https://deadline.com/2026/12/harry-potter-lox-pratt-nearly-broke-nda-draco-malfoy-1237234042/",
-  "title:‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy"
+  "title:‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy",
+  "skip:https://www.igromania.ru/news/170601/control-resonant-poluchila-fotorezhim-syuzhetnyij-rezhim-i-demoversiyu-v-steam/",
+  "skip:https://stopgame.ru/newsdata/73845/halyava_v_steam_prohodit_razdacha_call_of_juarez_gunslinger",
+  "skip:https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
+  "skip:https://www.igromania.ru/news/170598/dzhensenu-huangu-umenshili-zarplatu-do-1-dollara-i-zapretili-poluchat-bonusyi-v-nvidia/",
+  "skip:https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
+  "https://stopgame.ru/newsdata/73842/smi_onlayn_rezhim_dlya_gta_vi_vypustyat_ne_ranshe_leta_2027_go",
+  "title:СМИ: онлайн-режим для GTA VI выпустят не раньше лета 2027-го"
 ]

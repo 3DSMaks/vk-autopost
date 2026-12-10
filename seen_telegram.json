@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/state_of_decay_3/news/state_of_decay_3_vyjdet_v_rannem_dostupe_uzhe_v_marte_2027_goda_undead_labs_prodolzhit_razrabotku_bez_xbox-1895730#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/misc/news/sozdatel_gta_i_red_dead_redemption_2_gotovit_satiricheskij_ekshen_novuyu_aaa_igru_dena_hauzera_izdast_smilegate-1895726#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
   "skip:https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
   "skip:https://stopgame.ru/newsdata/73711/triumfalnoe_vozvraschenie_chto_pishut_v_reviewah_rayman_legends_retold",
@@ -998,5 +996,7 @@
   "skip:https://www.film.ru/news/tvin-piks-stanet-videoigroy",
   "skip:https://www.film.ru/news/kritiki-neodnoznachno-ocenili-dyunu-3",
   "https://kg-portal.ru/comments/136185-scenarist-filma-nova-majkl-uoldron-sam-snimet-ego-dlja-marvel/",
-  "title:Сценарист фильма \"Нова\" Майкл Уолдрон сам снимет его для Marvel"
+  "title:Сценарист фильма \"Нова\" Майкл Уолдрон сам снимет его для Marvel",
+  "https://deadline.com/2026/12/black-doves-season-3-netflix-knightley-whishaw-barton-1237246480/",
+  "title:‘Black Doves’ Renewed For Season 3 At Netflix"
 ]

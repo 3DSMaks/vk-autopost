@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
-  "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
-  "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man",
-  "https://www.igromania.ru/news/170387/shuter-metro-2039-poluchil-18-minutnyij-gejmplejnyij-rolik-s-perestrelkami-i-stelsom/",
   "title:Шутер Metro 2039 получил 18-минутный геймплейный ролик с перестрелками и стелсом",
   "skip:https://www.playground.ru/misc/news/glava_twitch_den_klensi_pokidaet_post_generalnogo_direktora-1895778#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170392/generalnyij-direktor-twitch-uhodit-v-otstavku-on-stanet-strimerom/",
@@ -998,5 +994,9 @@
   "https://stopgame.ru/newsdata/73841/tirazh_street_fighter_6_dobralsya_do_8_millionov_kopiy",
   "title:Тираж Street Fighter 6 добрался до 8 миллионов копий",
   "https://www.playground.ru/cyberpunk_2077/news/cyberpunk_2077_ispolnilos_shest_let_cd_projekt_red_poblagodarila_igrokov_i_opublikovala_prazdnichnyj_art-1898265#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Cyberpunk 2077 исполнилось шесть лет: CD Projekt RED поблагодарила игроков и опубликовала праздничный арт"
+  "title:Cyberpunk 2077 исполнилось шесть лет: CD Projekt RED поблагодарила игроков и опубликовала праздничный арт",
+  "skip:https://www.film.ru/news/pervye-otzyvy-na-vervulfa-roberta-eggersa",
+  "skip:https://www.film.ru/news/leonardo-dikaprio-budet-rabotat-s-paramount",
+  "https://variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720/",
+  "title:Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘H"
 ]

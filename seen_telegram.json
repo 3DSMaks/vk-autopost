@@ -1,10 +1,4 @@
 [
-  "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
-  "title:Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
-  "skip:https://www.playground.ru/diablo_4/news/blizzard_zablokirovala_populyarnuyu_lazejku_dlya_bystroj_prokachki_na_starte_16_go_sezona_diablo_4-1895829#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/misc/news/pervaya_v_istorii_zvezdnyh_vojn_cherno_belaya_stsena_poyavitsya_v_asoke-1895825#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://stopgame.ru/newsdata/73726/smilegate_izdast_satiricheskiy_aaa_boevik_ot_dena_hauzera",
-  "title:Smilegate издаст сатирический AAA-боевик от Дэна Хаузера",
   "skip:https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
   "https://www.playground.ru/gta_6/news/aktyor_iz_gta_6_pyat_let_skryval_svoyu_rol_ot_semi_iz_za_kontrakta_s_rockstar_i_snyal_reaktsiyu_syna_na_video-1895826#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Актёр из GTA 6 пять лет скрывал свою роль от семьи из-за контракта с Rockstar и снял реакцию сына на видео",
@@ -998,5 +992,11 @@
   "https://www.playground.ru/resident_evil_requiem/news/obnovleniya_v_steamdb_namekayut_na_skoryj_vyhod_gold_izdaniya_resident_evil_requiem-1898405#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Обновления в SteamDB намекают на скорый выход Gold-издания Resident Evil Requiem",
   "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-  "title:Here's the Path of Exile 2 release time for your region"
+  "title:Here's the Path of Exile 2 release time for your region",
+  "skip:https://gamemag.ru/news/202497/playstation-studios-cto-says-ballooning-budgets-are-becoming-dangerous-says-ai-can-help-efficiency",
+  "skip:https://www.playground.ru/misc/news/embracer_obeschaet_bolshie_plany_na_vlastelina_kolets_no_prosit_poklonnikov_nabratsya_terpeniya-1898412#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/embracer-ceo-says-proving-company-can-lead-lord-of-the-rings-is-going-to-take-time-after-it-went-through-2-years-of-reset-mode",
+  "skip:https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+  "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+  "title:Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'"
 ]

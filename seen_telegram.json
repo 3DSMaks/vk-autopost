@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/article_144422/",
-  "https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
-  "title:Новые кадры из Философского камня HBO",
   "skip:https://www.kinonews.ru/news_144423/",
   "skip:https://www.film.ru/news/luchshie-iz-luchshih-po-versii-nyu-yorka",
   "skip:https://www.kinonews.ru/news_144421/",
@@ -998,5 +995,8 @@
   "skip:https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
   "https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
   "video:2026-12-10:https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
-  "title:ПК-геймеры могут столкнуться с резкими просадками в GTA VI даже на самых мощных компьютерах — разработчик"
+  "title:ПК-геймеры могут столкнуться с резкими просадками в GTA VI даже на самых мощных компьютерах — разработчик",
+  "skip:https://variety.com/2026/film/awards/florian-zeller-bunker-javier-bardem-anthony-hopkins-cat-1236969349/",
+  "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117/",
+  "title:Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”"
 ]

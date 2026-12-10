@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
-  "https://www.igromania.ru/news/170391/fallout-76-stala-vremenno-besplatnoj-do-9-dekabrya/",
-  "title:Fallout 76 стала временно бесплатной до 9 декабря",
   "skip:https://gamemag.ru/news/202391/circana-after-one-week-gta-vi-is-2026s-best-selling-physical-video-game-in-us",
   "skip:https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
   "skip:https://gamemag.ru/news/202392/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satiri",
@@ -998,5 +995,8 @@
   "title:Рассел Кроу сыграет безумного капитана в приключенческой комедии с Джейсоном Сигелом",
   "skip:https://www.film.ru/news/empire-nazval-desyat-luchshih-filmov-2026-goda",
   "https://deadline.com/2026/12/harry-potter-lox-pratt-nearly-broke-nda-draco-malfoy-1237234042/",
-  "title:‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy"
+  "title:‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy",
+  "skip:https://www.film.ru/news/netflix-prodlil-serial-chernye-golubi",
+  "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
+  "title:‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team"
 ]

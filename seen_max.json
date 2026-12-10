@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-  "skip:https://www.igromania.ru/news/170303/todd-govard-rasskazal-o-the-elder-scrolls-vi-sentinel-myi-tam-gde-planirovali-byit/",
-  "skip:https://www.igromania.ru/news/170301/rannij-gejmplej-otmenyonnoj-star-wars-orca-pokazali-v-seti/",
   "skip:https://www.igromania.ru/news/170298/subnautica-2-poluchila-trejler-obnovleniya-tar-trek-reliz-1-dekabrya/",
   "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
   "title:John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You ",
@@ -998,5 +995,8 @@
   "title:‘How to Train Your Dragon 2’ Trailer: Hiccup Meets His Mom, Played by Cate Blanchett, and Prepares for Dragon War",
   "skip:https://www.playground.ru/gta_6/news/po_dannym_analitikov_prodazhi_gta_6_dostigli_60_millionov_kopij_eschyo_do_vyhoda_igry_na_pk-1898351#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202496/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-e",
-  "title:«Создаём игры людьми для людей»: Разработчики «Ведьмака 4» прояснили свою позицию по использованию ИИ"
+  "title:«Создаём игры людьми для людей»: Разработчики «Ведьмака 4» прояснили свою позицию по использованию ИИ",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-finished-week-ago-anthony-russo-1236971499/",
+  "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
+  "title:James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct ‘Two Event-Scale Theatrical Tentpoles’"
 ]

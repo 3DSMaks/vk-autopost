@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202392/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satiri",
-  "https://www.playground.ru/outer_worlds_2/news/dlya_the_outer_worlds_2_vyshlo_syuzhetnoe_dopolnenie_pobochnye_effekty_garantirovany-1895798#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для The Outer Worlds 2 вышло сюжетное дополнение \"Побочные эффекты гарантированы\"",
   "skip:https://stopgame.ru/newsdata/73728/vyruchka_steam_vpervye_upala_v_noyabre_analitiki_svyazyvayut_eto_s_uspehom_gta_vi",
   "skip:https://stopgame.ru/newsdata/73727/mundfish_predstavila_lukovogo_monstra_v_novom_tizere_atomic_heart_the_cube",
   "skip:https://gamemag.ru/news/202386/steam-has-recorded-its-first-ever-november-revenue-drop-presumably-due-to-gta",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
   "title:‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
   "https://www.film.ru/news/vyshel-tizer-novogo-horrora-ot-avtora-skinamarinka",
-  "title:Вышел тизер нового хоррора от автора «Скинамаринка»"
+  "title:Вышел тизер нового хоррора от автора «Скинамаринка»",
+  "skip:https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
+  "https://gamemag.ru/news/202494/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever",
+  "title:Владельцы PlayStation 5 и Xbox Series X|S купили 60 миллионов копий Grand Theft Auto VI — Alinea Analytics"
 ]

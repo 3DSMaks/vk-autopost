@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/adam-drayver-i-dzhenna-ortega-u-leosa-karaksa",
-  "https://kg-portal.ru/comments/136019-pavel-tabakov-igraet-killeraprofi-v-boevike-gildija-ubijc-s-vajbami-dzhona-uika/",
-  "title:Павел Табаков играет киллера-профи в боевике \"Гильдия убийц\" с вайбами \"Джона Уика\"",
-  "https://www.film.ru/news/karri-barker-rasskazal-o-sikvele-obsessii",
-  "title:Карри Баркер рассказал о сиквеле «Обсессии»",
   "skip:https://stopgame.ru/newsdata/73667/ya_mogu_poteryat_dom_iz_za_nih_bloger_o_sudebnoy_tyazhbe_s_avtorami_mindseye",
   "skip:https://www.igromania.ru/news/170296/kritik-mindseye-mozhet-poteryat-dom-iz-za-sudebnyih-razbiratelstv-s-razrabotchikami/",
   "https://www.playground.ru/red_dead_redemption_2/news/red_dead_redemption_2_obnovila_rekord_onlajna_v_steam_sobrav_105_tysyach_igrokov-1894873#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73850/avtory_mortal_shell_ii_otlozhili_reliz_krupnogo_obnovleniya_do_sleduyuschego_goda",
   "skip:https://stopgame.ru/newsdata/73849/tencent_investiruet_esche_pochti_500_mln_dollarov_v_ubisoft",
   "https://www.playground.ru/bioshock/news/seriya_bioshock_poluchila_masshtabnoe_obnovlenie_legacy_collection_4k_60_fps_i_novye_kollektsionnye_predmety-1898396#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Серия BioShock получила масштабное обновление Legacy Collection: 4K, 60 FPS и новые коллекционные предметы"
+  "title:Серия BioShock получила масштабное обновление Legacy Collection: 4K, 60 FPS и новые коллекционные предметы",
+  "skip:https://variety.com/2026/film/news/robert-pattinson-james-bond-news-20-minutes-before-announcement-1236971673/",
+  "skip:https://www.kinonews.ru/news_144595/",
+  "skip:https://kg-portal.ru/comments/136196-kak-priruchit-drakona-2-trejler/",
+  "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
+  "title:Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/state_of_decay_3/news/razrabotchiki_state_of_decay_3_rasskazali_o_razryve_s_xbox_poiske_izdatelya_i_roli_fanatskogo_soobschestva-1895752#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
   "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
   "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
   "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man",
@@ -998,5 +996,7 @@
   "skip:https://stopgame.ru/newsdata/73840/utechka_trailer_i_screenshots_remeyka_knights_of_the_old_republic",
   "skip:https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
   "https://stopgame.ru/newsdata/73841/tirazh_street_fighter_6_dobralsya_do_8_millionov_kopiy",
-  "title:Тираж Street Fighter 6 добрался до 8 миллионов копий"
+  "title:Тираж Street Fighter 6 добрался до 8 миллионов копий",
+  "https://www.playground.ru/cyberpunk_2077/news/cyberpunk_2077_ispolnilos_shest_let_cd_projekt_red_poblagodarila_igrokov_i_opublikovala_prazdnichnyj_art-1898265#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Cyberpunk 2077 исполнилось шесть лет: CD Projekt RED поблагодарила игроков и опубликовала праздничный арт"
 ]

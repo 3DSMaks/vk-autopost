@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144421/",
-  "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
-  "title:The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy",
-  "https://kg-portal.ru/comments/136059-pervyj-tizer-zvezdnyh-vojn-s-rajanom-goslingom-vyzval-bolshe-interesa-chem-unylye-skajuokery/",
   "title:Первый тизер \"Звёздных войн\" с Райаном Гослингом вызвал больше интереса, чем унылые Скайуокеры",
   "skip:https://variety.com/2026/film/features/the-muppet-christmas-carol-michael-caine-brian-henson-ebenezer-scrooge-1236962992/",
   "https://www.film.ru/news/vtoroy-treyler-gordosti-i-predubezhdeniya",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117/",
   "title:Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
   "https://www.kinonews.ru/news_144573/",
-  "title:Леонардо ДиКаприо заключил глобальное соглашение с Paramount"
+  "title:Леонардо ДиКаприо заключил глобальное соглашение с Paramount",
+  "skip:https://www.igromania.ru/news/170579/rezhim-gta-online-dlya-grand-theft-auto-6-vyijdet-ne-ranshe-leta-2027-goda-ili-pozzhe-sluh/",
+  "skip:https://gamemag.ru/news/202487/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
+  "https://www.playground.ru/ea_sports_ufc_6/news/dlya_ea_sports_ufc_6_vyjdet_dopolnenie_pride_fc-1898139#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Для EA Sports UFC 6 выйдет дополнение PRIDE FC"
 ]

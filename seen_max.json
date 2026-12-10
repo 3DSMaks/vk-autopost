@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/alien_isolation_2/news/avtory_alien_isolation_2_podtverdili_chto_ubit_chuzhogo_v_sikvele_po_prezhnemu_ne_poluchitsya-1894758#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-  "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-  "title:Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-  "skip:https://kg-portal.ru/comments/136017-zvezda-seguna-hirojuki-sanada-sygraet-v-naruto-ot-rezhissera-poslednego-chelovekapauka/",
   "https://kg-portal.ru/comments/136011-ciklop-zver-tor-i-drugie-supergeroi-na-novyh-kadrah-iz-filma-mstiteli-doktor-dum/",
   "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\"",
   "skip:https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
@@ -998,5 +993,10 @@
   "skip:https://www.film.ru/news/google-nazval-luchshie-filmy-2026-goda",
   "skip:https://www.film.ru/news/kritiki-neodnoznachno-ocenili-dyunu-3",
   "https://deadline.com/2026/12/black-doves-season-3-netflix-knightley-whishaw-barton-1237246480/",
-  "title:‘Black Doves’ Renewed For Season 3 At Netflix"
+  "title:‘Black Doves’ Renewed For Season 3 At Netflix",
+  "skip:https://stopgame.ru/newsdata/73841/tirazh_street_fighter_6_dobralsya_do_8_millionov_kopiy",
+  "skip:https://www.playground.ru/finals/news/nvidia_reflex_2_nakonets_dobralas_do_the_finals_zaderzhka_snizhena_vdvoe_no_est_nyuans-1898250#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+  "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
+  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic"
 ]

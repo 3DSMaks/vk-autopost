@@ -1,13 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
-  "skip:https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
-  "skip:https://stopgame.ru/newsdata/73711/triumfalnoe_vozvraschenie_chto_pishut_v_reviewah_rayman_legends_retold",
-  "skip:https://www.ign.com/articles/rayman-legends-retold-review",
-  "skip:https://www.igromania.ru/news/170382/rayman-legends-retold-poluchila-otlichnyie-otsenki-zhurnalistov/",
-  "https://www.igromania.ru/news/170384/glavnyij-geroj-dragon-age-the-veilguard-mog-stat-protagonistom-novyih-igr-franshizyi/",
-  "title:Главный герой Dragon Age: The Veilguard мог стать протагонистом новой трилогии",
-  "skip:https://www.film.ru/news/treyler-zhena-i-pes-gaya-richi",
-  "skip:https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
   "skip:https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/",
   "https://kg-portal.ru/comments/136062-tom-kruz-dokopaetsja-do-novogo-goda-stala-izvestna-data-vyhoda-provalnogo-diggera-na-cifre/",
   "title:Том Круз докопается до Нового года: стала известна дата выхода провального \"Диггера\" на цифре",
@@ -998,5 +989,14 @@
   "https://kg-portal.ru/comments/136185-scenarist-filma-nova-majkl-uoldron-sam-snimet-ego-dlja-marvel/",
   "title:Сценарист фильма \"Нова\" Майкл Уолдрон сам снимет его для Marvel",
   "https://deadline.com/2026/12/black-doves-season-3-netflix-knightley-whishaw-barton-1237246480/",
-  "title:‘Black Doves’ Renewed For Season 3 At Netflix"
+  "title:‘Black Doves’ Renewed For Season 3 At Netflix",
+  "skip:https://www.playground.ru/gta_6/news/v_rockstar_ozhidali_chto_roman_dzhejsona_i_lyusii_v_gta_6_vyzovet_u_igrokov_skepticheskuyu_reaktsiyu_v_duhe_eto_ne_moya_gta-1898240#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/gta_6/news/grand_theft_auto_6_uhodit_v_ogromnyj_otryv_v_gonke_za_zvanie_igry_goda_2026_nabrav_uzhe_67_nagrad-1898233#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/witcher_4/news/opyat_ne_ugodili_novoe_izobrazhenie_tsiri_iz_vedmaka_4_vyzvalo_ocherednuyu_volnu_kritiki-1898223#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170593/prodyuser-gta-6-rasskazal-o-nachale-razrabotki-rol-rdr-2-i-yumore/",
+  "skip:https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+  "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
+  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic"
 ]

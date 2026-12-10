@@ -1,8 +1,4 @@
 [
-  "title:Релиз Grand Theft Auto VI спровоцировал дефицит PlayStation 5 и Xbox Series X|S во многих странах мира",
-  "skip:https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/",
-  "skip:https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
-  "skip:https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
   "skip:https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
   "skip:https://kg-portal.ru/comments/136015-disneevskij-multfilm-billi-i-mir-magii-silno-proigryvaet-golodnym-igram-rassvet-zhatvy/",
   "https://www.kinonews.ru/news_144370/",
@@ -998,5 +994,9 @@
   "skip:https://stopgame.ru/newsdata/73838/po_tvin_piksu_vypustyat_detektivnuyu_horror_advenchuru",
   "skip:https://www.ign.com/articles/twin-peaks-game-announcement",
   "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
-  "title:The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements"
+  "title:The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+  "skip:https://www.igromania.ru/news/170587/sozdateli-monument-valley-anonsirovali-igru-hoot-o-zabotlivoj-sove/",
+  "skip:https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+  "https://www.igromania.ru/news/170586/street-fighter-6-kupili-uzhe-bolee-8-millionov-drachunov/",
+  "title:Street Fighter 6 купили уже более 8 миллионов драчунов"
 ]

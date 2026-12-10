@@ -1,7 +1,4 @@
 [
-  "title:Grand Theft Auto VI разошлась тиражом в 53 миллиона копий за первую неделю — Alinea Analytics",
-  "skip:https://kg-portal.ru/comments/136003-rezhisser-djuny-3-ne-durak-i-ponimaet-chto-konkurirovat-s-mstiteljami-doktor-dum-vrjad-li-poluchitsja/",
-  "skip:https://deadline.com/2026/11/bob-greenblatt-talks-challenge-launching-new-shows-today-1237234508/",
   "https://deadline.com/2026/11/macys-thanksgiving-parade-broadway-medley-1237234533/",
   "title:Broadway Gets Speed-Dating-Style Tribute At Macy’s Thanksgiving Day Parade",
   "https://variety.com/2026/film/festivals/rishab-shetty-iffi-best-actor-aqui-golden-peacock-1236960006/",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117/",
   "title:Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
   "https://www.film.ru/news/treyler-kriminala-s-charli-hannemom",
-  "title:Трейлер Криминала с Чарли Ханнэмом"
+  "title:Трейлер Криминала с Чарли Ханнэмом",
+  "skip:https://www.film.ru/news/prosba-bratev-russo-pered-doktorom-dumom",
+  "https://deadline.com/2026/12/scrubs-zach-braff-season-2-finale-jd-elliot-season-3-1237241394/",
+  "title:‘Scrubs’ Zach Braff & Showrunner Aseem Batra Break Down Season 2 Finale & That J.D.-Elliott Moment, Share Season 3 Hopes & To-Do List"
 ]

@@ -1,7 +1,4 @@
 [
-  "title:Ubisoft хочет превратить Rayman в суперпопулярную франшизу — в планах новые игры, комиксы и сериалы",
-  "skip:https://www.igromania.ru/news/170306/red-dead-redemption-2-obnovila-rekord-po-pikovomu-onlajnu-posle-vyihoda-gta-6/",
-  "skip:https://www.playground.ru/gta_6/news/dlya_gta_6_fiziku_perepisali_s_nulya_dlya_kazhdogo_vida_transporta_silnee_vsego_izmenili_aviatsiyu-1894992#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170305/razrabotchiki-gta-6-rasskazali-o-sozdanii-realistichnyih-polyotov/",
   "skip:https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
@@ -998,5 +995,8 @@
   "skip:https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
   "skip:https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
   "https://stopgame.ru/newsdata/73847/dlya_control_resonant_vyshel_bolshoy_patch_s_fotorezhimom_urovnem_slozhnosti_syuzhet_i_qssr_na_ps5",
-  "title:Для Control Resonant вышел большой патч с фоторежимом, уровнем сложности «Сюжет» и QSSR на PS5"
+  "title:Для Control Resonant вышел большой патч с фоторежимом, уровнем сложности «Сюжет» и QSSR на PS5",
+  "skip:https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+  "https://stopgame.ru/newsdata/73846/007_first_light_poluchila_besplatnoe_dopolnenie_you_only_live_once",
+  "title:007 First Light получила бесплатное дополнение You Only Live Once"
 ]

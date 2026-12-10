@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/rockstar_mogla_potratit_do_16_mln_na_litsenzirovanie_muzyki_dlya_gta_6-1895813#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-  "skip:https://gamemag.ru/news/202394/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later",
-  "skip:https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
   "skip:https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
   "https://www.playground.ru/gta_6/news/smi_razrabotchiki_v_rockstar_otkazalis_ot_profsoyuza_radi_rekordnyh_bonusov_za_reliz_gta_6-1895804#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:СМИ: Разработчики в Rockstar отказались от профсоюза ради рекордных бонусов за релиз GTA 6",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/gta_6/news/po_dannym_analitikov_prodazhi_gta_6_dostigli_60_millionov_kopij_eschyo_do_vyhoda_igry_na_pk-1898351#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:По данным аналитиков, продажи GTA 6 достигли 60 миллионов копий ещё до выхода игры на ПК",
   "https://gamemag.ru/news/202496/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-e",
-  "title:«Создаём игры людьми для людей»: Разработчики «Ведьмака 4» прояснили свою позицию по использованию ИИ"
+  "title:«Создаём игры людьми для людей»: Разработчики «Ведьмака 4» прояснили свою позицию по использованию ИИ",
+  "skip:https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
+  "skip:https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/",
+  "https://variety.com/2026/film/news/avengers-doomsday-finished-week-ago-anthony-russo-1236971499/",
+  "title:‘Avengers: Doomsday’ Was Finished ‘Maybe a Week and a Half Ago,’ Says Co-Director Anthony Russo: ‘Now It’s Just Waiting for the World to See It’"
 ]

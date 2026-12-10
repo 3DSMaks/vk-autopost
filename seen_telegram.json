@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
-  "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
   "title:‘Ramayana: Rise Of A Legend’ Soars Past $200M At Global Box Office, India’s Fourth-Highest Ever",
   "skip:https://www.playground.ru/world_of_warcraft/news/hotfiks_wow_forever_obostril_problemy_s_prokachkoj_i_vyzval_nedovolstvo_igrokov-1895815#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/rockstar_mogla_potratit_do_16_mln_na_litsenzirovanie_muzyki_dlya_gta_6-1895813#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/170601/control-resonant-poluchila-fotorezhim-syuzhetnyij-rezhim-i-demoversiyu-v-steam/",
   "skip:https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
   "https://www.playground.ru/attack_on_titan_3_a_o_t_3/news/attack_on_titan_3_vyshla_na_vseh_platformah_final_igrovoj_trilogii_s_zastavkoj_ot_mappa-1898336#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Attack on Titan 3 вышла на всех платформах - финал игровой трилогии с заставкой от MAPPA"
+  "title:Attack on Titan 3 вышла на всех платформах - финал игровой трилогии с заставкой от MAPPA",
+  "https://www.playground.ru/gta_6/news/po_dannym_analitikov_prodazhi_gta_6_dostigli_60_millionov_kopij_eschyo_do_vyhoda_igry_na_pk-1898351#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:По данным аналитиков, продажи GTA 6 достигли 60 миллионов копий ещё до выхода игры на ПК"
 ]

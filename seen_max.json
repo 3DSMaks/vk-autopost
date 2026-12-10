@@ -1,11 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
-  "https://www.igromania.ru/news/170292/razrabotchiki-final-fantasy-xv-pokazali-rolik-k-desyatiletiyu-igryi/",
-  "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры",
-  "skip:https://www.playground.ru/misc/news/v_set_utekli_kadry_otmenennoj_igry_ea_po_star_wars_pod_kodovym_nazvaniem_orca-1894791#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-  "https://www.playground.ru/witcher_4/news/vedmak_4_mozhet_poyavitsya_na_tga_2026_rezhisser_igry_opublikoval_zagadochnyj_tizer_s_tsiri-1894795#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Ведьмак 4\" может появиться на TGA 2026: режиссер игры опубликовал загадочный тизер с Цири",
   "skip:https://www.igromania.ru/news/170300/supermassive-games-mozhet-rabotat-nad-neanonsirovannyim-horrorom/",
   "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
   "title:Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
@@ -998,5 +991,12 @@
   "skip:https://stopgame.ru/newsdata/73840/utechka_trailer_i_screenshots_remeyka_knights_of_the_old_republic",
   "skip:https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
   "https://www.playground.ru/gran_turismo_7/news/vyshlo_obnovlenie_1_73_dlya_gran_turismo_7_sem_novyh_avtomobilej_trassa_autumn_ring_semejnyj_rezhim_i_gt_sophy_3_0-1898266#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Вышло обновление 1.73 для Gran Turismo 7: семь новых автомобилей, трасса Autumn Ring, \"Семейный режим\" и GT Sophy 3.0"
+  "title:Вышло обновление 1.73 для Gran Turismo 7: семь новых автомобилей, трасса Autumn Ring, \"Семейный режим\" и GT Sophy 3.0",
+  "skip:https://www.film.ru/news/amazon-mozhet-snyat-serial-o-dzheymse-bonde",
+  "skip:https://www.film.ru/news/pervye-otzyvy-na-vervulfa-roberta-eggersa",
+  "skip:https://www.kinonews.ru/news_144577/",
+  "skip:https://www.kinonews.ru/news_144569/",
+  "skip:https://www.film.ru/news/empire-nazval-desyat-luchshih-filmov-2026-goda",
+  "https://deadline.com/2026/12/harry-potter-lox-pratt-nearly-broke-nda-draco-malfoy-1237234042/",
+  "title:‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy"
 ]

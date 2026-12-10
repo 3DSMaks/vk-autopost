@@ -1,9 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136011-ciklop-zver-tor-i-drugie-supergeroi-na-novyh-kadrah-iz-filma-mstiteli-doktor-dum/",
-  "title:Циклоп, Зверь, Тор и другие супергерои на новых кадрах из фильма \"Мстители: Доктор Дум\"",
-  "skip:https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
-  "https://gamemag.ru/news/202341/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-  "title:Rockstar Games не собирается переносить действие Grand Theft Auto за пределы США",
   "skip:https://www.igromania.ru/news/170293/nekotoryie-sozdateli-gta-6-ne-verili-chto-reliz-igryi-sostoitsya/",
   "https://www.igromania.ru/news/170292/razrabotchiki-final-fantasy-xv-pokazali-rolik-k-desyatiletiyu-igryi/",
   "title:Разработчики Final Fantasy XV показали ролик к десятилетию игры",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/finals/news/nvidia_reflex_2_nakonets_dobralas_do_the_finals_zaderzhka_snizhena_vdvoe_no_est_nyuans-1898250#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
   "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
-  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic"
+  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic",
+  "skip:https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+  "skip:https://stopgame.ru/newsdata/73840/utechka_trailer_i_screenshots_remeyka_knights_of_the_old_republic",
+  "skip:https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
+  "https://www.playground.ru/gran_turismo_7/news/vyshlo_obnovlenie_1_73_dlya_gran_turismo_7_sem_novyh_avtomobilej_trassa_autumn_ring_semejnyj_rezhim_i_gt_sophy_3_0-1898266#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Вышло обновление 1.73 для Gran Turismo 7: семь новых автомобилей, трасса Autumn Ring, \"Семейный режим\" и GT Sophy 3.0"
 ]

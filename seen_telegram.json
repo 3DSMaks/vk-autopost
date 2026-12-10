@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202388/geniy-milliarder-pleyboy-ea-povtorno-anonsirovala-marvels-iron-man",
-  "skip:https://gamemag.ru/news/202387/valve-vpervye-oshtrafovali-v-rf-za-neudalenie-zapreshchennogo-kontenta",
-  "skip:https://www.igromania.ru/news/170389/priklyuchenie-marvels-iron-man-o-zheleznom-cheloveke-poluchilo-tizer-trejler-vyijdet-zavtra/",
-  "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
-  "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го",
   "skip:https://www.playground.ru/state_of_decay_3/news/razrabotchiki_state_of_decay_3_rasskazali_o_razryve_s_xbox_poiske_izdatelya_i_roli_fanatskogo_soobschestva-1895752#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
   "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
@@ -998,5 +993,10 @@
   "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic",
   "skip:https://gamemag.ru/news/202491/utekshie-skrinshoty-i-detali-otmenennogo-remeyka-star-wars-knights-of-the-old-republic",
   "https://www.playground.ru/battlefield_3/news/tri_klassicheskie_chasti_battlefield_neozhidanno_poluchat_obnovleniya_na_pk-1898221#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Три классические части Battlefield неожиданно получат обновления на ПК"
+  "title:Три классические части Battlefield неожиданно получат обновления на ПК",
+  "skip:https://www.playground.ru/rob_run/news/rob_run_razdelila_odinochek_i_gruppy_v_eksperimentalnom_rezhime_politsiya_poluchila_novye_ogranicheniya-1898257#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73840/utechka_trailer_i_screenshots_remeyka_knights_of_the_old_republic",
+  "skip:https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
+  "https://stopgame.ru/newsdata/73841/tirazh_street_fighter_6_dobralsya_do_8_millionov_kopiy",
+  "title:Тираж Street Fighter 6 добрался до 8 миллионов копий"
 ]

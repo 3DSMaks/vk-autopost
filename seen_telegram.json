@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
-  "https://www.playground.ru/gta_6/news/smi_razrabotchiki_v_rockstar_otkazalis_ot_profsoyuza_radi_rekordnyh_bonusov_za_reliz_gta_6-1895804#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:СМИ: Разработчики в Rockstar отказались от профсоюза ради рекордных бонусов за релиз GTA 6",
-  "https://stopgame.ru/newsdata/73725/remeyk_relsovogo_shutera_pro_drakonov_panzer_dragoon_ii_zwei_vyydet_21_yanvarya_2027_go",
-  "title:Ремейк рельсового шутера про драконов Panzer Dragoon II Zwei выйдет 21 января 2027-го",
   "skip:https://gamemag.ru/news/202397/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhe",
   "skip:https://www.playground.ru/misc/news/microsoft_uskoryaet_kompilyatsiyu_shejderov_xbox_v_4_5_raz_dobavlyaet_amd_fsr_4_1_2_lite_i_delaet_obychnye_konsoli_devkitami-1895789#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73723/byvshie_razrabotchiki_id_software_nazvali_massovye_uvolneniya_v_studii_shokom_sokraschat_bylo_nekogo",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
   "skip:https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/",
   "https://variety.com/2026/film/news/avengers-doomsday-finished-week-ago-anthony-russo-1236971499/",
-  "title:‘Avengers: Doomsday’ Was Finished ‘Maybe a Week and a Half Ago,’ Says Co-Director Anthony Russo: ‘Now It’s Just Waiting for the World to See It’"
+  "title:‘Avengers: Doomsday’ Was Finished ‘Maybe a Week and a Half Ago,’ Says Co-Director Anthony Russo: ‘Now It’s Just Waiting for the World to See It’",
+  "skip:https://www.playground.ru/misc/news/vozvraschenie_miss_marvel_v_filme_mstiteli_doktor_dum_obradovalo_poklonnikov_marvel-1898382#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73850/avtory_mortal_shell_ii_otlozhili_reliz_krupnogo_obnovleniya_do_sleduyuschego_goda",
+  "skip:https://www.igromania.ru/news/170594/osobennoe-obnovlenie-dlya-mortal-shell-2-planirovavsheesya-na-dekabr-perenesli-na-2027-god/",
+  "https://www.playground.ru/state_of_decay_3/news/state_of_decay_3_predlozhit_sovmestnye_poseleniya_bolshie_goroda_i_bolee_glubokuyu_sistemu_stroitelstva_baz-1898390#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:State of Decay 3 предложит совместные поселения, большие города и более глубокую систему строительства баз"
 ]

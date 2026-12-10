@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/",
-  "https://kg-portal.ru/comments/136062-tom-kruz-dokopaetsja-do-novogo-goda-stala-izvestna-data-vyhoda-provalnogo-diggera-na-cifre/",
-  "title:Том Круз докопается до Нового года: стала известна дата выхода провального \"Диггера\" на цифре",
   "skip:https://gamemag.ru/news/202388/geniy-milliarder-pleyboy-ea-povtorno-anonsirovala-marvels-iron-man",
   "skip:https://gamemag.ru/news/202387/valve-vpervye-oshtrafovali-v-rf-za-neudalenie-zapreshchennogo-kontenta",
   "skip:https://www.igromania.ru/news/170389/priklyuchenie-marvels-iron-man-o-zheleznom-cheloveke-poluchilo-tizer-trejler-vyijdet-zavtra/",
@@ -998,5 +995,8 @@
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
   "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
-  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic"
+  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic",
+  "skip:https://gamemag.ru/news/202491/utekshie-skrinshoty-i-detali-otmenennogo-remeyka-star-wars-knights-of-the-old-republic",
+  "https://www.playground.ru/battlefield_3/news/tri_klassicheskie_chasti_battlefield_neozhidanno_poluchat_obnovleniya_na_pk-1898221#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Три классические части Battlefield неожиданно получат обновления на ПК"
 ]

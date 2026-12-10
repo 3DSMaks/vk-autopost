@@ -1,11 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73728/vyruchka_steam_vpervye_upala_v_noyabre_analitiki_svyazyvayut_eto_s_uspehom_gta_vi",
-  "skip:https://stopgame.ru/newsdata/73727/mundfish_predstavila_lukovogo_monstra_v_novom_tizere_atomic_heart_the_cube",
-  "skip:https://gamemag.ru/news/202386/steam-has-recorded-its-first-ever-november-revenue-drop-presumably-due-to-gta",
-  "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
-  "title:Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
-  "skip:https://www.kinonews.ru/news_144437/",
-  "skip:https://www.kinonews.ru/news_144435/",
   "skip:https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
   "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/",
   "title:‘Ramayana: Rise Of A Legend’ Soars Past $200M At Global Box Office, India’s Fourth-Highest Ever",
@@ -998,5 +991,12 @@
   "title:Вышел тизер нового хоррора от автора «Скинамаринка»",
   "skip:https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
   "https://gamemag.ru/news/202494/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever",
-  "title:Владельцы PlayStation 5 и Xbox Series X|S купили 60 миллионов копий Grand Theft Auto VI — Alinea Analytics"
+  "title:Владельцы PlayStation 5 и Xbox Series X|S купили 60 миллионов копий Grand Theft Auto VI — Alinea Analytics",
+  "skip:https://www.igromania.ru/news/170602/piratskij-ekshen-skull-and-bones-nachali-besplatno-razdavat-v-epic-games-store/",
+  "skip:https://www.playground.ru/skull_and_bones/news/skull_bones_stala_pervoj_sekretnoj_igroj_v_besplatnoj_prazdnichnoj_razdache_epic_games_store-1898323#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73847/dlya_control_resonant_vyshel_bolshoy_patch_s_fotorezhimom_urovnem_slozhnosti_syuzhet_i_qssr_na_ps5",
+  "skip:https://www.igromania.ru/news/170601/control-resonant-poluchila-fotorezhim-syuzhetnyij-rezhim-i-demoversiyu-v-steam/",
+  "skip:https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
+  "https://www.playground.ru/attack_on_titan_3_a_o_t_3/news/attack_on_titan_3_vyshla_na_vseh_platformah_final_igrovoj_trilogii_s_zastavkoj_ot_mappa-1898336#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Attack on Titan 3 вышла на всех платформах - финал игровой трилогии с заставкой от MAPPA"
 ]

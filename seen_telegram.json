@@ -1,10 +1,4 @@
 [
-  "title:Джей Джей Абрамс может снять фильм про самое волшебное место в Голливуде",
-  "skip:https://variety.com/2026/tv/news/disney-board-former-walmart-ceo-doug-mcmillon-bob-iger-exit-1236964891/",
-  "https://deadline.com/2026/12/toy-story-5-script-read-the-screenplay-1237239559/",
-  "title:‘Toy Story 5’: Read The Screenplay That Pits Pixar’s Toys Against The Digital Age",
-  "skip:https://www.playground.ru/gta_6/news/v_gta_6_bolshe_33_tysyach_unikalnyh_npc_rockstar_rasskazala_kak_sozdavalis_zhiteli_leonidy-1896145#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/the_talos_principle_3/news/the_talos_principle_3_poluchila_datu_vyhoda_i_novyj_trejler_golovolomka_vyjdet_11_marta_2027_goda-1896135#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Talos Principle 3 получила дату выхода и новый трейлер - головоломка выйдет 11 марта 2027 года",
   "skip:https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake",
   "skip:https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
@@ -998,5 +992,11 @@
   "title:‘The Batman 2’ Was Filmed in Chronological Order, Says Sebastian Stan: ‘It’s a Lot Harder Than I Thought’",
   "skip:https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
   "https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition",
-  "title:Первые три BioShock получили бесплатное обновление до Legacy Edition"
+  "title:Первые три BioShock получили бесплатное обновление до Legacy Edition",
+  "skip:https://www.playground.ru/witcher_4/news/v_the_witcher_4_dag_kokl_vpervye_voplotit_geralta_s_pomoschyu_polnotsennogo_zahvata_aktyorskoj_igry-1898749#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/witcher_4/news/v_the_witcher_4_vernyotsya_triss_merigold_kotoraya_stanet_sovetnitsej_korolya_kovira-1898748#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/witcher_4/news/geroinya_ledi_gagi_v_the_witcher_4_okazalas_ne_obychnym_vampirom_a_sovershenno_novym_dlya_vselennoj_suschestvom-1898747#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
+  "https://gamemag.ru/news/202533/resident-evil-requiem-dlc-echoes-of-spencer-details",
+  "title:В поисках Спенсера: Capcom раскрыла детали и показала скриншоты Resident Evil Requiem: Echoes of Spencer"
 ]

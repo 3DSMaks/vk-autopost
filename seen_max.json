@@ -1,8 +1,4 @@
 [
-  "title:Гильермо Дель Торо рассказал о влиянии \"Блэйда 2\" на его карьеру",
-  "skip:https://www.igromania.ru/news/170304/novyie-pohozhdeniya-kliffa-buta-mogut-stat-poslednej-rabotoj-devida-finchera/",
-  "https://www.playground.ru/assassins_creed_codename_hexe/news/po_dannym_insajdera_ubisoft_otmenila_eschyo_odin_remejk_assassins_creed_a_vyhod_hexe_ozhidaetsya_ne_ranshe_2028_goda-1895038#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:По данным инсайдера, Ubisoft отменила ещё один ремейк Assassin's Creed, а выход Hexe ожидается не раньше 2028 года",
   "skip:https://www.igromania.ru/news/170312/odin-iz-remejkov-assassins-creed-otmenili-zayavil-tom-henderson/",
   "https://www.igromania.ru/news/170311/razrabotchik-vedmaka-4-nazval-gta-6-vpechatlyayuschim-opyitom/",
   "title:Разработчик «Ведьмака 4» назвал GTA 6 впечатляющим опытом",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144600/",
   "skip:https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
   "https://www.film.ru/news/vozvrashchenie-miss-marvel",
-  "title:Возвращение Мисс Марвел"
+  "title:Возвращение Мисс Марвел",
+  "skip:https://www.igromania.ru/news/170645/prodazhi-gta-6-k-the-game-awards-2026-dostigli-60-millionov-kopij-analitiki/",
+  "skip:https://gamemag.ru/news/202527/liberti-praym-aktivirovan-tizer-tretego-sezona-seriala-fallout",
+  "https://gamemag.ru/news/202508/resident-evil-requiem-dlc-echoes-of-spencer-releasing-on-march-19-2027",
+  "title:Крис Редфилд снова в строю: Capcom представила сюжетное дополнение к Resident Evil Requiem"
 ]

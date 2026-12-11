@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73670/v_bethesda_nikto_nikogo_ne_zastavlyaet_delat_to_chego_on_ne_hochet_zayavila_glava_kompanii",
-  "https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
-  "title:GTA 6 получила обновление с исправлением сломанных квестов и погодных багов",
-  "https://www.film.ru/news/data-i-treyler-chetvertogo-sezona-triggera",
   "title:Дата и трейлер четвертого сезона Триггера",
   "skip:https://www.playground.ru/gta_5/news/svezhij_patch_dlya_gta_6_ubral_populyarnyj_bag_s_vidom_ot_pervogo_litsa_igroki_nedovolny-1895083#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170317/ispolnitelnitsa-pesni-run-away-with-me-iz-gta-6-gotova-stat-gejmerom-iz-za-naplyiva-fanatov/",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
   "skip:https://gamemag.ru/news/202528/razrabotchiki-big-walk-i-mina-the-hollower-sabotirovali-ceremoniyu-tga-2026",
   "https://www.playground.ru/gta_6/news/grand_theft_auto_6_stala_samoj_titulovannoj_igroj_v_istorii_the_game_awards_a_rockstar_vpervye_vyigrala_glavnuyu_nagradu-1898628#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Grand Theft Auto 6 стала самой титулованной игрой в истории The Game Awards, а Rockstar впервые выиграла главную награду"
+  "title:Grand Theft Auto 6 стала самой титулованной игрой в истории The Game Awards, а Rockstar впервые выиграла главную награду",
+  "skip:https://www.film.ru/news/tizer-tretego-follauta",
+  "skip:https://kg-portal.ru/comments/136206-studija-marvel-pokazala-paru-novyh-posterov-filma-mstiteli-doktor-dum/",
+  "https://www.film.ru/news/sikvel-supermena-otpravlyayut-na-dosemki",
+  "title:Сиквел Супермена отправляют на досъемки"
 ]

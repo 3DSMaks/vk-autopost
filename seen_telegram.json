@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_poluchit_otdelnuyu_prezentatsiyu_s_gejmpleem_20_yanvarya_2027_goda-1896038#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202403/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
-  "skip:https://www.igromania.ru/news/170425/golovolomku-strange-antiquities-nachali-besplatno-otdavat-v-epic-games-store/",
-  "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/sostoyalsya_obschedostupnyj_reliz_warhammer_40_000_dawn_of_war_4_na_pk_seriya_vozvraschaetsya_spustya_pochti_desyat_let-1896028#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170424/strategiya-warhammer-40000-dawn-of-war-4-vyishla-v-steam-dlya-vseh-kto-kupil-igru/",
   "skip:https://www.playground.ru/strange_antiquities/news/v_epic_games_store_startovala_razdacha_okkultnogo_detektiva_strange_antiquities_i_nachalsya_otschet_do_tajnoj_igry-1896027#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170417/litsenzirovanie-muzyiki-dlya-grand-theft-auto-6-moglo-stoit-rockstar-do-16-mln-dollarov/",
   "title:Лицензирование музыки для Grand Theft Auto 6 могло стоить Rockstar до 16 млн долларов",
@@ -998,5 +993,10 @@
   "title:Вся из себя романтическая Милли Бобби Браун на кадрах фильма \"Просто представь\"",
   "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/remejk_star_wars_kotor_dolzhen_byl_stat_finalnym_anonsom_na_the_game_awards_2026_no_plany_narushila_utechka-1898636#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202530/ballady-djonni-silverhenda-kianu-rivz-predstavil-multserial-cyberpunk-night-city-stories",
-  "title:Баллады Джонни Сильверхенда: Киану Ривз представил мультсериал Cyberpunk: Night City Stories"
+  "title:Баллады Джонни Сильверхенда: Киану Ривз представил мультсериал Cyberpunk: Night City Stories",
+  "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/remejk_star_wars_knights_of_the_old_republic_ne_vojdyot_v_osnovnoj_kanon_zvyozdnyh_vojn-1898640#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
+  "skip:https://gamemag.ru/news/202528/razrabotchiki-big-walk-i-mina-the-hollower-sabotirovali-ceremoniyu-tga-2026",
+  "https://www.igromania.ru/news/170645/prodazhi-gta-6-k-the-game-awards-2026-dostigli-60-millionov-kopij-analitiki/",
+  "title:Продажи GTA 6 к The Game Awards 2026 достигли 60 миллионов копий — аналитики"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144384/",
-  "https://www.kinonews.ru/news_144382/",
-  "title:Энди Гарсиа предлагал Леонардо ДиКаприо роль в \"Крестном отце 4\"",
-  "skip:https://www.kinonews.ru/news_144383/",
-  "https://www.kinonews.ru/news_144381/",
   "title:Гильермо Дель Торо рассказал о влиянии \"Блэйда 2\" на его карьеру",
   "skip:https://www.igromania.ru/news/170304/novyie-pohozhdeniya-kliffa-buta-mogut-stat-poslednej-rabotoj-devida-finchera/",
   "https://www.playground.ru/assassins_creed_codename_hexe/news/po_dannym_insajdera_ubisoft_otmenila_eschyo_odin_remejk_assassins_creed_a_vyhod_hexe_ozhidaetsya_ne_ranshe_2028_goda-1895038#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
   "skip:https://www.igromania.ru/news/170638/shuter-crossfire-veteranov-naughty-dog-poluchil-novyij-trejler-na-tga-reliz-v-2027-godu/",
   "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
-  "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года"
+  "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года",
+  "skip:https://www.kinonews.ru/news_144601/",
+  "skip:https://www.kinonews.ru/news_144600/",
+  "skip:https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+  "https://www.film.ru/news/vozvrashchenie-miss-marvel",
+  "title:Возвращение Мисс Марвел"
 ]

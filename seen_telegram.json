@@ -1,11 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
-  "skip:https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
-  "skip:https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
-  "skip:https://stopgame.ru/newsdata/73737/sluh_fromsoftware_anonsiruet_novuyu_igru_na_the_game_awards_2026",
-  "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
-  "title:Halo's New Developer Announced by Activision",
-  "skip:https://www.kinonews.ru/news_144443/",
   "skip:https://kg-portal.ru/comments/136074-scenarist-forresta-gampa-ekraniziruet-korejskuju-fantastiku-o-vljublennyh-razdelennyh-prostranstvom-i-vremenem/",
   "https://deadline.com/2026/12/zendaya-healthy-detachment-euphoria-final-season-1237239823/",
   "title:Zendaya On “Healthy Detachment” From ‘Euphoria’s Final Season & Giving Up EP Credit: “It Was Better For Me Not To Be As Involved”",
@@ -998,5 +991,12 @@
   "skip:https://www.kinonews.ru/news_144600/",
   "skip:https://www.film.ru/news/yura-borisov-na-kadre-bayopika-dennis",
   "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
-  "title:‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller"
+  "title:‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+  "skip:https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
+  "skip:https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
+  "skip:https://www.igromania.ru/news/170646/vse-pobediteli-i-trejleryi-s-the-game-awards-2026/",
+  "skip:https://www.igromania.ru/news/170644/sleduyuschaya-the-game-awards-projdyot-9-dekabrya-2027-goda/",
+  "skip:https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+  "https://www.playground.ru/witcher_4/news/the_witcher_4_poluchit_sopostavimyj_s_gta_5_i_gta_6_tehnologicheskij_skachok-1898692#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:The Witcher 4 получит сопоставимый с GTA 5 и GTA 6 технологический скачок"
 ]

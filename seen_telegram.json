@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170421/novyij-trejler-vedmaka-4-s-tsiri-mogut-pokazat-na-the-game-awards-2026/",
-  "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
-  "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей",
   "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_poluchit_otdelnuyu_prezentatsiyu_s_gejmpleem_20_yanvarya_2027_goda-1896038#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202403/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
   "skip:https://www.igromania.ru/news/170425/golovolomku-strange-antiquities-nachali-besplatno-otdavat-v-epic-games-store/",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/netflix-paolo-sorrentino-everybodys-right-tv-series-1237248040/",
   "title:Paolo Sorrentino Back In Business At Netflix With Series Adaptation Of ‘Everybody’s Right’",
   "https://kg-portal.ru/comments/136232-kadry-iz-filma-prosto-predstav/",
-  "title:Вся из себя романтическая Милли Бобби Браун на кадрах фильма \"Просто представь\""
+  "title:Вся из себя романтическая Милли Бобби Браун на кадрах фильма \"Просто представь\"",
+  "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/remejk_star_wars_kotor_dolzhen_byl_stat_finalnym_anonsom_na_the_game_awards_2026_no_plany_narushila_utechka-1898636#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://gamemag.ru/news/202530/ballady-djonni-silverhenda-kianu-rivz-predstavil-multserial-cyberpunk-night-city-stories",
+  "title:Баллады Джонни Сильверхенда: Киану Ривз представил мультсериал Cyberpunk: Night City Stories"
 ]

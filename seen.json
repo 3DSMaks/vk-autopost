@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/v-seti-poyavilis-pervye-otzyvy-na-dyunu-3",
-  "skip:https://kg-portal.ru/comments/136078-ouen-uilson-podtverdil-svoe-uchastie-v-krossovere-mstiteli-doktor-dum/",
-  "skip:https://kg-portal.ru/comments/136074-scenarist-forresta-gampa-ekraniziruet-korejskuju-fantastiku-o-vljublennyh-razdelennyh-prostranstvom-i-vremenem/",
-  "https://www.film.ru/news/kamenskaya-perezagruzka-vyshla-na-premier",
-  "title:«Каменская. Перезагрузка» вышла на Premier",
   "posted:2026-12-03T12:31:32+00:00",
   "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/",
   "title:AI Val Kilmer: Filmmakers Release Clip Of Cloned Actor In Movie ‘As Deep As The Grave’",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
   "skip:https://www.film.ru/news/treyler-vtorogo-rycarya-semi-korolevstv",
   "https://deadline.com/2026/12/tenzing-script-luke-davies-read-the-screenplay-1237247006/",
-  "title:‘Tenzing’: Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest"
+  "title:‘Tenzing’: Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest",
+  "posted:2026-12-11T00:31:33+00:00",
+  "skip:https://www.film.ru/news/treyler-kak-priruchit-drakona-2",
+  "skip:https://deadline.com/2026/12/artificial-damon-albarn-interview-1237247495/",
+  "https://variety.com/2026/artisans/news/elsinore-score-composer-stefan-gregory-hamlet-1236971849/",
+  "title:How Andrew Scott’s Hamlet Inspired ‘Elsinore’ Score’s Bold Evolution"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170305/razrabotchiki-gta-6-rasskazali-o-sozdanii-realistichnyih-polyotov/",
-  "skip:https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-  "skip:https://gamemag.ru/news/202347/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-  "skip:https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
   "skip:https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
   "skip:https://gamemag.ru/news/202350/gta-6-story-or-map-expansions-could-release-alongside-online-mode",
   "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
@@ -998,5 +992,11 @@
   "title:Для Control Resonant вышел большой патч с фоторежимом, уровнем сложности «Сюжет» и QSSR на PS5",
   "skip:https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
   "https://stopgame.ru/newsdata/73846/007_first_light_poluchila_besplatnoe_dopolnenie_you_only_live_once",
-  "title:007 First Light получила бесплатное дополнение You Only Live Once"
+  "title:007 First Light получила бесплатное дополнение You Only Live Once",
+  "skip:https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
+  "skip:https://www.film.ru/news/treyler-kak-priruchit-drakona-2",
+  "skip:https://kg-portal.ru/comments/136205-dzhejms-kemeron-poluchit-dostup-ko-vsem-franchajzam-skydance-i-budet-objazan-snjat-dva-polnometrazhnyh-blokbastera/",
+  "skip:https://kg-portal.ru/comments/136196-vse-kak-v-multike-kejt-blanshett-vernulas-v-zhizn-glavnogo-geroja-v-trejlere-kak-priruchit-drakona-2/",
+  "https://kg-portal.ru/comments/136204-zriteli-zhdut-trejler-multfilma-chelovekpauk-za-predelami-vselennoj-ustanovil-novyj-rekord-po-prosmotram-za-sutki/",
+  "title:Зрители ждут! Трейлер мультфильма \"Человек-паук: За пределами вселенной\" установил новый рекорд по просмотрам за сутки"
 ]

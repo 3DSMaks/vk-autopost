@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144471/",
-  "skip:https://www.kinonews.ru/news_144470/",
   "skip:https://www.kinonews.ru/news_144469/",
   "skip:https://www.film.ru/news/stenli-tuchchi-v-gangsterlende",
   "skip:https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny",
@@ -998,5 +996,7 @@
   "skip:https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
   "skip:https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
   "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
-  "title:Injustice 3 увидит свет 27 апреля 2027 года"
+  "title:Injustice 3 увидит свет 27 апреля 2027 года",
+  "https://deadline.com/2026/12/percy-jackson-and-the-olympians-season-3-post-credit-scene-1237248568/",
+  "title:‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’"
 ]

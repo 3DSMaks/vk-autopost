@@ -1,13 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144380/",
-  "skip:https://www.kinonews.ru/news_144379/",
-  "skip:https://www.film.ru/news/popolnenie-v-sostave-ohoty-na-golluma",
-  "skip:https://www.film.ru/news/trilogiya-kornetto-mozhet-byt-prodolzhena",
-  "https://kg-portal.ru/comments/136024-promoart-filma-narnija-plemjannik-charodeja/",
-  "title:Модный Аслан в озвучке Мэрил Стрип на постере \"Нарнии: Племянник чародея\"",
-  "https://www.playground.ru/playerunknowns_battlegrounds/news/pubg_battlegrounds_poluchit_analog_rezhima_s_bomboj_iz_counter_strike_2-1895016#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
-  "https://www.film.ru/news/pochemu-dikaprio-ne-snyalsya-v-kliffe-bute",
   "title:Почему ДиКаприо не снялся в Клиффе Буте",
   "skip:https://www.film.ru/news/golodnye-igry-zahvatili-prokat",
   "https://www.film.ru/news/lili-dzheyms-v-detektive-universal",
@@ -998,5 +989,14 @@
   "title:‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
   "skip:https://www.kinonews.ru/news_144596/",
   "https://www.film.ru/news/treyler-vtorogo-rycarya-semi-korolevstv",
-  "title:Трейлер второго Рыцаря Семи Королевств"
+  "title:Трейлер второго Рыцаря Семи Королевств",
+  "skip:https://stopgame.ru/newsdata/73873/saber_interactive_pokazala_remeyk_star_wars_knights_of_the_old_republic",
+  "skip:https://stopgame.ru/newsdata/73868/avtory_judas_obyavili_okno_reliza_2027_god",
+  "skip:https://stopgame.ru/newsdata/73856/grand_theft_auto_vi_stala_igroy_2026_goda_po_versii_the_game_awards",
+  "skip:https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
+  "skip:https://www.igromania.ru/news/170641/remejk-star-wars-knights-of-the-old-republic-povtorno-predstavili-na-tga-epichnyim-trejlerom/",
+  "skip:https://www.ign.com/articles/injustice-3-finally-officially-revealed-with-debut-trailer-first-look-at-playable-characters-and-more",
+  "skip:https://www.igromania.ru/news/170640/injustice-3-vyijdet-27-aprelya-2027-goda-betmen-betvumen-konstantin-i-drugie-geroi-v-pervom-trejlere/",
+  "https://www.playground.ru/witcher_4/news/novyj_trejler_the_witcher_4_byl_polnostyu_sobran_iz_igrovyh_resursov_v_tom_chisle_animatsii-1898581#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Новый трейлер The Witcher 4 был полностью собран из игровых ресурсов, в том числе анимации"
 ]

@@ -1,7 +1,4 @@
 [
-  "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms",
-  "skip:https://gamemag.ru/news/202355/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200",
-  "skip:https://stopgame.ru/newsdata/73672/gta_vi_poluchila_vtoroy_patch_s_ukroscheniem_pogody_potnyh_podmyshek_i_ne_tolko",
   "skip:https://gamemag.ru/news/202354/insider-gaming-ubisoft-otmenila-novyy-remeyk-assassins-creed",
   "https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
   "title:Убить Чужого в Alien: Isolation 2 не получится",
@@ -998,5 +995,8 @@
   "skip:https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
   "skip:https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv",
   "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
-  "title:Injustice 3 увидит свет 27 апреля 2027 года"
+  "title:Injustice 3 увидит свет 27 апреля 2027 года",
+  "skip:https://www.kinonews.ru/news_144604/",
+  "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
+  "title:‘Sonic 4’ Trailer Speeds to Record-Breaking 161 Million Views in 24 Hours, Biggest Ever for a Video Game Movie (EXCLUSIVE)"
 ]

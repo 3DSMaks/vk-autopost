@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/stenli-tuchchi-v-gangsterlende",
-  "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
-  "https://www.kinonews.ru/news_144470/",
-  "title:Джей Джей Абрамс снимет фильм о знаменитом голливудском клубе иллюзионистов",
   "posted:2026-12-04T09:31:38+00:00",
   "skip:https://variety.com/2026/film/global/russell-brand-appeal-rape-sexual-assault-convictions-1236965491/",
   "skip:https://deadline.com/2026/12/russell-brand-appeal-rape-sexual-assault-convictions-1237240497/",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136237-timoti-shalame-mozhet-sygrat-detektiva-kotoryj-propustit-napadenie-na-perlharbor-no-uspeet-k-atomnym-bombardirovkam-japonii/",
   "skip:https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355/",
   "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
-  "title:Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”"
+  "title:Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”",
+  "posted:2026-12-11T23:31:34+00:00",
+  "skip:https://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756/",
+  "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
+  "title:‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page"
 ]

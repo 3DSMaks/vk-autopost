@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202354/insider-gaming-ubisoft-otmenila-novyy-remeyk-assassins-creed",
-  "https://gamemag.ru/news/202359/alien-isolation-2s-xenomorph-cant-be-killed-confirms-creative-assembly",
-  "title:Убить Чужого в Alien: Isolation 2 не получится",
-  "skip:https://www.ign.com/articles/gta-6-flying-aircrafts-weather-effects",
-  "https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/vyshel_reliznyj_trejler_warhammer_40_000_dawn_of_war_4_strategiya_stala_dostupna_dlya_obladatelej_commander_edition-1895131#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Вышел релизный трейлер Warhammer 40,000: Dawn of War 4 - стратегия стала доступна для обладателей Commander Edition",
   "skip:https://www.playground.ru/misc/news/zenimax_media_pereimenovana_v_bethesda_softworks_kompaniya_sdelala_stavku_na_bolee_uznavaemyj_brend-1895142#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202361/gosling-pytaetsya-spasti-lucasfilm-v-tizere-filma-zvezdnye-voyny-zvezdnyy-istrebitel",
@@ -998,5 +993,10 @@
   "title:Injustice 3 увидит свет 27 апреля 2027 года",
   "skip:https://www.kinonews.ru/news_144604/",
   "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
-  "title:‘Sonic 4’ Trailer Speeds to Record-Breaking 161 Million Views in 24 Hours, Biggest Ever for a Video Game Movie (EXCLUSIVE)"
+  "title:‘Sonic 4’ Trailer Speeds to Record-Breaking 161 Million Views in 24 Hours, Biggest Ever for a Video Game Movie (EXCLUSIVE)",
+  "skip:https://www.igromania.ru/news/170648/prodazhi-007-first-light-prevyisili-5-millionov-kopij/",
+  "skip:https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition",
+  "skip:https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
+  "https://gamemag.ru/news/202526/tales-of-the-abyss-reprise-announced-for-ps5-xbox-series-switch-2-and-pc",
+  "title:Bandai Namco анонсировала полноценный ремейк Tales of the Abyss — выходит в 2027 году"
 ]

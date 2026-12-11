@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73679/otkrylos_golosovanie_v_kategorii_golos_igrokov_na_the_game_awards_2026",
-  "skip:https://gamemag.ru/news/202363/golosovanie-nachalos-organizatory-the-game-awards-2026-predlojili-igrokam-vybrat-luchshuyu-igru-goda",
-  "skip:https://www.igromania.ru/news/170323/gta-6-resident-evil-requiem-i-the-legend-of-zelda-ocarina-of-time-budut-borotsya-za-liderstvo-v-kategorii-golos-igrokov-na-tga-2026/",
-  "https://stopgame.ru/newsdata/73682/proizvodstvo_the_elder_scrolls_vi_idet_po_planu_zaveril_todd_govard",
-  "title:Производство The Elder Scrolls VI идёт по плану, заверил Тодд Говард",
   "skip:https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
   "skip:https://variety.com/2026/film/people-news/thomas-noguchi-dead-coroner-to-stars-1236961286/",
   "skip:https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/",
@@ -998,5 +993,10 @@
   "skip:https://www.kinonews.ru/news_144617/",
   "skip:https://www.kinonews.ru/news_144614/",
   "https://deadline.com/2026/12/percy-jackson-and-the-olympians-season-3-post-credit-scene-1237248568/",
-  "title:‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’"
+  "title:‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’",
+  "skip:https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+  "skip:https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+  "skip:https://gamemag.ru/news/202534/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo",
+  "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+  "title:The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions"
 ]

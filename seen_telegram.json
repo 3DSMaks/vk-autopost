@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/sony_vypustila_novoe_obnovlenie_proshivki_ps5_dlya_borby_so_vzlomami-1895942#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
   "skip:https://www.igromania.ru/news/170418/fromsoftware-anonsiruet-novuyu-igru-na-the-game-awards-2026-zayavil-insajder/",
   "https://www.playground.ru/witcher_3_wild_hunt/news/masshtabnyj_mod_dlya_the_witcher_3_pererabatyvaet_otkrytyj_mir_uluchshaet_boevoj_ii_i_dobavlyaet_novye_vedmachi_kontrakty-1895947#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Масштабный мод для The Witcher 3 перерабатывает открытый мир, улучшает боевой ИИ и добавляет новые ведьмачьи контракты",
@@ -998,5 +996,7 @@
   "https://deadline.com/2026/12/baywatch-stephen-amell-reveals-wife-cassandra-jean-role-1237247833/",
   "title:‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie",
   "https://www.film.ru/news/sikvel-supermena-otpravlyayut-na-dosemki",
-  "title:Сиквел Супермена отправляют на досъемки"
+  "title:Сиквел Супермена отправляют на досъемки",
+  "https://www.film.ru/news/treyler-seriala-mesto-s-deyns-i-makgregorom",
+  "title:Трейлер сериала Место с Дэйнс и Макгрегором"
 ]

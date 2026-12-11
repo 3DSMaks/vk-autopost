@@ -1,12 +1,4 @@
 [
-  "title:Лицензирование музыки для Grand Theft Auto 6 могло стоить Rockstar до 16 млн долларов",
-  "https://www.film.ru/news/final-utrennego-shou-data-vyhoda",
-  "title:Финал «Утреннего шоу» дата выхода",
-  "skip:https://gamemag.ru/news/202406/oficialno-za-razvitiya-halo-budet-otvechat-studiya-methodical-games",
-  "skip:https://www.playground.ru/misc/news/activision_priobrela_methodical_games_dlya_razrabotki_novoj_halo-1896054#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
-  "https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
-  "title:Marvel’s Iron Man выйдет в 2027 году — смотрите дебютный трейлер",
   "skip:https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
   "skip:https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
   "skip:https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
@@ -998,5 +990,13 @@
   "https://www.igromania.ru/news/170645/prodazhi-gta-6-k-the-game-awards-2026-dostigli-60-millionov-kopij-analitiki/",
   "title:Продажи GTA 6 к The Game Awards 2026 достигли 60 миллионов копий — аналитики",
   "https://www.kinonews.ru/news_144606/",
-  "title:Сериал \"Секретный уровень\" вернется с эпизодами \"Halo\" и \"Warcraft\""
+  "title:Сериал \"Секретный уровень\" вернется с эпизодами \"Halo\" и \"Warcraft\"",
+  "skip:https://www.kinonews.ru/news_144605/",
+  "skip:https://www.kinonews.ru/news_144604/",
+  "skip:https://www.kinonews.ru/news_144602/",
+  "skip:https://www.kinonews.ru/news_144601/",
+  "skip:https://www.kinonews.ru/news_144600/",
+  "skip:https://www.film.ru/news/yura-borisov-na-kadre-bayopika-dennis",
+  "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+  "title:‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller"
 ]

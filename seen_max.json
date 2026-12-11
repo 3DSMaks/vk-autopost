@@ -1,10 +1,4 @@
 [
-  "title:СМИ: Grand Theft Auto VI для PlayStation 5 быстрее обычного разряжает геймпады DualSense",
-  "skip:https://stopgame.ru/newsdata/73678/sluh_ubisoft_otmenila_remeyk_odnoy_iz_assassin_s_creed",
-  "skip:https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
-  "skip:https://www.igromania.ru/news/170316/prodyuser-persona-6-nazval-eyo-kulminatsiej-rabotyi-studii/",
-  "https://gamemag.ru/news/202362/raznoobrazie-posporilo-s-balansom-pervye-ocenki-warhammer-40000-dawn-of-war-iv",
-  "title:Разнообразие поспорило с балансом: Первые оценки Warhammer 40,000: Dawn of War IV",
   "skip:https://www.kinonews.ru/news_144403/",
   "https://variety.com/2026/artisans/news/the-art-and-soul-of-dune-part-three-book-1236960891/",
   "title:‘Dune: Part Three’ Art Book Offers Real Sandworm Prop, Behind-the-Scenes Secrets and More (EXCLUSIVE)",
@@ -998,5 +992,11 @@
   "skip:https://www.playground.ru/witcher_4/news/geroinya_ledi_gagi_v_the_witcher_4_okazalas_ne_obychnym_vampirom_a_sovershenno_novym_dlya_vselennoj_suschestvom-1898747#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
   "https://www.playground.ru/bioshock/news/remejk_bioshock_poluchit_novye_syuzhetnye_detali_i_igrovye_mehaniki_blagodarya_sovetam_kena_levina-1898755#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ремейк BioShock получит новые сюжетные детали и игровые механики благодаря советам Кена Левина"
+  "title:Ремейк BioShock получит новые сюжетные детали и игровые механики благодаря советам Кена Левина",
+  "skip:https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
+  "skip:https://www.ign.com/articles/how-the-bioshock-remake-aims-to-improve-a-classic-if-we-werent-cataloging-the-biggest-criticisms-and-trying-to-address-them-we-would-be-making-a-mistake",
+  "skip:https://www.ign.com/articles/this-is-an-exploration-of-morality-and-mortality-bioshock-memento-mori-will-once-again-dig-into-bioshocks-most-fundamental-themes",
+  "skip:https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you",
+  "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii",
+  "title:В HITMAN появится Джанкарло Эспозито — и другие новости о серии"
 ]

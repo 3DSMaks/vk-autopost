@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170312/odin-iz-remejkov-assassins-creed-otmenili-zayavil-tom-henderson/",
-  "https://www.igromania.ru/news/170311/razrabotchik-vedmaka-4-nazval-gta-6-vpechatlyayuschim-opyitom/",
-  "title:Разработчик «Ведьмака 4» назвал GTA 6 впечатляющим опытом",
-  "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
-  "title:‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
   "skip:https://stopgame.ru/newsdata/73670/v_bethesda_nikto_nikogo_ne_zastavlyaet_delat_to_chego_on_ne_hochet_zayavila_glava_kompanii",
   "https://www.igromania.ru/news/170314/gta-6-poluchila-obnovlenie-s-ispravleniem-slomannyih-kvestov-i-pogodnyih-bagov/",
   "title:GTA 6 получила обновление с исправлением сломанных квестов и погодных багов",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170645/prodazhi-gta-6-k-the-game-awards-2026-dostigli-60-millionov-kopij-analitiki/",
   "skip:https://gamemag.ru/news/202527/liberti-praym-aktivirovan-tizer-tretego-sezona-seriala-fallout",
   "https://gamemag.ru/news/202508/resident-evil-requiem-dlc-echoes-of-spencer-releasing-on-march-19-2027",
-  "title:Крис Редфилд снова в строю: Capcom представила сюжетное дополнение к Resident Evil Requiem"
+  "title:Крис Редфилд снова в строю: Capcom представила сюжетное дополнение к Resident Evil Requiem",
+  "skip:https://www.playground.ru/misc/news/microsoft_otreagirovala_na_prizyv_bojkotirovat_xbox_i_otmenit_podpisku_game_pass_na_the_game_awards_2026-1898629#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
+  "skip:https://gamemag.ru/news/202528/razrabotchiki-big-walk-i-mina-the-hollower-sabotirovali-ceremoniyu-tga-2026",
+  "https://www.playground.ru/gta_6/news/grand_theft_auto_6_stala_samoj_titulovannoj_igroj_v_istorii_the_game_awards_a_rockstar_vpervye_vyigrala_glavnuyu_nagradu-1898628#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Grand Theft Auto 6 стала самой титулованной игрой в истории The Game Awards, а Rockstar впервые выиграла главную награду"
 ]

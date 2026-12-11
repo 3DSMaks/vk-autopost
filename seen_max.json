@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202351/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
-  "skip:https://www.igromania.ru/news/170295/rezhissyor-seriala-po-assassins-creed-zayavil-chto-on-sleduet-duhu-igryi/",
-  "https://www.playground.ru/misc/news/semki_seriala_assassins_creed_ot_netflix_ofitsialno_zavershilis_raskryty_istoricheskie_lokatsii_v_shou-1895006#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Съемки сериала Assassin's Creed от Netflix официально завершились - раскрыты исторические локации в шоу",
   "https://www.igromania.ru/news/170308/nejroseti-nachali-borotsya-s-sozdaniem-fanatskih-portov-gta-6-na-pc/",
   "title:Нейросети начали бороться с созданием фанатских портов GTA 6 на PC",
@@ -998,5 +995,8 @@
   "skip:https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
   "skip:https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
   "https://www.playground.ru/monster_hunter_wilds/news/monster_hunter_wilds_ascendance_otkryla_ohotu_na_vyhodnye_capcom_zapustila_besplatnoe_beta_testirovanie_dopolneniya-1898459#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Monster Hunter Wilds: Ascendance открыла охоту на выходные - CAPCOM запустила бесплатное бета-тестирование дополнения"
+  "title:Monster Hunter Wilds: Ascendance открыла охоту на выходные - CAPCOM запустила бесплатное бета-тестирование дополнения",
+  "skip:https://www.film.ru/news/dzheyms-kemeron-v-skydance",
+  "https://www.film.ru/news/skorseze-dikaprio-i-polunochnaya-vendetta",
+  "title:Скорсезе, ДиКаприо и Полуночная вендетта"
 ]

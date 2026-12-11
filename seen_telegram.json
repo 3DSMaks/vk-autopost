@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
-  "skip:https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
-  "https://www.playground.ru/fable_2026/news/avtory_fable_predstavili_region_oukfild_selskuyu_zhitnitsu_albiona_s_deshevym_zhilem_i_kriminalom-1896295#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Авторы Fable представили регион Оукфилд - сельскую \"житницу Альбиона\" с дешевым жильем и криминалом",
   "skip:https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
   "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_uspeet_vyjti_na_diskah_do_prekrascheniya_ih_vypuska_dlya_playstation-1896308#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
@@ -998,5 +994,9 @@
   "title:Bandai Namco анонсировала полноценный ремейк Tales of the Abyss — выходит в 2027 году",
   "https://gamemag.ru/news/202516/spasi-chelovechestvo-judas-ot-sozdatelya-bioshock-vyhodit-v-2027-godu",
   "video:2026-12-12:https://gamemag.ru/news/202516/spasi-chelovechestvo-judas-ot-sozdatelya-bioshock-vyhodit-v-2027-godu",
-  "title:Спаси человечество: Judas от создателя BioShock выходит в 2027 году"
+  "title:Спаси человечество: Judas от создателя BioShock выходит в 2027 году",
+  "skip:https://kg-portal.ru/comments/136237-timoti-shalame-mozhet-sygrat-detektiva-kotoryj-propustit-napadenie-na-perlharbor-no-uspeet-k-atomnym-bombardirovkam-japonii/",
+  "skip:https://www.kinonews.ru/news_144617/",
+  "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
+  "title:‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page"
 ]

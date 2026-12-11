@@ -1,11 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/",
-  "skip:https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
-  "skip:https://kg-portal.ru/comments/136032-novyj-vkus-morozhenogo-sajmon-pegg-i-edgar-rajt-obsuzhdajut-sledujuschij-film-trilogii-kornetto/",
-  "https://deadline.com/2026/11/scrubs-200th-episode-returning-alums-sam-lloyd-tribute-1237233039/",
-  "title:Zach Braff Previews ‘Scrubs’ 200th Episode: Here’s Every Alum Who Is Returning For Touching Sam Lloyd Tribute",
-  "skip:https://kg-portal.ru/comments/136030-nedelja-kino-na-kg-glavnye-novosti-2329-nojabrja/",
-  "https://deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219/",
   "title:Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop “Industrial-Scale Theft Of Artistic Works” By AI Firms",
   "skip:https://gamemag.ru/news/202355/grand-theft-auto-vi-the-album-first-game-soundtrack-number-one-billboard-200",
   "skip:https://stopgame.ru/newsdata/73672/gta_vi_poluchila_vtoroy_patch_s_ukroscheniem_pogody_potnyh_podmyshek_i_ne_tolko",
@@ -998,5 +991,12 @@
   "skip:https://www.igromania.ru/news/170637/resident-evil-veronica-vyijdet-osenyu-2027-goda-smotrim-novyij-trejler/",
   "skip:https://www.igromania.ru/news/170635/novuyu-armored-core-prosoners-vigil-studii-from-software-pokazali-na-gta-2026-reliz-v-2027/",
   "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
-  "title:Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table"
+  "title:Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
+  "skip:https://www.playground.ru/witcher_4/news/the_witcher_4_poluchit_sopostavimyj_s_gta_5_i_gta_6_tehnologicheskij_skachok-1898692#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
+  "skip:https://www.ign.com/articles/where-is-the-witcher-4-set-everything-we-know-about-the-map-and-world",
+  "skip:https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
+  "skip:https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv",
+  "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
+  "title:Injustice 3 увидит свет 27 апреля 2027 года"
 ]

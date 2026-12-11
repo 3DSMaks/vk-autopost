@@ -1,7 +1,4 @@
 [
-  "title:Нейросети начали бороться с созданием фанатских портов GTA 6 на PC",
-  "skip:https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/",
-  "skip:https://kg-portal.ru/comments/136026-golodnye-igry-rassvet-zhatvy-za-10-dnej-zarabotali-bolshe-chem-ballada-o-pevchih-pticah-i-zmejah-za-ves-prokat/",
   "skip:https://www.kinonews.ru/news_144380/",
   "skip:https://www.kinonews.ru/news_144379/",
   "skip:https://www.film.ru/news/popolnenie-v-sostave-ohoty-na-golluma",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/skorseze-dikaprio-i-polunochnaya-vendetta",
   "title:Скорсезе, ДиКаприо и Полуночная вендетта",
   "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/",
-  "title:‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards"
+  "title:‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
+  "skip:https://www.kinonews.ru/news_144596/",
+  "https://www.film.ru/news/treyler-vtorogo-rycarya-semi-korolevstv",
+  "title:Трейлер второго Рыцаря Семи Королевств"
 ]

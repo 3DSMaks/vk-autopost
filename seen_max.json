@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144403/",
-  "https://variety.com/2026/artisans/news/the-art-and-soul-of-dune-part-three-book-1236960891/",
-  "title:‘Dune: Part Three’ Art Book Offers Real Sandworm Prop, Behind-the-Scenes Secrets and More (EXCLUSIVE)",
-  "skip:https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
-  "skip:https://www.film.ru/news/treyler-zvezdnyh-voyn-s-rayanom-goslingom",
-  "https://deadline.com/2026/11/dune-part-three-world-premiere-postponed-weather-1237235610/",
   "title:‘Dune: Part Three’ World Premiere Postponed Due To Severe Weather & Flood Warning In SoCal",
   "skip:https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
   "skip:https://stopgame.ru/newsdata/73681/saundtrek_gta_vi_vozglavil_chart_billboard_200_i_ustanovil_istoricheskiy_rekord",
@@ -998,5 +992,11 @@
   "skip:https://www.ign.com/articles/this-is-an-exploration-of-morality-and-mortality-bioshock-memento-mori-will-once-again-dig-into-bioshocks-most-fundamental-themes",
   "skip:https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you",
   "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii",
-  "title:В HITMAN появится Джанкарло Эспозито — и другие новости о серии"
+  "title:В HITMAN появится Джанкарло Эспозито — и другие новости о серии",
+  "skip:https://www.playground.ru/spyro_a_realm_beyond/news/v_spyro_a_realm_beyond_predstavili_charodeya_krejga-1898770#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
+  "skip:https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
+  "skip:https://www.playground.ru/gta_6/news/rockstar_games_vypustila_ofitsialnyj_saundtrek_k_gta_6_s_uchastiem_the_weeknd_sza_i_tame_impala-1898766#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
+  "title:Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It"
 ]

@@ -1,11 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/veteran_rockstar_somnevaetsya_chto_sleduyuschej_igroj_studii_stanet_rdr_3_u_kompanii_mogut_byt_drugie_plany-1895337#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170343/veteran-rockstar-ne-verit-v-skoryij-vyihod-red-dead-redemption-3/",
-  "https://www.igromania.ru/news/170345/gejmeryi-uvideli-namyok-na-sikvel-la-noire-v-titrah-gta-6/",
-  "title:Геймеры увидели намёк на сиквел L.A. Noire в титрах GTA 6",
-  "skip:https://www.playground.ru/eve_online/news/avtory_eve_online_iz_studii_fenris_creations_obyavili_o_sokrascheniyah_v_rejkyavike_i_londone-1895358#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/warhammer_40000_dawn_of_war_4/news/warhammer_40_000_dawn_of_war_4_poluchila_ochen_polozhitelnye_otzyvy_v_steam_posle_zapuska_rannego_dostupa-1895357#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170348/v-kompanii-razrabotchikov-eve-online-provodyat-sokrascheniya/",
   "skip:https://stopgame.ru/newsdata/73686/kritiki_i_igroki_vysoko_ocenili_warhammer_40_000_dawn_of_war_iv",
   "https://www.playground.ru/cyberpunk_2077/news/veduschij_dizajner_cyberpunk_2077_obyasnil_zachem_prevratil_finalnyj_kvest_phantom_liberty_v_horror-1895360#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ведущий дизайнер Cyberpunk 2077 объяснил, зачем превратил финальный квест Phantom Liberty в хоррор",
@@ -998,5 +991,12 @@
   "skip:https://www.igromania.ru/news/170650/hollow-knight-silksong-sea-of-sorrow-vyishlo-i-uzhe-raduet-fanatov-no-ne-vseh/",
   "skip:https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
   "https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
-  "title:Path of Exile 2 покинула ранний доступ и стала бесплатной, показав второй лучший пик онлайна в Steam"
+  "title:Path of Exile 2 покинула ранний доступ и стала бесплатной, показав второй лучший пик онлайна в Steam",
+  "skip:https://kg-portal.ru/comments/136245-kianu-rivz-budet-ohotitsja-na-maniakalnogo-patrika-uilsona-v-remejke-korejskogo-trillera/",
+  "skip:https://www.kinonews.ru/news_144623/",
+  "skip:https://www.kinonews.ru/news_144622/",
+  "skip:https://www.film.ru/news/shalame-v-kriminalnom-epike-guadanino",
+  "skip:https://www.film.ru/news/rolik-o-sozdanii-narnii-grety-gervig",
+  "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni",
+  "title:Новый трейлер мультфильма Не одни"
 ]

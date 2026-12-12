@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144413/",
-  "skip:https://www.film.ru/news/treyler-voltrona-s-genri-kavillom",
-  "skip:https://kg-portal.ru/comments/136048-genri-kavill-uchit-podrostkov-sobiratsja-v-gigantskogo-robota-v-tizertrejlere-voltron-zaschitnik-vselennoj/",
   "https://variety.com/2026/film/global/olivia-colman-wants-to-play-m-in-robert-pattinson-bond-film-1236961930/",
   "title:Olivia Colman Wants to Play M in Robert Pattinson’s Bond Movie: ‘I’ve Been Begging’ for the ‘Last 20 Years’",
   "skip:https://www.film.ru/news/nekrolog-maykla-keyna",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
   "skip:https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
   "https://kg-portal.ru/comments/136253-nuzhno-postaratsja-chtoby-tak-silno-oshibitsja-dzhejms-kemeron-oproverg-sluhi-ob-avatarnom-konflikte-s-disney/",
-  "title:Нужно постараться, чтобы так сильно ошибиться: Джеймс Кэмерон опроверг слухи об \"аватарном\" конфликте с Disney"
+  "title:Нужно постараться, чтобы так сильно ошибиться: Джеймс Кэмерон опроверг слухи об \"аватарном\" конфликте с Disney",
+  "skip:https://deadline.com/2026/12/al-leong-dead-1237248926/",
+  "https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/",
+  "title:Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’"
 ]

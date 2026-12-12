@@ -1,10 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
-  "skip:https://variety.com/2026/film/people-news/thomas-noguchi-dead-coroner-to-stars-1236961286/",
-  "skip:https://deadline.com/2026/11/los-angeles-rain-flooding-mud-1237235606/",
-  "skip:https://www.kinonews.ru/news_144402/",
-  "https://kg-portal.ru/comments/136038-pervyj-trejler-kosmoopery-zvezdnye-vojny-starfajter/",
-  "title:Первый трейлер космооперы \"Звёздные войны: Старфайтер\"",
   "skip:https://www.kinonews.ru/news_144401/",
   "skip:https://kg-portal.ru/comments/136034-promoart-filma-vlastelin-kolec-ohota-za-gollumom/",
   "https://www.film.ru/news/tarantino-peredumal-ostanavlivatsya",
@@ -998,5 +992,11 @@
   "skip:https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
   "skip:https://gamemag.ru/news/202534/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo",
   "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-  "title:The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions"
+  "title:The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions",
+  "skip:https://www.ign.com/articles/path-of-exile-2-review",
+  "skip:https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy",
+  "skip:https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
+  "skip:https://www.igromania.ru/news/170647/v-seti-nedovolnyi-the-game-awards-2026-gta-6-ukrala-nagradyi-u-drugih-dostojnyih-igr/",
+  "https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
+  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года"
 ]

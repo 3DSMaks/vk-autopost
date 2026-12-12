@@ -1,11 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
-  "skip:https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch",
-  "skip:https://www.igromania.ru/news/170435/dlya-dispatch-anonsirovali-prodolzhenie-resheniya-iz-pervogo-sezona-povliyayut-na-sobyitiya-vtorogo/",
-  "https://www.igromania.ru/news/170437/rolevoj-ekshen-exodus-v-duhe-mass-effect-poluchil-posteryi-s-glavnyim-geroem-igra-vernyotsya-na-tga/",
-  "title:Ролевой боевик Exodus в духе Mass Effect получил постеры с главным героем — игра вернётся на TGA",
-  "skip:https://www.playground.ru/divinity_original_sin_3/news/avtory_novoj_divinity_rasskazali_kak_resheniya_odnogo_igroka_smogut_isportit_plany_druzej_v_kooperative-1896324#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170432/divinity-sozdatelej-baldurs-gate-3-iz-larian-studios-poluchila-nebolshuyu-zakulisnuyu-dokumentalku/",
   "https://www.igromania.ru/news/170431/za-novuyu-igru-halo-beryotsya-methodical-games-studiya-veteranov-call-of-duty-titanfall-gears-of-war/",
   "title:За новую игру Halo берётся Methodical Games — студия ветеранов Call of Duty, Titanfall, Gears of War",
   "skip:https://www.igromania.ru/news/170429/izdatel-gta-6-gotovit-ofitsialnyij-kommercheskij-reliz-igryi-na-pc-esli-kto-to-somnevalsya/",
@@ -998,5 +991,12 @@
   "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
   "title:‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page",
   "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
-  "title:Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”"
+  "title:Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”",
+  "skip:https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
+  "skip:https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+  "skip:https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+  "skip:https://gamemag.ru/news/202534/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo",
+  "https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
+  "video:2026-12-12:https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
+  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года"
 ]

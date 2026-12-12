@@ -1,8 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144408/",
-  "title:Райан Рейнольдс и Хью Джекман поменялись костюмами Дэдпула и Росомахи",
-  "https://kg-portal.ru/comments/136047-kadry-iz-filma-voltron-zaschitnik-vselennoj/",
-  "title:Суровый космический король Генри Кавилл на первых кадрах фильма \"Вольтрон: Защитник вселенной\"",
   "skip:https://www.playground.ru/misc/news/veteran_rockstar_somnevaetsya_chto_sleduyuschej_igroj_studii_stanet_rdr_3_u_kompanii_mogut_byt_drugie_plany-1895337#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170343/veteran-rockstar-ne-verit-v-skoryij-vyihod-red-dead-redemption-3/",
   "https://www.igromania.ru/news/170345/gejmeryi-uvideli-namyok-na-sikvel-la-noire-v-titrah-gta-6/",
@@ -998,5 +994,9 @@
   "title:Игроки раскритиковали рецензента, снизившего оценку GTA VI из-за ценовой политики Rockstar и условий труда сотрудников",
   "skip:https://www.playground.ru/injustice_3/news/zvezda_batman_arkham_origins_vernyotsya_k_roli_betmena_v_injustice_3-1898906#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170652/sozdateli-star-wars-knights-of-the-old-republic-remake-prokommentirovali-oshibku-s-xbox-game-pass/",
-  "title:Создатели Star Wars: Knights of the Old Republic Remake прокомментировали «ошибку» с Xbox Game Pass"
+  "title:Создатели Star Wars: Knights of the Old Republic Remake прокомментировали «ошибку» с Xbox Game Pass",
+  "skip:https://www.igromania.ru/news/170650/hollow-knight-silksong-sea-of-sorrow-vyishlo-i-uzhe-raduet-fanatov-no-ne-vseh/",
+  "skip:https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+  "https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
+  "title:Path of Exile 2 покинула ранний доступ и стала бесплатной, показав второй лучший пик онлайна в Steam"
 ]

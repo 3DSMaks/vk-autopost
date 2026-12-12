@@ -1,6 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
-  "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_uspeet_vyjti_na_diskah_do_prekrascheniya_ih_vypuska_dlya_playstation-1896308#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video",
   "skip:https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch",
   "skip:https://www.igromania.ru/news/170435/dlya-dispatch-anonsirovali-prodolzhenie-resheniya-iz-pervogo-sezona-povliyayut-na-sobyitiya-vtorogo/",
@@ -998,5 +996,7 @@
   "skip:https://kg-portal.ru/comments/136237-timoti-shalame-mozhet-sygrat-detektiva-kotoryj-propustit-napadenie-na-perlharbor-no-uspeet-k-atomnym-bombardirovkam-japonii/",
   "skip:https://www.kinonews.ru/news_144617/",
   "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
-  "title:‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page"
+  "title:‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page",
+  "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
+  "title:Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”"
 ]

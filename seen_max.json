@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/kirby_and_the_world_beyond/news/kirby_and_the_world_beyond_vyjdet_4_marta_2027_goda_eksklyuzivno_na_switch_2-1895412#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73691/miloe_priklyuchenie_kirby_and_the_world_beyond_vyydet_4_marta",
   "skip:https://www.playground.ru/misc/news/serial_garri_potter_startuet_na_rozhdestvo_srazu_s_dvuh_epizodov_hbo_raskryla_vremya_premery-1895405#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170352/fantasticheskij-film-voltron-s-genri-kavillom-poluchil-pervyij-trejler/",
   "skip:https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
@@ -998,5 +996,7 @@
   "title:Предзаказы Lords of the Fallen II в первые два дня оказались вдвое выше, чем у первой части",
   "skip:https://www.igromania.ru/news/170651/sozdateli-bioshock-memento-mori-smenili-nazvanie-i-obratilis-k-fanatam-serii-rasskazav-o-remejke/",
   "https://www.igromania.ru/news/170659/k-metro-2039-vyipustili-mrachnyij-sinematik-shtorm-na-7-minut-ego-snyali-pryamo-v-igre/",
-  "title:К Metro 2039 выпустили мрачный синематик «Шторм» на 7 минут — его «сняли» прямо в игре"
+  "title:К Metro 2039 выпустили мрачный синематик «Шторм» на 7 минут — его «сняли» прямо в игре",
+  "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
+  "title:«Ведьмак 4» поселился в миллионе вишлистов"
 ]

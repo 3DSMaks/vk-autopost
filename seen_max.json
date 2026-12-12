@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144401/",
-  "skip:https://kg-portal.ru/comments/136034-promoart-filma-vlastelin-kolec-ohota-za-gollumom/",
-  "https://www.film.ru/news/tarantino-peredumal-ostanavlivatsya",
-  "title:Тарантино передумал останавливаться",
-  "skip:https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/",
-  "skip:https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
   "skip:https://variety.com/2026/film/awards/gotham-awards-winners-1236961168/",
   "https://kg-portal.ru/comments/136022-aaron-tejlordzhonson-pugaet-volka-v-otryvke-iz-uzhastika-oboroten/",
   "title:Аарон Тейлор-Джонсон пугает волка в отрывке из ужастика \"Оборотень\"",
@@ -998,5 +992,11 @@
   "skip:https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
   "skip:https://www.igromania.ru/news/170647/v-seti-nedovolnyi-the-game-awards-2026-gta-6-ukrala-nagradyi-u-drugih-dostojnyih-igr/",
   "https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
-  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года"
+  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года",
+  "skip:https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation",
+  "skip:https://gamemag.ru/news/202524/hobbitov-zabrali-v-izengard-anonsirovana-the-lord-of-the-rings-legolas-ot-crystal-dynamics",
+  "skip:https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
+  "skip:https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
+  "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
+  "title:Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video"
 ]

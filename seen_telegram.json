@@ -1,8 +1,4 @@
 [
-  "https://www.igromania.ru/news/170431/za-novuyu-igru-halo-beryotsya-methodical-games-studiya-veteranov-call-of-duty-titanfall-gears-of-war/",
-  "title:За новую игру Halo берётся Methodical Games — студия ветеранов Call of Duty, Titanfall, Gears of War",
-  "skip:https://www.igromania.ru/news/170429/izdatel-gta-6-gotovit-ofitsialnyij-kommercheskij-reliz-igryi-na-pc-esli-kto-to-somnevalsya/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
   "skip:https://www.igromania.ru/news/170434/top-samyih-ozhidaemyih-igr-s-pc-gaming-show-vozglavili-divinity-i-vedmak-4-v-etot-raz-bez-gta-6/",
   "https://www.playground.ru/gta_san_andreas/news/gta_san_andreas_poluchila_teni_i_otrazheniya_s_trassirovkoj_luchej_podderzhku_dlss_fsr_xess_i_generatsiyu_kadrov-1896337#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA: San Andreas получила тени и отражения с трассировкой лучей, поддержку DLSS, FSR, XeSS и генерацию кадров",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202534/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo",
   "https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
   "video:2026-12-12:https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
-  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года"
+  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года",
+  "skip:https://gamemag.ru/news/202535/armored-core-prisoners-vigil-new-from-software-details",
+  "skip:https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
+  "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
+  "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года"
 ]

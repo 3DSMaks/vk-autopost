@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/odisseya-lidiruet-na-critics-choice-2027",
-  "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
-  "title:‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
   "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
   "title:‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says",
   "skip:https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
@@ -998,5 +995,8 @@
   "title:CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
   "skip:https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
   "https://www.kinonews.ru/news_144627/",
-  "title:Квентину Тарантино не хватает настоящих мужчин среди голливудских актеров"
+  "title:Квентину Тарантино не хватает настоящих мужчин среди голливудских актеров",
+  "skip:https://deadline.com/2026/12/al-leong-dead-1237248926/",
+  "https://www.film.ru/news/hudshie-za-god-variety",
+  "title:Худшие за год Variety"
 ]

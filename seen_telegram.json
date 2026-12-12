@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/war_of_the_worlds_siberia/news/vojna_mirov_sibir_poluchit_publichnuyu_demoversiyu_v_steam_14_dekabrya-1896362#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202413/voyna-mirov-sibir-poluchila-syujetnyy-treyler-anonsirovano-testirovanie",
-  "skip:https://www.playground.ru/halo_3/news/fanaty_halo_predpolozhili_chto_activision_sobiraetsya_perezapustit_seriyu_posle_halo_3-1896355#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73748/dlc_dlya_mouse_pi_for_hire_data_vyhoda_the_talos_principle_3_i_ne_tolko_glavnoe_s_pc_gaming_show_most_wanted_2026",
   "https://www.igromania.ru/news/170443/vojna-mirov-sibir-poluchila-syuzhetnyij-trejler-s-pobegom-iz-petrograda/",
   "title:«Война Миров: Сибирь» получила сюжетный трейлер с побегом из Петрограда",
   "skip:https://gamemag.ru/news/202415/baldurs-gate-3-linear-game-divinitys-world-design-reshape",
@@ -998,5 +994,9 @@
   "title:Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Mu",
   "skip:https://variety.com/lists/worst-movies-2026/",
   "https://www.film.ru/news/rolik-o-sozdanii-narnii-grety-gervig",
-  "title:Ролик о создании Нарнии Греты Гервиг"
+  "title:Ролик о создании Нарнии Греты Гервиг",
+  "skip:https://www.kinonews.ru/news_144622/",
+  "skip:https://www.kinonews.ru/article_144616/",
+  "https://www.kinonews.ru/news_144619/",
+  "title:Джеймс Кэмерон может вернуться к \"Терминатору\" и отложить \"Аватар 4\""
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/genshin_impact/news/patch_7_3_stanet_kulminatsiej_istorii_tejvata_pokazan_trejler_i_novye_promokody_dlya_genshin_impact-1896384#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73749/exodus_poluchit_novyy_trailer_na_tga_2026_smotrite_svezhie_postery",
   "skip:https://www.igromania.ru/news/170444/genshin-impact-poluchit-obnovlenie-73-mir-kotoryij-ona-tak-lyubit-16-dekabrya-vyishli-novyie-trejleryi/",
   "skip:https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
   "https://www.playground.ru/monster_hunter_wilds/news/monster_hunter_wilds_pokazala_ohotu_v_odinochku_i_kompanii_druzej_monstry_ne_dadut_rasslabitsya_ni_odnomu_ohotniku-1896381#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "skip:https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
   "skip:https://www.igromania.ru/news/170654/vesti-s-polej-vedmaka-4-novyie-podrobnosti-igra-ledi-gagi-i-1-mln-vishlistov-menee-chem-za-sutki/",
   "https://www.igromania.ru/news/170653/pokazali-rasshirennyij-gejmplej-until-dawn-2-so-zvyozdami-baldurs-gate-3-i-ochen-strannyie-dela/",
-  "title:Показали расширенный геймплей Until Dawn 2 со звёздами Baldurʼs Gate 3 и «Очень странные дела»"
+  "title:Показали расширенный геймплей Until Dawn 2 со звёздами Baldurʼs Gate 3 и «Очень странные дела»",
+  "https://www.film.ru/news/rekordnyy-treyler-sonika-4",
+  "title:Рекордный трейлер Соника 4"
 ]

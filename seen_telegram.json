@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/",
-  "skip:https://www.kinonews.ru/news_144473/",
   "https://variety.com/2026/film/columns/harrison-ford-avengers-doomsday-better-red-than-dead-1236965489/",
   "title:Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’",
   "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
@@ -998,5 +996,7 @@
   "title:Колин Фаррелл в новом сериале",
   "skip:https://www.playground.ru/injustice_3/news/zvezda_batman_arkham_origins_vernyotsya_k_roli_betmena_v_injustice_3-1898906#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170658/trejler-vedmaka-4-s-ledi-gagoj-stal-samyim-populyarnyim-rolikom-s-the-game-awards-2026-na-kanale-tga/",
-  "title:Трейлер «Ведьмака 4» с Леди Гагой стал самым популярным роликом с The Game Awards 2026 на канале TGA"
+  "title:Трейлер «Ведьмака 4» с Леди Гагой стал самым популярным роликом с The Game Awards 2026 на канале TGA",
+  "https://www.igromania.ru/news/170649/path-of-exile-2-pokinula-rannij-dostup-i-stala-besplatnoj-pokazav-vtoroj-luchshij-pik-onlajna-v-steam/",
+  "title:Path of Exile 2 покинула ранний доступ и стала бесплатной, показав второй лучший пик онлайна в Steam"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
-  "skip:https://kg-portal.ru/comments/136096-do-vakandy-devid-dzhonsson-poznaet-drevnie-uzhasy-dzhunglej-vetnama/",
-  "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
   "title:Chris Hemsworth Charged at by Man During ‘Avengers: Doomsday’ Event in Australia",
   "https://www.film.ru/news/vtoroy-sezon-tela-netflix",
   "title:Второй сезон Тела Netflix",
@@ -998,5 +995,8 @@
   "title:Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
   "skip:https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
   "https://www.igromania.ru/news/170648/prodazhi-007-first-light-prevyisili-5-millionov-kopij/",
-  "title:Продажи 007 First Light превысили 5 миллионов копий"
+  "title:Продажи 007 First Light превысили 5 миллионов копий",
+  "skip:https://www.film.ru/news/shalame-v-kriminalnom-epike-guadanino",
+  "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/",
+  "title:Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Mu"
 ]

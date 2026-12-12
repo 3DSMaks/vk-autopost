@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170444/genshin-impact-poluchit-obnovlenie-73-mir-kotoryij-ona-tak-lyubit-16-dekabrya-vyishli-novyie-trejleryi/",
-  "skip:https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
-  "https://www.playground.ru/monster_hunter_wilds/news/monster_hunter_wilds_pokazala_ohotu_v_odinochku_i_kompanii_druzej_monstry_ne_dadut_rasslabitsya_ni_odnomu_ohotniku-1896381#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Monster Hunter Wilds показала охоту в одиночку и компании друзей: монстры не дадут расслабиться ни одному охотнику",
   "skip:https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
   "https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740/",
   "title:‘Practical Magical 2’ Sets HBO Max Streaming Release Date",
@@ -998,5 +994,9 @@
   "https://www.igromania.ru/news/170653/pokazali-rasshirennyij-gejmplej-until-dawn-2-so-zvyozdami-baldurs-gate-3-i-ochen-strannyie-dela/",
   "title:Показали расширенный геймплей Until Dawn 2 со звёздами Baldurʼs Gate 3 и «Очень странные дела»",
   "https://www.film.ru/news/rekordnyy-treyler-sonika-4",
-  "title:Рекордный трейлер Соника 4"
+  "title:Рекордный трейлер Соника 4",
+  "skip:https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+  "skip:https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
+  "https://www.playground.ru/gears_of_war_e_day/news/analitiki_u_gears_of_war_e_day_vse_ploho_s_prodazhami_i_vyruchkoj_okupaemost_pod_voprosom_sikvel_pod_ugrozoj-1898850#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Аналитики: у Gears of War: E-Day все плохо с продажами и выручкой, окупаемость под вопросом, сиквел под угрозой"
 ]

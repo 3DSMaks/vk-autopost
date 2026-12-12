@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144476/",
-  "skip:https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/",
-  "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
-  "title:Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien",
   "posted:2026-12-05T09:02:33+00:00",
   "skip:https://variety.com/lists/best-movies-streaming-december-2026/",
   "https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237/",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136255-do-kinoprokatnogo-apokalipsisa-v-amerikanskih-kinoteatrah-lidiruet-film-o-rozhdenii-iisusa/",
   "skip:https://kg-portal.ru/comments/136254-dzho-karnahan-fenomenalno-bystro-napisal-scenarij-plohih-parnej-5-s-pomoschju-ii/",
   "https://www.kinonews.ru/news_144631/",
-  "title:Кевин Файги удивил звезду \"Мстителей\" Криса Эванса признанием о \"GTA 6\""
+  "title:Кевин Файги удивил звезду \"Мстителей\" Криса Эванса признанием о \"GTA 6\"",
+  "posted:2026-12-12T23:01:29+00:00",
+  "skip:https://deadline.com/2026/12/rosie-odonnell-new-york-ireland-1237248975/",
+  "https://deadline.com/2026/12/andrew-truelove-today-show-intruder-craig-melvin-1237248964/",
+  "title:‘Today’ Show Intruder Who Confronted Craig Melvin Pleads Guilty To Hate Crime"
 ]

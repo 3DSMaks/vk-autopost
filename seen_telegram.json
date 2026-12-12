@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/emma-darsi-v-say-fae-s-zendeey",
-  "skip:https://www.film.ru/news/serial-sparta-ot-netflix",
-  "https://www.film.ru/news/treyler-horrora-vizit-s-oliviey-kuk",
-  "title:Трейлер хоррора Визит с Оливией Кук",
   "skip:https://www.igromania.ru/news/170454/psihologicheskij-horror-sanitarium-vernyotsya-v-obnovlyonnom-vide-15-dekabrya/",
   "skip:https://www.igromania.ru/news/170452/vtoroe-dlc-dlya-reanimal-sozdatelej-little-nightmares-poluchilo-trevozhnyij-tizer-reliz-15-dekabrya/",
   "skip:https://www.igromania.ru/news/170450/na-the-game-awards-predstavyat-novuyu-tehnologiyu-kotoraya-izmenit-nashe-buduschee-obeschaet-dzheff-kili/",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/devil_may_cry_5/news/devil_may_cry_mozhet_poluchit_prodolzhenie_posle_mnogoletnego_pereryva-1899015#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Devil May Cry может получить продолжение после многолетнего перерыва",
   "https://www.playground.ru/spyro_a_realm_beyond/news/spyro_a_realm_beyond_na_nintendo_switch_2_ne_poluchit_polnotsennyj_kartridzh-1899042#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Spyro: A Realm Beyond на Nintendo Switch 2 не получит полноценный картридж"
+  "title:Spyro: A Realm Beyond на Nintendo Switch 2 не получит полноценный картридж",
+  "skip:https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
+  "skip:https://kg-portal.ru/comments/136252-annasofija-robb-stanet-geroinej-zhenskogo-romana-v-romkome-na-striminge-netflix/",
+  "https://kg-portal.ru/comments/136251-ivan-jankovskij-sergej-bezrukov-i-drugie-na-pervyh-kadrah-istoricheskoj-skazki-alenkij-cvetochek/",
+  "title:Иван Янковский, Сергей Безруков и другие на первых кадрах исторической сказки \"Аленький цветочек\""
 ]

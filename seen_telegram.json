@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73758/marvels_wolverine_poluchila_apdeyt_s_novymi_ispytaniyami_sposobnostyami_i_nastroykami",
-  "skip:https://www.igromania.ru/news/170446/novyij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-zamok/",
-  "skip:https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
-  "skip:https://www.igromania.ru/news/170445/marvels-wolverine-poluchila-obnovlenie-s-hardkornyim-rezhimom-smert-rosomahi/",
-  "https://gamemag.ru/news/202419/gta-6s-jason-and-lucia-were-an-a-ha-moment-for-rockstar-which-considered-3-protagonists",
   "title:Rockstar Games изначально задумывала Grand Theft Auto VI с тремя главными героями",
   "https://stopgame.ru/newsdata/73751/razrabotka_dlc_dlya_resident_evil_requiem_prodvigaetsya_uverenno_zayavil_prodyuser",
   "title:Разработка DLC для Resident Evil Requiem продвигается уверенно, заявил продюсер",
@@ -998,5 +993,10 @@
   "skip:https://kg-portal.ru/comments/136245-kianu-rivz-budet-ohotitsja-na-maniakalnogo-patrika-uilsona-v-remejke-korejskogo-trillera/",
   "skip:https://kg-portal.ru/comments/136243-dzhejms-kemeron-ushel-snimat-terminatora-3-potomu-chto-disney-ne-cenil-avatarov-i-isportil-prokat-plameni-i-pepla/",
   "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
-  "title:‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu"
+  "title:‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu",
+  "skip:https://www.playground.ru/witcher_4/news/saundtrek_iz_novogo_trejlera_the_witcher_4_stal_dostupen_na_strimingovyh_platformah-1898919#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/bioshock/news/remejk_bioshock_stanet_gorazdo_masshtabnee_originala_razrabotchiki_raskroyut_novye_detali_v_2027_godu-1898917#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170651/sozdateli-bioshock-memento-mori-smenili-nazvanie-i-obratilis-k-fanatam-serii-rasskazav-o-remejke/",
+  "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/saber_podtverdili_remejk_star_wars_knights_of_the_old_republic_ne_vyjdet_v_game_pass_v_utyokshem_trejlere_byla_oshibka-1898920#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Saber подтвердили: ремейк Star Wars: Knights of the Old Republic не выйдет в Game Pass - в утёкшем трейлере была ошибка"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/awards/gotham-awards-winners-1236961168/",
-  "https://kg-portal.ru/comments/136022-aaron-tejlordzhonson-pugaet-volka-v-otryvke-iz-uzhastika-oboroten/",
-  "title:Аарон Тейлор-Джонсон пугает волка в отрывке из ужастика \"Оборотень\"",
-  "skip:https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/",
-  "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/",
-  "title:‘Avengers: Doomsday’ Directors Tease First Scene & Reveal “There’s A Reason” No MCU Movies Until ‘Secret Wars’",
   "skip:https://www.igromania.ru/news/170324/valve-reshila-otmenit-festival-igram-byit-v-fevrale-2027-goda-nazvav-3-osnovnyie-problemyi/",
   "skip:https://www.playground.ru/misc/news/valve_propustit_fevralskij_steam_next_fest_chtoby_uluchshit_festival_i_sokratit_kolichestvo_nejroslopa-1895235#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/la_noire/news/rockstar_australia_pochti_ne_upominaetsya_v_titrah_gta_6_fanaty_podozrevayut_razrabotku_l_a_noire_2-1895232#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +992,11 @@
   "skip:https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
   "skip:https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
   "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
-  "title:Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video"
+  "title:Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
+  "skip:https://gamemag.ru/news/202533/resident-evil-requiem-dlc-echoes-of-spencer-details",
+  "skip:https://gamemag.ru/news/202523/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
+  "skip:https://www.igromania.ru/news/170642/capcom-vozvraschaet-ace-attorney-novuyu-igru-anonsirovali-na-the-game-awards-2026/",
+  "skip:https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
+  "https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
+  "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG"
 ]

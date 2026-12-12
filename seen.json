@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144472/",
-  "skip:https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
-  "https://variety.com/2026/film/news/practical-magic-2-streaming-release-date-hbo-max-1236872740/",
-  "title:‘Practical Magical 2’ Sets HBO Max Streaming Release Date",
   "posted:2026-12-04T17:03:41+00:00",
   "skip:https://deadline.com/2026/12/bo-bragason-joins-in-the-olympic-village-apple-1237240632/",
   "skip:https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
@@ -998,5 +994,9 @@
   "posted:2026-12-12T08:01:34+00:00",
   "skip:https://www.kinonews.ru/news_144622/",
   "https://www.kinonews.ru/news_144623/",
-  "title:Патрик Уилсон сыграет серийного убийцу в фильме с Киану Ривзом"
+  "title:Патрик Уилсон сыграет серийного убийцу в фильме с Киану Ривзом",
+  "posted:2026-12-12T08:31:17+00:00",
+  "skip:https://www.kinonews.ru/article_144616/",
+  "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni",
+  "title:Новый трейлер мультфильма Не одни"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/serial_garri_potter_startuet_na_rozhdestvo_srazu_s_dvuh_epizodov_hbo_raskryla_vremya_premery-1895405#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170352/fantasticheskij-film-voltron-s-genri-kavillom-poluchil-pervyij-trejler/",
   "skip:https://www.igromania.ru/news/170351/platformer-kirby-and-the-world-beyond-poluchil-gejmplejnyij-trejler-s-datoj-reliza-4-marta/",
   "skip:https://gamemag.ru/news/202368/od-kojima-too-scary-diapers",
   "skip:https://gamemag.ru/news/202367/developers-of-star-wars-eclipse-reportedly-being-laid-off",
@@ -998,5 +996,7 @@
   "https://www.igromania.ru/news/170659/k-metro-2039-vyipustili-mrachnyij-sinematik-shtorm-na-7-minut-ego-snyali-pryamo-v-igre/",
   "title:К Metro 2039 выпустили мрачный синематик «Шторм» на 7 минут — его «сняли» прямо в игре",
   "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
-  "title:«Ведьмак 4» поселился в миллионе вишлистов"
+  "title:«Ведьмак 4» поселился в миллионе вишлистов",
+  "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
+  "title:Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday"
 ]

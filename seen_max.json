@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
-  "skip:https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
-  "https://stopgame.ru/newsdata/73680/red_dead_redemption_2_ustanovila_rekord_onlayna_v_steam_na_fone_vyhoda_gta_vi",
-  "title:Red Dead Redemption 2 установила рекорд онлайна в Steam на фоне выхода GTA VI",
   "skip:https://www.kinonews.ru/news_144404/",
   "skip:https://www.kinonews.ru/news_144405/",
   "skip:https://www.film.ru/news/perehod-bossov-uornerov-v-netflix",
@@ -998,5 +993,10 @@
   "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG",
   "skip:https://www.film.ru/news/rekordnyy-treyler-sonika-4",
   "https://www.film.ru/news/kolin-farrell-v-novom-seriale",
-  "title:Колин Фаррелл в новом сериале"
+  "title:Колин Фаррелл в новом сериале",
+  "skip:https://www.igromania.ru/news/170658/trejler-vedmaka-4-s-ledi-gagoj-stal-samyim-populyarnyim-rolikom-s-the-game-awards-2026-na-kanale-tga/",
+  "skip:https://www.igromania.ru/news/170656/sozdateli-hitman-world-of-assassination-perenesli-vyihod-kooperativnogo-rezhima-na-2028-god/",
+  "skip:https://www.igromania.ru/news/170654/vesti-s-polej-vedmaka-4-novyie-podrobnosti-igra-ledi-gagi-i-1-mln-vishlistov-menee-chem-za-sutki/",
+  "https://gamemag.ru/news/202535/armored-core-prisoners-vigil-new-from-software-details",
+  "title:Самая масштабная игра в истории серии: FromSoftware раскрыла подробности Armored Core: Prisoner's Vigil"
 ]

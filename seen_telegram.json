@@ -1,7 +1,4 @@
 [
-  "title:GTA: San Andreas получила тени и отражения с трассировкой лучей, поддержку DLSS, FSR, XeSS и генерацию кадров",
-  "skip:https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
-  "skip:https://kg-portal.ru/comments/136095-neverojatno-no-fakt-dlja-sledujuschej-trilogii-zvezdnyh-vojn-ischut-tradicionnuju-paru-personazhej-parnja-i-devushku/",
   "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
   "skip:https://kg-portal.ru/comments/136096-do-vakandy-devid-dzhonsson-poznaet-drevnie-uzhasy-dzhunglej-vetnama/",
   "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
@@ -998,5 +995,8 @@
   "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
   "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года",
   "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
-  "title:Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards"
+  "title:Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
+  "skip:https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
+  "https://www.igromania.ru/news/170648/prodazhi-007-first-light-prevyisili-5-millionov-kopij/",
+  "title:Продажи 007 First Light превысили 5 миллионов копий"
 ]

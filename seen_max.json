@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170324/valve-reshila-otmenit-festival-igram-byit-v-fevrale-2027-goda-nazvav-3-osnovnyie-problemyi/",
-  "skip:https://www.playground.ru/misc/news/valve_propustit_fevralskij_steam_next_fest_chtoby_uluchshit_festival_i_sokratit_kolichestvo_nejroslopa-1895235#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/la_noire/news/rockstar_australia_pochti_ne_upominaetsya_v_titrah_gta_6_fanaty_podozrevayut_razrabotku_l_a_noire_2-1895232#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
   "skip:https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170642/capcom-vozvraschaet-ace-attorney-novuyu-igru-anonsirovali-na-the-game-awards-2026/",
   "skip:https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
   "https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
-  "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG"
+  "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG",
+  "skip:https://www.film.ru/news/rekordnyy-treyler-sonika-4",
+  "https://www.film.ru/news/kolin-farrell-v-novom-seriale",
+  "title:Колин Фаррелл в новом сериале"
 ]

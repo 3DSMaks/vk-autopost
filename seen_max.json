@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202367/developers-of-star-wars-eclipse-reportedly-being-laid-off",
-  "https://www.playground.ru/attack_on_titan_3_a_o_t_3/news/masshtabnye_srazheniya_s_titanami_i_zavershenie_istorii_predstavlen_syuzhetnyj_trejler_attack_on_titan_3-1895422#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Масштабные сражения с титанами и завершение истории: представлен сюжетный трейлер Attack on Titan 3",
-  "skip:https://kg-portal.ru/comments/136050-zahvat-tizer/",
   "skip:https://www.kinonews.ru/news_144413/",
   "skip:https://www.film.ru/news/treyler-voltrona-s-genri-kavillom",
   "skip:https://kg-portal.ru/comments/136048-genri-kavill-uchit-podrostkov-sobiratsja-v-gigantskogo-robota-v-tizertrejlere-voltron-zaschitnik-vselennoj/",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
   "title:Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
   "https://gamemag.ru/news/202538/gears-of-war-sells-498k",
-  "title:Игроки купили 468 тысяч копий Gears of War: E-Day для Xbox Series X|S и ПК за два месяца — Alinea Analytics"
+  "title:Игроки купили 468 тысяч копий Gears of War: E-Day для Xbox Series X|S и ПК за два месяца — Alinea Analytics",
+  "skip:https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
+  "skip:https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
+  "https://kg-portal.ru/comments/136253-nuzhno-postaratsja-chtoby-tak-silno-oshibitsja-dzhejms-kemeron-oproverg-sluhi-ob-avatarnom-konflikte-s-disney/",
+  "title:Нужно постараться, чтобы так сильно ошибиться: Джеймс Кэмерон опроверг слухи об \"аватарном\" конфликте с Disney"
 ]

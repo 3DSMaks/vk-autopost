@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170356/microsoft-blizka-k-zaversheniyu-sdelki-po-prodazhe-studii-arkane-smi/",
-  "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
-  "https://www.igromania.ru/news/170355/prodazhi-gta-6-prevyisili-57-mln-kopij-analitiki/",
   "title:Продажи GTA 6 превысили 57 млн копий — аналитики",
   "skip:https://deadline.com/2026/12/los-angeles-rain-flooding-mud-1237235606/",
   "skip:https://variety.com/2026/film/news/christopher-nolan-digger-tom-cruise-1236962098/",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
   "skip:https://www.kinonews.ru/news_144627/",
   "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
-  "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74"
+  "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
+  "skip:https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
+  "https://kg-portal.ru/comments/136254-dzho-karnahan-fenomenalno-bystro-napisal-scenarij-plohih-parnej-5-s-pomoschju-ii/",
+  "title:Джо Карнахан феноменально быстро написал сценарий \"Плохих парней 5\" с помощью ИИ"
 ]

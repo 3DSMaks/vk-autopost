@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170450/na-the-game-awards-predstavyat-novuyu-tehnologiyu-kotoraya-izmenit-nashe-buduschee-obeschaet-dzheff-kili/",
-  "skip:https://www.igromania.ru/news/170449/populyarnaya-kartochnaya-igra-uzhas-arkhema-doberyotsya-do-pc-v-2027-godu/",
-  "skip:https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-  "skip:https://gamemag.ru/news/202423/oficialno-vtoroe-dlc-dlya-reanimal-vyydet-15-dekabrya",
   "skip:https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
   "skip:https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
   "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
@@ -998,5 +994,9 @@
   "https://kg-portal.ru/comments/136251-ivan-jankovskij-sergej-bezrukov-i-drugie-na-pervyh-kadrah-istoricheskoj-skazki-alenkij-cvetochek/",
   "title:Иван Янковский, Сергей Безруков и другие на первых кадрах исторической сказки \"Аленький цветочек\"",
   "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
-  "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74"
+  "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
+  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+  "https://gamemag.ru/news/202539/ohota-na-vedm-nachinaetsya-witchfire-ot-sozdatelya-painkiller-vyhodit-v-fevrale",
+  "video:2026-12-13:https://gamemag.ru/news/202539/ohota-na-vedm-nachinaetsya-witchfire-ot-sozdatelya-painkiller-vyhodit-v-fevrale",
+  "title:Охота на ведьм начинается: Witchfire от создателя Painkiller выходит в феврале"
 ]

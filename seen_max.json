@@ -1,9 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/christopher-nolan-digger-tom-cruise-1236962098/",
-  "skip:https://variety.com/2026/film/news/michael-caine-dies-tributes-sandra-bullock-mike-myers-muppets-1236962159/",
-  "skip:https://www.film.ru/news/nolan-hvalit-diggera",
-  "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-  "title:Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
   "skip:https://kg-portal.ru/comments/136054-glava-disney-ne-ponimal-zachem-toni-stark-tak-mnogo-shutit-v-pervyh-mstiteljah-pochemu-tor-ne-ischet-dzhejn-i-hotel-dorabotat-zhenskih-personazhej/",
   "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
   "title:‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
@@ -998,5 +993,10 @@
   "https://kg-portal.ru/comments/136254-dzho-karnahan-fenomenalno-bystro-napisal-scenarij-plohih-parnej-5-s-pomoschju-ii/",
   "title:Джо Карнахан феноменально быстро написал сценарий \"Плохих парней 5\" с помощью ИИ",
   "https://kg-portal.ru/comments/136255-do-kinoprokatnogo-apokalipsisa-v-amerikanskih-kinoteatrah-lidiruet-film-o-rozhdenii-iisusa/",
-  "title:До кинопрокатного апокалипсиса в американских кинотеатрах лидирует фильм о рождении Иисуса"
+  "title:До кинопрокатного апокалипсиса в американских кинотеатрах лидирует фильм о рождении Иисуса",
+  "skip:https://gamemag.ru/news/202544/new-devil-may-cry-game-capcom-leaker-hint",
+  "skip:https://gamemag.ru/news/202540/upominanie-xbox-game-pass-v-treylere-remeyka-star-wars-knights-of-the-old-republic-okazalos-oshibkoy",
+  "skip:https://gamemag.ru/news/202542/developers-confirm-the-witcher-4-trailer-was-made-in-game",
+  "https://www.playground.ru/gta_6/news/aktyor_ozvuchki_gta_6_nameknul_na_zhelanie_vernutsya_k_roli_rejmonda_v_buduschih_proektah_rockstar-1899064#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Актёр озвучки GTA 6 намекнул на желание вернуться к роли Рэймонда в будущих проектах Rockstar"
 ]

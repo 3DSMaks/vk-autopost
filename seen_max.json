@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136054-glava-disney-ne-ponimal-zachem-toni-stark-tak-mnogo-shutit-v-pervyh-mstiteljah-pochemu-tor-ne-ischet-dzhejn-i-hotel-dorabotat-zhenskih-personazhej/",
-  "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
-  "title:‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
   "skip:https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
   "skip:https://www.kinonews.ru/news_144418/",
   "skip:https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202540/upominanie-xbox-game-pass-v-treylere-remeyka-star-wars-knights-of-the-old-republic-okazalos-oshibkoy",
   "skip:https://gamemag.ru/news/202542/developers-confirm-the-witcher-4-trailer-was-made-in-game",
   "https://www.playground.ru/gta_6/news/aktyor_ozvuchki_gta_6_nameknul_na_zhelanie_vernutsya_k_roli_rejmonda_v_buduschih_proektah_rockstar-1899064#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Актёр озвучки GTA 6 намекнул на желание вернуться к роли Рэймонда в будущих проектах Rockstar"
+  "title:Актёр озвучки GTA 6 намекнул на желание вернуться к роли Рэймонда в будущих проектах Rockstar",
+  "skip:https://gamemag.ru/news/202545/details-the-lord-of-the-rings-legolas",
+  "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+  "title:The Witcher 4's narrative director says, 'The books are our Bible'"
 ]

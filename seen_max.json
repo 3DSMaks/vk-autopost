@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/v_mstitelyah_sudnyj_den_stiv_rodzhers_poluchit_silu_odina_tor_usilit_kapitana_ameriku_pered_bitvoj_s_doktorom_dumom-1895610#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://gamemag.ru/news/202377/diablo-and-starcraft-to-receive-new-love-from-blizzard-as-world-of-warcraft-exec-steps-into-role-lea",
-  "title:Blizzard создаёт новую команду для развития классических игр и расширения вселенных Warcraft, StarCraft и Diablo",
-  "skip:https://www.igromania.ru/news/170376/v-igrovoj-industrii-vspominayut-majkla-kejna-zvezda-betmena-rabotal-nad-igroj-po-batman-begins/",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_obyavila_daty_vyhoda_patcha_season_1_reloaded_i_besplatnyh_vyhodnyh_v_call_of_duty_modern_warfare_4-1895647#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Activision объявила даты выхода патча Season 1 Reloaded и бесплатных выходных в Call of Duty: Modern Warfare 4",
   "https://www.playground.ru/elden_ring/news/dlya_elden_ring_vyshel_besplatnyj_mod_snimayuschij_ogranichenie_fps_i_dobavlyayuschij_podderzhku_dlss_4_5_fsr_4_0_i_xess_2_0-1895665#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
   "title:Разработчики «Ведьмака 4» рассказали об отношениях Цири и Зейна из Школы Грифона",
   "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
-  "title:‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators"
+  "title:‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
+  "skip:https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
+  "skip:https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
+  "https://www.kinonews.ru/news_144633/",
+  "title:Звезде \"Мэри Поппинс\" Дику Ван Дайку исполнился 101 год"
 ]

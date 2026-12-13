@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
-  "skip:https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
-  "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-  "title:Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
   "skip:https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/",
   "skip:https://kg-portal.ru/comments/136103-chelovekpauk-zapredelami-vselennoj-anons-trejlera/",
   "skip:https://www.film.ru/news/startoval-kasting-v-novye-zvezdnye-voyny",
@@ -998,5 +994,9 @@
   "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
   "https://gamemag.ru/news/202539/ohota-na-vedm-nachinaetsya-witchfire-ot-sozdatelya-painkiller-vyhodit-v-fevrale",
   "video:2026-12-13:https://gamemag.ru/news/202539/ohota-na-vedm-nachinaetsya-witchfire-ot-sozdatelya-painkiller-vyhodit-v-fevrale",
-  "title:Охота на ведьм начинается: Witchfire от создателя Painkiller выходит в феврале"
+  "title:Охота на ведьм начинается: Witchfire от создателя Painkiller выходит в феврале",
+  "skip:https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+  "skip:https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
+  "https://deadline.com/2026/12/you-deserve-each-other-author-not-true-adaptation-1237248990/",
+  "title:‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
-  "skip:https://www.kinonews.ru/news_144417/",
-  "skip:https://www.kinonews.ru/news_144415/",
   "skip:https://www.film.ru/news/tizer-vtoroy-kinostudii",
   "https://www.film.ru/news/uillem-defo-vozglavit-zhyuri-berlinale-2027",
   "title:Уиллем Дефо возглавит жюри Берлинале-2027",
@@ -998,5 +995,8 @@
   "title:Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’",
   "skip:https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
   "https://www.playground.ru/devil_may_cry_5/news/devil_may_cry_mozhet_poluchit_prodolzhenie_posle_mnogoletnego_pereryva-1899015#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Devil May Cry может получить продолжение после многолетнего перерыва"
+  "title:Devil May Cry может получить продолжение после многолетнего перерыва",
+  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+  "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+  "title:CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'"
 ]

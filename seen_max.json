@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya",
-  "skip:https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
   "skip:https://deadline.com/2026/12/michael-caine-baz-bamigboye-tribute-1237237876/",
   "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
   "title:Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
@@ -998,5 +996,7 @@
   "skip:https://www.film.ru/news/patrik-uilson-vnov-sygraet-u-dzheymsa-vana",
   "skip:https://www.film.ru/news/dzhoan-rouling-propustit-garri-pottera",
   "https://kg-portal.ru/comments/136256-vsem-razreshat-posmotret-na-loschinu-sidni-suini-v-fevrale-2028-goda/",
-  "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года"
+  "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года",
+  "https://www.film.ru/news/tarantino-ne-nashel-muzhchin-v-gollivude",
+  "title:Тарантино не нашел мужчин в Голливуде"
 ]

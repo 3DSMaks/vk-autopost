@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/john-wayne-name-to-be-removed-from-orange-county-airport-1236962263/",
-  "skip:https://www.kinonews.ru/news_144418/",
-  "skip:https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
-  "https://variety.com/2026/film/news/christopher-nolan-tribute-michael-caine-batman-1236962181/",
   "title:Christopher Nolan Pens Tribute to Michael Caine After Directing Him in 8 Movies: ‘Not Once in 20 Years Did He Ask for a Second Take’",
   "skip:https://variety.com/2026/film/news/michael-caine-best-films-stream-online-1236962207/",
   "skip:https://variety.com/2026/film/columns/michael-caine-tribute-charming-cockney-rebel-1236962531/",
@@ -998,5 +994,9 @@
   "title:Актёр озвучки GTA 6 намекнул на желание вернуться к роли Рэймонда в будущих проектах Rockstar",
   "skip:https://gamemag.ru/news/202545/details-the-lord-of-the-rings-legolas",
   "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-  "title:The Witcher 4's narrative director says, 'The books are our Bible'"
+  "title:The Witcher 4's narrative director says, 'The books are our Bible'",
+  "skip:https://www.playground.ru/misc/news/novyj_terminator_mozhet_stat_pervym_proektom_dzhejmsa_kemerona_v_skydance-1899077#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/back_4_blood_2/news/razrabotchiki_back_4_blood_2_snova_otkazalis_ot_oflajn_rezhima_vyzvav_nedovolstvo_fanatov-1899065#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+  "title:CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development"
 ]

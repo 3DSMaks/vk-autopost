@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/brickstation_prevraschaet_lego_nabor_playstation_v_nastoyaschuyu_igrovuyu_konsol-1896658#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202428/ocarina-of-time-has-reclaimed-the-best-reviewed-metacritic-game-of-all-time-over-gta-vi",
-  "https://www.playground.ru/elder_scrolls_4_oblivion/news/dlya_the_elder_scrolls_iv_oblivion_vyshel_novyj_fanatskij_port_s_podderzhkoj_sovremennyh_platform-1896653#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для The Elder Scrolls IV: Oblivion вышел новый фанатский порт с поддержкой современных платформ",
   "skip:https://gamemag.ru/news/202429/insider-gaming-wb-games-in-trouble-mk-may-be-rebooted-again",
   "skip:https://www.igromania.ru/news/170453/perezapusk-mortal-kombat-pokaz-neskolkih-igr-po-zvyozdnyim-vojnam-na-tga-i-drugie-sluhi-insajderov/",
   "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/witcher_4/news/v_the_witcher_4_ne_budet_odnoznachno_horoshih_i_plohih_reshenij_avtory_sdelali_stavku_na_otlozhennye_posledstviya-1899123#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В The Witcher 4 не будет однозначно хороших и плохих решений - авторы сделали ставку на отложенные последствия",
   "https://kg-portal.ru/comments/136256-vsem-razreshat-posmotret-na-loschinu-sidni-suini-v-fevrale-2028-goda/",
-  "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года"
+  "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года",
+  "skip:https://www.igromania.ru/news/170670/mrachnyij-shuter-witchfire-dobavili-v-vishlistyi-bolshe-dvuh-millionov-raz/",
+  "skip:https://www.igromania.ru/news/170663/sozdateli-spyro-a-realm-beyond-pokazali-rolik-posvyaschyonnyij-volshebniku-krejgu/",
+  "https://www.igromania.ru/news/170666/v-until-dawn-2-budet-polnyij-perevod-na-russkij-yazyik/",
+  "title:В Until Dawn 2 будет полный перевод на русский язык"
 ]

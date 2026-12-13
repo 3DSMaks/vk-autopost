@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
-  "skip:https://stopgame.ru/newsdata/73711/triumfalnoe_vozvraschenie_chto_pishut_v_reviewah_rayman_legends_retold",
-  "skip:https://www.ign.com/articles/rayman-legends-retold-review",
-  "skip:https://www.igromania.ru/news/170382/rayman-legends-retold-poluchila-otlichnyie-otsenki-zhurnalistov/",
   "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
   "title:GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
   "skip:https://gamemag.ru/news/202388/geniy-milliarder-pleyboy-ea-povtorno-anonsirovala-marvels-iron-man",
@@ -998,5 +994,9 @@
   "title:Создатели The Witcher 4 раскритиковали старую систему охоты и привязали монстров к климату",
   "skip:https://www.kinonews.ru/news_144639/",
   "https://www.film.ru/news/mstiteli-i-dyuna-3-mogut-sobrat-bolee-1-mlrd",
-  "title:«Мстители» и «Дюна 3» могут собрать более $1 млрд"
+  "title:«Мстители» и «Дюна 3» могут собрать более $1 млрд",
+  "skip:https://gamemag.ru/news/202549/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down",
+  "skip:https://www.igromania.ru/news/170667/dzhoan-rouling-v-vostorge-ot-seriala-po-garri-potteru/",
+  "https://gamemag.ru/news/202550/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-h",
+  "title:Знакомая история с новыми деталями: Saber Interactive рассказала о ремейке Star Wars: Knights of the Old Republic"
 ]

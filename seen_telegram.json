@@ -1,9 +1,4 @@
 [
-  "https://www.playground.ru/misc/news/ed_bun_oproverg_sluhi_o_perezapuske_mortal_kombat_sleduyuschaya_chast_prodolzhit_istoriyu_mk1-1896780#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Эд Бун опроверг слухи о перезапуске Mortal Kombat: следующая часть продолжит историю MK1",
-  "skip:https://www.playground.ru/fortnite/news/fortnite_postavila_rekord_onlajna_v_19_4_mln_igrokov_i_zapustila_obnovlenie_infinite-1896797#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
-  "https://stopgame.ru/newsdata/73766/krio_arhont_i_bitva_za_sudbu_teyvata_chto_zhdet_v_genshin_impact_versii_73",
   "title:Крио Архонт и битва за судьбу Тейвата — что ждёт в Genshin Impact версии 7.3",
   "https://gamemag.ru/news/202433/music-of-gta-6-live-game-awards",
   "video:2026-12-06:https://gamemag.ru/news/202433/music-of-gta-6-live-game-awards",
@@ -998,5 +993,10 @@
   "https://gamemag.ru/news/202547/halo-campaign-evolved-poluchit-besplatnyy-rejim-firefight-uje-15-dekabrya",
   "title:Halo: Campaign Evolved получит бесплатный режим Firefight уже 15 декабря",
   "https://gamemag.ru/news/202548/v-poiskah-mayaka-sostoyalsya-reliz-sbornika-bioshock-legacy-collection",
-  "title:В поисках маяка: Состоялся релиз сборника BioShock: Legacy Collection"
+  "title:В поисках маяка: Состоялся релиз сборника BioShock: Legacy Collection",
+  "skip:https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
+  "skip:https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+  "skip:https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+  "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
+  "title:Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut"
 ]

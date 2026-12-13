@@ -1,7 +1,4 @@
 [
-  "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
-  "title:Bungie не теряет надежды сделать Marathon популярной",
-  "skip:https://kg-portal.ru/comments/136108-sony-zaplatila-krupnuju-summu-za-nizkobjudzhetnyj-uzhastik-pro-monstraschekotunchika-s-emmoj-majers-iz-uenzdej/",
   "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
   "title:Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
   "skip:https://deadline.com/2026/12/wilson-cruz-forced-retirement-five-years-no-substantial-work-1237241405/",
@@ -998,5 +995,8 @@
   "https://www.igromania.ru/news/170666/v-until-dawn-2-budet-polnyij-perevod-na-russkij-yazyik/",
   "title:В Until Dawn 2 будет полный перевод на русский язык",
   "https://www.playground.ru/tomb_raider_1996/news/v_tomb_raider_legacy_of_atlantis_ne_budet_variativnosti_i_moralnyh_vyborov_vliyayuschih_na_final-1899126#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Tomb Raider: Legacy of Atlantis не будет вариативности и моральных выборов, влияющих на финал"
+  "title:В Tomb Raider: Legacy of Atlantis не будет вариативности и моральных выборов, влияющих на финал",
+  "skip:https://www.film.ru/news/umer-kaskader-i-akter-krepkogo-oreshka-el-leong",
+  "https://www.film.ru/news/patrik-uilson-vnov-sygraet-u-dzheymsa-vana",
+  "title:Патрик Уилсон вновь сыграет у Джеймса Вана"
 ]

@@ -1,7 +1,4 @@
 [
-  "title:СМИ: XBOX нашла покупателя для Arkane Lyon (это не Ubisoft)",
-  "skip:https://www.playground.ru/invincible_vs/news/v_fajtinge_invincible_vs_nashli_mrachnuyu_parodiyu_na_znamenituyu_gibel_gven_stejsi_iz_cheloveka_pauka-1895548#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
   "skip:https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
   "https://www.igromania.ru/news/170354/shuter-metro-2039-ushyol-na-zoloto-igra-vyijdet-4-fevralya/",
   "title:Шутер Metro 2039 ушёл на золото — игра выйдет 4 февраля",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/misc/news/utechka_vnutrennego_oprosa_sotrudniki_xbox_teryayut_doverie_k_rukovodstvu-1899120#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
   "https://www.playground.ru/until_dawn_2/news/kinematografichnye_30_fps_na_ps5_pro_i_russkaya_ozvuchka_avtory_until_dawn_2_raskryli_novye_detali-1899114#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Кинематографичные 30 FPS на PS5 Pro и русская озвучка - авторы Until Dawn 2 раскрыли новые детали"
+  "title:Кинематографичные 30 FPS на PS5 Pro и русская озвучка - авторы Until Dawn 2 раскрыли новые детали",
+  "skip:https://www.playground.ru/cyberpunk_2077/news/cd_projekt_dobavila_18_modderov_v_titry_cyberpunk_2077_za_vklad_v_razvitie_modifikatsij-1899144#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/tomb_raider_1996/news/v_tomb_raider_legacy_of_atlantis_ne_budet_variativnosti_i_moralnyh_vyborov_vliyayuschih_na_final-1899126#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В Tomb Raider: Legacy of Atlantis не будет вариативности и моральных выборов, влияющих на финал"
 ]

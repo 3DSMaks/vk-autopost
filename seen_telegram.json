@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/gta_6_lishilas_pervogo_mesta_v_rejtinge_luchshih_igr_vseh_vremen_iz_za_odnoj_novoj_retsenzii_na_80_100-1896611#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA 6 лишилась первого места в рейтинге лучших игр всех времен из-за одной новой рецензии на 80/100",
-  "skip:https://gamemag.ru/news/202424/novyy-treyler-shutera-atomic-heart-the-cube-predstavyat-na-tga-2026",
-  "https://www.igromania.ru/news/170458/atomic-heart-the-cube-poluchila-pyatyij-tizer-v-kotorom-zemlya-uhodit-iz-pod-nog/",
   "title:Atomic Heart: The Cube получила пятый тизер, в котором земля уходит из-под ног",
   "https://www.playground.ru/misc/news/vyshel_mod_generatsii_kadrov_dlya_gta_6_versii_0_9_vladeltsy_obychnoj_ps5_uzhe_soobschayut_o_plavnyh_60_fps-1896640#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Вышел мод генерации кадров для GTA 6 версии 0.9: владельцы обычной PS5 уже сообщают о плавных 60 FPS",
@@ -998,5 +994,9 @@
   "title:Актёр озвучки GTA 6 намекнул на желание вернуться к роли Рэймонда в будущих проектах Rockstar",
   "https://gamemag.ru/news/202545/details-the-lord-of-the-rings-legolas",
   "video:2026-12-13:https://gamemag.ru/news/202545/details-the-lord-of-the-rings-legolas",
-  "title:Crystal Dynamics обещает уважительно отнестись к наследию Толкина в The Lord of the Rings: Legolas"
+  "title:Crystal Dynamics обещает уважительно отнестись к наследию Толкина в The Lord of the Rings: Legolas",
+  "skip:https://deadline.com/2026/12/jamie-newton-dies-survivor-guatemala-1237249004/",
+  "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/",
+  "video:2026-12-13:https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/",
+  "title:JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”"
 ]

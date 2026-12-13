@@ -1,9 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/michael-caine-baz-bamigboye-tribute-1237237876/",
-  "https://variety.com/2026/film/news/werner-herzog-six-city-india-retrospective-tour-1236961700/",
-  "title:Werner Herzog Sets Six-City India Retrospective Tour, With ‘Nosferatu the Vampyre,’ ‘Aguirre’ 4K Restoration Premieres (EXCLUSIVE)",
-  "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/",
-  "title:‘South Park’ Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped",
   "https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/",
   "title:The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening & Netflix’s Theatrical Prospects With Michael De Luca & Pam Abdy",
   "skip:https://www.playground.ru/misc/news/v_mstitelyah_sudnyj_den_stiv_rodzhers_poluchit_silu_odina_tor_usilit_kapitana_ameriku_pered_bitvoj_s_doktorom_dumom-1895610#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "https://kg-portal.ru/comments/136256-vsem-razreshat-posmotret-na-loschinu-sidni-suini-v-fevrale-2028-goda/",
   "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года",
   "https://www.film.ru/news/tarantino-ne-nashel-muzhchin-v-gollivude",
-  "title:Тарантино не нашел мужчин в Голливуде"
+  "title:Тарантино не нашел мужчин в Голливуде",
+  "skip:https://www.igromania.ru/news/170673/sozdateli-vedmaka-4-do-sih-por-cherpayut-vdohnovenie-iz-knig-sapkovskogo/",
+  "skip:https://www.igromania.ru/news/170675/prodyuser-gta-6-rasstroilsya-potomu-chto-ne-smog-posmotret-ves-kontent-igryi/",
+  "skip:https://www.igromania.ru/news/170676/sluhi-o-the-elder-scrolls-vi-sentinel-raskryivayut-detali-o-boyovke-glavnom-geroe-i-drakonah/",
+  "https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
+  "title:Разработчики «Ведьмака 4» рассказали об отношениях Цири и Зейна из Школы Грифона"
 ]

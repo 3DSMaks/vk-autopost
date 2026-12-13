@@ -1,10 +1,4 @@
 [
-  "skip:https://www.film.ru/news/tizer-vtoroy-kinostudii",
-  "https://www.film.ru/news/uillem-defo-vozglavit-zhyuri-berlinale-2027",
-  "title:Уиллем Дефо возглавит жюри Берлинале-2027",
-  "skip:https://www.playground.ru/payday_3/news/avtory_payday_3_vypustili_v_fortnite_prodolzhenie_svoego_rezhima_ob_ogrableniyah_spustya_vsego_4_mesyatsa-1895482#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202374/xbox-finds-a-way-forward-for-its-blade-game-and-arkane",
-  "skip:https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
   "skip:https://www.igromania.ru/news/170356/microsoft-blizka-k-zaversheniyu-sdelki-po-prodazhe-studii-arkane-smi/",
   "skip:https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
   "https://www.igromania.ru/news/170355/prodazhi-gta-6-prevyisili-57-mln-kopij-analitiki/",
@@ -998,5 +992,11 @@
   "title:Devil May Cry может получить продолжение после многолетнего перерыва",
   "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
   "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-  "title:CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'"
+  "title:CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+  "skip:https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+  "skip:https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
+  "skip:https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
+  "skip:https://www.kinonews.ru/news_144627/",
+  "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
+  "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74"
 ]

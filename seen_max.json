@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/article_144422/",
-  "skip:https://www.kinonews.ru/news_144421/",
-  "https://www.kinonews.ru/news_144424/",
-  "title:Во втором сезоне \"Асоки\" появится первая в истории \"Звездных войн\" черно-белая сцена",
-  "https://kg-portal.ru/comments/136064-zhena-i-pes-trejler/",
-  "title:Бенедикт Камбербэтч устраивает кровавые разборки в трейлере фильма Гая Ричи \"Жена и пёс\"",
   "skip:https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
   "skip:https://www.playground.ru/misc/news/soosnovatel_rockstar_i_stsenarist_gta_den_hauzer_razrabatyvaet_satiricheskij_aaa_ekshen_s_otkrytym_mirom-1895735#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170386/state-of-decay-3-vyijdet-2-marta-no-tolko-v-rannem-dostupe-na-pc/",
@@ -998,5 +992,11 @@
   "skip:https://www.igromania.ru/news/170668/razrabotchiki-halo-campaign-evolved-pokazali-trejler-masshtabnogo-obnovleniya-firefight/",
   "skip:https://www.playground.ru/gta_6/news/red_dead_redemption_2_pomogla_rockstar_sdelat_sluchajnye_sobytiya_v_gta_6_bolee_estestvennymi-1899261#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202547/halo-campaign-evolved-poluchit-besplatnyy-rejim-firefight-uje-15-dekabrya",
-  "title:Halo: Campaign Evolved получит бесплатный режим Firefight уже 15 декабря"
+  "title:Halo: Campaign Evolved получит бесплатный режим Firefight уже 15 декабря",
+  "skip:https://www.film.ru/news/universal-sobrala-2-mlrd-v-prokate-v-2026-godu",
+  "skip:https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
+  "skip:https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/",
+  "skip:https://kg-portal.ru/comments/136260-odisseja-i-obsessija-pomogli-universal-pervoj-sobrat-2-mlrd-dollarov-v-domashnem-prokate/",
+  "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
+  "title:Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci"
 ]

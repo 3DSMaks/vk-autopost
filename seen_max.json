@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_obyavila_daty_vyhoda_patcha_season_1_reloaded_i_besplatnyh_vyhodnyh_v_call_of_duty_modern_warfare_4-1895647#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Activision объявила даты выхода патча Season 1 Reloaded и бесплатных выходных в Call of Duty: Modern Warfare 4",
-  "https://www.playground.ru/elden_ring/news/dlya_elden_ring_vyshel_besplatnyj_mod_snimayuschij_ogranichenie_fps_i_dobavlyayuschij_podderzhku_dlss_4_5_fsr_4_0_i_xess_2_0-1895665#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Elden Ring вышел бесплатный мод, снимающий ограничение FPS и добавляющий поддержку DLSS 4/5, FSR 4.0 и XeSS 2.0",
   "https://www.igromania.ru/news/170374/fanatyi-diablo-4-neodnoznachno-vstretili-novyij-sezon-stavki-tiraelya/",
   "title:Фанаты Diablo 4 неоднозначно встретили новый сезон «Ставки Тираэля»",
   "https://variety.com/2026/film/global/laika-to-open-stop-motion-animation-studio-at-nfts-1236963018/",
@@ -998,5 +994,9 @@
   "skip:https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
   "skip:https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
   "https://www.kinonews.ru/news_144633/",
-  "title:Звезде \"Мэри Поппинс\" Дику Ван Дайку исполнился 101 год"
+  "title:Звезде \"Мэри Поппинс\" Дику Ван Дайку исполнился 101 год",
+  "skip:https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+  "skip:https://kg-portal.ru/comments/136252-annasofija-robb-stanet-geroinej-zhenskogo-romana-v-romkome-na-striminge-netflix/",
+  "https://kg-portal.ru/comments/136251-ivan-jankovskij-sergej-bezrukov-i-drugie-na-pervyh-kadrah-istoricheskoj-skazki-alenkij-cvetochek/",
+  "title:Иван Янковский, Сергей Безруков и другие на первых кадрах исторической сказки \"Аленький цветочек\""
 ]

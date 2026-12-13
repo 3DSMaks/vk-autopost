@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202429/insider-gaming-wb-games-in-trouble-mk-may-be-rebooted-again",
-  "skip:https://www.igromania.ru/news/170453/perezapusk-mortal-kombat-pokaz-neskolkih-igr-po-zvyozdnyim-vojnam-na-tga-i-drugie-sluhi-insajderov/",
   "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
   "title:Bungie не теряет надежды сделать Marathon популярной",
   "skip:https://kg-portal.ru/comments/136108-sony-zaplatila-krupnuju-summu-za-nizkobjudzhetnyj-uzhastik-pro-monstraschekotunchika-s-emmoj-majers-iz-uenzdej/",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/170670/mrachnyij-shuter-witchfire-dobavili-v-vishlistyi-bolshe-dvuh-millionov-raz/",
   "skip:https://www.igromania.ru/news/170663/sozdateli-spyro-a-realm-beyond-pokazali-rolik-posvyaschyonnyij-volshebniku-krejgu/",
   "https://www.igromania.ru/news/170666/v-until-dawn-2-budet-polnyij-perevod-na-russkij-yazyik/",
-  "title:В Until Dawn 2 будет полный перевод на русский язык"
+  "title:В Until Dawn 2 будет полный перевод на русский язык",
+  "https://www.playground.ru/tomb_raider_1996/news/v_tomb_raider_legacy_of_atlantis_ne_budet_variativnosti_i_moralnyh_vyborov_vliyayuschih_na_final-1899126#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В Tomb Raider: Legacy of Atlantis не будет вариативности и моральных выборов, влияющих на финал"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/",
-  "skip:https://www.film.ru/news/treyler-zahvata-s-pattinsonom",
-  "https://www.film.ru/news/gleb-kalyuzhnyy-v-igroke-dostoevskogo",
-  "title:Глеб Калюжный в Игроке Достоевского",
   "skip:https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya",
   "skip:https://www.film.ru/news/novye-kadry-iz-filosofskogo-kamnya-hbo",
   "skip:https://deadline.com/2026/12/michael-caine-baz-bamigboye-tribute-1237237876/",
@@ -998,5 +994,9 @@
   "title:В Tomb Raider: Legacy of Atlantis не будет вариативности и моральных выборов, влияющих на финал",
   "skip:https://www.film.ru/news/umer-kaskader-i-akter-krepkogo-oreshka-el-leong",
   "https://www.kinonews.ru/news_144632/",
-  "title:HBO не покажет критикам сериал \"Гарри Поттер и философский камень\" до премьеры"
+  "title:HBO не покажет критикам сериал \"Гарри Поттер и философский камень\" до премьеры",
+  "skip:https://www.film.ru/news/patrik-uilson-vnov-sygraet-u-dzheymsa-vana",
+  "skip:https://www.film.ru/news/dzhoan-rouling-propustit-garri-pottera",
+  "https://kg-portal.ru/comments/136256-vsem-razreshat-posmotret-na-loschinu-sidni-suini-v-fevrale-2028-goda/",
+  "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года"
 ]

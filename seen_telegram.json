@@ -1,7 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73772/ed_bun_oproverg_sluhi_ob_ocherednom_perezapuske_mortal_kombat",
-  "title:Эд Бун опроверг слухи об очередном перезапуске Mortal Kombat",
-  "skip:https://deadline.com/2026/12/box-office-sunrise-on-the-reaping-sings-focker-in-law-1237241911/",
   "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
   "title:‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
   "skip:https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/gta_6/news/microsoft_priznala_oshibochnye_blokirovki_igrokov_gta_vi_na_xbox_za_poluchenie_syuzhetnogo_dostizheniya-1899414#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170681/gejmeryi-poluchayut-banyi-za-dostizhenie-v-gta-6-na-xbox/",
   "https://www.playground.ru/fable_2026/news/razrabotchiki_fable_pokazali_kingsvold_roskoshnyj_ohotnichij_region_albiona_i_ego_elitnuyu_nedvizhimost-1899422#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики Fable показали Кингсволд - роскошный охотничий регион Альбиона и его элитную недвижимость"
+  "title:Разработчики Fable показали Кингсволд - роскошный охотничий регион Альбиона и его элитную недвижимость",
+  "skip:https://www.kinonews.ru/news_144643/",
+  "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
+  "title:Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition"
 ]

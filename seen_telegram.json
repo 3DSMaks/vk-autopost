@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170472/serial-rassvet-vought-vo-vselennoj-patsanov-poluchil-trejler-i-datu-reliza-3-marta/",
-  "skip:https://www.igromania.ru/news/170471/zvezda-mstitelej-nazval-rabotu-nad-betmenom-metta-rivza-samoj-slozhnoj-v-karere/",
   "skip:https://www.playground.ru/batman_arkham_knight/news/rocksteady_vozmozhno_gotovit_novuyu_batman_arkham_k_2028_godu_a_wb_games_montreal_igru_pro_supermena-1896921#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170469/trejler-marvels-iron-man-pokazali-ranshe-vremeni-iz-za-utechek-zayavil-dzhejson-shrajer/",
   "title:Трейлер Marvelʼs Iron Man показали раньше времени из-за утечек, заявил Джейсон Шрайер",
@@ -998,5 +996,7 @@
   "title:Трейлер Мечты сбываются с Майей Хоук",
   "skip:https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
   "https://www.film.ru/news/scenariy-plohih-parney-5-pri-pomoshchi-ii",
-  "title:Сценарий Плохих парней 5 при помощи ИИ"
+  "title:Сценарий Плохих парней 5 при помощи ИИ",
+  "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
+  "title:Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie"
 ]

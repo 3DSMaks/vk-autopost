@@ -1,9 +1,4 @@
 [
-  "https://www.film.ru/news/chto-pokazali-v-novoy-scene-cheloveka-pauka",
-  "title:Что показали в новой сцене «Человека-паука»",
-  "skip:https://gamemag.ru/news/202399/fromsoftware-ghostlights-game-awards-rumor",
-  "skip:https://www.playground.ru/resident_evil_requiem/news/razrabotka_dopolneniya_dlya_resident_evil_requiem_idyot_po_planu_soobschil_prodyuser-1895970#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170420/rabota-nad-dopolneniem-dlya-resident-evil-requiem-idyot-horosho-zayavil-prodyuser-igryi/",
   "skip:https://www.igromania.ru/news/170418/fromsoftware-anonsiruet-novuyu-igru-na-the-game-awards-2026-zayavil-insajder/",
   "skip:https://stopgame.ru/newsdata/73731/shrayer_rabotniki_rockstar_otkazalis_priznavat_profsoyuz_iz_za_straha_lishitsya_bonusov_za_gta_vi",
   "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
   "skip:https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
   "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6",
-  "title:15 минут геймплея из DLC Racers Paradise для Forza Horizon 6"
+  "title:15 минут геймплея из DLC Racers Paradise для Forza Horizon 6",
+  "skip:https://www.playground.ru/resident_evil_code_veronica_x/news/byvshaya_aktrisa_ozvuchki_kler_redfild_raskritikovala_novuyu_ozvuchku_geroini_v_resident_evil_veronica_i_razozlila_fanatov-1899601#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
+  "skip:https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+  "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube",
+  "title:Mundfish приглашает на закрытое тестирование Atomic Heart: The CUBE"
 ]

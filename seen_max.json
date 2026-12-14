@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170418/fromsoftware-anonsiruet-novuyu-igru-na-the-game-awards-2026-zayavil-insajder/",
-  "skip:https://stopgame.ru/newsdata/73731/shrayer_rabotniki_rockstar_otkazalis_priznavat_profsoyuz_iz_za_straha_lishitsya_bonusov_za_gta_vi",
   "https://www.igromania.ru/news/170419/v-gta-6-bolshe-33-tyisyach-unikalnyih-neigrovyih-personazhej/",
   "title:В GTA 6 больше 33 тысяч уникальных неигровых персонажей",
   "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
   "skip:https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
   "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube",
-  "title:Mundfish приглашает на закрытое тестирование Atomic Heart: The CUBE"
+  "title:Mundfish приглашает на закрытое тестирование Atomic Heart: The CUBE",
+  "https://gamemag.ru/news/202565/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just",
+  "title:Официально: Геральт не будет играбельным персонажем в «Ведьмаке 4»"
 ]

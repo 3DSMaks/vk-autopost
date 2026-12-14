@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73729/18_minut_geympleya_metro_2039",
-  "skip:https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
   "skip:https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
   "https://www.igromania.ru/news/170391/fallout-76-stala-vremenno-besplatnoj-do-9-dekabrya/",
   "title:Fallout 76 стала временно бесплатной до 9 декабря",
@@ -998,5 +996,7 @@
   "skip:https://www.playground.ru/witcher_4/news/v_cd_projekt_red_obyasnili_pochemu_vybrali_ledi_gagu_na_rol_aurelii_v_the_witcher_4-1899369#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
   "https://www.playground.ru/armored_core_prisoner_s_vigil/news/v_armored_core_prisoners_vigil_pilot_meha_budet_otrabatyvat_dolg_v_smertelno_opasnoj_tyurme-1899374#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Armored Core Prisoner's Vigil пилот меха будет отрабатывать долг в смертельно опасной тюрьме"
+  "title:В Armored Core Prisoner's Vigil пилот меха будет отрабатывать долг в смертельно опасной тюрьме",
+  "https://gamemag.ru/news/202553/batman-arkham-roger-craig-smith-taking-over-from-kevin-conroy-2026",
+  "title:Инсайдер: Роджер Крейг Смит сыграет Бэтмена в новой Batman: Arkham от Rocksteady Studios"
 ]

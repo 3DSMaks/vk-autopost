@@ -1,7 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
-  "title:Завтра EA опубликует дебютный трейлер Marvel's Iron Man",
-  "skip:https://www.playground.ru/misc/news/glava_twitch_den_klensi_pokidaet_post_generalnogo_direktora-1895778#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170392/generalnyij-direktor-twitch-uhodit-v-otstavku-on-stanet-strimerom/",
   "skip:https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
   "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/",
   "title:How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands",
   "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
-  "title:Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Ador"
+  "title:Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Ador",
+  "skip:https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+  "https://gamemag.ru/news/202552/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb",
+  "title:JRPG-гигант: ПК-версия Final Fantasy VII Revelation потребует четверть терабайта свободного места на SSD"
 ]

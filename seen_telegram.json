@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170470/sluhi-o-perezapuske-mortal-kombat-oproverg-tvorcheskij-direktor-netherrealm/",
-  "https://www.playground.ru/final_fantasy_7_rebirth/news/pervyj_vzglyad_na_mod_s_trassirovkoj_puti_dlya_final_fantasy_7_rebirth-1896917#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Первый взгляд на мод с трассировкой пути для Final Fantasy 7 Rebirth",
   "skip:https://kg-portal.ru/comments/136114-postery-filma-dom-u-dorogi-2/",
   "https://www.kinonews.ru/news_144496/",
   "title:Ханс Циммер хотел отказаться от работы над \"Дюной 3\"",
@@ -998,5 +995,8 @@
   "https://gamemag.ru/news/202553/batman-arkham-roger-craig-smith-taking-over-from-kevin-conroy-2026",
   "title:Инсайдер: Роджер Крейг Смит сыграет Бэтмена в новой Batman: Arkham от Rocksteady Studios",
   "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
-  "title:Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Ador"
+  "title:Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Ador",
+  "skip:https://www.film.ru/news/rekordnyy-debyut-dzhessi-ayzenberga",
+  "https://www.film.ru/news/treyler-mechty-sbyvayutsya-s-mayey-houk",
+  "title:Трейлер Мечты сбываются с Майей Хоук"
 ]

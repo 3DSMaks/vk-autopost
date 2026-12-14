@@ -1,9 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/rockstar_obyasnila_pochemu_v_gta_6_pochti_net_aktualnyh_memov_razrabotchiki_hoteli_sdelat_yumor_vne_vremeni-1895919#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Rockstar объяснила, почему в GTA 6 почти нет актуальных мемов: разработчики хотели сделать юмор вне времени",
-  "skip:https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_poluchila_krupnyj_patch_s_uluchshennoj_registratsiej_popadanij_i_ispravleniem_oshibok_grafiki-1895938#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/misc/news/sluh_fromsoftware_predstavit_na_the_game_awards_2026_novuyu_odinochnuyu_igru_ghostlights_smes_dark_souls_i_armored_core-1895930#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Слух: FromSoftware представит на The Game Awards 2026 новую одиночную игру GHOSTLIGHTS - смесь Dark Souls и Armored Core",
   "skip:https://www.igromania.ru/news/170417/litsenzirovanie-muzyiki-dlya-grand-theft-auto-6-moglo-stoit-rockstar-do-16-mln-dollarov/",
   "https://www.playground.ru/witcher_3_wild_hunt/news/masshtabnyj_mod_dlya_the_witcher_3_pererabatyvaet_otkrytyj_mir_uluchshaet_boevoj_ii_i_dobavlyaet_novye_vedmachi_kontrakty-1895947#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Масштабный мод для The Witcher 3 перерабатывает открытый мир, улучшает боевой ИИ и добавляет новые ведьмачьи контракты",
@@ -998,5 +993,10 @@
   "skip:https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
   "skip:https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
   "https://www.playground.ru/tomb_raider_1996/news/za_neskolko_dnej_syuzhetnyj_trejler_tomb_raider_legacy_of_atlantis_nabral_bolee_7_mln_prosmotrov-1899543#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:За несколько дней сюжетный трейлер Tomb Raider: Legacy of Atlantis набрал более 7 млн просмотров"
+  "title:За несколько дней сюжетный трейлер Tomb Raider: Legacy of Atlantis набрал более 7 млн просмотров",
+  "skip:https://www.kinonews.ru/news_144663/",
+  "skip:https://www.film.ru/news/tizer-treyler-ohoty-na-golluma",
+  "skip:https://kg-portal.ru/comments/136272-vlastelin-kolec-ohota-za-gollumom-tizer/",
+  "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
+  "title:Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount"
 ]

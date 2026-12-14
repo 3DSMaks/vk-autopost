@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170392/generalnyij-direktor-twitch-uhodit-v-otstavku-on-stanet-strimerom/",
-  "skip:https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
   "skip:https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
   "https://gamemag.ru/news/202378/were-keeping-the-new-logo-bethesda-confirms-nostalgic-logo-animation-is-here-to-stay",
   "title:Bethesda представила свою новую фирменную заставку — появится в The Elder Scrolls VI и других играх",
@@ -998,5 +996,7 @@
   "title:Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Ador",
   "skip:https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
   "https://gamemag.ru/news/202552/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb",
-  "title:JRPG-гигант: ПК-версия Final Fantasy VII Revelation потребует четверть терабайта свободного места на SSD"
+  "title:JRPG-гигант: ПК-версия Final Fantasy VII Revelation потребует четверть терабайта свободного места на SSD",
+  "https://gamemag.ru/news/202551/bioshock-remake-includes-new-areas-enemies-and-choices-with-greater-weight-that-the-original-game-co",
+  "title:Новые враги и больше свободы: Ремейк BioShock поможет воплотить в жизнь всё задуманное авторами оригинала"
 ]

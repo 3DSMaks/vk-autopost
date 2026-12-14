@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170387/shuter-metro-2039-poluchil-18-minutnyij-gejmplejnyij-rolik-s-perestrelkami-i-stelsom/",
-  "skip:https://stopgame.ru/newsdata/73710/sud_v_moskve_oshtrafoval_valve_na_6_mln_rubley_za_neudalenie_zapreschennogo_kontenta",
-  "https://stopgame.ru/newsdata/73718/state_of_decay_3_startuet_v_rannem_dostupe_2_marta_2027_go",
   "title:State of Decay 3 стартует в раннем доступе 2 марта 2027-го",
   "skip:https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
   "https://stopgame.ru/newsdata/73722/zavtra_ea_opublikuet_debyutnyy_trailer_marvels_iron_man",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/",
   "skip:https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
   "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-  "title:‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”"
+  "title:‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
+  "skip:https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/",
+  "https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/",
+  "title:How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands"
 ]

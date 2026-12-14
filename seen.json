@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/vyshel-tizer-chelovek-pauk-za-predelami-vselennoy",
-  "https://kg-portal.ru/comments/136117-staryj-ohotnik-uillem-defo-na-novom-kadre-iz-horrora-vervulf/",
-  "title:Старый охотник Уиллем Дефо на новом кадре из хоррора \"Вервульф\"",
-  "posted:2026-12-06T11:31:04+00:00",
-  "https://www.film.ru/news/detali-novogo-filma-uesa-andersona",
   "title:Детали нового фильма Уэса Андерсона",
   "posted:2026-12-06T14:01:06+00:00",
   "skip:https://www.film.ru/news/nazvana-data-vyhoda-sikvela-doma-u-dorogi",
@@ -998,5 +993,10 @@
   "title:Роберт Дауни мл. объявил дату появления Доктора Дума в \"Fortnite\"",
   "posted:2026-12-14T10:31:09+00:00",
   "https://www.kinonews.ru/news_144647/",
-  "title:Skydance намерена продолжить \"Супермена\" Джеймса Ганна и \"Бэтмена\" Мэтта Ривза"
+  "title:Skydance намерена продолжить \"Супермена\" Джеймса Ганна и \"Бэтмена\" Мэтта Ривза",
+  "posted:2026-12-14T11:31:20+00:00",
+  "skip:https://www.kinonews.ru/news_144645/",
+  "skip:https://www.kinonews.ru/news_144643/",
+  "https://deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390/",
+  "title:‘Capturing Bigfoot’ Film Getting UK Release With Sky"
 ]

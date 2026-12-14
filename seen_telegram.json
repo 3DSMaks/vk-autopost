@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/",
-  "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/",
-  "title:Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Thought It Handled Monica’s Death In “Really Beautiful Way”",
   "https://deadline.com/2026/12/bifas-2026-winners-1237242104/",
   "title:British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List",
   "https://www.kinonews.ru/news_144509/",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/global/james-a-castillo-villanueva-apache-films-javi-de-castro-1236973803/",
   "title:Emmy-Winning, Oscar-Shortlisted Director James A. Castillo Readies Feature Debut (EXCLUSIVE)",
   "https://www.film.ru/news/dublirovannyy-treyler-zony-nevozvrata",
-  "title:Дублированный трейлер Зоны невозврата"
+  "title:Дублированный трейлер Зоны невозврата",
+  "skip:https://deadline.com/2026/12/unifrance-rendez-vous-paris-opening-film-two-part-edition-1237249488/",
+  "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
+  "title:‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’"
 ]

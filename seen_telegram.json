@@ -1,9 +1,4 @@
 [
-  "https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
-  "video:2026-12-07:https://gamemag.ru/news/202440/odnu-iz-ulic-varshavy-nazovut-v-chest-geralta-iz-the-witcher",
-  "title:В честь героя «Ведьмака» Геральта из Ривии хотят назвать улицу рядом с офисом CD Projekt RED в Варшаве",
-  "https://gamemag.ru/news/202437/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle",
-  "video:2026-12-07:https://gamemag.ru/news/202437/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle",
   "title:Новая Halo от Activision и Methodical Games сохранит ключевые особенности классических частей серии",
   "https://www.playground.ru/shin_megami_tensei_persona/news/atlus_prokommentirovala_vozmozhnyj_remejk_pervoj_persona_posle_utechki-1897100#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Atlus прокомментировала возможный ремейк первой Persona после утечки",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170692/silver-palace-uzhe-dostupna-otpravlyaemsya-raskryivat-tajnyi-silvernii/",
   "skip:https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
   "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko",
-  "title:Больше деталей четвёртого «Ведьмака» — роль Иорвета, отношения с Геральтом и не только"
+  "title:Больше деталей четвёртого «Ведьмака» — роль Иорвета, отношения с Геральтом и не только",
+  "skip:https://www.kinonews.ru/news_144663/",
+  "skip:https://www.film.ru/news/tizer-treyler-ohoty-na-golluma",
+  "skip:https://kg-portal.ru/comments/136272-vlastelin-kolec-ohota-za-gollumom-tizer/",
+  "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
+  "title:Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount"
 ]

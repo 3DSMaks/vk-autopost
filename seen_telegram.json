@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/golodnye-igry-prodolzhayut-pokoryat-prokat",
-  "https://deadline.com/2026/12/david-corenswet-addresses-superman-future-dc-studios-shakeup-1237241958/",
-  "title:David Corenswet Addresses Superman’s Future Amid DC Studios Shakeup: “I’m The Last One To Find Out”",
-  "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/",
-  "title:Los Angeles Film Critics Association 2026 Awards — Winners List (Updating Live)",
   "skip:https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126/",
   "https://variety.com/2026/awards/news/sense-and-sensibility-costume-designer-first-period-drama-1236965282/",
   "title:‘Sense and Sensibility’ Costume Designer Grace Snell ‘Had to Get Really Personal’ for Her First Foray Into Period Work",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
   "skip:https://kg-portal.ru/comments/136266-nedelja-kino-na-kg-glavnye-novosti-713-dekabrja/",
   "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/",
-  "title:Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide"
+  "title:Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide",
+  "skip:https://www.playground.ru/escape_from_tarkov/news/vashi_profili_v_bezopasnosti_glava_battlestate_games_obyasnil_zatyanuvsheesya_otklyuchenie_escape_from_tarkov-1899457#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/war_of_the_worlds_siberia/news/v_vojnu_mirov_sibir_uzhe_mozhno_sygrat_publichnyj_plejtest_rossijskogo_ekshena_prodlitsya_do_kontsa_yanvarya-1899449#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+  "https://www.playground.ru/lords_of_the_fallen_2/news/konsolnye_versii_lords_of_the_fallen_2_poluchat_rezhim_proizvoditelnosti_v_den_reliza-1899430#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Консольные версии Lords of the Fallen 2 получат режим производительности в день релиза"
 ]

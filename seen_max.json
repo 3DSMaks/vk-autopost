@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
-  "https://www.igromania.ru/news/170391/fallout-76-stala-vremenno-besplatnoj-do-9-dekabrya/",
-  "title:Fallout 76 стала временно бесплатной до 9 декабря",
   "skip:https://www.kinonews.ru/news_144435/",
   "skip:https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
   "skip:https://www.kinonews.ru/news_144437/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/armored_core_prisoner_s_vigil/news/v_armored_core_prisoners_vigil_pilot_meha_budet_otrabatyvat_dolg_v_smertelno_opasnoj_tyurme-1899374#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В Armored Core Prisoner's Vigil пилот меха будет отрабатывать долг в смертельно опасной тюрьме",
   "https://gamemag.ru/news/202553/batman-arkham-roger-craig-smith-taking-over-from-kevin-conroy-2026",
-  "title:Инсайдер: Роджер Крейг Смит сыграет Бэтмена в новой Batman: Arkham от Rocksteady Studios"
+  "title:Инсайдер: Роджер Крейг Смит сыграет Бэтмена в новой Batman: Arkham от Rocksteady Studios",
+  "skip:https://www.kinonews.ru/news_144642/",
+  "https://www.film.ru/news/novaya-era-v-boks-ofise-ssha",
+  "title:Новая эра в бокс-офисе США"
 ]

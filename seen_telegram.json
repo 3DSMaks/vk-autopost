@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/kortni-koks-sygraet-seriynuyu-ubiycu",
-  "https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/",
   "title:Suge Knight Thinks ‘Tupac Tapes’ Interview Would Have Made Hip-Hop “Way Better Today” If Released In 1996",
   "skip:https://stopgame.ru/newsdata/73771/the_elder_scrolls_vi_poluchila_vostorzhennyy_otzyv_ot_smertelno_bolnogo_fanata",
   "https://stopgame.ru/newsdata/73770/remeyk_resident_evil_code_veronica_zasvetitsya_na_tga_2026",
@@ -998,5 +996,7 @@
   "title:Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
   "skip:https://www.kinonews.ru/news_144642/",
   "https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/",
-  "title:China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation"
+  "title:China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation",
+  "https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/",
+  "title:BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham"
 ]

@@ -1,11 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73723/byvshie_razrabotchiki_id_software_nazvali_massovye_uvolneniya_v_studii_shokom_sokraschat_bylo_nekogo",
-  "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-  "title:GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-  "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
-  "title:‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
-  "skip:https://www.playground.ru/diablo_4/news/blizzard_zablokirovala_populyarnuyu_lazejku_dlya_bystroj_prokachki_na_starte_16_go_sezona_diablo_4-1895829#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/aktyor_iz_gta_6_pyat_let_skryval_svoyu_rol_ot_semi_iz_za_kontrakta_s_rockstar_i_snyal_reaktsiyu_syna_na_video-1895826#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202398/rabota-po-neoficialnomu-portirovaniyu-gta-vi-zastoporilas",
   "skip:https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
   "skip:https://stopgame.ru/newsdata/73724/remaster_thief_the_dark_project_poluchil_hvalebnye_otzyvy_ot_pervyh_zhurnalistov",
@@ -998,5 +991,12 @@
   "https://www.igromania.ru/news/170683/remejk-resident-evil-0-mozhet-vyijti-v-2028-godu-zayavil-insajder/",
   "title:Ремейк Resident Evil 0 может выйти в 2028 году, заявил инсайдер",
   "https://www.film.ru/news/rekordnyy-debyut-dzhessi-ayzenberga",
-  "title:Рекордный Дебют Джесси Айзенберга"
+  "title:Рекордный Дебют Джесси Айзенберга",
+  "skip:https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
+  "skip:https://www.playground.ru/witcher_4/news/novaya_aktrisa_tsiri_v_vedmake_4_rasskazala_o_podderzhke_daga_kokla_ozvuchivayuschego_geralta-1899498#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/armored_core_prisoner_s_vigil/news/armored_core_prisoners_vigil_ostanetsya_prezhde_vsego_odinochnoj_igroj_a_kooperativ_stanet_dopolnitelnym_rezhimom-1899497#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+  "skip:https://gamemag.ru/news/202554/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankfu",
+  "https://www.playground.ru/witcher_4/news/cd_projekt_red_obyasnila_otkaz_ot_besshovnogo_mira_v_the_witcher_4_udalennostyu_kovira_i_tsintry-1899496#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:CD Projekt RED объяснила отказ от бесшовного мира в The Witcher 4 удаленностью Ковира и Цинтры"
 ]

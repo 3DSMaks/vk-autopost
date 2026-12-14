@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/vyshel-tizer-fantastiki-veselchak-u",
-  "skip:https://www.film.ru/news/vyshel-pervyy-treyler-prikvela-pacanov",
   "https://www.film.ru/news/vyshel-tizer-chelovek-pauk-za-predelami-vselennoy",
   "title:Вышел тизер «Человек-паук: За пределами Вселенной»",
   "skip:https://www.igromania.ru/news/170470/sluhi-o-perezapuske-mortal-kombat-oproverg-tvorcheskij-direktor-netherrealm/",
@@ -998,5 +996,7 @@
   "video:2026-12-14:https://gamemag.ru/news/202552/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb",
   "title:JRPG-гигант: ПК-версия Final Fantasy VII Revelation потребует четверть терабайта свободного места на SSD",
   "https://gamemag.ru/news/202551/bioshock-remake-includes-new-areas-enemies-and-choices-with-greater-weight-that-the-original-game-co",
-  "title:Новые враги и больше свободы: Ремейк BioShock поможет воплотить в жизнь всё задуманное авторами оригинала"
+  "title:Новые враги и больше свободы: Ремейк BioShock поможет воплотить в жизнь всё задуманное авторами оригинала",
+  "https://gamemag.ru/news/202553/batman-arkham-roger-craig-smith-taking-over-from-kevin-conroy-2026",
+  "title:Инсайдер: Роджер Крейг Смит сыграет Бэтмена в новой Batman: Arkham от Rocksteady Studios"
 ]

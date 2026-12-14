@@ -1,8 +1,4 @@
 [
-  "title:Fallout: New Vegas переносится на новый 64-битный движок с улучшенной графикой и кооперативом до шести игроков",
-  "https://gamemag.ru/news/202061/remeyki-klassiki-mogut-stat-vajnoy-chastyu-igrovogo-kataloga-nintendo",
-  "title:Ремейки классики и новые игры одинаково важны для Nintendo",
-  "https://www.igromania.ru/news/170484/menshe-10-fanatov-gta-6-proshli-chetvyortuyu-glavu-zayavili-zhurnalistyi/",
   "title:Меньше 10% игроков GTA 6 прошли четвёртую главу, заявили журналисты",
   "skip:https://variety.com/2026/film/news/spider-man-beyond-spider-verse-trailer-miles-morales-1235942460/",
   "skip:https://www.film.ru/news/osnovnoy-treyler-cheloveka-pauka-za-predelami-vselennoy",
@@ -998,5 +994,9 @@
   "video:2026-12-15:https://gamemag.ru/news/202565/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just",
   "title:Официально: Геральт не будет играбельным персонажем в «Ведьмаке 4»",
   "https://stopgame.ru/newsdata/73892/sluh_rodzher_kreyg_smit_sygraet_betmena_v_novoy_arkham",
-  "title:Слух: Роджер Крейг Смит сыграет Бэтмена в новой Arkham"
+  "title:Слух: Роджер Крейг Смит сыграет Бэтмена в новой Arkham",
+  "skip:https://www.playground.ru/elden_ring/news/xbox_dobavila_elden_ring_i_drugie_igry_bandai_namco_v_programmu_perehoda_s_diska_na_tsifru-1899629#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+  "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6",
+  "title:15 минут геймплея из DLC Racers Paradise для Forza Horizon 6"
 ]

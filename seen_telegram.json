@@ -1,7 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73774/kadzuhisa_vada_obyasnil_prichinu_zaderzhki_switch_2_versii_persona_4_revival",
-  "title:Кадзухиса Вада объяснил причину задержки Switch 2-версии Persona 4 Revival",
-  "skip:https://www.kinonews.ru/news_144510/",
   "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
   "title:Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
   "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
@@ -998,5 +995,8 @@
   "https://www.igromania.ru/news/170682/pragmata-mogli-otmenit-izza-uzhasnyih-rezultatov-pervyih-testov/",
   "title:Pragmata могли отменить из‑за ужасных результатов первых тестов",
   "https://www.igromania.ru/news/170687/prodyuser-gta-6-nazval-lyubovnuyu-liniyu-v-igre-protestom-sovremennomu-miru/",
-  "title:Продюсер GTA 6 назвал любовную линию в игре протестом современному миру"
+  "title:Продюсер GTA 6 назвал любовную линию в игре протестом современному миру",
+  "skip:https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/",
+  "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-advance-sales-amc-theatres-1236973614/",
+  "title:‘DunesDay’ Box Office: ‘Avengers: Doomsday’ and ‘Dune 3’ Surpass $100 Million in Advance Ticket Sales at AMC Theatres"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202398/rabota-po-neoficialnomu-portirovaniyu-gta-vi-zastoporilas",
-  "skip:https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
-  "skip:https://stopgame.ru/newsdata/73724/remaster_thief_the_dark_project_poluchil_hvalebnye_otzyvy_ot_pervyh_zhurnalistov",
   "https://www.igromania.ru/news/170397/v-pervyih-obzorah-the-outer-worlds-2-side-effects-guaranteed-nazyivayut-korotkim-priyatnyim-dlc/",
   "title:В первых обзорах The Outer Worlds 2: Side Effects Guaranteed называют коротким приятным DLC",
   "skip:https://www.igromania.ru/news/170403/razrabotchiki-gta-vi-otkazalis-ot-profsoyuza-v-tom-chisle-iz-za-bonusov/",
@@ -998,5 +995,8 @@
   "skip:https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
   "skip:https://gamemag.ru/news/202554/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankfu",
   "https://www.playground.ru/witcher_4/news/cd_projekt_red_obyasnila_otkaz_ot_besshovnogo_mira_v_the_witcher_4_udalennostyu_kovira_i_tsintry-1899496#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CD Projekt RED объяснила отказ от бесшовного мира в The Witcher 4 удаленностью Ковира и Цинтры"
+  "title:CD Projekt RED объяснила отказ от бесшовного мира в The Witcher 4 удаленностью Ковира и Цинтры",
+  "skip:https://kg-portal.ru/comments/136268-russkie-opjat-v-dele-rezhisser-novogo-bonda-s-robertom-pattinsonom-dovolen-naprjazhennoj-obstanovkoj-v-mire/",
+  "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
+  "title:‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’"
 ]

@@ -1,12 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170417/litsenzirovanie-muzyiki-dlya-grand-theft-auto-6-moglo-stoit-rockstar-do-16-mln-dollarov/",
-  "https://www.playground.ru/witcher_3_wild_hunt/news/masshtabnyj_mod_dlya_the_witcher_3_pererabatyvaet_otkrytyj_mir_uluchshaet_boevoj_ii_i_dobavlyaet_novye_vedmachi_kontrakty-1895947#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Масштабный мод для The Witcher 3 перерабатывает открытый мир, улучшает боевой ИИ и добавляет новые ведьмачьи контракты",
-  "skip:https://variety.com/2026/film/global/robert-pattinson-dune-voice-lawrence-of-arabia-mrs-doubtfire-1236964086/",
-  "skip:https://www.film.ru/news/v-seti-poyavilis-pervye-otzyvy-na-dyunu-3",
-  "skip:https://variety.com/2026/film/global/vin-diesel-michael-caine-tribute-death-1236964069/",
-  "skip:https://www.kinonews.ru/news_144440/",
-  "skip:https://kg-portal.ru/comments/136078-ouen-uilson-podtverdil-svoe-uchastie-v-krossovere-mstiteli-doktor-dum/",
   "https://www.film.ru/news/chto-pokazali-v-novoy-scene-cheloveka-pauka",
   "title:Что показали в новой сцене «Человека-паука»",
   "skip:https://gamemag.ru/news/202399/fromsoftware-ghostlights-game-awards-rumor",
@@ -998,5 +990,13 @@
   "skip:https://www.film.ru/news/tizer-treyler-ohoty-na-golluma",
   "skip:https://kg-portal.ru/comments/136272-vlastelin-kolec-ohota-za-gollumom-tizer/",
   "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
-  "title:Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount"
+  "title:Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount",
+  "skip:https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii",
+  "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/iz_ii_tolko_droidy_razrabotchiki_remejka_kotor_otritsayut_ispolzovanie_generativnogo_ii-1899578#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73892/sluh_rodzher_kreyg_smit_sygraet_betmena_v_novoy_arkham",
+  "skip:https://gamemag.ru/news/202559/resident-evil-zero-remake-delayed-2028-outsourcing-issues-dusk-golem",
+  "skip:https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+  "skip:https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
+  "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6",
+  "title:15 минут геймплея из DLC Racers Paradise для Forza Horizon 6"
 ]

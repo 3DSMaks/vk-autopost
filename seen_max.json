@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144435/",
-  "skip:https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
-  "skip:https://www.kinonews.ru/news_144437/",
-  "https://www.kinonews.ru/news_144433/",
   "title:Розамунд Пайк заставили снять белье на премьере фильма о Джеймсе Бонде",
   "https://variety.com/2026/film/news/rian-johnson-movie-theaters-priority-knives-out-netflix-deal-1236962053/",
   "title:Rian Johnson Says Movie Theaters Are His ‘Priority’ After ‘Knives Out’ Netflix Deal: ‘Dumb’ Instagram Clips Have ‘Cheapened’ the Home-Viewing Experien",
@@ -998,5 +994,9 @@
   "title:Инсайдер: Роджер Крейг Смит сыграет Бэтмена в новой Batman: Arkham от Rocksteady Studios",
   "skip:https://www.kinonews.ru/news_144642/",
   "https://www.film.ru/news/novaya-era-v-boks-ofise-ssha",
-  "title:Новая эра в бокс-офисе США"
+  "title:Новая эра в бокс-офисе США",
+  "skip:https://kg-portal.ru/comments/136266-nedelja-kino-na-kg-glavnye-novosti-713-dekabrja/",
+  "skip:https://www.kinonews.ru/news_144643/",
+  "https://www.film.ru/news/scenariy-plohih-parney-5-pri-pomoshchi-ii",
+  "title:Сценарий Плохих парней 5 при помощи ИИ"
 ]

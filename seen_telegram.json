@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144537/",
-  "skip:https://deadline.com/2026/12/harry-potter-art-director-plans-season-3-1237240577/",
-  "https://www.kinonews.ru/news_144542/",
   "title:Фильм \"Дюна: Часть третья\" проигнорировали в номинациях \"Золотого глобуса 2027\"",
   "skip:https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
   "skip:https://www.igromania.ru/news/170495/sleduyuschij-blizzcon-projdyot-tolko-v-2028-godu/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/elder_scrolls_6/news/the_elder_scrolls_vi_mozhet_poluchit_nezametnye_zagruzochnye_ekrany_i_analogi_nanite_i_lumen_iz_unreal_engine_5-1899778#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Elder Scrolls VI может получить незаметные загрузочные экраны и аналоги Nanite и Lumen из Unreal Engine 5",
   "https://www.kinonews.ru/news_144670/",
-  "title:Зендая и Том Холланд спорят о том чей киношный костюм хуже"
+  "title:Зендая и Том Холланд спорят о том чей киношный костюм хуже",
+  "skip:https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+  "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+  "title:Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment"
 ]

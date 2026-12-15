@@ -1,11 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202460/back-4-blood-2-beta-test-found-on-steam",
-  "skip:https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-  "skip:https://stopgame.ru/newsdata/73799/v_set_popali_screenshots_iz_otmenennoy_versii_remeyka_star_wars_knights_of_the_old_republic",
-  "skip:https://stopgame.ru/newsdata/73798/esche_odin_proval_veteranov_blizzard_studiya_bonfire_zakryvaetsya_posle_reliza_arkheron",
-  "skip:https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-  "https://www.playground.ru/fallout_shelter/news/prime_video_pokazala_trejler_realiti_shou_fallout_shelter_the_experiment_s_prizom_v_million_dollarov-1897641#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Prime Video показала трейлер реалити-шоу Fallout Shelter: The Experiment с призом в миллион долларов",
   "skip:https://www.playground.ru/warhammer_40000_rogue_trader/news/dlya_warhammer_40_000_rogue_trader_vyshlo_poslednee_dopolnenie_processional_of_the_damned-1897643#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
   "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
@@ -998,5 +991,12 @@
   "skip:https://www.kinonews.ru/news_144690/",
   "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
   "video:2026-12-16:https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
-  "title:‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Comic Book Epic"
+  "title:‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Comic Book Epic",
+  "skip:https://www.playground.ru/elder_scrolls_4_oblivion_remastered/news/digital_foundry_proverila_ii_mod_dlya_oblivion_remastered_on_dejstvitelno_ustranyaet_problemy_s_proizvoditelnostyu-1899987#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
+  "skip:https://gamemag.ru/news/202570/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+  "skip:https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
+  "https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
+  "video:2026-12-16:https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
+  "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным"
 ]

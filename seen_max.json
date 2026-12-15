@@ -1,15 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144452/",
-  "https://deadline.com/2026/12/dune-director-robert-pattinson-chameleon-james-bond-filming-1237240270/",
-  "title:‘Dune’ Director Calls Robert Pattinson A “Chameleon” Ahead Of James Bond Filming: “He’s An Acrobat As An Actor”",
-  "skip:https://deadline.com/2026/12/robert-pattinson-almost-quit-acting-design-furniture-1237240363/",
-  "skip:https://variety.com/2026/film/news/robert-pattinson-quit-acting-furniture-designer-1236964902/",
-  "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/",
-  "title:Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple",
-  "https://www.film.ru/news/tizer-seriala-kennedi-s-fassbenderom",
-  "title:Тизер сериала Кеннеди с Фассбендером",
-  "skip:https://www.playground.ru/exodus/news/exodus_pokazhut_na_the_game_awards_2026_opublikovany_novye_arty_glavnogo_geroya-1896206#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73746/na_the_game_awards_pokazhut_chto_to_o_vedmake",
   "skip:https://gamemag.ru/news/202407/ten-games-advance-to-round-2-in-the-game-awards-2026-players-voice-vote",
   "skip:https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
   "https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
@@ -998,5 +987,16 @@
   "skip:https://deadline.com/2026/12/sebastien-vanicek-new-alien-movie-the-dish-1237249764/",
   "skip:https://www.film.ru/news/nolan-o-politike-v-svoih-filmah",
   "https://www.film.ru/news/vtoroy-treyler-narnii",
-  "title:Второй трейлер Нарнии"
+  "title:Второй трейлер Нарнии",
+  "skip:https://gamemag.ru/news/202572/ujasy-ofisa-horror-reanimal-poluchil-syujetnoe-dlc-red-flags",
+  "skip:https://gamemag.ru/news/202571/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield",
+  "skip:https://www.igromania.ru/news/170726/path-of-exile-2-i-pukey-goddess-shot-trick-raspolozhilis-na-vershine-svezhego-charta-steam/",
+  "skip:https://www.igromania.ru/news/170725/v-fevrale-vampire-survivors-poluchit-dlc-krossover-s-terraria-a-posle-2027-goda-novogo-kontenta-ne-budet/",
+  "skip:https://stopgame.ru/newsdata/73908/poslednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
+  "skip:https://www.ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027",
+  "skip:https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
+  "skip:https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
+  "skip:https://www.igromania.ru/news/170722/horror-reanimal-poluchil-dopolnenie-red-flags-o-novyih-priklyucheniyah-uznitsyi-i-soldatki/",
+  "https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
+  "title:GTA VI поборется за шесть наград на The New York Game Awards 2027"
 ]

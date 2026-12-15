@@ -1,8 +1,4 @@
 [
-  "title:Фильм \"Дюна: Часть третья\" проигнорировали в номинациях \"Золотого глобуса 2027\"",
-  "skip:https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
-  "skip:https://www.igromania.ru/news/170495/sleduyuschij-blizzcon-projdyot-tolko-v-2028-godu/",
-  "skip:https://www.ign.com/articles/blizzcon-is-skipping-2027-will-return-in-2028",
   "skip:https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
   "https://stopgame.ru/newsdata/73781/soavtor_halo_gotov_pomoch_v_razrabotke_novoy_chasti_serii",
   "title:Соавтор Halo готов помочь в разработке новой части серии",
@@ -998,5 +994,9 @@
   "title:Зендая и Том Холланд спорят о том чей киношный костюм хуже",
   "skip:https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
   "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
-  "title:Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment"
+  "title:Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+  "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/saber_interactive_uveryaet_chto_remejk_star_wars_knights_of_the_old_republic_stanet_krupnejshim_v_istorii-1899801#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+  "https://www.playground.ru/gta_6/news/gta_vi_sdelala_to_chego_sony_ne_mogla_dobitsya_godami_vladeltsy_ps4_massovo_perehodyat_na_ps5-1899800#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:GTA VI сделала то, чего Sony не могла добиться годами: владельцы PS4 массово переходят на PS5"
 ]

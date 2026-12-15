@@ -1,10 +1,4 @@
 [
-  "video:2026-12-08:https://gamemag.ru/news/202457/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breat",
-  "title:Larian Studios сделает мир Divinity гораздо интерактивнее по сравнению с Baldur’s Gate 3",
-  "skip:https://kg-portal.ru/comments/136142-simpsony-v-kino-2-tizer/",
-  "skip:https://www.film.ru/news/tizer-simpsonov-v-kino-2",
-  "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/",
-  "title:How Tom Holland and the ‘Spider-Man: Brand New Day’ Crew Came to Embrace the Public’s Interest in the Shoot in Glasgow: It Was ‘Pretty Cool’",
   "https://www.film.ru/news/data-reliza-oruzheynogo-barona-v-rf",
   "title:Дата релиза Оружейного барона в РФ",
   "skip:https://www.playground.ru/misc/news/dzho_russo_razveyal_sluhi_ob_uchastii_killiana_myorfi_v_roli_doktora_duma_v_mstitelyah_sudnyj_den-1897409#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +992,11 @@
   "skip:https://variety.com/2026/film/global/la-bola-negra-record-goya-award-nominations-1236975052/",
   "skip:https://deadline.com/2026/12/goya-awards-2027-nominations-1237250534/",
   "https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/",
-  "title:‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic"
+  "title:‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic",
+  "skip:https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
+  "skip:https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/",
+  "skip:https://kg-portal.ru/comments/136280-narnija-plemjannik-charodeja-trejler/",
+  "skip:https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
+  "https://kg-portal.ru/comments/136282-roug-truper-tizer/",
+  "title:Режиссёр Дункан Джонс десантирует первый тизер анимационного экшена \"Роуг Трупер\""
 ]

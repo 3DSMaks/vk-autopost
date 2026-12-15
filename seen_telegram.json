@@ -1,8 +1,4 @@
 [
-  "https://www.film.ru/news/data-reliza-oruzheynogo-barona-v-rf",
-  "title:Дата релиза Оружейного барона в РФ",
-  "skip:https://www.playground.ru/misc/news/dzho_russo_razveyal_sluhi_ob_uchastii_killiana_myorfi_v_roli_doktora_duma_v_mstitelyah_sudnyj_den-1897409#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73787/blizzcon_proydet_v_kalifornii_v_noyabre_2028_goda_v_2027_m_vystavki_ne_budet",
   "https://gamemag.ru/news/202452/the-game-awards-2026-players-voice-round-3-final",
   "video:2026-12-08:https://gamemag.ru/news/202452/the-game-awards-2026-players-voice-round-3-final",
   "title:Сразу две игры Capcom вышли в финал народного голосования The Game Awards 2026",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136280-narnija-plemjannik-charodeja-trejler/",
   "skip:https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
   "https://kg-portal.ru/comments/136282-roug-truper-tizer/",
-  "title:Режиссёр Дункан Джонс десантирует первый тизер анимационного экшена \"Роуг Трупер\""
+  "title:Режиссёр Дункан Джонс десантирует первый тизер анимационного экшена \"Роуг Трупер\"",
+  "skip:https://www.film.ru/news/nolan-o-politike-v-svoih-filmah",
+  "skip:https://www.film.ru/news/vtoroy-treyler-narnii",
+  "https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460/",
+  "title:‘Severance’ & ‘God Of War’ Actor Ólafur Darri Ólafsson Attached To Star In Satirical Comedy ‘Halo’d’ About Origins Of Hit Video Game"
 ]

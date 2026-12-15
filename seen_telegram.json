@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
-  "https://stopgame.ru/newsdata/73781/soavtor_halo_gotov_pomoch_v_razrabotke_novoy_chasti_serii",
-  "title:Соавтор Halo готов помочь в разработке новой части серии",
-  "https://deadline.com/2026/12/toy-story-5-golden-globes-nominations-interview-1237243153/",
-  "title:‘Toy Story 5’ Director Kenna Harris & Producer Lindsey Collins On Golden Globe Nominations: “Jessie Deserves The Greatest Movie Ever”; ‘Toy Story 6’ P",
-  "skip:https://gamemag.ru/news/202455/juki-polzut-spasat-bungie-predstavlen-novyy-cgi-treyler-marathon",
   "skip:https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
   "https://www.playground.ru/persona_4_revival/news/v_persona_4_revival_pokazali_komandu_rassledovaniya-1897385#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В Persona 4 Revival показали команду расследования",
@@ -998,5 +992,11 @@
   "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/saber_interactive_uveryaet_chto_remejk_star_wars_knights_of_the_old_republic_stanet_krupnejshim_v_istorii-1899801#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
   "https://www.playground.ru/gta_6/news/gta_vi_sdelala_to_chego_sony_ne_mogla_dobitsya_godami_vladeltsy_ps4_massovo_perehodyat_na_ps5-1899800#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA VI сделала то, чего Sony не могла добиться годами: владельцы PS4 массово переходят на PS5"
+  "title:GTA VI сделала то, чего Sony не могла добиться годами: владельцы PS4 массово переходят на PS5",
+  "skip:https://kg-portal.ru/comments/136279-indi-navarretti-snimetsja-u-pola-figa-v-ekranizacii-romana-kotoryj-ne-uspeli-prodat-izdateljam/",
+  "skip:https://www.film.ru/news/indi-navarretti-u-rezhissera-gornichnoy",
+  "skip:https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
+  "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
+  "video:2026-12-15:https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
+  "title:Shah Rukh Khan Unveils Action Packed Trailer for ‘King’"
 ]

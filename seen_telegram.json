@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144512/",
-  "skip:https://www.film.ru/news/kto-sygraet-v-seriale-voshititelnaya",
-  "https://www.kinonews.ru/news_144517/",
-  "title:Дэниел Рэдклифф навестил парализованного на съемках \"Гарри Поттера\" каскадера",
   "skip:https://variety.com/2026/film/global/elijah-wood-next-lord-of-the-rings-movie-gollum-psyche-1236967520/",
   "https://www.kinonews.ru/news_144515/",
   "title:Прогнозы стартовых сборов фильма \"Мстители: Судный день\" увеличены",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/170691/gejmplej-divinity-sozdatelej-baldurs-gate-3-pokazhut-na-pax-east-2027-v-aprele/",
   "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/stali_izvestny_prichiny_perezapuska_remejka_kotor_playstation_lucasfilm_i_saber_byli_nedovolny_razrabotchikami-1899628#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/bioshock/news/zhurnalist_dzhejson_shrajer_rasskazal_o_tragedii_pri_razrabotke_remejka_bioshock_igru_fakticheski_otmetili-1899627#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Журналист Джейсон Шрайер рассказал о трагедии при разработке ремейка BioShock - игру фактически отметили"
+  "title:Журналист Джейсон Шрайер рассказал о трагедии при разработке ремейка BioShock - игру фактически отметили",
+  "skip:https://kg-portal.ru/comments/136276-rezhisser-piratov-karibskogo-morja-gor-verbinski-pridumal-kak-zanovo-snjat-ekshentriller-svjatoj/",
+  "skip:https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
+  "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/",
+  "title:‘Avengers’ Director Joe Russo Says Trolling Martin Scorsese Over Marvel Movie Criticisms Was a ‘Bad Joke’ but His Attacks ‘Seemed Curious and Also Tra"
 ]

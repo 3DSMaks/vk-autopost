@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/amd_tiho_perezapustila_chip_ryzen_z2_a_dlya_portativnyh_konsolej_pod_imenem_ryzen_5_7525u_dlya_noutbukov-1896010#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/igroki_nashli_v_staryh_skrinshotah_gta_6_namyok_na_vazhnyj_syuzhetnyj_povorot-1896003#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73736/the_outer_worlds_2_poluchila_pervoe_dopolnenie_side_effects_guaranteed",
-  "skip:https://stopgame.ru/newsdata/73734/v_rockstar_rassmatrivali_ideyu_vvesti_treh_protagonistov_v_gta_vi",
-  "skip:https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
   "skip:https://www.igromania.ru/news/170411/playstation-pohvastalas-novyim-rekordom-ginnessa-vnov-samyij-prodavaemyij-brend-domashnih-igrovyih-konsolej/",
   "https://www.igromania.ru/news/170421/novyij-trejler-vedmaka-4-s-tsiri-mogut-pokazat-na-the-game-awards-2026/",
   "title:Новый трейлер «Ведьмака 4» с Цири могут показать на The Game Awards 2026",
@@ -998,5 +993,10 @@
   "skip:https://kg-portal.ru/comments/136276-rezhisser-piratov-karibskogo-morja-gor-verbinski-pridumal-kak-zanovo-snjat-ekshentriller-svjatoj/",
   "skip:https://www.kinonews.ru/news_144664/",
   "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
-  "title:‘Star Trek’s Next Frontier: New Series For HBO – The Dish"
+  "title:‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+  "skip:https://www.playground.ru/elden_ring/news/xbox_dobavila_elden_ring_i_drugie_igry_bandai_namco_v_programmu_perehoda_s_diska_na_tsifru-1899629#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/stali_izvestny_prichiny_perezapuska_remejka_kotor_playstation_lucasfilm_i_saber_byli_nedovolny_razrabotchikami-1899628#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+  "https://stopgame.ru/newsdata/73894/lords_of_the_fallen_ii_pervye_predzakazy_i_60_fps_na_konsolyah",
+  "title:Lords of the Fallen II: первые предзаказы и 60 fps на консолях"
 ]

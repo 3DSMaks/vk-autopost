@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73775/hayp_trailer_ceremonii_the_game_awards_2026",
-  "https://www.playground.ru/allods_online/news/novyj_allod_sobstvennyj_drakon_i_pererabotka_klassov_v_allodah_onlajn_vyshlo_obnovlenie_18_0_tsena_svobody-1897254#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Новый аллод, собственный дракон и переработка классов - в \"Аллодах Онлайн\" вышло обновление 18.0 \"Цена свободы\"",
   "skip:https://stopgame.ru/newsdata/73778/power_rangers_battle_for_the_grid_snimayut_s_prodazhi_spustya_7_let",
   "skip:https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
   "https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
   "title:Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’",
   "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
-  "title:Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)"
+  "title:Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
+  "skip:https://www.igromania.ru/news/170690/sozdateli-filma-mstiteli-doktor-dum-ne-budut-menyat-sekretnyie-voinyi-na-osnove-otzyivov-fanatov/",
+  "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
+  "title:Завтра Halo: Campaign Evolved пополнится режимом Firefight"
 ]

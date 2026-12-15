@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170411/playstation-pohvastalas-novyim-rekordom-ginnessa-vnov-samyij-prodavaemyij-brend-domashnih-igrovyih-konsolej/",
-  "https://www.igromania.ru/news/170421/novyij-trejler-vedmaka-4-s-tsiri-mogut-pokazat-na-the-game-awards-2026/",
-  "title:Новый трейлер «Ведьмака 4» с Цири могут показать на The Game Awards 2026",
   "skip:https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
   "https://www.film.ru/news/final-utrennego-shou-data-vyhoda",
   "title:Финал «Утреннего шоу» дата выхода",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/stali_izvestny_prichiny_perezapuska_remejka_kotor_playstation_lucasfilm_i_saber_byli_nedovolny_razrabotchikami-1899628#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
   "https://stopgame.ru/newsdata/73894/lords_of_the_fallen_ii_pervye_predzakazy_i_60_fps_na_konsolyah",
-  "title:Lords of the Fallen II: первые предзаказы и 60 fps на консолях"
+  "title:Lords of the Fallen II: первые предзаказы и 60 fps на консолях",
+  "skip:https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
+  "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
+  "title:Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’"
 ]

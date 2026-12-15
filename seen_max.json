@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73744/activision_predstavila_methodical_games_avtorov_sleduyuschey_halo",
-  "skip:https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
-  "skip:https://stopgame.ru/newsdata/73737/sluh_fromsoftware_anonsiruet_novuyu_igru_na_the_game_awards_2026",
-  "skip:https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
   "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
   "title:Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
   "skip:https://deadline.com/2026/12/disney-walmart-doug-mcmillon-board-directors-bob-iger-exits-1237240170/",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
   "skip:https://www.film.ru/news/gor-verbinski-pereosmyslit-svyatogo",
   "https://www.kinonews.ru/news_144666/",
-  "title:Назван режиссер нового фильма серии \"Чужой\""
+  "title:Назван режиссер нового фильма серии \"Чужой\"",
+  "skip:https://www.kinonews.ru/news_144668/",
+  "skip:https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
+  "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
+  "title:Трейлер второго Соседа Человека-паука"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/road-house-2-trailer-jake-gyllenhaal-1236966219/",
-  "skip:https://kg-portal.ru/comments/136137-dom-u-dorogi-2-tizer/",
-  "skip:https://www.kinonews.ru/news_144516/",
-  "https://www.film.ru/news/data-reliza-oruzheynogo-barona-v-rf",
   "title:Дата релиза Оружейного барона в РФ",
   "posted:2026-12-07T15:03:39+00:00",
   "skip:https://variety.com/2026/film/global/a24-raises-400-million-studio-valued-5-billion-1236967541/",
@@ -998,5 +994,9 @@
   "posted:2026-12-15T09:01:19+00:00",
   "skip:https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/",
   "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
-  "title:Трейлер второго Соседа Человека-паука"
+  "title:Трейлер второго Соседа Человека-паука",
+  "posted:2026-12-15T09:31:07+00:00",
+  "skip:https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/",
+  "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
+  "title:Shah Rukh Khan Unveils Action Packed Trailer for ‘King’"
 ]

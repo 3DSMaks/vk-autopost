@@ -1,9 +1,4 @@
 [
-  "https://www.playground.ru/crimson_desert/news/crimson_desert_razoshlas_tirazhom_bolee_7_millionov_kopij_po_vsemu_miru-1897292#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру",
-  "skip:https://gamemag.ru/news/202448/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
-  "https://www.playground.ru/new_iron_man/news/stranitsa_ekshena_marvels_iron_man_poyavilas_v_steam_v_igre_budut_russkie_subtitry-1897312#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Страница экшена Marvel's Iron Man появилась в Steam - в игре будут русские субтитры",
   "skip:https://www.igromania.ru/news/170493/v-marvels-iron-man-budet-tekstovyij-perevod-na-russkij-yazyik/",
   "https://www.igromania.ru/news/170494/gta-6-resident-evil-pragmata-the-legend-of-zelda-finalistyi-v-nominatsii-golos-igrokov-na-tga-2026/",
   "title:GTA 6, Resident Evil, Pragmata, The Legend of Zelda — финалисты в номинации «Голос игроков» на TGA 2026",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
   "https://gamemag.ru/news/202567/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5",
   "video:2026-12-15:https://gamemag.ru/news/202567/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5",
-  "title:Grand Theft Auto VI побудила сотни тысяч владельцев PlayStation 4 перейти на PlayStation 5 — аналитики"
+  "title:Grand Theft Auto VI побудила сотни тысяч владельцев PlayStation 4 перейти на PlayStation 5 — аналитики",
+  "skip:https://www.kinonews.ru/news_144668/",
+  "skip:https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
+  "skip:https://www.film.ru/news/mirovaya-premera-doktora-duma",
+  "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
+  "title:Трейлер второго Соседа Человека-паука"
 ]

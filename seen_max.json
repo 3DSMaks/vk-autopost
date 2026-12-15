@@ -1,7 +1,4 @@
 [
-  "title:Финал «Утреннего шоу» дата выхода",
-  "skip:https://gamemag.ru/news/202406/oficialno-za-razvitiya-halo-budet-otvechat-studiya-methodical-games",
-  "skip:https://www.playground.ru/misc/news/activision_priobrela_methodical_games_dlya_razrabotki_novoj_halo-1896054#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
   "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_poluchit_otdelnuyu_prezentatsiyu_s_gejmpleem_20_yanvarya_2027_goda-1896038#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202403/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
   "title:Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’",
   "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
-  "title:‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble"
+  "title:‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
+  "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
+  "https://kg-portal.ru/comments/136272-molodoj-aragorn-idet-po-sledu-endi-serkisa-v-tizere-fentezi-vlastelin-kolec-ohota-za-gollumom/",
+  "title:Молодой Арагорн идёт по следу Энди Сёркиса в тизере фэнтези \"Властелин колец: Охота за Голлумом\""
 ]

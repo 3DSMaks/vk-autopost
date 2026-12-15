@@ -1,11 +1,4 @@
 [
-  "https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
-  "title:GTA 6 охватила почти половину всей аудитории PS5 и Xbox Series, заявили аналитики",
-  "skip:https://www.igromania.ru/news/170488/comic-con-igromir-posetili-45-tyisyach-gostej/",
-  "skip:https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
-  "skip:https://www.igromania.ru/news/170485/veteran-halo-gotov-pomoch-methodical-games-v-sozdanii-novoj-igryi/",
-  "https://www.playground.ru/misc/news/gran_turismo_8_predlozhit_novuyu_kontseptsiyu_razrabotka_sleduyuschej_chasti_serii_uzhe_prodvigaetsya-1897264#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Gran Turismo 8 предложит новую концепцию - разработка следующей части серии уже продвигается",
   "skip:https://variety.com/2026/film/news/road-house-2-trailer-jake-gyllenhaal-1236966219/",
   "https://kg-portal.ru/comments/136137-dom-u-dorogi-2-tizer/",
   "title:В тизере боевика \"Дом у дороги 2\" Джейк Джилленхол с помощью Ильи Найшуллера выходит наружу",
@@ -998,5 +991,12 @@
   "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
   "title:Завтра Halo: Campaign Evolved пополнится режимом Firefight",
   "https://stopgame.ru/newsdata/73887/geympley_divinity_pokazhut_sleduyuschey_vesnoy",
-  "title:Геймплей Divinity покажут следующей весной"
+  "title:Геймплей Divinity покажут следующей весной",
+  "skip:https://www.kinonews.ru/news_144667/",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
+  "skip:https://www.film.ru/news/gor-verbinski-pereosmyslit-svyatogo",
+  "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
+  "skip:https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/",
+  "https://www.kinonews.ru/news_144666/",
+  "title:Назван режиссер нового фильма серии \"Чужой\""
 ]

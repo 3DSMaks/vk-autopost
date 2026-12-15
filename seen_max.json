@@ -1,11 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
-  "skip:https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-  "skip:https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
-  "skip:https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
-  "skip:https://www.pcgamer.com/games/rpg/larian-is-pulling-out-all-the-stops-to-finally-wrangle-divinitys-worldbuilding-because-lore-is-in-service-of-stories/",
-  "skip:https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
-  "skip:https://www.ign.com/articles/marvels-iron-man-game-every-hero-villain",
   "https://gamemag.ru/news/202404/xbox-uk-sales-surge-263-in-november-gta-vi-ocarina-of-time",
   "title:Есть ещё порох: После выхода Grand Theft Auto VI продажи Xbox Series X|S в Великобритании выросли на 263%",
   "https://deadline.com/2026/12/star-wars-screen-tests-actors-jon-watts-movie-1237239957/",
@@ -998,5 +991,12 @@
   "title:The Elder Scrolls VI может получить незаметные загрузочные экраны и аналоги Nanite и Lumen из Unreal Engine 5",
   "skip:https://www.igromania.ru/news/170720/razrabotchiki-armored-core-prisoners-vigil-rasskazali-ob-aktsente-na-syuzhet-i-prodolzhitelnosti-igryi/",
   "https://gamemag.ru/news/202567/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5",
-  "title:Grand Theft Auto VI побудила сотни тысяч владельцев PlayStation 4 перейти на PlayStation 5 — аналитики"
+  "title:Grand Theft Auto VI побудила сотни тысяч владельцев PlayStation 4 перейти на PlayStation 5 — аналитики",
+  "skip:https://gamemag.ru/news/202569/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month",
+  "skip:https://www.igromania.ru/news/170723/metroid-ravenous-poluchit-sobstvennyij-nintendo-direct-uzhe-7-yanvarya/",
+  "skip:https://stopgame.ru/newsdata/73904/nintendo_pokazhet_geympley_metroid_ravenous_v_nachale_2027_goda",
+  "skip:https://stopgame.ru/newsdata/73901/net_v_the_witcher_4_ne_dadut_poigrat_za_geralta",
+  "skip:https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
+  "https://www.igromania.ru/news/170721/sozdateli-call-of-duty-modern-warfare-4-smotryat-na-otzyivyi-i-gotovyatsya-k-hellouinu/",
+  "title:Создатели Call of Duty: Modern Warfare 4 смотрят на отзывы и готовятся к Хэллоуину"
 ]

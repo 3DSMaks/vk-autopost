@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170493/v-marvels-iron-man-budet-tekstovyij-perevod-na-russkij-yazyik/",
-  "https://www.igromania.ru/news/170494/gta-6-resident-evil-pragmata-the-legend-of-zelda-finalistyi-v-nominatsii-golos-igrokov-na-tga-2026/",
-  "title:GTA 6, Resident Evil, Pragmata, The Legend of Zelda — финалисты в номинации «Голос игроков» на TGA 2026",
-  "skip:https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry",
-  "skip:https://gamemag.ru/news/202444/tim-sweeney-epic-games-all-in-on-ai-fortnite-battle-pass-backlash",
   "https://gamemag.ru/news/202447/beyond-good-and-evil-2-still-in-development-christophe-heral",
   "title:«Мы верим в неё»: Разработчики Beyond Good & Evil 2 намерены довести игру до релиза",
   "skip:https://www.film.ru/news/treyler-doma-u-dorogi-2",
@@ -998,5 +993,10 @@
   "skip:https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
   "skip:https://www.film.ru/news/mirovaya-premera-doktora-duma",
   "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
-  "title:Трейлер второго Соседа Человека-паука"
+  "title:Трейлер второго Соседа Человека-паука",
+  "skip:https://www.igromania.ru/news/170712/odin-iz-rukovoditelej-epic-games-uveren-chto-ii-sozdast-igru-urovnya-gta-6-za-dva-goda/",
+  "skip:https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+  "skip:https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
+  "https://www.igromania.ru/news/170713/capcom-dobavila-v-onimusha-way-of-the-sword-besplatnyie-predmetyi-dlya-vseh-igrokov/",
+  "title:Capcom добавила в Onimusha: Way of the Sword бесплатные предметы для всех игроков"
 ]

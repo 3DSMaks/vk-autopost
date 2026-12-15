@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/spider-man-beyond-spider-verse-trailer-miles-morales-1235942460/",
-  "skip:https://www.film.ru/news/osnovnoy-treyler-cheloveka-pauka-za-predelami-vselennoy",
-  "skip:https://kg-portal.ru/comments/136125-bessmertnye-tochno-dozhdutsja-gorec-s-genri-kavillom-mozhet-ne-vyjti-v-2027-godu/",
   "https://www.kinonews.ru/news_144517/",
   "title:Дэниел Рэдклифф навестил парализованного на съемках \"Гарри Поттера\" каскадера",
   "posted:2026-12-07T11:03:00+00:00",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
   "skip:https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
   "https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
-  "title:Второй сезон Хрустального озера"
+  "title:Второй сезон Хрустального озера",
+  "posted:2026-12-15T03:01:43+00:00",
+  "https://www.film.ru/articles/tyazhelyy-lyuks-ayda-krasota-i-eshche-5-novyh-rossiyskih-serialov-etoy-zimy",
+  "title:«Тяжелый люкс», «Айда!», «Красота» и еще 5 новых российских сериалов этой зимы"
 ]

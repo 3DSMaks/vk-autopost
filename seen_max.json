@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73747/adhoc_anonsirovala_vtoroy_sezon_dispatch",
-  "skip:https://www.igromania.ru/news/170435/dlya-dispatch-anonsirovali-prodolzhenie-resheniya-iz-pervogo-sezona-povliyayut-na-sobyitiya-vtorogo/",
   "skip:https://gamemag.ru/news/202410/sony-playstation-5-refurbished-preorders",
   "skip:https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
   "https://www.playground.ru/fable_2026/news/avtory_fable_predstavili_region_oukfild_selskuyu_zhitnitsu_albiona_s_deshevym_zhilem_i_kriminalom-1896295#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "skip:https://www.kinonews.ru/news_144691/",
   "skip:https://www.kinonews.ru/news_144690/",
   "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
-  "title:Одиссея в шорт-листах Оскара-2027"
+  "title:Одиссея в шорт-листах Оскара-2027",
+  "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
+  "title:‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Comic Book Epic"
 ]

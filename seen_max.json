@@ -1,11 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202407/ten-games-advance-to-round-2-in-the-game-awards-2026-players-voice-vote",
-  "skip:https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
-  "https://gamemag.ru/news/202409/kultovyy-shuter-po-chujomu-vozvrashchaetsya-nightdive-studios-anonsirovala-alien-trilogy-definitive",
-  "title:Культовый шутер по «Чужому» возвращается — Nightdive Studios анонсировала Alien Trilogy: Definitive Edition",
-  "skip:https://deadline.com/2026/12/trump-concerned-uk-force-netflix-subscribers-fund-bbc-1237240500/",
-  "skip:https://www.kinonews.ru/news_144469/",
-  "skip:https://www.film.ru/news/stenli-tuchchi-v-gangsterlende",
   "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
   "skip:https://www.film.ru/news/vtoroy-sezon-tela-netflix",
   "skip:https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny",
@@ -998,5 +991,12 @@
   "skip:https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
   "skip:https://www.igromania.ru/news/170722/horror-reanimal-poluchil-dopolnenie-red-flags-o-novyih-priklyucheniyah-uznitsyi-i-soldatki/",
   "https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
-  "title:GTA VI поборется за шесть наград на The New York Game Awards 2027"
+  "title:GTA VI поборется за шесть наград на The New York Game Awards 2027",
+  "skip:https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail",
+  "skip:https://www.igromania.ru/news/170724/sozdateli-tainted-grail-the-fall-of-avalon-anonsirovali-a-king-foretold-poslednee-priklyuchenie-v-mire-tainted-grai/",
+  "skip:https://gamemag.ru/news/202570/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+  "skip:https://www.ign.com/articles/007-first-light-is-now-available-on-amazon-luna-its-free-with-prime",
+  "skip:https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
+  "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
+  "title:Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/desyatki-luchshih-ot-amerikanskogo-instituta-kino",
-  "skip:https://www.film.ru/news/vtoroy-sezon-tela-netflix",
   "skip:https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny",
   "skip:https://kg-portal.ru/comments/136095-neverojatno-no-fakt-dlja-sledujuschej-trilogii-zvezdnyh-vojn-ischut-tradicionnuju-paru-personazhej-parnja-i-devushku/",
   "https://www.kinonews.ru/news_144470/",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/007-first-light-is-now-available-on-amazon-luna-its-free-with-prime",
   "skip:https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
   "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
-  "title:Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro"
+  "title:Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro",
+  "https://www.playground.ru/gta_6/news/kitajskie_strimery_ostalis_bez_gta_vi_krupnejshie_platformy_strany_zablokirovali_translyatsii_igry-1899975#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Китайские стримеры остались без GTA VI: крупнейшие платформы страны заблокировали трансляции игры"
 ]

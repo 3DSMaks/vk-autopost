@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
-  "skip:https://www.playground.ru/new_iron_man/news/marvels_iron_man_poluchit_otdelnuyu_prezentatsiyu_s_gejmpleem_20_yanvarya_2027_goda-1896038#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202403/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of",
-  "skip:https://stopgame.ru/newsdata/73742/marvel_s_iron_man_vyydet_v_2027_godu_smotrite_debyutnyy_trailer",
-  "skip:https://www.igromania.ru/news/170423/ekshen-marvels-iron-man-o-zheleznom-cheloveke-poluchil-pervyij-polnotsennyij-trejler/",
   "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
   "title:New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
   "https://deadline.com/2026/12/zendaya-healthy-detachment-euphoria-final-season-1237239823/",
@@ -998,5 +993,10 @@
   "title:‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
   "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
   "https://kg-portal.ru/comments/136272-molodoj-aragorn-idet-po-sledu-endi-serkisa-v-tizere-fentezi-vlastelin-kolec-ohota-za-gollumom/",
-  "title:Молодой Арагорн идёт по следу Энди Сёркиса в тизере фэнтези \"Властелин колец: Охота за Голлумом\""
+  "title:Молодой Арагорн идёт по следу Энди Сёркиса в тизере фэнтези \"Властелин колец: Охота за Голлумом\"",
+  "skip:https://www.igromania.ru/news/170708/zvezda-saros-rahul-koli-zadumalsya-ob-uhode-iz-igrovoj-industrii-izza-kritiki/",
+  "skip:https://gamemag.ru/news/202566/polygon-saros-rahul-kohli-may-quit-acting-in-video-games-the-audience-already-has-knives-out",
+  "skip:https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
+  "https://www.playground.ru/007_first_light/news/podpischiki_amazon_prime_poluchili_besplatnyj_dostup_k_shpionskomu_boeviku_007_first_light-1899719#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Подписчики Amazon Prime получили бесплатный доступ к шпионскому боевику 007 First Light"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-  "https://www.playground.ru/persona_4_revival/news/v_persona_4_revival_pokazali_komandu_rassledovaniya-1897385#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Persona 4 Revival показали команду расследования",
-  "https://www.playground.ru/cyberpunk_2077/news/cyberpunk_2077_anonsiroval_kollaboratsiyu_s_viture_i_ochki_dopolnennoj_realnosti_kiroshi_optics-1897377#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Cyberpunk 2077 анонсировал коллаборацию с VITURE и очки дополненной реальности Kiroshi Optics",
   "skip:https://gamemag.ru/news/202451/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-ma",
   "skip:https://www.playground.ru/persona_4_revival/news/avtory_persona_4_revival_predstavili_komandu_rassledovaniya-1897385#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
   "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
   "video:2026-12-15:https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
-  "title:Shah Rukh Khan Unveils Action Packed Trailer for ‘King’"
+  "title:Shah Rukh Khan Unveils Action Packed Trailer for ‘King’",
+  "skip:https://www.igromania.ru/news/170721/sozdateli-call-of-duty-modern-warfare-4-smotryat-na-otzyivyi-i-gotovyatsya-k-hellouinu/",
+  "skip:https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
+  "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4",
+  "title:«Меня глубоко погрузили в процесс» — Леди Гага о своём участии в The Witcher 4"
 ]

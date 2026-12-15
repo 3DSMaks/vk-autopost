@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144545/",
-  "https://www.film.ru/news/klara-i-solnce-poyavilsya-v-seti",
-  "title:Клара и Солнце появился в Сети",
-  "posted:2026-12-08T08:31:30+00:00",
   "skip:https://kg-portal.ru/comments/136144-sledujuschij-film-rezhissera-obsessii-smog-pozvolit-sebe-zvezdu-ochen-strannyh-del-i-mstitelej-doktor-dum/",
   "skip:https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna",
   "https://deadline.com/2026/12/harrison-ford-retiring-acting-1237243936/",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136288-stremnye-lica-aarona-tejloradzhonsona-lilirouz-depp-i-uillema-defo-na-posterah-uzhastika-vervulf/",
   "skip:https://www.kinonews.ru/news_144691/",
   "https://kg-portal.ru/comments/136287-karosi-vtoroj-trejler-bez-cenzury/",
-  "title:Корпоративная переработка заканчивается бойней в трейлере без цензуры экшена \"Кароси\" от создателей \"Джона Уика\""
+  "title:Корпоративная переработка заканчивается бойней в трейлере без цензуры экшена \"Кароси\" от создателей \"Джона Уика\"",
+  "posted:2026-12-15T21:31:15+00:00",
+  "skip:https://kg-portal.ru/comments/136291-chuzhoj-bez-upominanij-ellen-ripli-i-vejlandjutani-revoljucionnyj-film-mozhet-snjat-rezhisser-zloveschih-mertvecov-peklo/",
+  "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
+  "title:Одиссея в шорт-листах Оскара-2027"
 ]

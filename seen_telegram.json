@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73778/power_rangers_battle_for_the_grid_snimayut_s_prodazhi_spustya_7_let",
-  "skip:https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
   "https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
   "title:GTA 6 охватила почти половину всей аудитории PS5 и Xbox Series, заявили аналитики",
   "skip:https://www.igromania.ru/news/170488/comic-con-igromir-posetili-45-tyisyach-gostej/",
@@ -998,5 +996,7 @@
   "title:Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
   "skip:https://www.igromania.ru/news/170690/sozdateli-filma-mstiteli-doktor-dum-ne-budut-menyat-sekretnyie-voinyi-na-osnove-otzyivov-fanatov/",
   "https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
-  "title:Завтра Halo: Campaign Evolved пополнится режимом Firefight"
+  "title:Завтра Halo: Campaign Evolved пополнится режимом Firefight",
+  "https://stopgame.ru/newsdata/73887/geympley_divinity_pokazhut_sleduyuschey_vesnoy",
+  "title:Геймплей Divinity покажут следующей весной"
 ]

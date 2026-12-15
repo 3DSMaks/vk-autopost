@@ -1,11 +1,4 @@
 [
-  "skip:https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna",
-  "skip:https://www.film.ru/news/devid-harbor-v-novom-horrore-ot-sozdatelya-obsessii",
-  "https://deadline.com/2026/12/harrison-ford-retiring-acting-1237243936/",
-  "title:Harrison Ford On Leaving Acting: “When I’m Gone, I’ll Be Retired”",
-  "skip:https://kg-portal.ru/comments/136144-sledujuschij-film-rezhissera-obsessii-smog-pozvolit-sebe-zvezdu-ochen-strannyh-del-i-mstitelej-doktor-dum/",
-  "https://www.kinonews.ru/news_144548/",
-  "title:Создатели \"Гарри Поттера\" не обещают выход нового сезона ежегодно",
   "skip:https://deadline.com/2026/12/george-miller-steps-down-afi-creating-new-awards-body-1237244002/",
   "skip:https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/",
   "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-focker-in-law-1236968537/",
@@ -998,5 +991,12 @@
   "title:Aoife Hinds Signs With CAA",
   "skip:https://deadline.com/2026/12/harry-potter-premiere-hbo-urges-fans-to-stay-away-1237250918/",
   "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/",
-  "title:Ian McKellen Jokes About Not Understanding the Plot of ‘Avengers: Doomsday’; Russo Brothers Say He Loves ‘Poking Fun at the Process’"
+  "title:Ian McKellen Jokes About Not Understanding the Plot of ‘Avengers: Doomsday’; Russo Brothers Say He Loves ‘Poking Fun at the Process’",
+  "skip:https://gamemag.ru/news/202572/ujasy-ofisa-horror-reanimal-poluchil-syujetnoe-dlc-red-flags",
+  "skip:https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail",
+  "skip:https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
+  "skip:https://www.igromania.ru/news/170724/sozdateli-tainted-grail-the-fall-of-avalon-anonsirovali-a-king-foretold-poslednee-priklyuchenie-v-mire-tainted-grai/",
+  "skip:https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
+  "https://gamemag.ru/news/202571/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield",
+  "title:Bethesda готовит масштабное обновление Creation Engine для The Elder Scrolls VI: Sentinel — эксперт"
 ]

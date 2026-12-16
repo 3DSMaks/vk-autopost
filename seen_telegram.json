@@ -1,8 +1,4 @@
 [
-  "title:‘Andor’ & ‘Narnia’ Star Denise Gough Signs With Hamilton Hodell",
-  "skip:https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
-  "skip:https://deadline.com/2026/12/jk-rowling-yet-to-meet-harry-potter-cast-1237245341/",
-  "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/",
   "title:Ruben Ostlund on Editing ‘The Entertainment System Is Down’ for Cannes 2027: ‘I Always Cringe’",
   "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
   "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/pragmata-sells-over-3-million-copies",
   "skip:https://www.igromania.ru/news/170755/vedmak-4-dobavili-v-spiski-zhelaemogo-uzhe-bolee-2-millionov-raz/",
   "https://gamemag.ru/news/202587/prodano-20-millionov-kopiy-detroit-become-human",
-  "title:Продажи Detroit: Become Human превысили 20 миллионов копий"
+  "title:Продажи Detroit: Become Human превысили 20 миллионов копий",
+  "skip:https://www.kinonews.ru/news_144695/",
+  "skip:https://www.kinonews.ru/news_144713/",
+  "https://deadline.com/2026/12/afterlife-with-archie-cast-recurring-guest-stars-1237252179/",
+  "title:Disney+’s ‘Afterlife With Archie’ Casts 12 Recurring Guest Stars"
 ]

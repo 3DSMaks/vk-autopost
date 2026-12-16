@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/new_iron_man/news/smi_trejler_marvels_iron_man_iznachalno_planirovali_pokazat_na_the_game_awards_2026_no_iz_za_utechki_plany_izmenilis-1896432#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/heroes_of_might_and_magic_3/news/novyj_trejler_remejka_heroes_of_might_and_magic_3_posvyatili_fraktsii_zamok-1896426#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170446/novyij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-zamok/",
   "skip:https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
   "skip:https://www.igromania.ru/news/170445/marvels-wolverine-poluchila-obnovlenie-s-hardkornyim-rezhimom-smert-rosomahi/",
   "skip:https://gamemag.ru/news/202418/gran-turismo-7-best-selling-gran-turismo-ever-kazunori-yamauchi",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170746/sozdateli-vedmaka-4-rasskazali-o-korole-kovira-tankrede-tissene/",
   "skip:https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
   "https://www.igromania.ru/news/170744/vedmak-4-oboshyol-vse-ostalnyie-prezentatsii-the-game-awards-2026-po-prosmotram-vishlistam-i-upominaniyam-analitiki/",
-  "title:«Ведьмак 4» обошла все остальные презентации TGA 2026 по просмотрам, вишлистам и упоминаниям — аналитики"
+  "title:«Ведьмак 4» обошла все остальные презентации TGA 2026 по просмотрам, вишлистам и упоминаниям — аналитики",
+  "skip:https://www.playground.ru/exodus/news/razrabotchiki_exodus_poobeschali_uchest_otzyvy_igrokov_o_demoversii_pri_finalnoj_dorabotke_igry-1900262#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/witcher_4/news/the_witcher_4_sobrala_bolee_2_millionov_dobavlenij_v_spiski_zhelaemogo-1900265#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:The Witcher 4 собрала более 2 миллионов добавлений в списки желаемого"
 ]

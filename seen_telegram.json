@@ -1,7 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73822/nikakih_perenosov_stranger_than_heaven_ushla_na_zoloto",
-  "title:Никаких переносов — Stranger Than Heaven ушла на золото",
-  "skip:https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/",
   "skip:https://kg-portal.ru/comments/136172-sonik-v-kino-4-trejler/",
   "skip:https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/",
   "skip:https://kg-portal.ru/comments/136157-rezhisser-uzhastika-cikl-zverja-snimet-ekranizaciju-odnoj-iz-samyh-populjarnyh-horrorvideoigr-na-roblox/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/marathon/news/bungie_anonsirovala_besplatnuyu_startovuyu_versiyu_marathon_ona_vyjdet_v_marte_vmeste_s_obnovleniem_evolved-1900357#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73927/prodazhi_detroit_become_human_dostigli_20_millionov_kopiy",
   "https://www.playground.ru/od/news/hideo_kodzima_obeschaet_neobychnoe_sochetanie_horrora_i_komedii_v_od_igra_pereshla_v_novuyu_fazu_razrabotki-1900360#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Хидэо Кодзима обещает необычное сочетание хоррора и комедии в OD - игра перешла в новую фазу разработки"
+  "title:Хидэо Кодзима обещает необычное сочетание хоррора и комедии в OD - игра перешла в новую фазу разработки",
+  "skip:https://www.film.ru/news/sebastian-sten-v-roli-zelenskogo",
+  "https://www.film.ru/news/treyler-kazino-s-habenskim-i-troninoy",
+  "title:Трейлер Казино с Хабенским и Трониной"
 ]

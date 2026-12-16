@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136172-sonik-v-kino-4-trejler/",
-  "skip:https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/",
-  "skip:https://kg-portal.ru/comments/136157-rezhisser-uzhastika-cikl-zverja-snimet-ekranizaciju-odnoj-iz-samyh-populjarnyh-horrorvideoigr-na-roblox/",
-  "https://www.film.ru/news/vybor-baraka-obamy-2026",
   "title:Выбор Барака Обамы-2026",
   "skip:https://www.film.ru/news/prosba-bratev-russo-pered-doktorom-dumom",
   "https://www.film.ru/news/osnovnoy-treyler-sleygraund",
@@ -998,5 +994,9 @@
   "title:Хидэо Кодзима обещает необычное сочетание хоррора и комедии в OD - игра перешла в новую фазу разработки",
   "skip:https://www.film.ru/news/sebastian-sten-v-roli-zelenskogo",
   "https://www.film.ru/news/treyler-kazino-s-habenskim-i-troninoy",
-  "title:Трейлер Казино с Хабенским и Трониной"
+  "title:Трейлер Казино с Хабенским и Трониной",
+  "skip:https://kg-portal.ru/comments/136304-1-janvarja-2027-goda-netflix-ozhivit-rezhisserskuju-versiju-frankenshtejna-gilermo-del-toro/",
+  "skip:https://kg-portal.ru/comments/136297-samyj-opasnyj-paren-dzhonni-depp-na-postere-trillera-vechnyj-strannik/",
+  "https://www.film.ru/news/data-tretego-sezona-raya",
+  "title:Дата третьего сезона Рая"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/warhammer_40000_rogue_trader/news/dlya_warhammer_40_000_rogue_trader_vyshlo_poslednee_dopolnenie_processional_of_the_damned-1897643#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
   "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
   "skip:https://stopgame.ru/newsdata/73797/draki_tyuning_i_drugoe_v_8_minutnom_geympleynom_trailere_ananta",
   "https://www.igromania.ru/news/170522/v-warhammer-40000-space-marine-2-podpravili-balans-oruzhiya-v-pve-i-dorabotali-avangard/",
@@ -998,5 +996,7 @@
   "skip:https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
   "https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
   "video:2026-12-16:https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
-  "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным"
+  "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным",
+  "https://www.igromania.ru/news/170720/razrabotchiki-armored-core-prisoners-vigil-rasskazali-ob-aktsente-na-syuzhet-i-prodolzhitelnosti-igryi/",
+  "title:Разработчики Armored Core Prisonerʼs Vigil рассказали об акценте на сюжет и продолжительности игры"
 ]

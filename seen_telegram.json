@@ -1,11 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136170-studija-universal-zhdet-chto-rezhisser-uzhastikov-my-i-proch-zajmetsja-svoimi-prjamymi-objazannostjami-letom-2027-goda/",
-  "skip:https://kg-portal.ru/comments/136169-est-1-milliard-rublej-boevik-golodnye-igry-rassvet-zhatvy-preodolel-novuju-kassovuju-otmetku/",
-  "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
-  "title:‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
-  "skip:https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
-  "skip:https://www.film.ru/news/chernyy-spisok-gollivudskih-scenariev-2026",
-  "https://deadline.com/2026/12/denise-gough-signs-hamilton-hodell-narnia-andor-1237245345/",
   "title:‘Andor’ & ‘Narnia’ Star Denise Gough Signs With Hamilton Hodell",
   "skip:https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
   "skip:https://deadline.com/2026/12/jk-rowling-yet-to-meet-harry-potter-cast-1237245341/",
@@ -998,5 +991,12 @@
   "skip:https://stopgame.ru/newsdata/73918/electronic_arts_slivaetsya_s_arabskoy_savvy_games_group",
   "skip:https://www.igromania.ru/news/170754/electronic-arts-obedinyayut-s-savvy-games-group-obrazovalas-savvy-entertainment-vo-glave-s-ispolnitelnyim-direktorom-ea/",
   "https://www.playground.ru/witcher_4/news/cd_projekt_red_prodolzhit_razvivat_vedmachi_shkoly_v_the_witcher_4_nesmotrya_na_kritiku_sapkovskogo-1900328#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CD Projekt RED продолжит развивать ведьмачьи школы в The Witcher 4, несмотря на критику Сапковского"
+  "title:CD Projekt RED продолжит развивать ведьмачьи школы в The Witcher 4, несмотря на критику Сапковского",
+  "skip:https://stopgame.ru/newsdata/73924/dokev_ot_avtorov_crimson_desert_vyydet_v_2028_m_smotrite_geympleynyy_trailer",
+  "skip:https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
+  "skip:https://gamemag.ru/news/202582/pragmata-has-sold-over-3-million-units",
+  "skip:https://www.ign.com/articles/pragmata-sells-over-3-million-copies",
+  "skip:https://www.igromania.ru/news/170755/vedmak-4-dobavili-v-spiski-zhelaemogo-uzhe-bolee-2-millionov-raz/",
+  "https://gamemag.ru/news/202587/prodano-20-millionov-kopiy-detroit-become-human",
+  "title:Продажи Detroit: Become Human превысили 20 миллионов копий"
 ]

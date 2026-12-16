@@ -1,13 +1,4 @@
 [
-  "https://www.film.ru/news/osnovnoy-treyler-sleygraund",
-  "title:Основной трейлер Слэйграунд",
-  "skip:https://gamemag.ru/news/202480/ft-saudovskaya-araviya-gotovit-sliyanie-ea-i-savy-games",
-  "skip:https://stopgame.ru/newsdata/73827/onlayn_marathon_rezko_podskochil_s_relizom_globalnogo_obnovleniya_simbioz",
-  "skip:https://stopgame.ru/newsdata/73826/puteshestvie_vo_vremeni_i_metal_sonik_smotrite_trailer_sonika_4_v_kino",
-  "skip:https://www.igromania.ru/news/170572/sonik-4-v-kino-poluchil-trejler-s-puteshestviyami-v-proshloe-i-buduschee/",
-  "skip:https://stopgame.ru/newsdata/73824/v_steam_vyshlo_zolotoe_izdanie_dalnoboyschikov_3",
-  "skip:https://www.igromania.ru/news/170570/dalnobojschiki-3-v-zolotom-izdanii-domchalis-do-steam/",
-  "skip:https://www.igromania.ru/news/170565/sliyanie-electronic-arts-i-savvy-games-group-mogut-zavershit-v-blizhajshee-vremya/",
   "skip:https://gamemag.ru/news/202475/ohota-na-jukov-onlayn-marathon-podskochil-v-10-raz-posle-vyhoda-pve-rejima",
   "https://www.playground.ru/metro_4/news/vozvraschenie_v_tunneli_to_chto_bylo_nuzhno_serii_portal_kotaku_podelilsya_pervym_prevyu_metro_2039-1898006#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:\"Возвращение в туннели - то, что было нужно серии\": портал Kotaku поделился первым превью Metro 2039",
@@ -998,5 +989,14 @@
   "https://www.film.ru/news/data-tretego-sezona-raya",
   "title:Дата третьего сезона Рая",
   "https://www.film.ru/news/rolik-o-sozdanii-vervulfa",
-  "title:Ролик о создании Вервульфа"
+  "title:Ролик о создании Вервульфа",
+  "skip:https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+  "skip:https://www.playground.ru/gta_6/news/igrok_ustanovil_pervyj_rekord_spidrana_gta_6_ulozhivshis_menee_chem_v_24_chasa-1900364#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/halo_combat_evolved/news/k_sozdaniyu_novoj_halo_podklyuchilsya_odin_iz_klyuchevyh_avtorov_originalnoj_serii-1900362#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/world_of_warcraft/news/blizzard_anonsirovala_rezhim_hardcore_dlya_world_of_warcraft_forever_on_zapustitsya_4_fevralya-1900358#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+  "skip:https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
+  "skip:https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+  "https://www.playground.ru/tomb_raider_1996/news/avtory_tomb_raider_legacy_of_atlantis_pokazali_povsednevnyj_naryad_lary_kroft-1900365#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Авторы Tomb Raider Legacy of Atlantis показали повседневный наряд Лары Крофт"
 ]

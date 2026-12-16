@@ -1,12 +1,4 @@
 [
-  "https://www.playground.ru/stalker_2/news/270_mln_chasov_99_mln_butylok_vodki_razrabotchiki_s_t_a_l_k_e_r_2_opublikovali_statistiku_vyzhivaniya_v_zone_za_dva_goda-1896527#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:270 млн часов, 99 млн бутылок водки - разработчики S.T.A.L.K.E.R. 2 опубликовали статистику выживания в Зоне за два года",
-  "skip:https://www.igromania.ru/news/170454/psihologicheskij-horror-sanitarium-vernyotsya-v-obnovlyonnom-vide-15-dekabrya/",
-  "skip:https://www.igromania.ru/news/170452/vtoroe-dlc-dlya-reanimal-sozdatelej-little-nightmares-poluchilo-trevozhnyij-tizer-reliz-15-dekabrya/",
-  "skip:https://gamemag.ru/news/202423/oficialno-vtoroe-dlc-dlya-reanimal-vyydet-15-dekabrya",
-  "skip:https://stopgame.ru/newsdata/73752/sanitarium_enhanced_vyydet_15_dekabrya",
-  "https://stopgame.ru/newsdata/73751/razrabotka_dlc_dlya_resident_evil_requiem_prodvigaetsya_uverenno_zayavil_prodyuser",
-  "title:Разработка DLC для Resident Evil Requiem продвигается уверенно, заявил продюсер",
   "skip:https://www.kinonews.ru/news_144477/",
   "skip:https://www.film.ru/news/serial-sparta-ot-netflix",
   "skip:https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/",
@@ -998,5 +990,13 @@
   "skip:https://variety.com/2026/artisans/awards/artios-awards-film-nominees-2027-full-list-1236976818/",
   "skip:https://www.film.ru/news/treyler-bayopika-kostomarov-silnee-sudby",
   "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/",
-  "title:Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’"
+  "title:Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’",
+  "skip:https://www.playground.ru/gta_6/news/igrok_ustanovil_pervyj_rekord_spidrana_gta_6_ulozhivshis_menee_chem_v_24_chasa-1900364#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+  "skip:https://www.playground.ru/world_of_warcraft/news/blizzard_anonsirovala_rezhim_hardcore_dlya_world_of_warcraft_forever_on_zapustitsya_4_fevralya-1900358#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/marathon/news/bungie_anonsirovala_besplatnuyu_startovuyu_versiyu_marathon_ona_vyjdet_v_marte_vmeste_s_obnovleniem_evolved-1900357#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
+  "skip:https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+  "https://www.playground.ru/halo_combat_evolved/news/k_sozdaniyu_novoj_halo_podklyuchilsya_odin_iz_klyuchevyh_avtorov_originalnoj_serii-1900362#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:К созданию новой Halo подключился один из ключевых авторов оригинальной серии"
 ]

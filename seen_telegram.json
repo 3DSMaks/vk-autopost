@@ -1,7 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136165-stoilo-prognat-dzhejmsa-ganna-s-rukovodjaschej-dolzhnosti-kak-tut-zhe-rezhisser-betmena-mett-rivz-vozobnovil-sotrudnichestvo-so-studiej/",
-  "title:Стоило прогнать Джеймса Ганна с руководящей должности, как тут же режиссёр \"Бэтмена\" Мэтт Ривз возобновил сотрудничество со студией",
-  "skip:https://stopgame.ru/newsdata/73816/south_of_midnight_poluchit_serialnuyu_adaptaciyu",
   "skip:https://www.igromania.ru/news/170559/sony-podgonyaet-izdatelej-s-zayavkami-na-vyipusk-diskov-iz-za-otkaza-ot-fizicheskih-nositelej/",
   "skip:https://www.igromania.ru/news/170558/gta-6-lidiruet-po-chislu-nominatsij-v-long-liste-bafta-games-awards-premiya-govorit-ok-igram-s-ii/",
   "skip:https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
   "skip:https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/",
   "https://variety.com/2026/artisans/news/guillermo-del-toro-frankenstein-the-reborn-cut-january-1236976334/",
-  "title:Guillermo del Toro’s ‘Frankenstein: The Reborn Cut’ Set for Netflix Release in January (EXCLUSIVE)"
+  "title:Guillermo del Toro’s ‘Frankenstein: The Reborn Cut’ Set for Netflix Release in January (EXCLUSIVE)",
+  "skip:https://deadline.com/2026/12/charles-rivkin-mpa-contract-renewed-1237252025/",
+  "https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/",
+  "title:David Corenswet on Becoming ‘Mr. Irrelevant,’ Navigating DC Drama and Why ‘Man of Tomorrow’ Is Better Than ‘Superman’"
 ]

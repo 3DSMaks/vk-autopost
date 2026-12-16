@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170568/opisanie-injustice-3-poyavilos-v-seti-vsled-za-skrinshotami/",
-  "skip:https://stopgame.ru/newsdata/73819/pohozhe_v_seti_okazalis_screenshots_i_klyuchevoy_art_injustice_3",
-  "skip:https://www.ign.com/articles/injustice-3-screenshots-reportedly-leak-on-eve-of-the-game-awards-2026",
-  "skip:https://www.igromania.ru/news/170566/mezhdu-rezhissyorom-novogo-betmena-i-byivshim-glavoj-dc-studios-dzhejmsom-gannom-mog-byit-konflikt/",
-  "skip:https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
   "https://stopgame.ru/newsdata/73822/nikakih_perenosov_stranger_than_heaven_ushla_na_zoloto",
   "title:Никаких переносов — Stranger Than Heaven ушла на золото",
   "skip:https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/",
@@ -998,5 +993,10 @@
   "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/",
   "title:Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’",
   "https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279/",
-  "title:Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount"
+  "title:Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount",
+  "skip:https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+  "skip:https://www.playground.ru/marathon/news/bungie_anonsirovala_besplatnuyu_startovuyu_versiyu_marathon_ona_vyjdet_v_marte_vmeste_s_obnovleniem_evolved-1900357#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73927/prodazhi_detroit_become_human_dostigli_20_millionov_kopiy",
+  "https://www.playground.ru/od/news/hideo_kodzima_obeschaet_neobychnoe_sochetanie_horrora_i_komedii_v_od_igra_pereshla_v_novuyu_fazu_razrabotki-1900360#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Хидэо Кодзима обещает необычное сочетание хоррора и комедии в OD - игра перешла в новую фазу разработки"
 ]

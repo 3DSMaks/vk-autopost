@@ -1,8 +1,4 @@
 [
-  "title:Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-  "skip:https://gamemag.ru/news/202062/stranger-than-heaven-ot-avtorov-yakuza-aktivno-privlekaet-novuyu-auditoriyusega-dovolna",
-  "skip:https://www.igromania.ru/news/170536/ekshen-stranger-than-heaven-sozdatelej-yakuza-ushyol-na-zoloto-chtobyi-vyijti-15-yanvarya/",
-  "https://www.playground.ru/gta_6/news/grand_theft_auto_6_stala_igroj_goda_po_versii_gamespot-1897767#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Grand Theft Auto 6 стала игрой года по версии GameSpot",
   "skip:https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
   "skip:https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/persona_6/news/novyj_trejler_persona_6_zastavil_igrokov_vernutsya_k_prezhnim_utechkam_mnogie_detali_sovpadayut-1900150#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Новый трейлер Persona 6 заставил игроков вернуться к прежним утечкам - многие детали совпадают",
   "https://kg-portal.ru/comments/136298-kadry-iz-filma-dom-u-dorogi-2/",
-  "title:Боевик с Джейком Джилленхолом \"Дом у дороги 2\" быстро уйдёт в умопомрачительное безумие"
+  "title:Боевик с Джейком Джилленхолом \"Дом у дороги 2\" быстро уйдёт в умопомрачительное безумие",
+  "skip:https://deadline.com/2026/12/rotterdam-international-film-festival-2027-lineup-1237251906/",
+  "skip:https://variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246/",
+  "https://www.film.ru/news/treyler-finalnogo-sezona-mera-kingstauna",
+  "title:Трейлер финального сезона Мэра Кингстауна"
 ]

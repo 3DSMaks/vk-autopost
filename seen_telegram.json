@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
-  "skip:https://www.igromania.ru/news/170533/garri-potter-i-filosofskij-kamen-poluchil-finalnyij-trejler-s-pivzom-trollem-i-pushkom/",
-  "skip:https://gamemag.ru/news/202463/rojdestvo-v-hogvartse-finalnyy-treyler-seriala-garri-potter-i-filosofskiy-kamen",
   "skip:https://www.igromania.ru/news/170532/simulyator-skalolazaniya-cairn-vyijdet-na-xbox-series-vesnoj-2027-goda/",
   "https://gamemag.ru/news/202469/oficialno-gta-vi-dostupna-dlya-prohojdeniya-na-televizorah-samsung",
   "title:Официально: GTA VI стала доступна на телевизорах Samsung",
@@ -998,5 +995,8 @@
   "title:Состоялся релиз дополнения The Surge для Frostpunk 2",
   "https://gamemag.ru/news/202577/the-witcher-4-studio-says-using-a-list-actors-is-extremely-valuable",
   "video:2026-12-16:https://gamemag.ru/news/202577/the-witcher-4-studio-says-using-a-list-actors-is-extremely-valuable",
-  "title:Разработчики «Ведьмака 4» продолжат приглашать звёзд первой величины в свои игры"
+  "title:Разработчики «Ведьмака 4» продолжат приглашать звёзд первой величины в свои игры",
+  "skip:https://www.kinonews.ru/news_144693/",
+  "https://kg-portal.ru/comments/136286-ciklop-i-gambit-srazhajutsja-protiv-sema-uilsona-i-shanchi-v-otryvke-iz-krossovera-mstiteli-doktor-dum/",
+  "title:Циклоп и Гамбит сражаются против Сэма Уилсона и Шан-Чи в отрывке из кроссовера \"Мстители: Доктор Дум\""
 ]

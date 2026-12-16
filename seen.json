@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144560/",
-  "skip:https://www.kinonews.ru/news_144559/",
-  "skip:https://variety.com/2026/film/news/maggie-gyllenhaal-the-bride-flop-1236969509/",
-  "https://kg-portal.ru/comments/136143-semja-puskaetsja-v-avantjuru-radi-schastja-soni-v-trejlere-komedii-papiny-dochki-svadby-ne-budet/",
-  "title:Семья пускается в авантюру ради счастья Сони в трейлере комедии \"Папины дочки. Свадьбы не будет!\"",
-  "posted:2026-12-09T10:03:26+00:00",
   "skip:https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
   "skip:https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
   "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/",
@@ -998,5 +992,11 @@
   "title:Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
   "posted:2026-12-16T18:31:54+00:00",
   "https://www.film.ru/news/treyler-kazino-s-habenskim-i-troninoy",
-  "title:Трейлер Казино с Хабенским и Трониной"
+  "title:Трейлер Казино с Хабенским и Трониной",
+  "posted:2026-12-16T19:31:31+00:00",
+  "skip:https://variety.com/2026/film/global/dying-to-love-vanessa-paradis-north-america-berlinale-1236976899/",
+  "skip:https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/",
+  "skip:https://www.film.ru/articles/tvoe-serdce-budet-sfotografirovano-recenziya-na-melodramu-vremena-lyubvi",
+  "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/",
+  "title:Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144477/",
-  "skip:https://www.film.ru/news/serial-sparta-ot-netflix",
-  "skip:https://deadline.com/2026/12/trump-rename-san-bernardino-forest-john-wayne-1237241413/",
-  "skip:https://www.kinonews.ru/news_144473/",
-  "https://kg-portal.ru/comments/136103-chelovekpauk-zapredelami-vselennoj-anons-trejlera/",
   "title:Злая версия Майлза Моралеса правит своим миром в анонсе трейлера \"Человек-паук: За пределами вселенной\"",
   "skip:https://www.igromania.ru/news/170448/novyij-multfilm-chelovek-pauk-o-majlze-moralese-poluchil-pervyij-tizer/",
   "skip:https://stopgame.ru/newsdata/73749/exodus_poluchit_novyy_trailer_na_tga_2026_smotrite_svezhie_postery",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
   "skip:https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
   "https://www.playground.ru/halo_combat_evolved/news/k_sozdaniyu_novoj_halo_podklyuchilsya_odin_iz_klyuchevyh_avtorov_originalnoj_serii-1900362#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:К созданию новой Halo подключился один из ключевых авторов оригинальной серии"
+  "title:К созданию новой Halo подключился один из ключевых авторов оригинальной серии",
+  "skip:https://kg-portal.ru/comments/136304-1-janvarja-2027-goda-netflix-ozhivit-rezhisserskuju-versiju-frankenshtejna-gilermo-del-toro/",
+  "skip:https://www.film.ru/news/sebastian-sten-v-roli-zelenskogo",
+  "skip:https://www.kinonews.ru/news_144702/",
+  "https://kg-portal.ru/comments/136299-mstiteli-doktor-dum-i-djuna-chast-tretja-mogut-sobrat-11-mlrd-za-pervyj-uikend/",
+  "title:\"Мстители: Доктор Дум\" и \"Дюна: Часть третья\" могут собрать $ 1,1 млрд за первый уик-энд"
 ]

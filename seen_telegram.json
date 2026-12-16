@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73813/razrabotchiki_rayman_legends_retold_spryatali_v_igre_poslanie_protiv_ii",
-  "skip:https://stopgame.ru/newsdata/73806/amazon_predstavila_sorevnovatelnoe_realiti_shou_fallout_shelter_the_experiment",
-  "skip:https://gamemag.ru/news/202462/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game",
-  "https://www.igromania.ru/news/170534/novyij-trejler-marvel-rivals-posvyatili-drakule/",
   "title:Новый трейлер Marvel Rivals посвятили Дракуле — герой появится в игре 11 декабря",
   "skip:https://deadline.com/2026/12/harry-potter-tv-series-max-release-date-cast-1235323284/",
   "skip:https://www.kinonews.ru/news_144554/",
@@ -998,5 +994,9 @@
   "title:Циклоп и Гамбит сражаются против Сэма Уилсона и Шан-Чи в отрывке из кроссовера \"Мстители: Доктор Дум\"",
   "skip:https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
   "https://www.igromania.ru/news/170737/prodazhi-grand-theft-auto-6-menee-chem-za-mesyats-prevyisili-61-mln-kopij-analitiki/",
-  "title:Продажи Grand Theft Auto 6 менее чем за месяц превысили 61 млн копий — аналитики"
+  "title:Продажи Grand Theft Auto 6 менее чем за месяц превысили 61 млн копий — аналитики",
+  "skip:https://www.igromania.ru/news/170739/byivshemu-vitse-prezidentu-total-war-doveryat-prince-of-persia-geroev-mecha-i-magii-i-drugie-igryi-ubisoft/",
+  "skip:https://gamemag.ru/news/202580/neyroslop-bratev-russo-kritiki-i-zriteli-razgromili-film-mstiteli-doktor-dum",
+  "https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
+  "title:Тираж Pragmata перешагнул за 3 миллиона единиц"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/treyler-godzilla-i-kong-sverhnovaya",
-  "skip:https://www.film.ru/news/nekrolog-frenka-millera",
-  "skip:https://kg-portal.ru/comments/136156-godzilla-i-kong-sverhnovaja-tizertrejler/",
   "https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831/",
   "title:Alden Ehrenreich Joins Meryl Streep In ‘The Corrections’ At Netflix",
   "posted:2026-12-08T19:02:44+00:00",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696/",
   "skip:https://variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246/",
   "https://www.kinonews.ru/news_144699/",
-  "title:Marvel показала прощальную речь Патрика Стюарта со съемок \"Мстителей: Доктор Дум\""
+  "title:Marvel показала прощальную речь Патрика Стюарта со съемок \"Мстителей: Доктор Дум\"",
+  "posted:2026-12-16T11:02:41+00:00",
+  "https://www.film.ru/news/treyler-finalnogo-sezona-mera-kingstauna",
+  "title:Трейлер финального сезона Мэра Кингстауна"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202410/sony-playstation-5-refurbished-preorders",
-  "skip:https://stopgame.ru/newsdata/73740/sostoyalsya_reliz_dopolneniya_lazarus_dlya_cronos_the_new_dawn",
-  "https://www.playground.ru/fable_2026/news/avtory_fable_predstavili_region_oukfild_selskuyu_zhitnitsu_albiona_s_deshevym_zhilem_i_kriminalom-1896295#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Авторы Fable представили регион Оукфилд - сельскую \"житницу Альбиона\" с дешевым жильем и криминалом",
-  "skip:https://stopgame.ru/newsdata/73732/den_klensi_uhodit_s_posta_gendirektora_twitch",
   "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
   "title:While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 ",
   "skip:https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
@@ -998,5 +993,10 @@
   "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
   "title:Одиссея в шорт-листах Оскара-2027",
   "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
-  "title:‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Comic Book Epic"
+  "title:‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Comic Book Epic",
+  "skip:https://gamemag.ru/news/202576/until-dawn-2-is-30fps-on-ps5-and-ps5-pro",
+  "skip:https://gamemag.ru/news/202575/rok-opera-o-sotvorenii-mira-novyy-treyler-filma-narniya-plemyannik-charodeya",
+  "skip:https://www.igromania.ru/news/170717/kritik-nazval-mstiteli-doktor-dum-hudshim-filmom-kinovselennoj-marvel/",
+  "https://stopgame.ru/newsdata/73899/v_yanvare_iz_ps_plus_uberut_6_igr_vklyuchaya_resident_evil_village",
+  "title:В январе из PS Plus уберут 6 игр, включая Resident Evil Village"
 ]

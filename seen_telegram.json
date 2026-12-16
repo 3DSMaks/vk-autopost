@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136164-krik-8-obrel-novyh-rezhisserov-i-vernet-izabel-mej-v-roli-docheri-sidni-preskott/",
-  "skip:https://www.film.ru/news/rezhissery-dlya-krika-8",
-  "https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
-  "title:Старт нового фильма Джордана Пила",
   "https://kg-portal.ru/comments/136165-stoilo-prognat-dzhejmsa-ganna-s-rukovodjaschej-dolzhnosti-kak-tut-zhe-rezhisser-betmena-mett-rivz-vozobnovil-sotrudnichestvo-so-studiej/",
   "title:Стоило прогнать Джеймса Ганна с руководящей должности, как тут же режиссёр \"Бэтмена\" Мэтт Ривз возобновил сотрудничество со студией",
   "skip:https://stopgame.ru/newsdata/73816/south_of_midnight_poluchit_serialnuyu_adaptaciyu",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136299-mstiteli-doktor-dum-i-djuna-chast-tretja-mogut-sobrat-11-mlrd-za-pervyj-uikend/",
   "skip:https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/",
   "https://www.kinonews.ru/news_144658/",
-  "title:Кевин Файги объяснил, почему Роберт Дауни мл. стал идеальным Доктором Думом"
+  "title:Кевин Файги объяснил, почему Роберт Дауни мл. стал идеальным Доктором Думом",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
+  "skip:https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/",
+  "https://variety.com/2026/artisans/news/guillermo-del-toro-frankenstein-the-reborn-cut-january-1236976334/",
+  "title:Guillermo del Toro’s ‘Frankenstein: The Reborn Cut’ Set for Netflix Release in January (EXCLUSIVE)"
 ]

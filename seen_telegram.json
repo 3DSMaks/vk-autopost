@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/witcher/news/cd_projekt_red_sosredotochitsya_na_remejke_pervogo_vedmaka_posle_reliza_the_witcher_4_ispolzuya_ego_tehnologii-1897762#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CD Projekt RED сосредоточится на ремейке первого \"Ведьмака\" после релиза The Witcher 4, используя его технологии",
-  "https://stopgame.ru/newsdata/73809/helldivers_ii_apdeyt_s_napadeniem_avtomatonov_i_kollaboraciya_s_dyunoy",
-  "title:Helldivers II: апдейт с нападением автоматонов и коллаборация с «Дюной»",
   "skip:https://gamemag.ru/news/202474/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-rest",
   "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
   "title:Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
@@ -998,5 +994,9 @@
   "https://www.kinonews.ru/news_144699/",
   "title:Marvel показала прощальную речь Патрика Стюарта со съемок \"Мстителей: Доктор Дум\"",
   "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/",
-  "title:‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’"
+  "title:‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
+  "skip:https://www.igromania.ru/news/170746/sozdateli-vedmaka-4-rasskazali-o-korole-kovira-tankrede-tissene/",
+  "skip:https://www.igromania.ru/news/170745/grand-theft-auto-6-stala-liderom-po-chislu-nominatsij-na-eschyo-odnoj-igrovoj-premii/",
+  "https://www.playground.ru/persona_6/news/novyj_trejler_persona_6_zastavil_igrokov_vernutsya_k_prezhnim_utechkam_mnogie_detali_sovpadayut-1900150#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Новый трейлер Persona 6 заставил игроков вернуться к прежним утечкам - многие детали совпадают"
 ]

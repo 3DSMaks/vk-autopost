@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/prezentaciya-atmosfery-kino-v-moskve",
-  "https://variety.com/2026/film/news/annecy-winner-violinist-china-director-wula-1236968583/",
-  "title:Annecy Winner ‘The Violinist’ Heads to China as Director Ervin Han Readies ‘Wula’",
-  "posted:2026-12-08T11:32:27+00:00",
   "skip:https://deadline.com/2026/12/disney-plus-uk-rivals-preserved-bfi-1237244003/",
   "skip:https://variety.com/2026/film/global/inside-netflix-epic-empress-of-flames-women-battle-for-power-1236967586/",
   "https://variety.com/2026/film/global/scooter-crick-ellie-james-british-indie-feature-giants-1236968409/",
@@ -998,5 +994,9 @@
   "posted:2026-12-16T00:01:34+00:00",
   "skip:https://deadline.com/2026/12/doc-talk-podcast-live-ida-documentary-awards-1237251363/",
   "https://deadline.com/2026/12/fred-astaire-biopic-tom-holland-sony-production-delay-1237251403/",
-  "title:Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start"
+  "title:Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
+  "posted:2026-12-16T00:31:14+00:00",
+  "skip:https://www.film.ru/news/treyler-horrora-molodezh-s-nikol-kidman",
+  "https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/",
+  "title:‘Possible Love’: Read The Screenplay For Lee Chang-dong’s Drama That Turns The Camera On Class, Privilege And Human Desire"
 ]

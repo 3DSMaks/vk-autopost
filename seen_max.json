@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170449/populyarnaya-kartochnaya-igra-uzhas-arkhema-doberyotsya-do-pc-v-2027-godu/",
-  "skip:https://www.playground.ru/misc/news/dzheff_kili_poobeschal_pokazat_na_the_game_awards_2026_tehnologiyu_kotoraya_bukvalno_izmenit_buduschee-1896528#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-  "skip:https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
   "https://www.playground.ru/stalker_2/news/270_mln_chasov_99_mln_butylok_vodki_razrabotchiki_s_t_a_l_k_e_r_2_opublikovali_statistiku_vyzhivaniya_v_zone_za_dva_goda-1896527#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:270 млн часов, 99 млн бутылок водки - разработчики S.T.A.L.K.E.R. 2 опубликовали статистику выживания в Зоне за два года",
   "skip:https://www.igromania.ru/news/170454/psihologicheskij-horror-sanitarium-vernyotsya-v-obnovlyonnom-vide-15-dekabrya/",
@@ -998,5 +994,9 @@
   "title:CD Projekt RED продолжит развивать ведьмачьи школы в The Witcher 4, несмотря на критику Сапковского",
   "skip:https://kg-portal.ru/comments/136301-absoljutnoe-dno-franchajza-mstiteli-doktor-dum-poluchili-razgromnye-otzyvy-kritikov/",
   "https://www.film.ru/news/treyler-kazino-s-habenskim-i-troninoy",
-  "title:Трейлер Казино с Хабенским и Трониной"
+  "title:Трейлер Казино с Хабенским и Трониной",
+  "skip:https://variety.com/2026/artisans/awards/artios-awards-film-nominees-2027-full-list-1236976818/",
+  "skip:https://www.film.ru/news/treyler-bayopika-kostomarov-silnee-sudby",
+  "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/",
+  "title:Adam Scott To Voice Droid Ratchet In ‘Star Wars: Starfighter’"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136085-dzhej-dzhej-abrams-mozhet-snjat-film-pro-samoe-volshebnoe-mesto-v-gollivude/",
-  "skip:https://kg-portal.ru/comments/136096-do-vakandy-devid-dzhonsson-poznaet-drevnie-uzhasy-dzhunglej-vetnama/",
-  "https://www.kinonews.ru/news_144472/",
-  "title:Нарушитель атаковал Криса Хемсворта на красной ковровой дорожке",
   "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
   "title:Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
   "skip:https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/",
@@ -998,5 +994,9 @@
   "skip:https://www.film.ru/news/treyler-horrora-molodezh-s-nikol-kidman",
   "skip:https://kg-portal.ru/comments/136292-intrigujuschij-tizer-uzhastika-molodezh-ot-avtora-sobiratelja-dush/",
   "https://www.kinonews.ru/news_144658/",
-  "title:Кевин Файги объяснил, почему Роберт Дауни мл. стал идеальным Доктором Думом"
+  "title:Кевин Файги объяснил, почему Роберт Дауни мл. стал идеальным Доктором Думом",
+  "skip:https://www.igromania.ru/news/170745/grand-theft-auto-6-stala-liderom-po-chislu-nominatsij-na-eschyo-odnoj-igrovoj-premii/",
+  "skip:https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
+  "https://www.playground.ru/persona_6/news/novyj_trejler_persona_6_zastavil_igrokov_vernutsya_k_prezhnim_utechkam_mnogie_detali_sovpadayut-1900150#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Новый трейлер Persona 6 заставил игроков вернуться к прежним утечкам - многие детали совпадают"
 ]

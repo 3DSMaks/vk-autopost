@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/guild_wars_2/news/arenanet_dobavila_v_guild_wars_2_zal_monumentov_s_nagradami_dlya_guild_wars_3-1897720#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202465/barak-obama-zaymetsya-ekranizaciey-provalnoy-igry-south-of-midnight",
-  "skip:https://www.ign.com/articles/south-of-midnight-gets-tv-series-produced-by-barack-and-michelles-obama-higher-ground-studio",
   "skip:https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
   "skip:https://www.igromania.ru/news/170533/garri-potter-i-filosofskij-kamen-poluchil-finalnyij-trejler-s-pivzom-trollem-i-pushkom/",
   "skip:https://gamemag.ru/news/202463/rojdestvo-v-hogvartse-finalnyy-treyler-seriala-garri-potter-i-filosofskiy-kamen",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/misc/news/kritiki_razgromili_mstitelej_doktor_dum_vsego_42_balla_na_metacritic_i_gniloj_status_na_rotten_tomatoes-1899999#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170717/kritik-nazval-mstiteli-doktor-dum-hudshim-filmom-kinovselennoj-marvel/",
   "https://stopgame.ru/newsdata/73911/sostoyalsya_reliz_dopolneniya_the_surge_dlya_frostpunk_2",
-  "title:Состоялся релиз дополнения The Surge для Frostpunk 2"
+  "title:Состоялся релиз дополнения The Surge для Frostpunk 2",
+  "https://gamemag.ru/news/202577/the-witcher-4-studio-says-using-a-list-actors-is-extremely-valuable",
+  "video:2026-12-16:https://gamemag.ru/news/202577/the-witcher-4-studio-says-using-a-list-actors-is-extremely-valuable",
+  "title:Разработчики «Ведьмака 4» продолжат приглашать звёзд первой величины в свои игры"
 ]

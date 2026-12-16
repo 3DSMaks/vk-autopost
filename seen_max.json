@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202413/voyna-mirov-sibir-poluchila-syujetnyy-treyler-anonsirovano-testirovanie",
-  "https://www.igromania.ru/news/170437/rolevoj-ekshen-exodus-v-duhe-mass-effect-poluchil-posteryi-s-glavnyim-geroem-igra-vernyotsya-na-tga/",
-  "title:Ролевой боевик Exodus в духе Mass Effect получил постеры с главным героем — игра вернётся на TGA",
-  "skip:https://www.playground.ru/genshin_impact/news/patch_7_3_stanet_kulminatsiej_istorii_tejvata_pokazan_trejler_i_novye_promokody_dlya_genshin_impact-1896384#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170444/genshin-impact-poluchit-obnovlenie-73-mir-kotoryij-ona-tak-lyubit-16-dekabrya-vyishli-novyie-trejleryi/",
   "skip:https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
   "https://www.playground.ru/gran_turismo_7/news/gran_turismo_7_oboshla_gran_turismo_3_i_stala_samoj_prodavaemoj_igroj_v_serii-1896376#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://www.playground.ru/exodus/news/exodus_dobavili_v_spisok_zhelaemogo_bolee_milliona_raz_v_nagradu_razrabotchiki_vylozhili_rolik_o_kompanone_solt-1899995#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/v_steam_stali_dostupny_personalnye_itogi_goda_oni_pozvolyayut_uznat_igrovuyu_statistiku_za_2026_god_i_poluchit_znachok-1899994#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4",
-  "title:«Меня глубоко погрузили в процесс» — Леди Гага о своём участии в The Witcher 4"
+  "title:«Меня глубоко погрузили в процесс» — Леди Гага о своём участии в The Witcher 4",
+  "skip:https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838/",
+  "skip:https://www.kinonews.ru/news_144693/",
+  "https://kg-portal.ru/comments/136296-djuna-3-stala-samoj-dorogoj-chastju-trilogii-deni-vilnev-deneg-ne-zhaleet/",
+  "title:\"Дюна 3\" стала самой дорогой частью трилогии — Дени Вильнёв денег не жалел"
 ]

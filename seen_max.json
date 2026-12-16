@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170444/genshin-impact-poluchit-obnovlenie-73-mir-kotoryij-ona-tak-lyubit-16-dekabrya-vyishli-novyie-trejleryi/",
-  "skip:https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
-  "https://www.playground.ru/gran_turismo_7/news/gran_turismo_7_oboshla_gran_turismo_3_i_stala_samoj_prodavaemoj_igroj_v_serii-1896376#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Gran Turismo 7 обошла Gran Turismo 3 и стала самой продаваемой игрой в серии",
   "skip:https://deadline.com/2026/12/bo-bragason-joins-in-the-olympic-village-apple-1237240632/",
   "skip:https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838/",
   "skip:https://www.kinonews.ru/news_144693/",
   "https://kg-portal.ru/comments/136296-djuna-3-stala-samoj-dorogoj-chastju-trilogii-deni-vilnev-deneg-ne-zhaleet/",
-  "title:\"Дюна 3\" стала самой дорогой частью трилогии — Дени Вильнёв денег не жалел"
+  "title:\"Дюна 3\" стала самой дорогой частью трилогии — Дени Вильнёв денег не жалел",
+  "skip:https://www.film.ru/news/chto-govoryat-kritiki-pro-doktora-duma",
+  "https://kg-portal.ru/comments/136286-ciklop-i-gambit-srazhajutsja-protiv-sema-uilsona-i-shanchi-v-otryvke-iz-krossovera-mstiteli-doktor-dum/",
+  "title:Циклоп и Гамбит сражаются против Сэма Уилсона и Шан-Чи в отрывке из кроссовера \"Мстители: Доктор Дум\""
 ]

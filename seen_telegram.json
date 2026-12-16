@@ -1,10 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
-  "skip:https://stopgame.ru/newsdata/73797/draki_tyuning_i_drugoe_v_8_minutnom_geympleynom_trailere_ananta",
-  "https://www.igromania.ru/news/170522/v-warhammer-40000-space-marine-2-podpravili-balans-oruzhiya-v-pve-i-dorabotali-avangard/",
-  "title:В Warhammer 40,000: Space Marine 2 подправили баланс оружия в PvE и доработали «Авангард»",
-  "skip:https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
-  "https://www.kinonews.ru/news_144550/",
   "title:Дэвид Коренсвет ничего не знает о будущем Супермена",
   "https://variety.com/gallery/dune-3-world-press-tour-looks-zendaya-photos/",
   "title:‘Dune: 3’ World Press Tour: All the Wild Looks From Zendaya, Anya Taylor-Joy, Timothée Chalamet and More (PHOTOS)",
@@ -998,5 +992,11 @@
   "video:2026-12-16:https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
   "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным",
   "https://www.igromania.ru/news/170720/razrabotchiki-armored-core-prisoners-vigil-rasskazali-ob-aktsente-na-syuzhet-i-prodolzhitelnosti-igryi/",
-  "title:Разработчики Armored Core Prisonerʼs Vigil рассказали об акценте на сюжет и продолжительности игры"
+  "title:Разработчики Armored Core Prisonerʼs Vigil рассказали об акценте на сюжет и продолжительности игры",
+  "skip:https://www.film.ru/news/chto-govoryat-kritiki-pro-doktora-duma",
+  "skip:https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+  "skip:https://www.film.ru/news/treyler-horrora-molodezh-s-nikol-kidman",
+  "skip:https://kg-portal.ru/comments/136292-intrigujuschij-tizer-uzhastika-molodezh-ot-avtora-sobiratelja-dush/",
+  "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+  "title:‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview"
 ]

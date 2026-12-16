@@ -1,12 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
-  "skip:https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
-  "skip:https://www.film.ru/news/kris-kolambus-na-allee-slavy",
-  "https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519/",
-  "title:Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner & CEO",
-  "https://www.playground.ru/resident_evil_requiem/news/gejmdirektor_resident_evil_requiem_nameren_razvivat_seriyu_v_storonu_klassicheskogo_horrora-1896348#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Геймдиректор Resident Evil Requiem намерен развивать серию в сторону классического хоррора",
-  "skip:https://www.playground.ru/war_of_the_worlds_siberia/news/vojna_mirov_sibir_poluchit_publichnuyu_demoversiyu_v_steam_14_dekabrya-1896362#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202413/voyna-mirov-sibir-poluchila-syujetnyy-treyler-anonsirovano-testirovanie",
   "https://www.igromania.ru/news/170437/rolevoj-ekshen-exodus-v-duhe-mass-effect-poluchil-posteryi-s-glavnyim-geroem-igra-vernyotsya-na-tga/",
   "title:Ролевой боевик Exodus в духе Mass Effect получил постеры с главным героем — игра вернётся на TGA",
@@ -998,5 +990,13 @@
   "https://stopgame.ru/newsdata/73899/v_yanvare_iz_ps_plus_uberut_6_igr_vklyuchaya_resident_evil_village",
   "title:В январе из PS Plus уберут 6 игр, включая Resident Evil Village",
   "https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
-  "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным"
+  "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным",
+  "skip:https://www.igromania.ru/news/170727/exodus-poluchila-sinematik-o-razumnom-osminoge-solt-demo-igryi-skachali-bolee-650-tyisyach-raz/",
+  "skip:https://www.playground.ru/exodus/news/v_exodus_rasskazali_istoriyu_sputnitsy_sol-1900003#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/kritiki_razgromili_mstitelej_doktor_dum_vsego_42_balla_na_metacritic_i_gniloj_status_na_rotten_tomatoes-1899999#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+  "skip:https://www.playground.ru/exodus/news/exodus_dobavili_v_spisok_zhelaemogo_bolee_milliona_raz_v_nagradu_razrabotchiki_vylozhili_rolik_o_kompanone_solt-1899995#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/v_steam_stali_dostupny_personalnye_itogi_goda_oni_pozvolyayut_uznat_igrovuyu_statistiku_za_2026_god_i_poluchit_znachok-1899994#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4",
+  "title:«Меня глубоко погрузили в процесс» — Леди Гага о своём участии в The Witcher 4"
 ]

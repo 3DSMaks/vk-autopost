@@ -1,8 +1,4 @@
 [
-  "title:Дэвид Коренсвет ничего не знает о будущем Супермена",
-  "https://variety.com/gallery/dune-3-world-press-tour-looks-zendaya-photos/",
-  "title:‘Dune: 3’ World Press Tour: All the Wild Looks From Zendaya, Anya Taylor-Joy, Timothée Chalamet and More (PHOTOS)",
-  "skip:https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
   "skip:https://www.playground.ru/guild_wars_2/news/arenanet_dobavila_v_guild_wars_2_zal_monumentov_s_nagradami_dlya_guild_wars_3-1897720#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202465/barak-obama-zaymetsya-ekranizaciey-provalnoy-igry-south-of-midnight",
   "skip:https://www.ign.com/articles/south-of-midnight-gets-tv-series-produced-by-barack-and-michelles-obama-higher-ground-studio",
@@ -998,5 +994,9 @@
   "skip:https://www.film.ru/news/treyler-horrora-molodezh-s-nikol-kidman",
   "skip:https://kg-portal.ru/comments/136292-intrigujuschij-tizer-uzhastika-molodezh-ot-avtora-sobiratelja-dush/",
   "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-  "title:‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview"
+  "title:‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
+  "skip:https://www.playground.ru/misc/news/kritiki_razgromili_mstitelej_doktor_dum_vsego_42_balla_na_metacritic_i_gniloj_status_na_rotten_tomatoes-1899999#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170717/kritik-nazval-mstiteli-doktor-dum-hudshim-filmom-kinovselennoj-marvel/",
+  "https://stopgame.ru/newsdata/73911/sostoyalsya_reliz_dopolneniya_the_surge_dlya_frostpunk_2",
+  "title:Состоялся релиз дополнения The Surge для Frostpunk 2"
 ]

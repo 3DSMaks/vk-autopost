@@ -1,9 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136156-godzilla-i-kong-sverhnovaja-tizertrejler/",
-  "skip:https://www.film.ru/news/treyler-godzilla-i-kong-sverhnovaya",
-  "skip:https://www.film.ru/news/nekrolog-frenka-millera",
-  "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-record-1237244519/",
-  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer Sets All-Time Record For Animated Pic With 272M+ Views In First 24-Hours",
   "skip:https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
   "skip:https://stopgame.ru/newsdata/73808/patch_251_dlya_cyberpunk_2077_uluchshaet_podderzhku_modifikaciy_i_ne_tolko",
   "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170743/slovno-vyi-igraete-s-chitami-sozdateli-total-war-warhammer-40000-pokazali-gejmplej-za-eldar/",
   "skip:https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
   "https://www.igromania.ru/news/170744/vedmak-4-oboshyol-vse-ostalnyie-prezentatsii-the-game-awards-2026-po-prosmotram-vishlistam-i-upominaniyam-analitiki/",
-  "title:«Ведьмак 4» обошла все остальные презентации TGA 2026 по просмотрам, вишлистам и упоминаниям — аналитики"
+  "title:«Ведьмак 4» обошла все остальные презентации TGA 2026 по просмотрам, вишлистам и упоминаниям — аналитики",
+  "skip:https://deadline.com/2026/12/avengers-doomsday-what-the-critics-are-saying-marvel-1237251886/",
+  "skip:https://variety.com/2026/film/global/sebastien-vanicek-alien-movie-1236965690/",
+  "skip:https://kg-portal.ru/comments/136296-djuna-3-stala-samoj-dorogoj-chastju-trilogii-deni-vilnev-deneg-ne-zhaleet/",
+  "https://www.film.ru/news/zvezda-roberta-dauni-mladshego",
+  "title:Звезда Роберта Дауни-младшего"
 ]

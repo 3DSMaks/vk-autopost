@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202456/spider-man-beyond-the-spider-verse-trailer",
-  "skip:https://gamemag.ru/news/202467/yavlenie-kosmogodzilly-pervyy-tizer-filma-godzilla-i-kong-sverhnovaya",
-  "https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards",
-  "title:GTA VI лидирует по числу упоминаний в лонг-листе BAFTA Games Awards",
-  "skip:https://www.kinonews.ru/news_144557/",
   "skip:https://kg-portal.ru/comments/136164-krik-8-obrel-novyh-rezhisserov-i-vernet-izabel-mej-v-roli-docheri-sidni-preskott/",
   "skip:https://www.film.ru/news/rezhissery-dlya-krika-8",
   "https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
@@ -998,5 +993,10 @@
   "skip:https://www.film.ru/news/treyler-bayopika-kostomarov-silnee-sudby",
   "skip:https://www.kinonews.ru/news_144702/",
   "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-  "title:‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop"
+  "title:‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
+  "skip:https://www.kinonews.ru/news_144703/",
+  "skip:https://kg-portal.ru/comments/136299-mstiteli-doktor-dum-i-djuna-chast-tretja-mogut-sobrat-11-mlrd-za-pervyj-uikend/",
+  "skip:https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/",
+  "https://www.kinonews.ru/news_144658/",
+  "title:Кевин Файги объяснил, почему Роберт Дауни мл. стал идеальным Доктором Думом"
 ]

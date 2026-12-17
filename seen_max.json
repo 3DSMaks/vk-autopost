@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-  "skip:https://www.igromania.ru/news/170460/sozateli-animatsionnogo-seriala-po-motivam-zajchika-pokazali-testovuyu-tizer-stsenu-i-sketchi-geroev/",
-  "https://gamemag.ru/news/202431/fallout-isnt-as-much-of-an-rpg-as-it-used-to-be-after-bethesda-watered-down-the-mechanics-again-and",
   "title:Крис Авеллон раскритиковал Bethesda за чрезмерное упрощение RPG-механик Fallout",
   "skip:https://www.kinonews.ru/news_144480/",
   "skip:https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/gta_6/news/rockstar_vypustila_otkrovennuyu_pesnyu_iz_gta_vi_i_raskryla_kanonicheskij_vybor_dzhejsona-1900546#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170783/sozdatel-legendarnoj-myst-rend-miller-obyavil-ob-uhode-na-pensiyu/",
   "https://www.igromania.ru/news/170777/dlya-control-resonant-mogut-tizerit-dopolnitelnyij-kontent-s-namyokom-na-alan-wake/",
-  "title:Для Control Resonant﻿ могут тизерить дополнительный контент — с намёком на Alan Wake"
+  "title:Для Control Resonant﻿ могут тизерить дополнительный контент — с намёком на Alan Wake",
+  "skip:https://www.igromania.ru/news/170785/u-persona-4-revival-poyavilis-sistemnyie-trebovaniya-no-poka-ne-vse/",
+  "https://www.playground.ru/starfield/news/v_starfield_dobavili_polnotsennuyu_trassirovku_luchej_dazhe_rtx_5080_ne_spravlyaetsya_s_60_fps_v_1440p-1900570#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p"
 ]

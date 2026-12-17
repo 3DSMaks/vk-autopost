@@ -1,7 +1,4 @@
 [
-  "title:Гейм-директор Crusader Kings III признался, что использовал ИИ для написания текстов",
-  "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_poluchit_versiyu_dlya_mac_odnovremenno_s_polnym_relizom_11_dekabrya-1896784#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Path of Exile 2 получит версию для Mac одновременно с полным релизом 11 декабря",
   "skip:https://kg-portal.ru/comments/136114-postery-filma-dom-u-dorogi-2/",
   "https://kg-portal.ru/comments/136112-dzheffri-din-morgan-soglasilsja-usugubit-stradanija-denzela-vashingtona-v-novom-trillere/",
   "title:Джеффри Дин Морган согласился усугубить страдания Дензела Вашингтона в новом триллере",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170791/vyihod-gta-6-i-remejka-ocarina-of-time-privyol-k-rekordnyim-rashodam-na-videoigryi-v-ssha/",
   "skip:https://www.igromania.ru/news/170795/star-wars-knights-of-the-old-republic-remake-popala-v-spiski-zhelaemogo-milliona-igrokov/",
   "https://www.playground.ru/witcher_4/news/3d_skanirovanie_i_tronnyj_zal_kovira_cd_projekt_red_pokazala_protsess_sozdaniya_korolya_tankreda_dlya_the_witcher_4-1900691#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:3D-сканирование и тронный зал Ковира: CD Projekt RED показала процесс создания короля Танкреда для The Witcher 4"
+  "title:3D-сканирование и тронный зал Ковира: CD Projekt RED показала процесс создания короля Танкреда для The Witcher 4",
+  "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+  "https://kg-portal.ru/comments/136315-ponchiki-eto-sila-v-finalnom-trejlere-dzhumandzhi-velikij-pobeg/",
+  "title:Пончики — это сила в финальном трейлере \"Джуманджи: Великий побег\""
 ]

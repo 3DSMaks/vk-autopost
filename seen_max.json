@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144476/",
-  "skip:https://www.film.ru/news/gonorar-za-sikvel-zakulisya-realnosti",
-  "skip:https://kg-portal.ru/comments/136107-bratja-russo-uzhe-zanjaty-semkami-filma-mstiteli-sekretnye-vojny/",
-  "https://www.kinonews.ru/news_144478/",
-  "title:Сильвестр Сталлоне получит почетную премию \"Золотой глобус\"",
   "skip:https://www.igromania.ru/news/170453/perezapusk-mortal-kombat-pokaz-neskolkih-igr-po-zvyozdnyim-vojnam-na-tga-i-drugie-sluhi-insajderov/",
   "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
   "title:Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
@@ -998,5 +993,10 @@
   "skip:https://gamemag.ru/news/202589/bungie-anonsirovala-uslovno-besplatnuyu-versiyu-marathon",
   "skip:https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/infinity_ward_obyasnila_pochemu_v_call_of_duty_delayut_stavku_na_multipleer_a_ne_na_syuzhetnye_dlc-1900522#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Infinity Ward объяснила, почему в Call of Duty делают ставку на мультиплеер, а не на сюжетные DLC"
+  "title:Infinity Ward объяснила, почему в Call of Duty делают ставку на мультиплеер, а не на сюжетные DLC",
+  "skip:https://www.playground.ru/witcher_4/news/cd_projekt_red_prishlos_by_perepisat_syuzhet_the_witcher_4_v_sluchae_otkaza_ledi_gagi_ot_roli-1900540#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73934/pereizdanie_gungrave_gore_startuet_25_marta",
+  "skip:https://www.igromania.ru/news/170775/adrenalinovyij-boevik-gungrave-gore-blood-heat-vyijdet-25-marta-2027-goda/",
+  "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
+  "title:Mega Man: Dual Override Gets April 23, 2027 Release Date"
 ]

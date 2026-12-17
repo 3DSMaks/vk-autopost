@@ -1,9 +1,4 @@
 [
-  "title:Эмма Д'Арси в сай-фае с Зендеей",
-  "skip:https://www.playground.ru/the_cube/news/mundfish_pokazala_pyatyj_tizer_mmo_shutera_atomic_heart_the_cube-1896664#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202428/ocarina-of-time-has-reclaimed-the-best-reviewed-metacritic-game-of-all-time-over-gta-vi",
-  "https://gamemag.ru/news/202429/insider-gaming-wb-games-in-trouble-mk-may-be-rebooted-again",
-  "title:Mortal Kombat могут снова перезапустить на фоне слабых продаж Mortal Kombat 1 — инсайдер",
   "skip:https://www.kinonews.ru/news_144476/",
   "skip:https://www.film.ru/news/gonorar-za-sikvel-zakulisya-realnosti",
   "skip:https://kg-portal.ru/comments/136107-bratja-russo-uzhe-zanjaty-semkami-filma-mstiteli-sekretnye-vojny/",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
   "skip:https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
   "https://www.kinonews.ru/news_144716/",
-  "title:Джозеф Файнс присоединился к \"Острову сокровищ\" Ридли Скотта"
+  "title:Джозеф Файнс присоединился к \"Острову сокровищ\" Ридли Скотта",
+  "skip:https://www.igromania.ru/news/170776/razrabotchiki-vedmaka-4-zayavili-chto-u-nih-svoj-kanon-v-kotorom-razvivayutsya-vedmachi-shkolyi/",
+  "skip:https://gamemag.ru/news/202589/bungie-anonsirovala-uslovno-besplatnuyu-versiyu-marathon",
+  "skip:https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
+  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/infinity_ward_obyasnila_pochemu_v_call_of_duty_delayut_stavku_na_multipleer_a_ne_na_syuzhetnye_dlc-1900522#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Infinity Ward объяснила, почему в Call of Duty делают ставку на мультиплеер, а не на сюжетные DLC"
 ]

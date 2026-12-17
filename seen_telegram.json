@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/spaceballs-2-trailer-dune-3-star-wars-avatar-1236799582/",
-  "https://www.film.ru/news/samye-razyskivaemye-filmy-i-serialy-google",
-  "title:Самые разыскиваемые фильмы и сериалы Google",
   "skip:https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/",
   "skip:https://kg-portal.ru/comments/136174-kosmicheskie-jajca-novye-tizertrejler/",
   "https://www.film.ru/news/treyler-kriminala-s-charli-hannemom",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/zavershilis-semki-sikvela-gornichnoy",
   "title:Завершились съемки сиквела «Горничной»",
   "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
-  "title:Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’"
+  "title:Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+  "skip:https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+  "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
+  "title:‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update"
 ]

@@ -1,7 +1,4 @@
 [
-  "https://www.playground.ru/cyberpunk_2077/news/cyberpunk_2077_ispolnilos_shest_let_cd_projekt_red_poblagodarila_igrokov_i_opublikovala_prazdnichnyj_art-1898265#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Cyberpunk 2077 исполнилось шесть лет: CD Projekt RED поблагодарила игроков и опубликовала праздничный арт",
-  "skip:https://www.film.ru/news/pervye-otzyvy-na-vervulfa-roberta-eggersa",
   "skip:https://www.film.ru/news/leonardo-dikaprio-budet-rabotat-s-paramount",
   "https://variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720/",
   "title:Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘H",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
   "skip:https://www.kinonews.ru/news_144730/",
   "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
-  "title:‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’"
+  "title:‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
+  "skip:https://www.kinonews.ru/news_144731/",
+  "https://kg-portal.ru/comments/136324-gollivudskuju-ekranizaciju-ataku-titanov-snimet-rezhisser-mira-jurskogo-perioda-2-huan-antonio-bajona/",
+  "title:Голливудскую экранизацию \"Атаки титанов\" снимет режиссёр \"Мира Юрского периода 2\" Хуан Антонио Байона"
 ]

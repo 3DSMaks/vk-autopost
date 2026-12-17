@@ -1,12 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170561/v-steam-novyij-hit-prodazhi-pukey-goddess-shot-trick-o-pyanke-s-demonitsej-prevyisili-polmilliona/",
-  "https://www.ign.com/articles/cyberpunk-2077-no-more-expansions",
-  "title:CD Projekt Once Again Rules Out More Cyberpunk 2077 Expansions",
-  "skip:https://www.igromania.ru/news/170575/koshachij-fallout-a-wasteland-full-of-cats-vyishel-na-pc-i-prizyivaet-najti-spryatavshihsya-kotikov/",
-  "skip:https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
-  "skip:https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
-  "https://www.playground.ru/misc/news/sony_raskryla_dekabrskuyu_podborku_ps_plus_extra_i_premium_astro_bot_trilogiya_mass_effect_i_eschyo_sem_igr-1898046#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Sony раскрыла декабрьскую подборку PS Plus Extra и Premium - Astro Bot, трилогия Mass Effect и ещё семь игр",
   "skip:https://www.igromania.ru/news/170576/mass-effect-legendary-edition-i-the-alters-voshli-v-dekabrskuyu-podborku-dlya-vladeltsev-rasshirennyih-playstation-plus/",
   "skip:https://gamemag.ru/news/202477/netherrealms-next-game-leaked-key-art-screenshots-spoilers",
   "https://gamemag.ru/news/202479/witcher-4-ru-confirmed",
@@ -998,5 +990,13 @@
   "skip:https://www.playground.ru/mega_man_dual_override/news/obyavlena_data_vyhoda_mega_man_dual_override-1900378#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
   "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-  "title:What to Expect from GTA 6 in 2027"
+  "title:What to Expect from GTA 6 in 2027",
+  "skip:https://www.igromania.ru/news/170769/big-walk-stala-igroj-goda-po-versii-pc-gamer/",
+  "skip:https://www.igromania.ru/news/170767/halo-studios-lishilas-svoego-rukovoditelya-a-komanda-novoj-igryi-serii-zapoluchila-veterana-bungie/",
+  "skip:https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+  "skip:https://gamemag.ru/news/202589/bungie-anonsirovala-uslovno-besplatnuyu-versiyu-marathon",
+  "skip:https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
+  "skip:https://stopgame.ru/newsdata/73931/big_walk_pobedila_v_nominacii_igra_goda_ot_pc_gamer",
+  "https://www.igromania.ru/news/170774/zvezda-mstitelej-entoni-maki-zayavil-chto-poigral-v-gta-6-zadolgo-do-reliza/",
+  "title:Звезда «Мстителей» Энтони Маки заявил, что поиграл в GTA 6 задолго до релиза"
 ]

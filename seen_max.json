@@ -1,10 +1,4 @@
 [
-  "title:Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’",
-  "skip:https://kg-portal.ru/comments/136111-zhestokaja-noch-2-proigryvaet-po-sboram-lideru-prokata-i-dazhe-pervomu-filmu/",
-  "skip:https://www.film.ru/news/treyler-horrora-vizit-s-oliviey-kuk",
-  "https://www.kinonews.ru/news_144489/",
-  "title:Звезда \"Крика\" Кортни Кокс сыграет серийную убийцу Доротею Пуэнте",
-  "skip:https://www.playground.ru/misc/news/ed_bun_oproverg_sluhi_o_perezapuske_mortal_kombat_sleduyuschaya_chast_prodolzhit_istoriyu_mk1-1896780#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73767/yarkaya_rpg_pro_myshonka_i_krolchihu_kitaria_fables_2_uvidit_svet_22_aprelya_2027_go",
   "skip:https://www.playground.ru/kitaria_fables_2/news/stala_izvestna_data_vyhoda_rolevoj_igry_kitaria_fables_2-1896760#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202434/resident-evil-veronica-the-game-awards-2026",
@@ -998,5 +992,11 @@
   "skip:https://www.igromania.ru/news/170787/pereizdanie-voennoj-strategii-company-of-heroes-vyijdet-11-fevralya-2027-goda-v-steam/",
   "skip:https://www.playground.ru/company_of_heroes/news/company_of_heroes_vernyotsya_11_fevralya_definitive_edition_obnovit_grafiku_interfejs_i_iskusstvennyj_intellekt-1900582#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170788/horror-until-dawn-2-ushyol-na-zoloto-eksklyuziv-playstation-5-vyijdet-28-yanvarya/",
-  "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января"
+  "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января",
+  "skip:https://www.playground.ru/gta_6/news/dozhdites_ofitsialnoj_versii_nexus_mods_predupredila_igrokov_ob_opasnosti_neofitsialnoj_gta_6_dlya_pk-1900604#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/until_dawn_2/news/until_dawn_2_ushla_na_zoloto_horror_vyjdet_28_yanvarya_2027_goda-1900596#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202592/the-witcher-4-director-why-lady-gaga-perfect-fit-aurelia",
+  "skip:https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
+  "https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
+  "title:Авторы Persona 4 Revival поделились системными требованиями"
 ]

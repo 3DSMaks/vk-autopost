@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/tvin-piks-stanet-videoigroy",
-  "skip:https://www.film.ru/news/kritiki-neodnoznachno-ocenili-dyunu-3",
-  "https://www.kinonews.ru/news_144577/",
-  "title:Amazon не исключает создание сериала о Джеймсе Бонде для стриминга",
   "posted:2026-12-10T10:02:30+00:00",
   "skip:https://deadline.com/2026/12/berlin-teasers-13-first-titles-2027-edition-1237246463/",
   "skip:https://variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720/",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144731/",
   "skip:https://kg-portal.ru/comments/136324-gollivudskuju-ekranizaciju-ataku-titanov-snimet-rezhisser-mira-jurskogo-perioda-2-huan-antonio-bajona/",
   "https://www.film.ru/news/vyshel-treyler-sovremennoy-adaptacii-kurera",
-  "title:Вышел трейлер современной адаптации «Курьера»"
+  "title:Вышел трейлер современной адаптации «Курьера»",
+  "posted:2026-12-17T22:01:57+00:00",
+  "skip:https://kg-portal.ru/comments/136318-slabokassovyj-no-polzujuschijsja-bolshoj-zritelskoj-ljubovju-boevik-prizrachnyj-soldat-skoro-vyjdet-na-cifre/",
+  "https://kg-portal.ru/comments/136323-dobivashka-vybralas-v-realnyj-mir-bit-ljudej-na-kadrah-fantasticheskogo-ekshena-vyjti-iz-igry-egora-soldatenkova/",
+  "title:Добивашка выбралась в реальный мир бить людей на кадрах фантастического экшена \"Выйти из игры\" Егора Солдатенкова"
 ]

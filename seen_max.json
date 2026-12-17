@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73767/yarkaya_rpg_pro_myshonka_i_krolchihu_kitaria_fables_2_uvidit_svet_22_aprelya_2027_go",
-  "skip:https://www.playground.ru/kitaria_fables_2/news/stala_izvestna_data_vyhoda_rolevoj_igry_kitaria_fables_2-1896760#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://gamemag.ru/news/202434/resident-evil-veronica-the-game-awards-2026",
-  "title:Официально: Resident Evil Veronica покажут на The Game Awards 2026",
-  "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/",
   "title:Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’",
   "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
   "title:‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
@@ -998,5 +993,10 @@
   "skip:https://gamemag.ru/news/202592/the-witcher-4-director-why-lady-gaga-perfect-fit-aurelia",
   "skip:https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
   "https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
-  "title:Авторы Persona 4 Revival поделились системными требованиями"
+  "title:Авторы Persona 4 Revival поделились системными требованиями",
+  "skip:https://www.playground.ru/queens_domain/news/prodazhi_queens_domain_dostigli_500_tysyach_kopij-1900617#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170789/rolevoj-ekshen-queens-domain-dobralsya-do-500-tyisyach-prodannyih-kopij/",
+  "skip:https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
+  "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
+  "title:GTA 6 US Sales Performance Revealed, PS5 and Xbox Series X and S Boost Confirmed"
 ]

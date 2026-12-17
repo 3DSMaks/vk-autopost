@@ -1,7 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144573/",
-  "title:Леонардо ДиКаприо заключил глобальное соглашение с Paramount",
-  "skip:https://www.igromania.ru/news/170579/rezhim-gta-online-dlya-grand-theft-auto-6-vyijdet-ne-ranshe-leta-2027-goda-ili-pozzhe-sluh/",
   "skip:https://gamemag.ru/news/202487/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
   "https://www.playground.ru/ea_sports_ufc_6/news/dlya_ea_sports_ufc_6_vyjdet_dopolnenie_pride_fc-1898139#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Для EA Sports UFC 6 выйдет дополнение PRIDE FC",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202593/kojima-od-2027",
   "skip:https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
   "https://www.igromania.ru/news/170788/horror-until-dawn-2-ushyol-na-zoloto-eksklyuziv-playstation-5-vyijdet-28-yanvarya/",
-  "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января"
+  "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января",
+  "skip:https://www.film.ru/news/adam-skott-ozvuchil-droida-v-novyh-zvezdnyh-voynah",
+  "https://kg-portal.ru/comments/136311-kadry-iz-filma-izgonjajuschij-djavola/",
+  "title:Режиссёр \"Изгоняющего дьявола\" хочет, чтобы Скарлетт Йоханссон постоянно находилась в состоянии ужаса"
 ]

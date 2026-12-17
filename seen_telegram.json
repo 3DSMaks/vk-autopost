@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170576/mass-effect-legendary-edition-i-the-alters-voshli-v-dekabrskuyu-podborku-dlya-vladeltsev-rasshirennyih-playstation-plus/",
-  "skip:https://gamemag.ru/news/202477/netherrealms-next-game-leaked-key-art-screenshots-spoilers",
-  "https://gamemag.ru/news/202479/witcher-4-ru-confirmed",
-  "title:«Ведьмак 4» выйдет на русском языке",
-  "skip:https://www.playground.ru/gta_6/news/obladateli_playstation_vybrali_gta_6_luchshej_igroj_noyabrya_2026_goda-1898057#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170574/gta-6-ozhidaemo-stala-luchshej-igroj-noyabrya-po-versii-playstation-blog/",
   "https://www.playground.ru/mortal_kombat_2011/news/insajder_soobschil_o_razrabotke_remastera_mortal_kombat_9_i_o_myagkom_perezapuske_injustice-1898063#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Инсайдер сообщил о разработке ремастера Mortal Kombat 9 и о мягком перезапуске Injustice",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
   "skip:https://stopgame.ru/newsdata/73931/big_walk_pobedila_v_nominacii_igra_goda_ot_pc_gamer",
   "https://www.igromania.ru/news/170774/zvezda-mstitelej-entoni-maki-zayavil-chto-poigral-v-gta-6-zadolgo-do-reliza/",
-  "title:Звезда «Мстителей» Энтони Маки заявил, что поиграл в GTA 6 задолго до релиза"
+  "title:Звезда «Мстителей» Энтони Маки заявил, что поиграл в GTA 6 задолго до релиза",
+  "skip:https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
+  "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
+  "skip:https://kg-portal.ru/comments/136306-zvezda-seriala-razdelenie-ozvuchil-droida-v-filme-zvezdnye-vojny-starfajter-foto/",
+  "https://www.kinonews.ru/news_144717/",
+  "title:Автор \"Судзумэ закрывает двери\" представил новый полнометражный аниме"
 ]

@@ -1,10 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73835/vyshla_a_wasteland_full_of_cats_milaya_advenchura_po_motivam_fallout",
-  "title:Вышла A Wasteland Full of Cats — милая адвенчура по мотивам Fallout",
-  "https://www.playground.ru/gta_6/news/effekt_lyusii_populyarnost_gta_na_pornhub_za_god_vzletela_na_rekordnye_8631-1898114#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Эффект Люсии: популярность GTA на Pornhub за год взлетела на рекордные 8631%",
-  "skip:https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
-  "skip:https://www.igromania.ru/news/170578/atmosfernyij-vestern-call-of-juarez-gunslinger-besplatno-otdayut-v-steam/",
   "https://www.igromania.ru/news/170573/spyro-a-realm-beyond-mozhet-vyijti-4-aprelya-govorit-insajder/",
   "title:Spyro: A Realm Beyond может выйти 4 апреля, говорит инсайдер",
   "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
@@ -998,5 +992,11 @@
   "skip:https://stopgame.ru/newsdata/73933/exodus_poluchila_sinematik_ob_osminoge_kompanone",
   "https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
   "video:2026-12-17:https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
-  "title:Киану Ривз рассказал о Джонни Сильверхенде из антологии Night City Stories"
+  "title:Киану Ривз рассказал о Джонни Сильверхенде из антологии Night City Stories",
+  "skip:https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
+  "skip:https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
+  "skip:https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
+  "skip:https://www.film.ru/news/del-toro-vypustit-novuyu-versiyu-frankenshteyna",
+  "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
+  "title:Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond"
 ]

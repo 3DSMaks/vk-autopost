@@ -1,10 +1,4 @@
 [
-  "skip:https://www.playground.ru/elder_scrolls_3_morrowind/news/microsoft_dobavila_dostizheniya_v_morrowind_i_eschyo_dve_klassicheskie_igry_originalnoj_xbox-1898173#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170583/tencent-volyot-eschyo-bolshe-deneg-v-ubisoft-i-eyo-dochku-kuriruyuschuyu-far-cry-i-assassins-creed/",
-  "skip:https://www.igromania.ru/news/170581/kofe-ponchiki-i-syurrealizm-po-serialu-tvin-piks-devida-lincha-delayut-igru-twin-peaks-the-game/",
-  "skip:https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
-  "skip:https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
-  "skip:https://stopgame.ru/newsdata/73838/po_tvin_piksu_vypustyat_detektivnuyu_horror_advenchuru",
   "https://gamemag.ru/reviews/bremya-krasnyh-kvadratov-obzor-silent-hill-townfall",
   "title:Бремя красных квадратов: Обзор Silent Hill: Townfall",
   "skip:https://www.kinonews.ru/news_144569/",
@@ -998,5 +992,11 @@
   "skip:https://deadline.com/2026/12/tom-brady-narrate-escape-from-extinction-regenesis-doc-1237252986/",
   "skip:https://deadline.com/2026/12/sundance-sets-greg-kwedar-saturn-return-closing-night-film-1237252863/",
   "https://variety.com/2026/film/news/netflix-saturn-return-sundance-closing-night-film-1236977583/",
-  "title:Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot"
+  "title:Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot",
+  "skip:https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+  "skip:https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
+  "skip:https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
+  "skip:https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
+  "https://deadline.com/2026/12/carrie-coon-cast-the-corrections-netflix-1237252657/",
+  "title:Carrie Coon Joins ‘The Corrections’ Netflix Series"
 ]

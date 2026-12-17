@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/vybor-baraka-obamy-2026",
-  "skip:https://kg-portal.ru/comments/136140-novye-filmy-1420-dekabrja-2026-goda23-nazvanija-i-drugie-novinki-kino/",
-  "https://deadline.com/2026/12/the-wanted-man-trailer-apple-hugh-laurie-thandiwe-newton-1237245391/",
-  "title:Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series",
   "posted:2026-12-09T14:31:47+00:00",
   "skip:https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/",
   "skip:https://kg-portal.ru/comments/136172-sonik-v-kino-4-trejler/",
@@ -998,5 +994,9 @@
   "title:How ‘I Play Rocky’ Recreates Rocky’s Apartment and Iconic Jacket, and Peter Farrelly on Why the Ending Was His Biggest Challenge",
   "posted:2026-12-17T00:01:15+00:00",
   "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
-  "title:‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes"
+  "title:‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+  "posted:2026-12-17T05:02:17+00:00",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
+  "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+  "title:Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman"
 ]

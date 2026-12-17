@@ -1,6 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
-  "skip:https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
   "https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
   "video:2026-12-10:https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
   "title:ПК-геймеры могут столкнуться с резкими просадками в GTA VI даже на самых мощных компьютерах — разработчик",
@@ -998,5 +996,7 @@
   "skip:https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
   "skip:https://www.igromania.ru/news/170785/u-persona-4-revival-poyavilis-sistemnyie-trebovaniya-no-poka-ne-vse/",
   "https://www.playground.ru/starfield/news/v_starfield_dobavili_polnotsennuyu_trassirovku_luchej_dazhe_rtx_5080_ne_spravlyaetsya_s_60_fps_v_1440p-1900570#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p"
+  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p",
+  "https://deadline.com/2026/12/nocturne-renewed-season-2-apple-tv-1237252707/",
+  "title:‘Nocturne’ Renewed For Season 2 At Apple TV"
 ]

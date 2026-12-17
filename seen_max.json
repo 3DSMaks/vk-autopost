@@ -1,11 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-  "skip:https://www.igromania.ru/news/170458/atomic-heart-the-cube-poluchila-pyatyij-tizer-v-kotorom-zemlya-uhodit-iz-pod-nog/",
-  "skip:https://www.igromania.ru/news/170457/gejmdirektor-crusader-kings-3-ispolzoval-ii-dlya-napisaniya-somnitelnogo-teksta-v-silk-and-silver/",
-  "skip:https://www.ign.com/articles/the-game-awards-live-music-gta-6",
-  "https://gamemag.ru/news/202422/bungie-addresses-the-haters-as-it-tries-to-save-marathon-admits-the-public-is-correctly-so-dubious-a",
-  "title:Bungie не теряет надежды сделать Marathon популярной",
-  "https://www.film.ru/news/emma-darsi-v-say-fae-s-zendeey",
   "title:Эмма Д'Арси в сай-фае с Зендеей",
   "skip:https://www.playground.ru/the_cube/news/mundfish_pokazala_pyatyj_tizer_mmo_shutera_atomic_heart_the_cube-1896664#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202428/ocarina-of-time-has-reclaimed-the-best-reviewed-metacritic-game-of-all-time-over-gta-vi",
@@ -998,5 +991,12 @@
   "skip:https://www.igromania.ru/news/170767/halo-studios-lishilas-svoego-rukovoditelya-a-komanda-novoj-igryi-serii-zapoluchila-veterana-bungie/",
   "skip:https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
   "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
-  "title:Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes"
+  "title:Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+  "skip:https://www.kinonews.ru/news_144719/",
+  "skip:https://www.kinonews.ru/news_144717/",
+  "skip:https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
+  "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
+  "skip:https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+  "https://www.kinonews.ru/news_144716/",
+  "title:Джозеф Файнс присоединился к \"Острову сокровищ\" Ридли Скотта"
 ]

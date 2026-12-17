@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202475/ohota-na-jukov-onlayn-marathon-podskochil-v-10-raz-posle-vyhoda-pve-rejima",
-  "https://www.playground.ru/metro_4/news/vozvraschenie_v_tunneli_to_chto_bylo_nuzhno_serii_portal_kotaku_podelilsya_pervym_prevyu_metro_2039-1898006#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Возвращение в туннели - то, что было нужно серии\": портал Kotaku поделился первым превью Metro 2039",
-  "skip:https://www.playground.ru/pukey_goddes_shot_trick/news/igroki_v_vostorge_ot_pohmelnoj_ruletki_prodazhi_pukey_goddess_shot_trick_prevysili_1_million_kopij-1898037#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73821/drunken_goddess_reflux_pro_alkogolnuyu_russkuyu_ruletku_s_demonicey_kupili_500_000_raz_za_sutki",
   "skip:https://www.igromania.ru/news/170561/v-steam-novyij-hit-prodazhi-pukey-goddess-shot-trick-o-pyanke-s-demonitsej-prevyisili-polmilliona/",
   "https://www.ign.com/articles/cyberpunk-2077-no-more-expansions",
   "title:CD Projekt Once Again Rules Out More Cyberpunk 2077 Expansions",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
   "skip:https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
   "https://www.playground.ru/tomb_raider_1996/news/avtory_tomb_raider_legacy_of_atlantis_pokazali_povsednevnyj_naryad_lary_kroft-1900365#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Авторы Tomb Raider Legacy of Atlantis показали повседневный наряд Лары Крофт"
+  "title:Авторы Tomb Raider Legacy of Atlantis показали повседневный наряд Лары Крофт",
+  "skip:https://www.playground.ru/halo_combat_evolved/news/rukovoditel_halo_studios_pokinul_kompaniyu_na_fone_masshtabnoj_perestrojki_franshizy-1900381#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/mega_man_dual_override/news/obyavlena_data_vyhoda_mega_man_dual_override-1900378#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
+  "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
+  "title:What to Expect from GTA 6 in 2027"
 ]

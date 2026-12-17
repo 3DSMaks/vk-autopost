@@ -1,8 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136181-komedii-elki-14-byt-anonsirovana-novaja-chast-prazdnichnoj-franshizy/",
-  "title:Комедии \"Ёлки 14\" быть! Анонсирована новая часть праздничной франшизы",
-  "skip:https://kg-portal.ru/comments/136187-kritiki-sochli-djunu-3-slishkom-epichnym-filmom-po-ocenkam-trikvel-ustupaet-pervym-dvum-chastjam/",
-  "skip:https://www.film.ru/news/google-nazval-luchshie-filmy-2026-goda",
   "skip:https://www.film.ru/news/tvin-piks-stanet-videoigroy",
   "skip:https://www.film.ru/news/kritiki-neodnoznachno-ocenili-dyunu-3",
   "https://kg-portal.ru/comments/136185-scenarist-filma-nova-majkl-uoldron-sam-snimet-ego-dlja-marvel/",
@@ -998,5 +994,9 @@
   "skip:https://www.ign.com/articles/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first",
   "https://www.playground.ru/witcher_4/news/3d_skanirovanie_i_tronnyj_zal_kovira_cd_projekt_red_pokazala_protsess_sozdaniya_korolya_tankreda_dlya_the_witcher_4-1900691#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "video:2026-12-17:https://www.playground.ru/witcher_4/news/3d_skanirovanie_i_tronnyj_zal_kovira_cd_projekt_red_pokazala_protsess_sozdaniya_korolya_tankreda_dlya_the_witcher_4-1900691#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:3D-сканирование и тронный зал Ковира: CD Projekt RED показала процесс создания короля Танкреда для The Witcher 4"
+  "title:3D-сканирование и тронный зал Ковира: CD Projekt RED показала процесс создания короля Танкреда для The Witcher 4",
+  "skip:https://gamemag.ru/news/202597/stranger-than-heaven-prologue-demo-available-now-on-ps5-and-xbox-series",
+  "skip:https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven",
+  "https://gamemag.ru/news/202599/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record",
+  "title:Grand Theft Auto VI официально стала самой кассовой игрой поколения PlayStation 5 и Xbox Series X|S"
 ]

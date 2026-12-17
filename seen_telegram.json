@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/v_rockstar_ozhidali_chto_roman_dzhejsona_i_lyusii_v_gta_6_vyzovet_u_igrokov_skepticheskuyu_reaktsiyu_v_duhe_eto_ne_moya_gta-1898240#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/grand_theft_auto_6_uhodit_v_ogromnyj_otryv_v_gonke_za_zvanie_igry_goda_2026_nabrav_uzhe_67_nagrad-1898233#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/witcher_4/news/opyat_ne_ugodili_novoe_izobrazhenie_tsiri_iz_vedmaka_4_vyzvalo_ocherednuyu_volnu_kritiki-1898223#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170593/prodyuser-gta-6-rasskazal-o-nachale-razrabotki-rol-rdr-2-i-yumore/",
-  "skip:https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
   "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease",
   "skip:https://gamemag.ru/news/202594/clair-obscurs-paris-concert-sells-out-in-just-two-days",
   "https://www.playground.ru/metro_4/news/inzheneriya_postapokalipsisa_avtory_metro_2039_raskryli_detali_proektirovaniya_arsenala_i_sistemy_kastomizatsii-1900694#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Инженерия постапокалипсиса: авторы Metro 2039 раскрыли детали проектирования арсенала и системы кастомизации"
+  "title:Инженерия постапокалипсиса: авторы Metro 2039 раскрыли детали проектирования арсенала и системы кастомизации",
+  "skip:https://kg-portal.ru/comments/136319-triller-tajna-gornichnoj-s-sidni-suini-zakonchili-snimat-za-god-do-premery/",
+  "skip:https://deadline.com/2026/12/paradise-release-date-final-season-3-1237253384/",
+  "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+  "https://kg-portal.ru/comments/136315-ponchiki-eto-sila-v-finalnom-trejlere-dzhumandzhi-velikij-pobeg/",
+  "title:Пончики — это сила в финальном трейлере \"Джуманджи: Великий побег\""
 ]

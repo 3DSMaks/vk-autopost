@@ -1,9 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/",
-  "skip:https://kg-portal.ru/comments/136174-kosmicheskie-jajca-novye-tizertrejler/",
-  "https://www.film.ru/news/treyler-kriminala-s-charli-hannemom",
-  "title:Трейлер Криминала с Чарли Ханнэмом",
-  "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
   "title:Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
   "https://deadline.com/2026/12/bunker-script-read-the-screenplay-florian-zeller-1237245279/",
   "title:‘Bunker’: Read The Screenplay For Florian Zeller’s Marriage Drama Written For Penélope Cruz And Javier Bardem",
@@ -998,5 +993,10 @@
   "title:Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
   "skip:https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
   "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
-  "title:‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update"
+  "title:‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update",
+  "skip:https://kg-portal.ru/comments/136313-djuna-3-ranshe-mstitelej-doktor-dum-nachala-predvaritelnye-pokazy-i-uzhe-zarabotala-bolshe-djuny-2/",
+  "skip:https://www.film.ru/news/klarka-geybla-voskresili-s-pomoshchyu-ii",
+  "skip:https://www.kinonews.ru/news_144718/",
+  "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
+  "title:‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’"
 ]

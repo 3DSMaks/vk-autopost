@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/disney-game-leak-appears-to-confirm-trailers-for-the-simpsons-hit-run-kingdom-hearts-4-and-more-at-the-game-awards-2026",
-  "skip:https://www.playground.ru/gta_6/news/pensionery_frantsuzskogo_doma_prestarelyh_polyubili_gta_6_i_vlyubilis_v_dzhejsona-1898267#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
-  "skip:https://www.ign.com/articles/gta-6-82-year-old-player-retirement-home",
-  "skip:https://www.igromania.ru/news/170598/dzhensenu-huangu-umenshili-zarplatu-do-1-dollara-i-zapretili-poluchat-bonusyi-v-nvidia/",
   "https://www.playground.ru/phantom_blade_zero/news/v_ps_store_poyavilas_tryohchasovaya_probnaya_versiya_ekshena_phantom_blade_zero_s_perenosom_progressa-1898276#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В PS Store появилась трёхчасовая пробная версия экшена Phantom Blade Zero с переносом прогресса",
   "skip:https://www.film.ru/news/amazon-mozhet-snyat-serial-o-dzheymse-bonde",
@@ -998,5 +993,10 @@
   "title:Оператор «Левиафана» поработает с Робертом Эггерсом",
   "skip:https://kg-portal.ru/comments/136326-kadry-iz-filma-grejhaund-2/",
   "https://kg-portal.ru/comments/136320-mettju-makkonahi-na-dengi-netflix-gotov-stat-prezidentom-vljublennym-v-premerministra/",
-  "title:Мэттью Макконахи на деньги Netflix готов стать президентом, влюблённым в премьер-министра"
+  "title:Мэттью Макконахи на деньги Netflix готов стать президентом, влюблённым в премьер-министра",
+  "skip:https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
+  "skip:https://stopgame.ru/newsdata/73947/kompaniya_neon_snimet_polnometrazhnyy_film_po_outlast",
+  "https://gamemag.ru/news/202598/activision-oshiblas-call-of-duty-modern-warfare-4-ne-smogla-stat",
+  "video:2026-12-18:https://gamemag.ru/news/202598/activision-oshiblas-call-of-duty-modern-warfare-4-ne-smogla-stat",
+  "title:Activision просчиталась: The Legend of Zelda: Ocarina of Time обошла Call of Duty: Modern Warfare 4 по продажам в США"
 ]

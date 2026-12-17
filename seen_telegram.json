@@ -1,7 +1,4 @@
 [
-  "title:Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘H",
-  "skip:https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
-  "skip:https://www.playground.ru/marvel_rivals/news/kingdom_hearts_4_i_marvel_rivals_mogut_poluchit_novye_trejlery_na_the_game_awards_2026-1898268#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/disney-game-leak-appears-to-confirm-trailers-for-the-simpsons-hit-run-kingdom-hearts-4-and-more-at-the-game-awards-2026",
   "skip:https://www.playground.ru/gta_6/news/pensionery_frantsuzskogo_doma_prestarelyh_polyubili_gta_6_i_vlyubilis_v_dzhejsona-1898267#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
@@ -998,5 +995,8 @@
   "https://kg-portal.ru/comments/136324-gollivudskuju-ekranizaciju-ataku-titanov-snimet-rezhisser-mira-jurskogo-perioda-2-huan-antonio-bajona/",
   "title:Голливудскую экранизацию \"Атаки титанов\" снимет режиссёр \"Мира Юрского периода 2\" Хуан Антонио Байона",
   "https://www.film.ru/news/operator-leviafana-porabotaet-s-robertom-eggersom",
-  "title:Оператор «Левиафана» поработает с Робертом Эггерсом"
+  "title:Оператор «Левиафана» поработает с Робертом Эггерсом",
+  "skip:https://kg-portal.ru/comments/136326-kadry-iz-filma-grejhaund-2/",
+  "https://kg-portal.ru/comments/136320-mettju-makkonahi-na-dengi-netflix-gotov-stat-prezidentom-vljublennym-v-premerministra/",
+  "title:Мэттью Макконахи на деньги Netflix готов стать президентом, влюблённым в премьер-министра"
 ]

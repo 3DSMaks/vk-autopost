@@ -1,11 +1,4 @@
 [
-  "https://www.film.ru/news/samye-razyskivaemye-filmy-i-serialy-google",
-  "title:Самые разыскиваемые фильмы и сериалы Google",
-  "posted:2026-12-09T18:02:55+00:00",
-  "skip:https://www.kinonews.ru/news_144571/",
-  "https://www.kinonews.ru/news_144569/",
-  "title:Первые зрители назвали фильм \"Оборотень\" Роберта Эггерса отталкивающим",
-  "posted:2026-12-09T18:32:44+00:00",
   "skip:https://deadline.com/2026/12/fjord-script-read-the-screenplay-cristian-mungiu-1237240424/",
   "https://kg-portal.ru/comments/136174-kosmicheskie-jajca-novye-tizertrejler/",
   "title:Пробуждение Шворца: тизер-трейлер комедии \"Космические яйца: Новые\"",
@@ -998,5 +991,12 @@
   "posted:2026-12-17T10:31:39+00:00",
   "skip:https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
   "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
-  "title:Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’"
+  "title:Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
+  "posted:2026-12-17T12:02:07+00:00",
+  "skip:https://www.film.ru/news/klarka-geybla-voskresili-s-pomoshchyu-ii",
+  "skip:https://www.film.ru/news/del-toro-vypustit-novuyu-versiyu-frankenshteyna",
+  "skip:https://kg-portal.ru/comments/136313-djuna-3-ranshe-mstitelej-doktor-dum-nachala-predvaritelnye-pokazy-i-uzhe-zarabotala-bolshe-djuny-2/",
+  "skip:https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
+  "https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
+  "title:‘The Odyssey’ Leads London Critics’ Circle Film Award Nominations – Full List"
 ]

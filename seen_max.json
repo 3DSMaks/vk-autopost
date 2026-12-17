@@ -1,8 +1,4 @@
 [
-  "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-  "title:Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-  "skip:https://stopgame.ru/newsdata/73762/studiya_sozdatelya_pubg_brendana_grina_obyavila_o_bankrotstve",
-  "skip:https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
   "https://www.playground.ru/gta_6/news/gta_6_lishilas_pervogo_mesta_v_rejtinge_luchshih_igr_vseh_vremen_iz_za_odnoj_novoj_retsenzii_na_80_100-1896611#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA 6 лишилась первого места в рейтинге лучших игр всех времен из-за одной новой рецензии на 80/100",
   "https://gamemag.ru/news/202424/novyy-treyler-shutera-atomic-heart-the-cube-predstavyat-na-tga-2026",
@@ -998,5 +994,9 @@
   "title:\"Мстители: Доктор Дум\" и \"Дюна: Часть третья\" могут собрать $ 1,1 млрд за первый уик-энд",
   "skip:https://kg-portal.ru/comments/136306-zvezda-seriala-razdelenie-ozvuchil-droida-v-filme-zvezdnye-vojny-starfajter-foto/",
   "https://www.kinonews.ru/news_144699/",
-  "title:Marvel показала прощальную речь Патрика Стюарта со съемок \"Мстителей: Доктор Дум\""
+  "title:Marvel показала прощальную речь Патрика Стюарта со съемок \"Мстителей: Доктор Дум\"",
+  "skip:https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+  "skip:https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+  "https://stopgame.ru/newsdata/73927/prodazhi_detroit_become_human_dostigli_20_millionov_kopiy",
+  "title:Продажи Detroit: Become Human достигли 20 миллионов копий"
 ]

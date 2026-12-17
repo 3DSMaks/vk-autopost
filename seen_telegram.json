@@ -1,10 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
-  "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
-  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic",
-  "skip:https://gamemag.ru/news/202491/utekshie-skrinshoty-i-detali-otmenennogo-remeyka-star-wars-knights-of-the-old-republic",
-  "https://www.playground.ru/battlefield_3/news/tri_klassicheskie_chasti_battlefield_neozhidanno_poluchat_obnovleniya_na_pk-1898221#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Три классические части Battlefield неожиданно получат обновления на ПК",
   "skip:https://www.playground.ru/rob_run/news/rob_run_razdelila_odinochek_i_gruppy_v_eksperimentalnom_rezhime_politsiya_poluchila_novye_ogranicheniya-1898257#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73840/utechka_trailer_i_screenshots_remeyka_knights_of_the_old_republic",
@@ -998,5 +992,11 @@
   "skip:https://deadline.com/2026/12/paradise-release-date-final-season-3-1237253384/",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
   "https://kg-portal.ru/comments/136315-ponchiki-eto-sila-v-finalnom-trejlere-dzhumandzhi-velikij-pobeg/",
-  "title:Пончики — это сила в финальном трейлере \"Джуманджи: Великий побег\""
+  "title:Пончики — это сила в финальном трейлере \"Джуманджи: Великий побег\"",
+  "skip:https://stopgame.ru/newsdata/73948/u_the_game_awards_snova_rekord_205_millionov_prosmotrov",
+  "skip:https://www.igromania.ru/news/170796/the-game-awards-2026-privlekla-rekordnoe-chislo-zritelej-dzheff-kili-podelilsya-statistikoj/",
+  "skip:https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+  "skip:https://www.igromania.ru/news/170795/star-wars-knights-of-the-old-republic-remake-popala-v-spiski-zhelaemogo-milliona-igrokov/",
+  "https://gamemag.ru/news/202600/oficialno-prodaji-gothic-1-remake-prevysili-million-kopiy",
+  "title:Официально: Продажи Gothic 1 Remake превысили миллион копий"
 ]

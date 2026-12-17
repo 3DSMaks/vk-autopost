@@ -1,8 +1,4 @@
 [
-  "title:Крис Авеллон раскритиковал Bethesda за чрезмерное упрощение RPG-механик Fallout",
-  "skip:https://www.kinonews.ru/news_144480/",
-  "skip:https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561/",
-  "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/",
   "title:Denis Villeneuve Says He ‘Considered’ Moving the ‘Dune 3’ Release Date to Avoid Premiering on the Same Day as ‘Avengers: Doomsday’",
   "skip:https://kg-portal.ru/comments/136111-zhestokaja-noch-2-proigryvaet-po-sboram-lideru-prokata-i-dazhe-pervomu-filmu/",
   "skip:https://www.film.ru/news/treyler-horrora-vizit-s-oliviey-kuk",
@@ -998,5 +994,9 @@
   "title:Для Control Resonant﻿ могут тизерить дополнительный контент — с намёком на Alan Wake",
   "skip:https://www.igromania.ru/news/170785/u-persona-4-revival-poyavilis-sistemnyie-trebovaniya-no-poka-ne-vse/",
   "https://www.playground.ru/starfield/news/v_starfield_dobavili_polnotsennuyu_trassirovku_luchej_dazhe_rtx_5080_ne_spravlyaetsya_s_60_fps_v_1440p-1900570#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p"
+  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p",
+  "skip:https://www.igromania.ru/news/170787/pereizdanie-voennoj-strategii-company-of-heroes-vyijdet-11-fevralya-2027-goda-v-steam/",
+  "skip:https://www.playground.ru/company_of_heroes/news/company_of_heroes_vernyotsya_11_fevralya_definitive_edition_obnovit_grafiku_interfejs_i_iskusstvennyj_intellekt-1900582#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170788/horror-until-dawn-2-ushyol-na-zoloto-eksklyuziv-playstation-5-vyijdet-28-yanvarya/",
+  "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января"
 ]

@@ -1,9 +1,4 @@
 [
-  "https://www.igromania.ru/news/170573/spyro-a-realm-beyond-mozhet-vyijti-4-aprelya-govorit-insajder/",
-  "title:Spyro: A Realm Beyond может выйти 4 апреля, говорит инсайдер",
-  "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
-  "video:2026-12-10:https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
-  "title:‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
   "skip:https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
   "skip:https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
   "https://gamemag.ru/news/202060/grand-theft-auto-vi-drop-30-fps-high-end-pc-asset-decompression",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
   "skip:https://www.film.ru/news/del-toro-vypustit-novuyu-versiyu-frankenshteyna",
   "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
-  "title:Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond"
+  "title:Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
+  "skip:https://www.playground.ru/misc/news/gigabyte_tizerit_ultratonkij_igrovoj_noutbuk_aorus_master_na_intel_nova_lake-1900586#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
+  "skip:https://www.igromania.ru/news/170785/u-persona-4-revival-poyavilis-sistemnyie-trebovaniya-no-poka-ne-vse/",
+  "https://www.playground.ru/starfield/news/v_starfield_dobavili_polnotsennuyu_trassirovku_luchej_dazhe_rtx_5080_ne_spravlyaetsya_s_60_fps_v_1440p-1900570#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p"
 ]

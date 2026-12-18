@@ -1,7 +1,4 @@
 [
-  "video:2026-12-11:https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
-  "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG",
-  "skip:https://gamemag.ru/news/202527/liberti-praym-aktivirovan-tizer-tretego-sezona-seriala-fallout",
   "skip:https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
   "skip:https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
   "skip:https://www.ign.com/articles/injustice-3-finally-officially-revealed-with-debut-trailer-first-look-at-playable-characters-and-more",
@@ -998,5 +995,8 @@
   "title:GTA 6 победила во всех своих номинациях в голосовании игроков на PlayStation Blog — это «Игра года»",
   "skip:https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
   "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
-  "title:‘Dune 3’ Screenings Canceled In China After Costume Designer’s Dalai Lama Comments; Release Date In Limbo"
+  "title:‘Dune 3’ Screenings Canceled In China After Costume Designer’s Dalai Lama Comments; Release Date In Limbo",
+  "skip:https://variety.com/2026/film/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
+  "https://deadline.com/2026/12/james-gunn-update-man-of-tomorrow-trailer-release-1237254485/",
+  "title:James Gunn Shares Update On ‘Man Of Tomorrow’ Trailer Release"
 ]

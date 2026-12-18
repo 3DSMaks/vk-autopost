@@ -1,10 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/spider-man-beyond-spider-verse-trailer-miles-morales-1235942460/",
-  "skip:https://www.kinonews.ru/news_144516/",
-  "skip:https://kg-portal.ru/comments/136132-chelovekpauk-zapredelami-vselennoj-trejler/",
-  "skip:https://www.kinonews.ru/news_144512/",
-  "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-1237242402/",
-  "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer: Miles Morales Returns In Animated Threequel",
   "skip:https://www.igromania.ru/news/170485/veteran-halo-gotov-pomoch-methodical-games-v-sozdanii-novoj-igryi/",
   "skip:https://www.playground.ru/halo_combat_evolved/news/odin_iz_sozdatelej_halo_predlozhil_pomosch_novoj_studii_kotoraya_zajmyotsya_buduschim_serii-1897219#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
@@ -998,5 +992,11 @@
   "title:CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
   "skip:https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_mozhno_besplatno_poprobovat_do_21_dekabrya-1901068#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Call of Duty: Modern Warfare 4 можно бесплатно попробовать до 21 декабря"
+  "title:Call of Duty: Modern Warfare 4 можно бесплатно попробовать до 21 декабря",
+  "skip:https://www.playground.ru/misc/news/valve_zapretila_provodit_v_steam_storonnie_festivali_demoversij_vmesto_otmenyonnogo_next_fest-1901106#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+  "skip:https://www.playground.ru/vampire_survivors/news/sozdateli_vampire_survivors_vnezapno_vypustili_v_steam_besplatnuyu_prazdnichnuyu_igru_vampire_party-1901103#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+  "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
+  "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»"
 ]

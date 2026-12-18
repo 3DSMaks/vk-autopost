@@ -1,9 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144574/",
-  "title:DC Studios намерена отказаться от единой киновселенной",
-  "skip:https://www.film.ru/news/vozvrashchenie-miss-marvel",
-  "skip:https://www.film.ru/news/tizer-tretego-follauta",
-  "https://variety.com/lists/2027-oscars-predictions/",
   "title:Oscar Predictions: Critics Can’t Agree on Best Picture, but ‘The Odyssey’ Is Building the Season’s Broadest Coalition Ahead of Shortlist Voting Deadli",
   "https://deadline.com/2026/12/baywatch-stephen-amell-reveals-wife-cassandra-jean-role-1237247833/",
   "title:‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie",
@@ -998,5 +993,10 @@
   "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
   "title:‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
   "https://deadline.com/2026/12/amazon-jeremy-renner-movie-12-bullets-big-deal-london-1237254190/",
-  "title:Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ’12 Bullets’"
+  "title:Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ’12 Bullets’",
+  "skip:https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+  "skip:https://www.igromania.ru/news/170814/sozdateli-007-first-light-anonsirovali-sikvel-on-budet-razvivat-idei-originala/",
+  "skip:https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+  "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
+  "title:IO Interactive готовит сиквел 007 First Light"
 ]

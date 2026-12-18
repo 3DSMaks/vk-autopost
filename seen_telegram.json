@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/netflix-prodlil-serial-chernye-golubi",
-  "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
-  "title:‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
   "https://www.film.ru/news/vyshel-tizer-novogo-horrora-ot-avtora-skinamarinka",
   "title:Вышел тизер нового хоррора от автора «Скинамаринка»",
   "skip:https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/",
   "title:Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
   "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
-  "title:Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation"
+  "title:Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+  "skip:https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/",
+  "https://deadline.com/2026/12/aaron-taylor-johnson-learned-walk-all-fours-werwulf-1237253935/",
+  "title:Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks"
 ]

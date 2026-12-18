@@ -1,8 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136204-zriteli-zhdut-trejler-multfilma-chelovekpauk-za-predelami-vselennoj-ustanovil-novyj-rekord-po-prosmotram-za-sutki/",
-  "title:Зрители ждут! Трейлер мультфильма \"Человек-паук: За пределами вселенной\" установил новый рекорд по просмотрам за сутки",
-  "https://www.film.ru/news/treyler-vtorogo-rycarya-semi-korolevstv",
-  "title:Трейлер второго Рыцаря Семи Королевств",
   "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
   "title:Robert Pattinson Found Out About James Bond Casting “20 Minutes” Before It Was Announced: “Oh Ok, It’s Happening”",
   "https://deadline.com/2026/12/tenzing-script-luke-davies-read-the-screenplay-1237247006/",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/article_144700/",
   "skip:https://www.film.ru/news/doktor-dum-vyshel-na-ekrany",
   "https://www.film.ru/news/ekranizaciya-outlast",
-  "title:Экранизация Outlast"
+  "title:Экранизация Outlast",
+  "skip:https://www.playground.ru/gta_6/news/v_gta_6_nashli_sposob_navsegda_sohranit_tank_v_garazhe_igroki_mogut_registrirovat_dazhe_zapreschyonnyj_transport-1900937#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170804/outlast-vnov-pyitayutsya-ekranizirovat-so-stsenaristom-igr-i-prodyuserom-filma-resident-evil/",
+  "https://www.playground.ru/resident_evil_requiem/news/resident_evil_requiem_stala_glavnoj_igroj_grand_game_awards_2026_a_crimson_desert_poluchila_priznanie_igrokov-1900927#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Resident Evil Requiem стала главной игрой Grand Game Awards 2026, а Crimson Desert получила признание игроков"
 ]

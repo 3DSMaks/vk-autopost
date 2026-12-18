@@ -1,10 +1,4 @@
 [
-  "title:‘Tenzing’: Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest",
-  "skip:https://www.film.ru/news/treyler-kak-priruchit-drakona-2",
-  "skip:https://kg-portal.ru/comments/136196-vse-kak-v-multike-kejt-blanshett-vernulas-v-zhizn-glavnogo-geroja-v-trejlere-kak-priruchit-drakona-2/",
-  "https://www.film.ru/news/skorseze-dikaprio-i-polunochnaya-vendetta",
-  "title:Скорсезе, ДиКаприо и Полуночная вендетта",
-  "https://www.kinonews.ru/news_144596/",
   "title:Кинотеатры массово отказываются от показа фильма \"Дюна: Часть третья\"",
   "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/",
   "video:2026-12-11:https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/",
@@ -998,5 +992,11 @@
   "title:Resident Evil Requiem стала главной игрой Grand Game Awards 2026, а Crimson Desert получила признание игроков",
   "skip:https://www.kinonews.ru/news_144738/",
   "https://www.film.ru/news/pervye-reakcii-na-serial-garri-potter",
-  "title:Первые реакции на сериал Гарри Поттер"
+  "title:Первые реакции на сериал Гарри Поттер",
+  "skip:https://www.playground.ru/it_takes_another_two/news/v_it_takes_another_two_ne_budet_russkogo_yazyka_dazhe_v_vide_subtitrov-1900957#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170812/v-it-takes-another-two-ne-budet-perevoda-na-russkij-yazyik-no-budut-ukrainskij-cheshskij-i-polskij/",
+  "skip:https://gamemag.ru/news/202610/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+  "skip:https://gamemag.ru/news/202613/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
+  "https://www.playground.ru/misc/news/until_dawn_2_god_of_war_laufey_i_final_fantasy_7_revelation_sony_predstavila_linejku_igr_na_2027_god-1900951#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Until Dawn 2, God of War Laufey и Final Fantasy 7 Revelation: Sony представила линейку игр на 2027 год"
 ]

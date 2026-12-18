@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317/",
-  "skip:https://www.film.ru/news/itogi-goda-ot-kinokritikov-los-andzhelesa",
-  "skip:https://www.film.ru/movies/bezymyannyy-triller-s-denzelom-vashingtonom",
   "https://deadline.com/2026/12/california-on-location-awards-2026-winners-list-1237241140/",
   "title:‘Cliff Booth,’ ‘Fallout’ California On Location Awards 2026 Winners Revealed",
   "skip:https://www.igromania.ru/news/170476/razrabotchiki-fortnite-pokazali-trejler-rezhima-s-vidom-ot-pervogo-litsa/",
@@ -998,5 +995,8 @@
   "title:Создатели 007 First Light анонсировали сиквел — он будет развивать идеи оригинала",
   "skip:https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
   "https://www.film.ru/news/ekranizaciya-outlast",
-  "title:Экранизация Outlast"
+  "title:Экранизация Outlast",
+  "skip:https://deadline.com/2026/12/genevieve-bujold-dead-1237254512/",
+  "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+  "title:‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy"
 ]

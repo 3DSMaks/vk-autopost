@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170478/fanatyi-mortal-kombat-v-zameshatelstve-posle-novyih-vyiskazyivanij-tvorcheskogo-direktora-netherrealm/",
-  "https://gamemag.ru/news/202437/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle",
-  "title:Новая Halo от Activision и Methodical Games сохранит ключевые особенности классических частей серии",
   "skip:https://variety.com/2026/film/news/spider-man-beyond-spider-verse-trailer-miles-morales-1235942460/",
   "skip:https://www.kinonews.ru/news_144516/",
   "skip:https://kg-portal.ru/comments/136132-chelovekpauk-zapredelami-vselennoj-trejler/",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
   "skip:https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
   "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-  "title:CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'"
+  "title:CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+  "skip:https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_mozhno_besplatno_poprobovat_do_21_dekabrya-1901068#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Call of Duty: Modern Warfare 4 можно бесплатно попробовать до 21 декабря"
 ]

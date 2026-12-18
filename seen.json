@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/vozvrashchenie-miss-marvel",
-  "skip:https://www.film.ru/news/tizer-tretego-follauta",
-  "https://www.film.ru/news/sikvel-supermena-otpravlyayut-na-dosemki",
-  "title:Сиквел Супермена отправляют на досъемки",
   "posted:2026-12-11T08:31:28+00:00",
   "skip:https://www.film.ru/news/treyler-seriala-mesto-s-deyns-i-makgregorom",
   "https://www.film.ru/news/yura-borisov-na-kadre-bayopika-dennis",
@@ -998,5 +994,9 @@
   "title:‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes",
   "posted:2026-12-18T22:31:07+00:00",
   "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
-  "title:‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin"
+  "title:‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+  "posted:2026-12-18T23:04:45+00:00",
+  "skip:https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
+  "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
+  "title:Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”"
 ]

@@ -1,12 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
-  "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-  "title:Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-  "skip:https://www.kinonews.ru/news_144595/",
-  "skip:https://kg-portal.ru/comments/136206-studija-marvel-pokazala-paru-novyh-posterov-filma-mstiteli-doktor-dum/",
-  "https://kg-portal.ru/comments/136205-dzhejms-kemeron-poluchit-dostup-ko-vsem-franchajzam-skydance-i-budet-objazan-snjat-dva-polnometrazhnyh-blokbastera/",
-  "title:Джеймс Кэмерон получит доступ ко всем франчайзам Skydance и будет обязан снять два полнометражных блокбастера",
-  "skip:https://deadline.com/2026/12/avatar-future-james-cameron-skydance-1237246932/",
   "https://kg-portal.ru/comments/136204-zriteli-zhdut-trejler-multfilma-chelovekpauk-za-predelami-vselennoj-ustanovil-novyj-rekord-po-prosmotram-za-sutki/",
   "title:Зрители ждут! Трейлер мультфильма \"Человек-паук: За пределами вселенной\" установил новый рекорд по просмотрам за сутки",
   "https://www.film.ru/news/treyler-vtorogo-rycarya-semi-korolevstv",
@@ -998,5 +990,13 @@
   "skip:https://stopgame.ru/newsdata/73952/homm_olden_era_poluchila_poslednee_krupnoe_obnovlenie_v_2026_godu",
   "skip:https://www.igromania.ru/news/170793/heroes-of-might-and-magic-olden-era-poluchila-krupnoe-finalnoe-obnovlenie-2026-goda/",
   "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-  "title:GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice"
+  "title:GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+  "skip:https://www.kinonews.ru/news_144739/",
+  "skip:https://www.kinonews.ru/news_144737/",
+  "skip:https://www.kinonews.ru/news_144736/",
+  "skip:https://www.kinonews.ru/news_144735/",
+  "skip:https://www.kinonews.ru/article_144700/",
+  "skip:https://www.film.ru/news/doktor-dum-vyshel-na-ekrany",
+  "https://www.film.ru/news/ekranizaciya-outlast",
+  "title:Экранизация Outlast"
 ]

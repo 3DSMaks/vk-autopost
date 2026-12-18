@@ -1,13 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
-  "skip:https://gamemag.ru/news/202528/razrabotchiki-big-walk-i-mina-the-hollower-sabotirovali-ceremoniyu-tga-2026",
-  "https://www.igromania.ru/news/170645/prodazhi-gta-6-k-the-game-awards-2026-dostigli-60-millionov-kopij-analitiki/",
-  "title:Продажи GTA 6 к The Game Awards 2026 достигли 60 миллионов копий — аналитики",
-  "https://www.kinonews.ru/news_144606/",
-  "title:Сериал \"Секретный уровень\" вернется с эпизодами \"Halo\" и \"Warcraft\"",
-  "skip:https://www.kinonews.ru/news_144605/",
-  "skip:https://www.kinonews.ru/news_144604/",
-  "skip:https://www.kinonews.ru/news_144602/",
   "skip:https://www.kinonews.ru/news_144601/",
   "skip:https://www.kinonews.ru/news_144600/",
   "skip:https://www.film.ru/news/yura-borisov-na-kadre-bayopika-dennis",
@@ -998,5 +989,14 @@
   "https://www.kinonews.ru/news_144749/",
   "title:Эдди Мерфи сыграет в драматическом сериале Гая Ричи",
   "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
-  "title:‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin"
+  "title:‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+  "skip:https://www.playground.ru/misc/news/kinoteatr_pridumal_neobychnyj_sposob_pokazat_stsenu_posle_titrov_mstitelej_sudnyj_den-1901111#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/valve_zapretila_provodit_v_steam_storonnie_festivali_demoversij_vmesto_otmenyonnogo_next_fest-1901106#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+  "skip:https://www.playground.ru/vampire_survivors/news/sozdateli_vampire_survivors_vnezapno_vypustili_v_steam_besplatnuyu_prazdnichnuyu_igru_vampire_party-1901103#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+  "skip:https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+  "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+  "video:2026-12-19:https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+  "title:Ace Combat 8: Wings of Theve launches a free demo on Steam"
 ]

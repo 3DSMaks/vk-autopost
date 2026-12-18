@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170642/capcom-vozvraschaet-ace-attorney-novuyu-igru-anonsirovali-na-the-game-awards-2026/",
-  "skip:https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
-  "https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
   "video:2026-12-11:https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
   "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG",
   "skip:https://gamemag.ru/news/202527/liberti-praym-aktivirovan-tizer-tretego-sezona-seriala-fallout",
@@ -998,5 +995,8 @@
   "skip:https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
   "skip:https://gamemag.ru/news/202618/007-first-light-is-officially-getting-a-sequel",
   "https://www.igromania.ru/news/170813/gta-6-pobedila-vo-vseh-svoih-nominatsiyah-v-golosovanii-igrokov-na-playstation-blog-eto-igra-goda/",
-  "title:GTA 6 победила во всех своих номинациях в голосовании игроков на PlayStation Blog — это «Игра года»"
+  "title:GTA 6 победила во всех своих номинациях в голосовании игроков на PlayStation Blog — это «Игра года»",
+  "skip:https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+  "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
+  "title:‘Dune 3’ Screenings Canceled In China After Costume Designer’s Dalai Lama Comments; Release Date In Limbo"
 ]

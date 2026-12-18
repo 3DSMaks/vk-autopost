@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144601/",
-  "skip:https://www.kinonews.ru/news_144600/",
-  "skip:https://www.film.ru/news/yura-borisov-na-kadre-bayopika-dennis",
-  "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
   "title:‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
   "skip:https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
   "skip:https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
   "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
   "video:2026-12-19:https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-  "title:Ace Combat 8: Wings of Theve launches a free demo on Steam"
+  "title:Ace Combat 8: Wings of Theve launches a free demo on Steam",
+  "skip:https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+  "skip:https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
+  "https://www.film.ru/articles/recenziya-na-7-y-sezon-seriala-strayk-sektantskiy-triller-ot-dzhk-rouling",
+  "title:Рецензия на 7-й сезон сериала «Страйк» — сектантский триллер от Дж.К. Роулинг"
 ]

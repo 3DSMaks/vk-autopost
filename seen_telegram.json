@@ -1,14 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
-  "skip:https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
-  "skip:https://www.ign.com/articles/injustice-3-finally-officially-revealed-with-debut-trailer-first-look-at-playable-characters-and-more",
-  "skip:https://www.igromania.ru/news/170640/injustice-3-vyijdet-27-aprelya-2027-goda-betmen-betvumen-konstantin-i-drugie-geroi-v-pervom-trejlere/",
-  "skip:https://www.igromania.ru/news/170639/vtoroj-sezon-secret-level-s-warcraft-warhammer-i-halo-pokazali-na-tga-2026/",
-  "skip:https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
-  "skip:https://www.igromania.ru/news/170638/shuter-crossfire-veteranov-naughty-dog-poluchil-novyij-trejler-na-tga-reliz-v-2027-godu/",
-  "skip:https://www.igromania.ru/news/170637/resident-evil-veronica-vyijdet-osenyu-2027-goda-smotrim-novyij-trejler/",
-  "skip:https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
-  "skip:https://stopgame.ru/newsdata/73866/cdpr_predstavila_animacionnuyu_antologiyu_cyberpunk_night_city_stories",
   "https://www.igromania.ru/news/170641/remejk-star-wars-knights-of-the-old-republic-povtorno-predstavili-na-tga-epichnyim-trejlerom/",
   "title:Ремейк Star Wars: Knights of the Old Republic повторно представили на TGA эпичным трейлером",
   "skip:https://www.kinonews.ru/article_144579/",
@@ -998,5 +988,15 @@
   "title:‘Dune 3’ Screenings Canceled In China After Costume Designer’s Dalai Lama Comments; Release Date In Limbo",
   "skip:https://variety.com/2026/film/news/genevieve-bujold-dead-coma-dead-ringers-1236978982/",
   "https://deadline.com/2026/12/james-gunn-update-man-of-tomorrow-trailer-release-1237254485/",
-  "title:James Gunn Shares Update On ‘Man Of Tomorrow’ Trailer Release"
+  "title:James Gunn Shares Update On ‘Man Of Tomorrow’ Trailer Release",
+  "skip:https://www.playground.ru/007_first_light/news/io_interactive_ne_isklyuchaet_krossover_lary_kroft_i_dzhejmsa_bonda_poskolku_amazon_uchastvuet_v_obeih_franshizah-1901071#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+  "skip:https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
+  "skip:https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+  "skip:https://gamemag.ru/news/202619/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week",
+  "skip:https://www.igromania.ru/news/170816/filmu-po-the-legend-of-zelda-posvyatyat-nintendo-direct-na-sleduyuschej-nedele/",
+  "skip:https://stopgame.ru/newsdata/73956/geymery_opredelili_luchshie_igry_dlya_playstation_v_uhodyaschem_godu",
+  "skip:https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond",
+  "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
+  "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»"
 ]

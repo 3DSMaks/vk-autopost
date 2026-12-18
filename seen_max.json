@@ -1,11 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202439/vought-rising-first-trailer",
-  "skip:https://stopgame.ru/newsdata/73771/the_elder_scrolls_vi_poluchila_vostorzhennyy_otzyv_ot_smertelno_bolnogo_fanata",
-  "https://gamemag.ru/news/202442/rocksteady-new-arkham-game-targeting-2028-release-date",
-  "title:Инсайдер: Новая игра про Бэтмена от Rocksteady Studios может выйти в 2028 году",
-  "skip:https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/",
-  "https://deadline.com/2026/12/luke-grimes-marshals-very-daunting-without-kelsey-asbille-1237242105/",
-  "title:Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Thought It Handled Monica’s Death In “Really Beautiful Way”",
   "skip:https://www.playground.ru/gta_6/news/modder_vzlomal_kameru_v_zombi_arkade_iz_gta_6_i_progulyalsya_po_eyo_ulitsam_za_dzhejsona-1897101#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
   "https://gamemag.ru/news/202441/ed-boon-next-mortal-kombat-not-a-reboot",
@@ -998,5 +991,12 @@
   "title:Atomic Heart: The CUBE предложит огромные локации, три ветки развития персонажа и вылазки без ограничения времени",
   "skip:https://www.kinonews.ru/news_144739/",
   "https://www.kinonews.ru/news_144735/",
-  "title:Х.А. Байона экранизирует \"Атаку титанов\" для Warner Bros."
+  "title:Х.А. Байона экранизирует \"Атаку титанов\" для Warner Bros.",
+  "skip:https://www.playground.ru/gta_6/news/v_gta_6_nashli_sposob_navsegda_sohranit_tank_v_garazhe_igroki_mogut_registrirovat_dazhe_zapreschyonnyj_transport-1900937#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202610/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+  "skip:https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+  "skip:https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+  "skip:https://www.igromania.ru/news/170799/remejk-bioshock-dobavili-v-million-spiskov-zhelaemogo-za-nedelyu-s-anonsa/",
+  "https://www.playground.ru/misc/news/until_dawn_2_god_of_war_laufey_i_final_fantasy_7_revelation_sony_predstavila_linejku_igr_na_2027_god-1900951#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Until Dawn 2, God of War Laufey и Final Fantasy 7 Revelation: Sony представила линейку игр на 2027 год"
 ]

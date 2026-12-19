@@ -1,12 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170636/judas-sozdatelya-bioshock-vyijdet-v-2027-godu-novyij-trejler-pokazali-na-the-game-awards/",
-  "skip:https://www.igromania.ru/news/170635/novuyu-armored-core-prosoners-vigil-studii-from-software-pokazali-na-gta-2026-reliz-v-2027/",
-  "skip:https://www.igromania.ru/news/170634/cdpr-i-kianu-rivz-predstavili-night-city-stories-animatsionnuyu-antologiyu-v-mire-cyberpunk-2077/",
-  "skip:https://www.igromania.ru/news/170631/spyro-a-realm-beyond-poluchila-trejler-s-datoj-reliza-2-aprelya/",
-  "skip:https://www.igromania.ru/news/170630/back-4-blood-2-vyijdet-27-maya-2027-goda-pervyij-trejler-i-zapis-na-zakryitoe-testirovanie/",
-  "https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation",
-  "title:Системные требования и трейлер Final Fantasy VII Revelation",
-  "https://kg-portal.ru/comments/136166-stiv-rodzhers-prohodit-proverku-molotom-tora-v-otryvke-iz-kinokomiksa-mstiteli-doktor-dum/",
   "video:2026-12-11:https://kg-portal.ru/comments/136166-stiv-rodzhers-prohodit-proverku-molotom-tora-v-otryvke-iz-kinokomiksa-mstiteli-doktor-dum/",
   "title:Стив Роджерс проходит проверку молотом Тора в отрывке из кинокомикса \"Мстители: Доктор Дум\"",
   "skip:https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
@@ -998,5 +990,13 @@
   "title:Ремейк Star Wars: Knights of the Old Republic достиг миллиона вишлистов",
   "skip:https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
   "https://www.igromania.ru/news/170820/v-vyisokootsenyonnoj-call-of-duty-modern-warfare-4-prohodit-aktsiya-s-besplatnoj-igroj-do-21-dekabrya/",
-  "title:В высокооценённой Call of Duty: Modern Warfare 4 проходит акция с бесплатной игрой до 21 декабря"
+  "title:В высокооценённой Call of Duty: Modern Warfare 4 проходит акция с бесплатной игрой до 21 декабря",
+  "skip:https://www.kinonews.ru/news_144750/",
+  "skip:https://kg-portal.ru/comments/136337-poigraem-skydance-snimet-film-po-halo-i-serial-warcraft-ot-sozdatelej-follaut/",
+  "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
+  "skip:https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
+  "skip:https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+  "skip:https://www.film.ru/news/reyting-marvel-ot-variety",
+  "https://www.film.ru/news/kto-sygraet-v-remeyke-magii-sema-reymi",
+  "title:Кто сыграет в ремейке Магии Сэма Рэйми"
 ]

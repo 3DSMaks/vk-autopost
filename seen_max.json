@@ -1,11 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136137-dom-u-dorogi-2-tizer/",
-  "skip:https://kg-portal.ru/comments/136139-mstiteli-doktor-dum-tizer-ciklop/",
-  "https://deadline.com/2026/12/janet-mcteer-maggie-smith-costume-harry-potter-hbo-1237240556/",
-  "title:Janet McTeer Had Cloth From Maggie Smith’s Blouse Sewn Into Her Professor McGonagall Costume For ‘Harry Potter’ Series",
-  "skip:https://stopgame.ru/newsdata/73784/v_final_narodnogo_golosovaniya_na_tga_popali_pragmata_gta_vi_i_esche_tri_igry",
-  "skip:https://www.igromania.ru/news/170494/gta-6-resident-evil-pragmata-the-legend-of-zelda-finalistyi-v-nominatsii-golos-igrokov-na-tga-2026/",
-  "https://www.playground.ru/assassins_creed_4_black_flag/news/assassins_creed_black_flag_resynced_poluchit_obnovlenie_1_0_9_s_ispravleniyami_bystrogo_peremescheniya_i_fotorezhima-1897351#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Assassin's Creed Black Flag Resynced получит обновление 1.0.9 с исправлениями быстрого перемещения и фоторежима",
   "skip:https://stopgame.ru/newsdata/73786/tim_suini_prodolzhaet_podderzhivat_ispolzovanie_ii_v_razrabotke_igr",
   "skip:https://www.igromania.ru/news/170495/sleduyuschij-blizzcon-projdyot-tolko-v-2028-godu/",
@@ -998,5 +991,12 @@
   "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
   "title:Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
   "https://www.kinonews.ru/news_144750/",
-  "title:Skydance снимет фильм по игре \"Halo\" и сериал по вселенной \"Warcraft\""
+  "title:Skydance снимет фильм по игре \"Halo\" и сериал по вселенной \"Warcraft\"",
+  "skip:https://gamemag.ru/news/202623/oficialnno-skydance-zanimaetsya-novymi-ekranizaciyami-halo-i-warcraft",
+  "skip:https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+  "skip:https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya",
+  "skip:https://www.igromania.ru/news/170821/sozdavshaya-vampire-survivors-studiya-vyipustila-pati-igru-v-kotoroj-nado-kidatsya-kamnyami/",
+  "skip:https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+  "https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sekretnuyu_papku_kela_s_kompromatom_na_brajana-1901281#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Игроки GTA 6 нашли секретную папку Кэла с компроматом на Брайана"
 ]

@@ -1,10 +1,4 @@
 [
-  "posted:2026-12-11T09:01:23+00:00",
-  "skip:https://www.kinonews.ru/news_144600/",
-  "https://www.film.ru/articles/novye-filmy-kotorye-uzhe-mozhno-posmotret-onlayn-343",
-  "title:Новые фильмы, которые уже можно посмотреть онлайн",
-  "posted:2026-12-11T09:33:08+00:00",
-  "skip:https://www.kinonews.ru/article_144579/",
   "skip:https://www.kinonews.ru/news_144599/",
   "https://variety.com/2026/film/news/ramayana-part-one-jiohotstar-rental-premiere-extended-cut-1236972270/",
   "title:‘Ramayana,’ India’s $205 Million Blockbuster, to Launch JioHotstar’s Rental Service With Extended Cut",
@@ -998,5 +992,11 @@
   "posted:2026-12-18T23:31:08+00:00",
   "skip:https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
   "https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/",
-  "title:‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day"
+  "title:‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day",
+  "posted:2026-12-19T00:31:03+00:00",
+  "skip:https://www.film.ru/news/reyting-marvel-ot-variety",
+  "skip:https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/",
+  "skip:https://www.film.ru/news/otmena-pokazov-dyuny-v-kitae",
+  "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+  "title:Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”"
 ]

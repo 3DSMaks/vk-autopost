@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/lists/worst-movies-2026/",
-  "https://www.film.ru/news/rolik-o-sozdanii-narnii-grety-gervig",
-  "title:Ролик о создании Нарнии Греты Гервиг",
   "skip:https://www.kinonews.ru/news_144622/",
   "skip:https://www.kinonews.ru/article_144616/",
   "https://www.kinonews.ru/news_144619/",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
   "skip:https://www.film.ru/news/nekrolog-zhenevev-byuzho",
   "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-  "title:Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our M"
+  "title:Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our M",
+  "https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
+  "video:2026-12-20:https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
+  "title:Nintendo предложила новый способ сжатия игр для Switch 2 без потери качества"
 ]

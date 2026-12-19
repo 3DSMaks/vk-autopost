@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73775/hayp_trailer_ceremonii_the_game_awards_2026",
-  "skip:https://gamemag.ru/news/202443/geoff-keighleys-the-game-awards-2026-hype-trailer",
-  "https://www.igromania.ru/news/170479/podrobnosti-o-spyro-a-realm-beyond-raskryil-insajder/",
-  "title:Подробности о Spyro: A Realm Beyond раскрыл инсайдер",
-  "skip:https://stopgame.ru/newsdata/73778/power_rangers_battle_for_the_grid_snimayut_s_prodazhi_spustya_7_let",
   "skip:https://www.igromania.ru/news/170483/film-golodnyie-igryi-rassvet-zhatvyi-sobral-pochti-milliard-rublej-v-rossijskom-prokate/",
   "skip:https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
   "https://www.playground.ru/fallout/news/novyj_rolik_hd_remastera_pervogo_fallout_pokazal_pritselnye_vystrely_i_zhestokie_smerti-1897270#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://www.kinonews.ru/news_144747/",
   "skip:https://www.kinonews.ru/news_144738/",
   "https://www.film.ru/news/reyting-marvel-ot-variety",
-  "title:Рейтинг Marvel от Variety"
+  "title:Рейтинг Marvel от Variety",
+  "skip:https://www.playground.ru/misc/news/mstiteli_sudnyj_den_poluchili_hudshuyu_otsenku_zritelej_v_istorii_franshizy_film_zarabotal_b_po_cinemascore-1901177#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202621/vylazka-likvidatorov-predstavleno-25-minut-geympleya-atomic-heart-the-cube",
+  "skip:https://www.igromania.ru/news/170820/v-vyisokootsenyonnoj-call-of-duty-modern-warfare-4-prohodit-aktsiya-s-besplatnoj-igroj-do-21-dekabrya/",
+  "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
+  "title:Во вторник Nintendo проведёт эфир о фильме The Legend of Zelda"
 ]

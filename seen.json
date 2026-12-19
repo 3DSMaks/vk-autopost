@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144601/",
-  "skip:https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
-  "https://deadline.com/2026/12/baywatch-stephen-amell-reveals-wife-cassandra-jean-role-1237247833/",
-  "title:‘Baywatch’s Stephen Amell Reveals Wife Cassandra Jean’s Guest Role, Who “Has History” With Hobie",
-  "posted:2026-12-11T11:02:08+00:00",
   "https://deadline.com/2026/12/netflix-paolo-sorrentino-everybodys-right-tv-series-1237248040/",
   "title:Paolo Sorrentino Back In Business At Netflix With Series Adaptation Of ‘Everybody’s Right’",
   "posted:2026-12-11T11:31:40+00:00",
@@ -998,5 +993,10 @@
   "title:Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
   "posted:2026-12-19T03:31:16+00:00",
   "https://www.film.ru/news/remeyk-say-faya-skrytye-ot-roberta-pattinsona",
-  "title:Ремейк сай-фая Скрытые от Роберта Паттинсона"
+  "title:Ремейк сай-фая Скрытые от Роберта Паттинсона",
+  "posted:2026-12-19T08:01:28+00:00",
+  "skip:https://kg-portal.ru/comments/136337-poigraem-skydance-snimet-film-po-halo-i-serial-warcraft-ot-sozdatelej-follaut/",
+  "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
+  "https://www.film.ru/news/kto-sygraet-v-remeyke-magii-sema-reymi",
+  "title:Кто сыграет в ремейке Магии Сэма Рэйми"
 ]

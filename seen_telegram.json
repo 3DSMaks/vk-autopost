@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144622/",
-  "skip:https://www.kinonews.ru/article_144616/",
-  "https://www.kinonews.ru/news_144619/",
   "title:Джеймс Кэмерон может вернуться к \"Терминатору\" и отложить \"Аватар 4\"",
   "skip:https://www.igromania.ru/news/170650/hollow-knight-silksong-sea-of-sorrow-vyishlo-i-uzhe-raduet-fanatov-no-ne-vseh/",
   "skip:https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
@@ -998,5 +995,8 @@
   "title:Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our M",
   "https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
   "video:2026-12-20:https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
-  "title:Nintendo предложила новый способ сжатия игр для Switch 2 без потери качества"
+  "title:Nintendo предложила новый способ сжатия игр для Switch 2 без потери качества",
+  "skip:https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+  "https://www.playground.ru/bioshock/news/sozdatel_bioshock_oproverg_svoyo_uchastie_v_razrabotke_remejka_pervoj_chasti-1901388#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Создатель BioShock опроверг своё участие в разработке ремейка первой части"
 ]

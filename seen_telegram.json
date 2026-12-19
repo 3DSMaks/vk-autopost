@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202535/armored-core-prisoners-vigil-new-from-software-details",
-  "skip:https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
-  "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
-  "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года",
-  "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
   "title:Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
   "skip:https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
   "https://www.igromania.ru/news/170648/prodazhi-007-first-light-prevyisili-5-millionov-kopij/",
@@ -998,5 +993,10 @@
   "title:How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
   "skip:https://gamemag.ru/news/202625/next-onimusha-wont-take-20-years-capcom",
   "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-  "title:Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games"
+  "title:Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+  "skip:https://gamemag.ru/news/202633/epic-coo-who-said-ai-could-make-a-game-like-gta-doubles-down-in-2-000-word-post-my",
+  "https://www.playground.ru/star_wars_knights_of_the_old_republic_3/news/kris_avellon_raskryl_sudbu_karta_bastily_i_mehaniku_hk_47_v_otmenennoj_kotor_3-1901362#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "video:2026-12-20:https://www.playground.ru/star_wars_knights_of_the_old_republic_3/news/kris_avellon_raskryl_sudbu_karta_bastily_i_mehaniku_hk_47_v_otmenennoj_kotor_3-1901362#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Крис Авеллон раскрыл судьбу Карта, Бастилы и механику HK-47 в отмененной KotOR 3"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/hell_let_loose_vietnam/news/hell_let_loose_vietnam_poluchila_obnovlenie_2_0_s_kartoj_khe_sanh_i_silami_anzac-1897320#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/new_iron_man/news/stranitsa_ekshena_marvels_iron_man_poyavilas_v_steam_v_igre_budut_russkie_subtitry-1897312#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-  "skip:https://www.igromania.ru/news/170486/gta-6-ohvatila-pochti-polovinu-vsej-auditorii-ps5-i-xbox-series-zayavili-analitiki/",
-  "https://gamemag.ru/news/202448/grand-theft-auto-vi-sales-58-5-million-units-5-billion-revenue",
   "title:Продажи Grand Theft Auto VI приближаются к 60 миллионам копий, выручка превысила $5 миллиардов — аналитики",
   "skip:https://www.film.ru/news/treyler-doma-u-dorogi-2",
   "skip:https://kg-portal.ru/comments/136137-dom-u-dorogi-2-tizer/",
@@ -998,5 +993,10 @@
   "title:Bethesda немного рассказала о том, что ждёт Fallout 76﻿ в наступающем 2027 году и не только",
   "skip:https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
   "https://www.kinonews.ru/news_144752/",
-  "title:Съемки фильма \"Мстители: Секретные войны\" еще не начались"
+  "title:Съемки фильма \"Мстители: Секретные войны\" еще не начались",
+  "skip:https://www.kinonews.ru/news_144751/",
+  "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
+  "skip:https://www.film.ru/news/kto-sygraet-v-remeyke-magii-sema-reymi",
+  "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+  "title:Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’"
 ]

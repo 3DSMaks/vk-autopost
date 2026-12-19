@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170485/veteran-halo-gotov-pomoch-methodical-games-v-sozdanii-novoj-igryi/",
-  "skip:https://www.playground.ru/halo_combat_evolved/news/odin_iz_sozdatelej_halo_predlozhil_pomosch_novoj_studii_kotoraya_zajmyotsya_buduschim_serii-1897219#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
   "https://www.playground.ru/resident_evil_2/news/v_remejke_resident_evil_2_mogli_poyavitsya_fiksirovannaya_kamera_i_vozmozhnost_dobivat_zombi-1897225#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В ремейке Resident Evil 2 могли появиться фиксированная камера и возможность добивать зомби",
   "skip:https://www.kinonews.ru/news_144518/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/vampire_survivors/news/sozdateli_vampire_survivors_vnezapno_vypustili_v_steam_besplatnuyu_prazdnichnuyu_igru_vampire_party-1901103#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
   "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
-  "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»"
+  "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»",
+  "skip:https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
+  "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
+  "title:Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them"
 ]

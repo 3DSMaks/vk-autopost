@@ -1,11 +1,4 @@
 [
-  "https://www.playground.ru/resident_evil_2/news/v_remejke_resident_evil_2_mogli_poyavitsya_fiksirovannaya_kamera_i_vozmozhnost_dobivat_zombi-1897225#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В ремейке Resident Evil 2 могли появиться фиксированная камера и возможность добивать зомби",
-  "skip:https://www.kinonews.ru/news_144518/",
-  "skip:https://www.film.ru/news/osnovnoy-treyler-cheloveka-pauka-za-predelami-vselennoy",
-  "skip:https://variety.com/2026/film/global/elijah-wood-next-lord-of-the-rings-movie-gollum-psyche-1236967520/",
-  "https://www.kinonews.ru/news_144515/",
-  "title:Прогнозы стартовых сборов фильма \"Мстители: Судный день\" увеличены",
   "skip:https://stopgame.ru/newsdata/73775/hayp_trailer_ceremonii_the_game_awards_2026",
   "skip:https://gamemag.ru/news/202443/geoff-keighleys-the-game-awards-2026-hype-trailer",
   "https://www.igromania.ru/news/170479/podrobnosti-o-spyro-a-realm-beyond-raskryil-insajder/",
@@ -998,5 +991,12 @@
   "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»",
   "skip:https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
   "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
-  "title:Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them"
+  "title:Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+  "skip:https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
+  "skip:https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+  "skip:https://www.kinonews.ru/news_144748/",
+  "skip:https://www.kinonews.ru/news_144747/",
+  "skip:https://www.kinonews.ru/news_144738/",
+  "https://www.film.ru/news/reyting-marvel-ot-variety",
+  "title:Рейтинг Marvel от Variety"
 ]

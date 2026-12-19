@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170483/film-golodnyie-igryi-rassvet-zhatvyi-sobral-pochti-milliard-rublej-v-rossijskom-prokate/",
-  "skip:https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
-  "https://www.playground.ru/fallout/news/novyj_rolik_hd_remastera_pervogo_fallout_pokazal_pritselnye_vystrely_i_zhestokie_smerti-1897270#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Новый ролик HD-ремастера первого Fallout показал прицельные выстрелы и жестокие смерти",
   "skip:https://gamemag.ru/news/202445/spyro-a-realm-beyond-pre-orders-the-game-awards-2026",
   "https://www.playground.ru/crimson_desert/news/crimson_desert_razoshlas_tirazhom_bolee_7_millionov_kopij_po_vsemu_miru-1897292#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Crimson Desert разошлась тиражом более 7 миллионов копий по всему миру",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202621/vylazka-likvidatorov-predstavleno-25-minut-geympleya-atomic-heart-the-cube",
   "skip:https://www.igromania.ru/news/170820/v-vyisokootsenyonnoj-call-of-duty-modern-warfare-4-prohodit-aktsiya-s-besplatnoj-igroj-do-21-dekabrya/",
   "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
-  "title:Во вторник Nintendo проведёт эфир о фильме The Legend of Zelda"
+  "title:Во вторник Nintendo проведёт эфир о фильме The Legend of Zelda",
+  "skip:https://www.igromania.ru/news/170829/sozdatelej-007-first-light-i-sleduyuschej-igryi-o-bonde-sprosili-o-vozmozhnom-krossovere-s-tomb-raider/",
+  "skip:https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond",
+  "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+  "title:Ace Combat 8: Wings of Theve launches a free demo on Steam"
 ]

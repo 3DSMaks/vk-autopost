@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170646/vse-pobediteli-i-trejleryi-s-the-game-awards-2026/",
-  "skip:https://www.igromania.ru/news/170644/sleduyuschaya-the-game-awards-projdyot-9-dekabrya-2027-goda/",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-  "https://www.playground.ru/witcher_4/news/the_witcher_4_poluchit_sopostavimyj_s_gta_5_i_gta_6_tehnologicheskij_skachok-1898692#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Witcher 4 получит сопоставимый с GTA 5 и GTA 6 технологический скачок",
   "skip:https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room",
   "skip:https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
@@ -998,5 +994,9 @@
   "title:Рецензия на 7-й сезон сериала «Страйк» — сектантский триллер от Дж.К. Роулинг",
   "skip:https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
   "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
-  "title:Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”"
+  "title:Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”",
+  "skip:https://www.playground.ru/misc/news/sozdatel_dayz_din_holl_vypustil_simulyator_podvodnoj_lodki_torpedia_na_sobstvennoj_igrovoj_platforme_ahwoo-1901121#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+  "https://stopgame.ru/newsdata/73958/remeyk_star_wars_knights_of_the_old_republic_dostig_milliona_vishlistov",
+  "title:Ремейк Star Wars: Knights of the Old Republic достиг миллиона вишлистов"
 ]

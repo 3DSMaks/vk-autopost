@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/silver_pines/news/horror_metroidvaniya_silver_pines_prodalas_tirazhom_bolee_200_tysyach_kopij_za_dva_mesyatsa-1897474#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170505/tirazh-mrachnoj-silver-pines-v-duhe-tvin-piks-prevyisil-200-tyisyach-kopij/",
   "https://gamemag.ru/news/202458/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says",
   "title:Сложно, но возможно: Atlus может взяться за создание ремейков Persona и Persona 2",
   "skip:https://www.playground.ru/misc/news/sostoyalsya_ofitsialnyj_tsifrovoj_reliz_glinolikogo-1897514#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "https://www.playground.ru/witcher_4/news/the_witcher_4_budet_soderzhat_namyoki_na_sleduyuschie_igry_novoj_trilogii-1901355#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Witcher 4 будет содержать намёки на следующие игры новой трилогии",
   "https://gamemag.ru/news/202625/next-onimusha-wont-take-20-years-capcom",
-  "title:Создатели Onimusha: Way of the Sword надеются наладить регулярный выпуск новых частей серии"
+  "title:Создатели Onimusha: Way of the Sword надеются наладить регулярный выпуск новых частей серии",
+  "https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
+  "title:Nintendo предложила новый способ сжатия игр для Switch 2 без потери качества"
 ]

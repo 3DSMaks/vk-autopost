@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy",
-  "skip:https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
-  "skip:https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
   "skip:https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
   "skip:https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
   "skip:https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/nekrolog-marty-mesarosh",
   "title:Некролог Марты Месарош",
   "https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/",
-  "title:Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”"
+  "title:Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”",
+  "skip:https://kg-portal.ru/comments/136338-mnenie-naroda-huzhe-mstitelej-doktor-dum-tolko-kapitan-amerika-novyj-mir-ocenka-filma-na-urovne-zhenschinykoshki-i-zelenogo-fonarja/",
+  "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
+  "title:King Charles III Recalls Meeting The Spice Girls In New Netflix Film"
 ]

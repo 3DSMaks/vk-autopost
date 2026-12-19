@@ -1,7 +1,4 @@
 [
-  "title:‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
-  "skip:https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
-  "skip:https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
   "skip:https://www.igromania.ru/news/170646/vse-pobediteli-i-trejleryi-s-the-game-awards-2026/",
   "skip:https://www.igromania.ru/news/170644/sleduyuschaya-the-game-awards-projdyot-9-dekabrya-2027-goda/",
   "skip:https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
   "skip:https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
   "https://www.film.ru/articles/recenziya-na-7-y-sezon-seriala-strayk-sektantskiy-triller-ot-dzhk-rouling",
-  "title:Рецензия на 7-й сезон сериала «Страйк» — сектантский триллер от Дж.К. Роулинг"
+  "title:Рецензия на 7-й сезон сериала «Страйк» — сектантский триллер от Дж.К. Роулинг",
+  "skip:https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
+  "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+  "title:Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”"
 ]

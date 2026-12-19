@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-  "skip:https://www.igromania.ru/news/170654/vesti-s-polej-vedmaka-4-novyie-podrobnosti-igra-ledi-gagi-i-1-mln-vishlistov-menee-chem-za-sutki/",
-  "https://www.igromania.ru/news/170653/pokazali-rasshirennyij-gejmplej-until-dawn-2-so-zvyozdami-baldurs-gate-3-i-ochen-strannyie-dela/",
   "title:Показали расширенный геймплей Until Dawn 2 со звёздами Baldurʼs Gate 3 и «Очень странные дела»",
   "https://www.film.ru/news/rekordnyy-treyler-sonika-4",
   "title:Рекордный трейлер Соника 4",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/bioshock/news/sozdatel_bioshock_oproverg_svoyo_uchastie_v_razrabotke_remejka_pervoj_chasti-1901388#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Создатель BioShock опроверг своё участие в разработке ремейка первой части",
   "https://www.playground.ru/fallout_4/news/dlya_fallout_4_vyshel_mod_dobavlyayuschij_razrushaemost_bolee_900_obektov_igrovogo_mira-1901357#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Fallout 4 вышел мод, добавляющий разрушаемость более 900 объектов игрового мира"
+  "title:Для Fallout 4 вышел мод, добавляющий разрушаемость более 900 объектов игрового мира",
+  "skip:https://www.kinonews.ru/news_144753/",
+  "https://kg-portal.ru/comments/136355-postery-filma-rej-gann/",
+  "title:Главные подозреваемые фильма \"Рэй Ганн\": новинка, которая нравится зрителям больше \"Мстителей\" и \"Дюны\""
 ]

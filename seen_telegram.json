@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
-  "skip:https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
-  "skip:https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
-  "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
-  "title:Injustice 3 увидит свет 27 апреля 2027 года",
   "https://deadline.com/2026/12/percy-jackson-and-the-olympians-season-3-post-credit-scene-1237248568/",
   "title:‘Percy Jackson And The Olympians’ Season 3 Finale Mid-Credit Scene Teases Twist On ‘Battle Of The Labyrinth’",
   "skip:https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
@@ -998,5 +993,10 @@
   "title:Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”",
   "skip:https://kg-portal.ru/comments/136338-mnenie-naroda-huzhe-mstitelej-doktor-dum-tolko-kapitan-amerika-novyj-mir-ocenka-filma-na-urovne-zhenschinykoshki-i-zelenogo-fonarja/",
   "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
-  "title:King Charles III Recalls Meeting The Spice Girls In New Netflix Film"
+  "title:King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+  "skip:https://gamemag.ru/news/202623/oficialnno-skydance-zanimaetsya-novymi-ekranizaciyami-halo-i-warcraft",
+  "skip:https://www.igromania.ru/news/170824/sosedstvo-gta-6-s-fortnite-i-bolshoj-interes-k-god-of-war-laufey-analitiki-podvodyat-itogi-goda/",
+  "skip:https://www.igromania.ru/news/170819/po-vselennoj-world-of-warcraft-snimut-vyisokobyudzhetnyij-serial-a-po-halo-film/",
+  "https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sekretnuyu_papku_kela_s_kompromatom_na_brajana-1901281#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Игроки GTA 6 нашли секретную папку Кэла с компроматом на Брайана"
 ]

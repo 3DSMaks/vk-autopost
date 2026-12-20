@@ -1,7 +1,4 @@
 [
-  "https://www.playground.ru/armored_core_prisoner_s_vigil/news/fromsoftware_pozvolit_sobirat_v_armored_core_prisoners_vigil_sovershenno_bezumnyh_mehov-1898944#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:FromSoftware позволит собирать в Armored Core: Prisoner's Vigil совершенно безумных мехов",
-  "https://kg-portal.ru/comments/136241-nadezhda-mihalkova-snimet-novyj-film-anna-karenina-po-romanu-lva-tolstogo/",
   "title:Надежда Михалкова снимет новый фильм \"Анна Каренина\" по роману Льва Толстого",
   "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
   "title:Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
   "skip:https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
   "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
-  "title:Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’"
+  "title:Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
+  "skip:https://www.igromania.ru/news/170836/sozdatel-bioshock-ne-uchastvuet-v-razrabotke-remejka/",
+  "https://www.playground.ru/legend_of_zelda_ocarina_of_time/news/uzhe_ne_v_toj_lige_igroki_vysmeyali_activision_za_popytku_postavit_call_of_duty_vyshe_remejka_zelda-1901426#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:\"Уже не в той лиге\": игроки высмеяли Activision за попытку поставить Call of Duty выше ремейка Zelda"
 ]

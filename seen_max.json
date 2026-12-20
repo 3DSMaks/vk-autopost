@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-  "https://gamemag.ru/news/202469/oficialno-gta-vi-dostupna-dlya-prohojdeniya-na-televizorah-samsung",
-  "title:Официально: GTA VI стала доступна на телевизорах Samsung",
   "skip:https://www.film.ru/news/treyler-godzilla-i-kong-sverhnovaya",
   "skip:https://www.film.ru/news/nekrolog-frenka-millera",
   "skip:https://www.kinonews.ru/news_144548/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170838/razrabotchikom-indihita-megabonk-okazalsya-izvestnyij-yutuber/",
   "skip:https://www.igromania.ru/news/170831/film-mstiteli-doktor-dum-sobral-180-mln-dollarov-za-pervyie-sutki-prokata-v-severnoj-amerike/",
   "https://www.playground.ru/resident_evil_requiem/news/resident_evil_requiem_stala_samoj_vysokootsenyonnoj_igroj_2026_goda_v_playstation_store-1901522#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Resident Evil Requiem стала самой высокооценённой игрой 2026 года в PlayStation Store"
+  "title:Resident Evil Requiem стала самой высокооценённой игрой 2026 года в PlayStation Store",
+  "skip:https://www.playground.ru/misc/news/denni_bojl_sony_vzyala_pauzu_pered_tretej_chastyu_28_let_spustya_stsenarij_aleksa_garlanda_gotov-1901557#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+  "title:Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
 ]

@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/lords_of_the_fallen_2/news/predzakazy_lords_of_the_fallen_ii_v_pervye_dva_dnya_okazalis_vdvoe_vyshe_chem_u_pervoj_chasti-1898943#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Предзаказы Lords of the Fallen II в первые два дня оказались вдвое выше, чем у первой части",
-  "https://www.playground.ru/the_cube/news/atomic_heart_the_cube_poluchit_polnyj_nabor_tehnologij_nvidia_dlss_dlss_5_uzhe_ispolzovalas_v_novom_trejlere-1898924#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Atomic Heart: The CUBE получит полный набор технологий NVIDIA DLSS - DLSS 5 уже использовалась в новом трейлере",
   "https://www.playground.ru/armored_core_prisoner_s_vigil/news/fromsoftware_pozvolit_sobirat_v_armored_core_prisoners_vigil_sovershenno_bezumnyh_mehov-1898944#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:FromSoftware позволит собирать в Armored Core: Prisoner's Vigil совершенно безумных мехов",
   "https://kg-portal.ru/comments/136241-nadezhda-mihalkova-snimet-novyj-film-anna-karenina-po-romanu-lva-tolstogo/",
@@ -998,5 +994,9 @@
   "title:GTA 6 спустя три недели после релиза продолжает занимать 55% игрового времени своих игроков",
   "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
   "video:2026-12-20:https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
-  "title:Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan"
+  "title:Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
+  "skip:https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
+  "skip:https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
+  "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
+  "title:Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’"
 ]

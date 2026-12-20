@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/treyler-godzilla-i-kong-sverhnovaya",
-  "skip:https://www.film.ru/news/nekrolog-frenka-millera",
-  "skip:https://www.kinonews.ru/news_144548/",
-  "https://www.film.ru/news/finalnyy-treyler-garri-pottera",
   "title:Финальный трейлер Гарри Поттера",
   "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-record-1237244519/",
   "title:‘Spider-Man: Beyond The Spider-Verse’ Trailer Sets All-Time Record For Animated Pic With 272M+ Views In First 24 Hours",
@@ -998,5 +994,9 @@
   "title:Resident Evil Requiem стала самой высокооценённой игрой 2026 года в PlayStation Store",
   "skip:https://www.playground.ru/misc/news/denni_bojl_sony_vzyala_pauzu_pered_tretej_chastyu_28_let_spustya_stsenarij_aleksa_garlanda_gotov-1901557#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-  "title:Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
+  "title:Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+  "skip:https://www.playground.ru/graveyard_keeper/news/v_epic_games_store_startovala_razdacha_simulyatora_upravleniya_kladbischem_graveyard_keeper-1901561#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+  "https://www.igromania.ru/news/170839/veteran-halo-schitaet-chto-novyie-tvortsyi-serii-ne-zainteresovanyi-v-pomoschi/",
+  "title:Ветеран Halo считает, что новые творцы серии не заинтересованы в помощи"
 ]

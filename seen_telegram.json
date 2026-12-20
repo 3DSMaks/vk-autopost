@@ -1,10 +1,4 @@
 [
-  "title:Кевин Файги удивил звезду \"Мстителей\" Криса Эванса признанием о \"GTA 6\"",
-  "skip:https://www.igromania.ru/news/170655/sozdateli-atomic-heart-the-cube-priglashayut-na-plejtest-zapis-uzhe-otkryita-no-popadut-ne-vse/",
-  "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-  "title:The Witcher 4's narrative director says, 'The books are our Bible'",
-  "skip:https://gamemag.ru/news/202542/developers-confirm-the-witcher-4-trailer-was-made-in-game",
-  "skip:https://gamemag.ru/news/202544/new-devil-may-cry-game-capcom-leaker-hint",
   "skip:https://gamemag.ru/news/202540/upominanie-xbox-game-pass-v-treylere-remeyka-star-wars-knights-of-the-old-republic-okazalos-oshibkoy",
   "https://www.playground.ru/back_4_blood_2/news/razrabotchiki_back_4_blood_2_snova_otkazalis_ot_oflajn_rezhima_vyzvav_nedovolstvo_fanatov-1899065#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Разработчики Back 4 Blood 2 снова отказались от офлайн-режима, вызвав недовольство фанатов",
@@ -998,5 +992,11 @@
   "skip:https://www.playground.ru/misc/news/mstiteli_sudnyj_den_zarabotali_rekordnye_975_millionov_po_vsemu_miru_za_pervye_vyhodnye-1901580#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/denni_bojl_sony_vzyala_pauzu_pered_tretej_chastyu_28_let_spustya_stsenarij_aleksa_garlanda_gotov-1901557#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/gta_3/news/sozdatel_resident_evil_ubedil_capcom_izdat_gta_iii_v_yaponii_s_pomoschyu_vhs_kassety-1901533#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Создатель Resident Evil убедил Capcom издать GTA III в Японии с помощью VHS-кассеты"
+  "title:Создатель Resident Evil убедил Capcom издать GTA III в Японии с помощью VHS-кассеты",
+  "skip:https://www.film.ru/news/dyuna-3-startovala-huzhe-prognozov-analitikov",
+  "skip:https://www.film.ru/news/mstiteli-doktor-dum-zahvatili-mirovoy-prokat",
+  "skip:https://www.kinonews.ru/news_144768/",
+  "skip:https://www.kinonews.ru/news_144767/",
+  "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
+  "title:‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert"
 ]

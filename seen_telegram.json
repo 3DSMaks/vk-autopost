@@ -1,9 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144627/",
-  "title:Квентину Тарантино не хватает настоящих мужчин среди голливудских актеров",
-  "skip:https://deadline.com/2026/12/al-leong-dead-1237248926/",
-  "https://www.film.ru/news/hudshie-za-god-variety",
-  "title:Худшие за год Variety",
   "https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/",
   "title:James Cameron Denies ‘Bad Blood’ With Disney After Inking Skydance Deal and Says He’ll Continue the ‘Avatar’ Saga ‘When the Time is Right’",
   "https://www.film.ru/news/treyler-seriala-lilya",
@@ -998,5 +993,10 @@
   "https://www.kinonews.ru/news_144755/",
   "title:В седьмом сезоне \"Папиных дочек. Новых\" сразу две сестры Васнецовы станут мамами",
   "https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/",
-  "title:Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions"
+  "title:Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions",
+  "skip:https://www.playground.ru/megabonk/news/sozdatel_megabonk_razreshil_igrokam_piratit_svoyu_igru_esli_oni_ne_mogut_pozvolit_sebe_pokupku-1901467#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170838/razrabotchikom-indihita-megabonk-okazalsya-izvestnyij-yutuber/",
+  "skip:https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+  "https://www.igromania.ru/news/170839/veteran-halo-schitaet-chto-novyie-tvortsyi-serii-ne-zainteresovanyi-v-pomoschi/",
+  "title:Ветеран Halo считает, что новые творцы серии не заинтересованы в помощи"
 ]

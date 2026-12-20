@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170660/betmena-v-injustice-3-igraet-zvezda-assassins-creed-arkham-origins-i-franshizyi-o-sonike/",
-  "https://www.playground.ru/bioshock/news/remejk_bioshock_vossozdast_vostorg_takim_kakim_on_byl_zaduman_v_originale_ne_pozvolyali_tehnologii_teh_let-1898860#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ремейк BioShock воссоздаст Восторг таким, каким он был задуман - в оригинале не позволяли технологии тех лет",
   "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni",
   "title:Новый трейлер мультфильма Не одни",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
   "skip:https://gamemag.ru/news/202626/id-software-next-game-teases-still-more-to-do-with-doom",
   "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-  "title:Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
+  "title:Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+  "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+  "title:Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’"
 ]

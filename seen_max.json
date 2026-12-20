@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202463/rojdestvo-v-hogvartse-finalnyy-treyler-seriala-garri-potter-i-filosofskiy-kamen",
-  "skip:https://www.playground.ru/misc/news/hbo_vypustila_finalnyj_trejler_garri_pottera_pokazali_pivza_pushka_i_novye_stseny_v_hogvartse-1897672#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73804/owlcat_vypustila_poslednee_dopolnenie_dlya_warhammer_40_000_rogue_trader",
-  "skip:https://www.igromania.ru/news/170531/warhammer-40000-rogue-trader-poluchila-finalnoe-dopolnenie-processional-of-the-damned/",
   "skip:https://www.igromania.ru/news/170530/warhammer-40000-dawn-of-war-4-raspolozhilas-na-pervoj-strochke-svezhego-charta-steam/",
   "https://stopgame.ru/newsdata/73805/geympley_until_dawn_2_pokazhut_12_dekabrya",
   "title:Геймплей Until Dawn 2 покажут 12 декабря",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
   "title:Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
   "https://www.film.ru/news/mstiteli-doktor-dum-pobili-rekord-cheloveka-pauka",
-  "title:«Мстители: Доктор Дум» побили рекорд «Человека-паука»"
+  "title:«Мстители: Доктор Дум» побили рекорд «Человека-паука»",
+  "skip:https://www.igromania.ru/news/170836/sozdatel-bioshock-ne-uchastvuet-v-razrabotke-remejka/",
+  "skip:https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+  "https://www.playground.ru/halo_combat_evolved/news/prodazhi_serii_halo_perevalili_za_90_mln_kopij_franshiza_zarabotala_bolee_7_mlrd-1901496#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Продажи серии Halo перевалили за 90 млн копий - франшиза заработала более $7 млрд"
 ]

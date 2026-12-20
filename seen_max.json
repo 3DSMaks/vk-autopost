@@ -1,11 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170518/v-rayman-legends-retold-nashli-poslanie-protiv-iskusstvennogo-intellekta/",
-  "skip:https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-  "https://www.playground.ru/dark_souls_3/news/sluh_remejk_dark_souls_3_stanet_ispytatelnoj_ploschadkoj_dlya_novogo_dvizhka_fromsoftware-1897539#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Слух: ремейк Dark Souls 3 станет испытательной площадкой для нового движка FromSoftware",
-  "skip:https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/",
-  "skip:https://www.film.ru/news/ocherednoy-tizer-doktora-duma",
-  "skip:https://kg-portal.ru/comments/136144-sledujuschij-film-rezhissera-obsessii-smog-pozvolit-sebe-zvezdu-ochen-strannyh-del-i-mstitelej-doktor-dum/",
   "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-focker-in-law-1236968537/",
   "title:‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office for Third Straight Week",
   "https://www.igromania.ru/news/170525/dlya-gta-6-vyishlo-svezhee-obnovlenie-kotoroe-reshaet-problemyi-s-prodvizheniem-v-nekotoryih-missiyah/",
@@ -998,5 +991,12 @@
   "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
   "title:Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”",
   "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
-  "title:Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly”"
+  "title:Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly”",
+  "skip:https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+  "skip:https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+  "skip:https://gamemag.ru/news/202626/id-software-next-game-teases-still-more-to-do-with-doom",
+  "skip:https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+  "skip:https://www.igromania.ru/news/170830/capcom-nadeetsya-chto-posle-onimusha-way-of-the-sword-fanatam-ne-pridyotsya-zhdat-eschyo-20-let/",
+  "https://www.playground.ru/gta_6/news/take_two_nachala_napryamuyu_ugrozhat_sudebnymi_iskami_razrabotchikam_neofitsialnyh_pk_portov_gta_vi-1901351#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Take-Two начала напрямую угрожать судебными исками разработчикам неофициальных ПК-портов GTA VI"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144557/",
-  "https://www.film.ru/news/start-novogo-filma-dzhordana-pila",
-  "title:Старт нового фильма Джордана Пила",
-  "skip:https://stopgame.ru/newsdata/73816/south_of_midnight_poluchit_serialnuyu_adaptaciyu",
   "skip:https://www.igromania.ru/news/170558/gta-6-lidiruet-po-chislu-nominatsij-v-long-liste-bafta-games-awards-premiya-govorit-ok-igram-s-ii/",
   "skip:https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
   "skip:https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144767/",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/",
   "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
-  "title:‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert"
+  "title:‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
+  "skip:https://gamemag.ru/news/202638/the-witcher-4-teases-future-sequels-in-new-trilogy",
+  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+  "https://gamemag.ru/news/202636/resident-evil-requiem-stala-hitom-a-saros-provalilas-achivka-nazvala-samye-vostrebovannye-igry-v",
+  "title:Resident Evil Requiem — хит, Saros — провал: «Ачивка» назвала самые востребованные игры 2026 года в России"
 ]

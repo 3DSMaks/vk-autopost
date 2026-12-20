@@ -1,8 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136252-annasofija-robb-stanet-geroinej-zhenskogo-romana-v-romkome-na-striminge-netflix/",
-  "https://kg-portal.ru/comments/136251-ivan-jankovskij-sergej-bezrukov-i-drugie-na-pervyh-kadrah-istoricheskoj-skazki-alenkij-cvetochek/",
-  "title:Иван Янковский, Сергей Безруков и другие на первых кадрах исторической сказки \"Аленький цветочек\"",
-  "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
   "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
   "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
   "https://gamemag.ru/news/202539/ohota-na-vedm-nachinaetsya-witchfire-ot-sozdatelya-painkiller-vyhodit-v-fevrale",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/",
   "title:Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
   "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
-  "title:Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”"
+  "title:Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”",
+  "skip:https://www.igromania.ru/news/170841/graveyard-keeper-otdayut-besplatno-v-epic-games-store/",
+  "skip:https://www.playground.ru/graveyard_keeper/news/v_epic_games_store_startovala_razdacha_simulyatora_upravleniya_kladbischem_graveyard_keeper-1901561#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/gta_6/news/ispolnitelnitsa_roli_valentiny_hochet_snova_porabotat_s_rockstar_nad_dopolneniyami_k_gta_6-1901526#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Исполнительница роли Валентины хочет снова поработать с Rockstar над дополнениями к GTA 6"
 ]

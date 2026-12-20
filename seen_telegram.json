@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
-  "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
   "title:CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
   "skip:https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
   "https://www.kinonews.ru/news_144627/",
@@ -998,5 +996,7 @@
   "title:Caleb Hearon Wants Actors To Stop Getting “Psychotic Paychecks,” Urges Studios To Be “More Generous” With Crew “Or It Will All Die”",
   "skip:https://www.film.ru/news/skarlett-yohansson-nazvala-prichinu-uchastiya-v-betmen-2",
   "https://www.film.ru/news/tretiy-sezon-gryzni-nahoditsya-v-razrabotke",
-  "title:Третий сезон «Грызни» находится в разработке"
+  "title:Третий сезон «Грызни» находится в разработке",
+  "https://www.kinonews.ru/news_144755/",
+  "title:В седьмом сезоне \"Папиных дочек. Новых\" сразу две сестры Васнецовы станут мамами"
 ]

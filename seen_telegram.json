@@ -1,10 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/dzho_karnahan_predlozhil_sony_stsenarij_plohih_parnej_5_napisannyj_pri_pomoschi_ii-1899106#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/witcher_4/news/v_cd_projekt_red_obyasnili_kak_neochevidnye_postupki_igrokov_vne_dialogov_izmenyat_syuzhet_the_witcher_4-1899102#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В CD Projekt RED объяснили, как неочевидные поступки игроков вне диалогов изменят сюжет The Witcher 4",
-  "skip:https://www.igromania.ru/news/170669/sotrudniki-xbox-vsyo-menshe-doveryayut-rukovodstvu-kompanii/",
-  "skip:https://www.playground.ru/misc/news/utechka_vnutrennego_oprosa_sotrudniki_xbox_teryayut_doverie_k_rukovodstvu-1899120#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
   "https://www.playground.ru/witcher_4/news/v_the_witcher_4_ne_budet_odnoznachno_horoshih_i_plohih_reshenij_avtory_sdelali_stavku_na_otlozhennye_posledstviya-1899123#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В The Witcher 4 не будет однозначно хороших и плохих решений - авторы сделали ставку на отложенные последствия",
   "https://kg-portal.ru/comments/136256-vsem-razreshat-posmotret-na-loschinu-sidni-suini-v-fevrale-2028-goda/",
@@ -998,5 +992,11 @@
   "video:2026-12-21:https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
   "title:The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
   "https://www.playground.ru/gta_6/news/ken_levin_nazval_gta_6_nastoyaschej_igroj_novogo_pokoleniya_i_pohvalil_rockstar_za_smelost-1901596#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Кен Левин назвал GTA 6 настоящей игрой нового поколения и похвалил Rockstar за смелость"
+  "title:Кен Левин назвал GTA 6 настоящей игрой нового поколения и похвалил Rockstar за смелость",
+  "skip:https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+  "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+  "skip:https://kg-portal.ru/comments/136358-mstiteli-doktor-dum-i-djuna-3-neravnomerno-podelili-mirovoj-prokat-vse-rekordy-dostalis-marvelovskomu-kinokomiksu/",
+  "https://kg-portal.ru/comments/136359-dom-shou-trejler/",
+  "video:2026-12-21:https://kg-portal.ru/comments/136359-dom-shou-trejler/",
+  "title:Детская передача с куклами становится реальным кошмаром в трейлере ужастика \"Дом шоу\""
 ]

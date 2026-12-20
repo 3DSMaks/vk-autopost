@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/bioshock/news/remejk_bioshock_stanet_gorazdo_masshtabnee_originala_razrabotchiki_raskroyut_novye_detali_v_2027_godu-1898917#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170651/sozdateli-bioshock-memento-mori-smenili-nazvanie-i-obratilis-k-fanatam-serii-rasskazav-o-remejke/",
   "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/saber_podtverdili_remejk_star_wars_knights_of_the_old_republic_ne_vyjdet_v_game_pass_v_utyokshem_trejlere_byla_oshibka-1898920#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Saber подтвердили: ремейк Star Wars: Knights of the Old Republic не выйдет в Game Pass - в утёкшем трейлере была ошибка",
   "skip:https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
@@ -998,5 +996,7 @@
   "title:Для Control Resonant﻿ уже записывают русскую озвучку GamesVoice, а Remedy продолжает что-то тизерить",
   "skip:https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
   "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
-  "title:‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3"
+  "title:‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+  "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
+  "title:Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”"
 ]

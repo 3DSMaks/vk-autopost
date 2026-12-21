@@ -1,8 +1,4 @@
 [
-  "title:Слухи о The Elder Scrolls VI: Sentinel раскрывают детали о боёвке, главном герое и драконах",
-  "skip:https://www.playground.ru/tomb_raider_1996/news/syuzhetnyj_trejler_tomb_raider_legacy_of_atlantis_nabral_bolee_3_5_millionov_prosmotrov-1899205#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202546/interaktivnyy-koshmar-predstavlen-rasshirennyy-geympley-until-dawn",
-  "skip:https://www.playground.ru/witchfire/news/witchfire_dobralas_do_znakovoj_otmetki_2_milliona_dobavlenij_v_spiski_zhelanij-1899192#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/injustice_3/news/aktyor_ozvuchki_dzhokera_podtverdil_svoyo_uchastie_v_injustice_3_no_personazh_mozhet_ne_popast_v_igrovoj_roster-1899201#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Актёр озвучки Джокера подтвердил своё участие в Injustice 3, но персонаж может не попасть в игровой ростер",
   "skip:https://www.film.ru/news/dzhoan-rouling-propustit-garri-pottera",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
   "title:Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
   "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
-  "title:Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon"
+  "title:Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon",
+  "skip:https://www.kinonews.ru/news_144776/",
+  "skip:https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
+  "https://www.kinonews.ru/news_144775/",
+  "title:В Сеть утекла трехчасовая мрачная версия фильма \"Гремлины\" Джо Данте"
 ]

@@ -1,11 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
-  "skip:https://gamemag.ru/news/202474/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-rest",
-  "skip:https://stopgame.ru/newsdata/73814/gta_vi_lidiruet_po_chislu_upominaniy_v_long_liste_bafta_games_awards",
-  "https://stopgame.ru/newsdata/73815/v_magazine_xbox_poyavilas_stranica_the_witcher_iv",
-  "title:В магазине XBOX появилась страница The Witcher IV",
-  "skip:https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
-  "skip:https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
   "skip:https://kg-portal.ru/comments/136165-stoilo-prognat-dzhejmsa-ganna-s-rukovodjaschej-dolzhnosti-kak-tut-zhe-rezhisser-betmena-mett-rivz-vozobnovil-sotrudnichestvo-so-studiej/",
   "skip:https://www.kinonews.ru/news_144560/",
   "https://kg-portal.ru/comments/136160-nikolas-kejdzh-i-bill-skarsgard-prodajut-amerike-orudija-vozmezdija-v-trejlere-filma-oruzhejnyj-baron-2/",
@@ -998,5 +991,12 @@
   "https://gamemag.ru/news/202636/resident-evil-requiem-stala-hitom-a-saros-provalilas-achivka-nazvala-samye-vostrebovannye-igry-v",
   "title:Resident Evil Requiem — хит, Saros — провал: «Ачивка» назвала самые востребованные игры 2026 года в России",
   "https://www.playground.ru/gta_6/news/datamajner_raskryl_vozmozhnye_osobennosti_gta_6_online_krossplej_kooperativ_i_premialnaya_valyuta-1901647#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Датамайнер раскрыл возможные особенности GTA 6 Online: кроссплей, кооператив и премиальная валюта"
+  "title:Датамайнер раскрыл возможные особенности GTA 6 Online: кроссплей, кооператив и премиальная валюта",
+  "skip:https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+  "skip:https://kg-portal.ru/comments/136358-mstiteli-doktor-dum-i-djuna-3-neravnomerno-podelili-mirovoj-prokat-vse-rekordy-dostalis-marvelovskomu-kinokomiksu/",
+  "skip:https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/",
+  "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+  "skip:https://www.kinonews.ru/news_144757/",
+  "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
+  "title:Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”"
 ]

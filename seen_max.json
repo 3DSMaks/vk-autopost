@@ -1,8 +1,4 @@
 [
-  "title:Sony раскрыла декабрьскую подборку PS Plus Extra и Premium - Astro Bot, трилогия Mass Effect и ещё семь игр",
-  "skip:https://www.kinonews.ru/news_144567/",
-  "skip:https://www.film.ru/news/novyy-tizer-neyromanta",
-  "https://www.kinonews.ru/news_144571/",
   "title:Apple TV показал тизер-трейлер сериала \"Нейромант\" с Каллумом Тернером",
   "skip:https://gamemag.ru/news/202483/playstations-game-of-the-year-winner-is-coming-to-playstation-plus",
   "skip:https://gamemag.ru/news/202064/twin-peaks-video-game-announced-set-between-s2-and-s3-vgc",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/170849/sozdateli-vedmaka-4-nameknuli-chto-ne-vseh-vazhnyih-sputnikov-tsiri-pokazali-na-tga/",
   "skip:https://www.igromania.ru/news/170844/u-tsiri-v-vedmake-4-budut-slozhnyie-otnosheniya-s-vedmachestvom-rasskazali-razrabotchiki/",
   "https://www.playground.ru/tomb_raider_1996/news/syuzhetnyj_trejler_tomb_raider_legacy_of_atlantis_preodolel_otmetku_v_14_millionov_prosmotrov-1901766#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Сюжетный трейлер Tomb Raider: Legacy of Atlantis преодолел отметку в 14 миллионов просмотров"
+  "title:Сюжетный трейлер Tomb Raider: Legacy of Atlantis преодолел отметку в 14 миллионов просмотров",
+  "skip:https://www.film.ru/news/trehchasovye-gremliny-v-seti",
+  "skip:https://kg-portal.ru/comments/136360-nedelja-kino-na-kg-glavnye-novosti-1420-dekabrja/",
+  "https://www.film.ru/news/nekrolog-lensa-henriksena",
+  "title:Некролог Лэнса Хенриксена"
 ]

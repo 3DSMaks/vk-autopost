@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170570/dalnobojschiki-3-v-zolotom-izdanii-domchalis-do-steam/",
-  "skip:https://www.igromania.ru/news/170568/opisanie-injustice-3-poyavilos-v-seti-vsled-za-skrinshotami/",
-  "skip:https://stopgame.ru/newsdata/73819/pohozhe_v_seti_okazalis_screenshots_i_klyuchevoy_art_injustice_3",
-  "skip:https://www.ign.com/articles/injustice-3-screenshots-reportedly-leak-on-eve-of-the-game-awards-2026",
-  "skip:https://gamemag.ru/news/202475/ohota-na-jukov-onlayn-marathon-podskochil-v-10-raz-posle-vyhoda-pve-rejima",
   "https://www.playground.ru/metro_4/news/vozvraschenie_v_tunneli_to_chto_bylo_nuzhno_serii_portal_kotaku_podelilsya_pervym_prevyu_metro_2039-1898006#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:\"Возвращение в туннели - то, что было нужно серии\": портал Kotaku поделился первым превью Metro 2039",
   "skip:https://www.igromania.ru/news/170575/koshachij-fallout-a-wasteland-full-of-cats-vyishel-na-pc-i-prizyivaet-najti-spryatavshihsya-kotikov/",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170845/film-mstiteli-doktor-dum-zarabotal-975-mln-dollarov-za-pervyij-uikend/",
   "skip:https://gamemag.ru/news/202641/film-mstiteli-doktor-dum-idet-na-rekord-nesmotrya-na-razgromnye-otzyvy",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_oprovergla_vyvody_analitikov_o_slabyh_prodazhah_call_of_duty_modern_warfare_4-1901709#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Activision опровергла выводы аналитиков о слабых продажах Call of Duty: Modern Warfare 4"
+  "title:Activision опровергла выводы аналитиков о слабых продажах Call of Duty: Modern Warfare 4",
+  "skip:https://www.film.ru/news/treyler-horrora-play-house",
+  "skip:https://kg-portal.ru/comments/136359-dom-shou-trejler/",
+  "skip:https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
+  "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+  "title:China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty"
 ]

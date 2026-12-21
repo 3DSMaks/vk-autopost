@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170562/zvyozdyi-ono-i-pauk-nuar-strelyayut-i-vzryivayut-v-trejlere-oruzhejnogo-barona-2-v-rossii-s-4-fevralya/",
-  "skip:https://gamemag.ru/news/202456/spider-man-beyond-the-spider-verse-trailer",
-  "https://www.playground.ru/injustice_3/news/raskryty_pervye_podrobnosti_syuzheta_injustice_3_igra_stanet_kulminatsiej_serii_fajtingov_netherrealm-1897923#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm",
   "skip:https://kg-portal.ru/comments/136170-studija-universal-zhdet-chto-rezhisser-uzhastikov-my-i-proch-zajmetsja-svoimi-prjamymi-objazannostjami-letom-2027-goda/",
   "skip:https://kg-portal.ru/comments/136169-est-1-milliard-rublej-boevik-golodnye-igry-rassvet-zhatvy-preodolel-novuju-kassovuju-otmetku/",
@@ -998,5 +995,8 @@
   "title:‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him",
   "skip:https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
   "https://www.ign.com/articles/best-deals-for-december-20-2026",
-  "title:The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More"
+  "title:The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+  "skip:https://www.playground.ru/witcher_4/news/rezhissyor_vedmaka_4_podtverdil_chto_ledi_gaga_ne_stanet_ispolnyat_pesni_v_igre-1901646#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170835/fanatyi-arc-raiders-mogut-sozdat-sobstvennyij-dizajn-dlya-oruzhiya/",
+  "title:Фанаты ARC Raiders могут создать собственный дизайн для оружия"
 ]

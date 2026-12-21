@@ -1,8 +1,4 @@
 [
-  "title:Тарантино не нашел мужчин в Голливуде",
-  "skip:https://www.igromania.ru/news/170673/sozdateli-vedmaka-4-do-sih-por-cherpayut-vdohnovenie-iz-knig-sapkovskogo/",
-  "skip:https://www.igromania.ru/news/170675/prodyuser-gta-6-rasstroilsya-potomu-chto-ne-smog-posmotret-ves-kontent-igryi/",
-  "https://www.playground.ru/marvels_wolverine/news/kontsovku_marvels_wolverine_spetsialno_sdelali_neodnoznachnoj_chtoby_ostavit_zadel_na_sikvel-1899189#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Концовку Marvel's Wolverine специально сделали неоднозначной, чтобы оставить задел на сиквел",
   "https://www.igromania.ru/news/170676/sluhi-o-the-elder-scrolls-vi-sentinel-raskryivayut-detali-o-boyovke-glavnom-geroe-i-drakonah/",
   "title:Слухи о The Elder Scrolls VI: Sentinel раскрывают детали о боёвке, главном герое и драконах",
@@ -998,5 +994,9 @@
   "skip:https://www.playground.ru/misc/news/deni_vilnyov_podtverdil_chto_v_dyune_3_ne_ispolzovali_generativnyj_ii-1901667#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/witcher_4/news/rezhissyor_vedmaka_4_podtverdil_chto_ledi_gaga_ne_stanet_ispolnyat_pesni_v_igre-1901646#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/misc/news/gejmery_sobrali_390000_podpisej_protiv_otkaza_sony_ot_diskov-1901665#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Геймеры собрали 390000 подписей против отказа Sony от дисков"
+  "title:Геймеры собрали 390000 подписей против отказа Sony от дисков",
+  "skip:https://www.kinonews.ru/news_144773/",
+  "skip:https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
+  "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
+  "title:Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86"
 ]

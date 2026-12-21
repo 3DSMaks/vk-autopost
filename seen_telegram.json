@@ -1,10 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
-  "https://www.film.ru/news/scenariy-plohih-parney-5-pri-pomoshchi-ii",
-  "title:Сценарий Плохих парней 5 при помощи ИИ",
-  "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
-  "title:Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie",
-  "skip:https://www.playground.ru/pragmata/news/pragmata_byla_nastolko_plohoj_na_rannih_testah_chto_komanda_testirovschikov_capcom_prosila_peredelat_igru-1899334#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202554/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankfu",
   "https://www.playground.ru/escape_from_tarkov/news/escape_from_tarkov_otklyuchili_na_neopredelyonnyj_srok_battlestate_games_gotovit_kompensatsii-1899333#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Escape from Tarkov отключили на неопределённый срок - Battlestate Games готовит компенсации",
@@ -998,5 +992,11 @@
   "https://www.igromania.ru/news/170857/syuzhet-cyberpunk-night-city-stories-okazhetsya-prizemlyonnyim-na-fone-cyberpunk-edgerunners/",
   "title:Сюжет Cyberpunk: Night City Stories окажется «приземлённым» на фоне Cyberpunk: Edgerunners",
   "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-  "title:Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'"
+  "title:Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
+  "skip:https://www.playground.ru/demonic_mahjong/news/v_epic_games_store_startovala_razdacha_demonic_mahjong_rogalika_v_duhe_balatro-1901886#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202646/007-first-light-sequel-not-connected-to-next-film-as-ioi-notes-theyre-two-different-things",
+  "skip:https://www.igromania.ru/news/170862/kartochnyij-anime-rogalik-demonic-mahjong-stali-besplatno-otdavat-v-epic-games-store/",
+  "skip:https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+  "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon",
+  "title:GTA VI — игра года по версии Polygon"
 ]

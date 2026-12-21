@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202554/how-pragmata-went-from-at-risk-of-being-canceled-to-one-of-capcoms-best-games-in-years-im-so-thankfu",
-  "https://www.playground.ru/escape_from_tarkov/news/escape_from_tarkov_otklyuchili_na_neopredelyonnyj_srok_battlestate_games_gotovit_kompensatsii-1899333#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Escape from Tarkov отключили на неопределённый срок - Battlestate Games готовит компенсации",
   "https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/",
   "title:‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
   "skip:https://www.film.ru/news/novaya-era-v-boks-ofise-ssha",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170862/kartochnyij-anime-rogalik-demonic-mahjong-stali-besplatno-otdavat-v-epic-games-store/",
   "skip:https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
   "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon",
-  "title:GTA VI — игра года по версии Polygon"
+  "title:GTA VI — игра года по версии Polygon",
+  "skip:https://variety.com/2026/film/news/marvel-kevin-feige-mcu-reset-avengers-doomsday-secret-wars-1236981252/",
+  "https://kg-portal.ru/comments/136375-novyj-kadr-so-semok-boevika-zvezdnye-vojny-starfajter-pokazal-rajana-goslinga-v-chernobelom/",
+  "title:Новый кадр со съёмок боевика \"Звёздные войны: Старфайтер\" показал Райана Гослинга в чёрно-белом"
 ]

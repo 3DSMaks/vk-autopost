@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170578/atmosfernyij-vestern-call-of-juarez-gunslinger-besplatno-otdayut-v-steam/",
-  "skip:https://www.playground.ru/call_of_juarez_gunslinger/news/schedraya_razdacha_v_steam_kultovyj_shuter_call_of_juarez_gunslinger_s_94_polozhitelnyh_otzyvov_otdayut_besplatno-1898070#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-  "skip:https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins",
-  "skip:https://www.igromania.ru/news/170576/mass-effect-legendary-edition-i-the-alters-voshli-v-dekabrskuyu-podborku-dlya-vladeltsev-rasshirennyih-playstation-plus/",
   "https://gamemag.ru/news/202479/witcher-4-ru-confirmed",
   "title:«Ведьмак 4» выйдет на русском языке",
   "skip:https://stopgame.ru/newsdata/73832/katalog_ps_v_dekabre_astro_bot_mass_effect_legendary_edition_the_alters",
@@ -998,5 +993,10 @@
   "title:Некролог Лэнса Хенриксена",
   "skip:https://www.film.ru/news/chto-proishodilo-na-semkah-doktora-duma",
   "https://kg-portal.ru/comments/136368-kak-zhe-inache-deni-vilnev-nazval-svoj-ljubimyj-film-pro-dzhejmsa-bonda-v-kotorom-razumeetsja-igraet-shon-konneri/",
-  "title:А как же иначе? Дени Вильнёв назвал свой любимый фильм про Джеймса Бонда, в котором, разумеется, играет Шон Коннери"
+  "title:А как же иначе? Дени Вильнёв назвал свой любимый фильм про Джеймса Бонда, в котором, разумеется, играет Шон Коннери",
+  "skip:https://www.playground.ru/gta_6/news/utechka_pro_onlajn_rezhim_gta_6_i_donat_okazalas_fejkom_avtoritetnye_datamajnery_oprovergli_sluhi-1901820#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect",
+  "skip:https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+  "https://www.playground.ru/fable_2026/news/cmertonosnoe_glubokolese_s_derevnej_brajar_hill_svezhie_skrinshoty_i_lor_novoj_fable-1901822#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Cмертоносное Глубоколесье с деревней Брайар-Хилл - свежие скриншоты и лор новой Fable"
 ]

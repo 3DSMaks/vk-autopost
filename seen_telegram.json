@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/universal-sobrala-2-mlrd-v-prokate-v-2026-godu",
-  "https://www.film.ru/news/mstiteli-i-dyuna-3-mogut-sobrat-bolee-1-mlrd",
-  "title:«Мстители» и «Дюна 3» могут собрать более $1 млрд",
-  "skip:https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/",
   "skip:https://kg-portal.ru/comments/136260-odisseja-i-obsessija-pomogli-universal-pervoj-sobrat-2-mlrd-dollarov-v-domashnem-prokate/",
   "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
   "title:‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
@@ -998,5 +994,9 @@
   "title:\"Зима в Простоквашино\" возглавила российский прокат",
   "skip:https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
   "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/remejk_star_wars_knights_of_the_old_republic_uchtyot_sobytiya_kotor_2_i_rasshirennuyu_istoriyu_vselennoj-1901776#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ремейк Star Wars: Knights of the Old Republic учтёт события KOTOR 2 и расширенную историю вселенной"
+  "title:Ремейк Star Wars: Knights of the Old Republic учтёт события KOTOR 2 и расширенную историю вселенной",
+  "skip:https://kg-portal.ru/comments/136365-zvezda-kerri-sammer-h-hauell-dzhozef-fajns-i-denni-dajer-popali-na-ostrov-sokrovisch-ridli-skotta/",
+  "skip:https://kg-portal.ru/comments/136366-tretja-ekranizacija-romana-chelovekamfibija-vyjdet-v-2029-godu/",
+  "https://www.film.ru/news/treyler-bogov-knorozova",
+  "title:Трейлер Богов Кнорозова"
 ]

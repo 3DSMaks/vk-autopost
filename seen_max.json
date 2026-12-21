@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/milliard-rubley-rassveta-zhatvy",
-  "https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
-  "title:Мстители и Бэтмен в Национальном реестре США",
-  "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-1236969871/",
-  "title:Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
   "skip:https://www.kinonews.ru/news_144554/",
   "https://deadline.com/2026/12/the-wanted-man-trailer-apple-hugh-laurie-thandiwe-newton-1237245391/",
   "title:Hugh Laurie Is ‘The Wanted Man’ In Trailer For George Kay’s Apple TV Series",
@@ -998,5 +993,10 @@
   "title:Фанаты ARC Raiders могут создать собственный дизайн для оружия",
   "skip:https://www.igromania.ru/news/170837/sozdatel-bioshock-i-judas-protiv-generativnogo-ii-no-schitaet-neroseti-poleznyimi/",
   "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
-  "title:The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window"
+  "title:The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+  "skip:https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
+  "skip:https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
+  "skip:https://www.kinonews.ru/news_144776/",
+  "https://www.kinonews.ru/news_144775/",
+  "title:В Сеть утекла трехчасовая мрачная версия фильма \"Гремлины\" Джо Данте"
 ]

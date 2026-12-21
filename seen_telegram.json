@@ -1,9 +1,4 @@
 [
-  "https://www.film.ru/news/nekrolog-li-meydzhorsa",
-  "title:Некролог Ли Мэйджорса",
-  "skip:https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/",
-  "https://www.kinonews.ru/news_144633/",
-  "title:Звезде \"Мэри Поппинс\" Дику Ван Дайку исполнился 101 год",
   "https://deadline.com/2026/12/book-of-mormon-broadway-crew-member-dies-heart-attack-1237249252/",
   "title:‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
   "skip:https://deadline.com/2026/12/deen-castronovo-dies-journey-drummer-1237249137/",
@@ -998,5 +993,10 @@
   "title:Новый кадр со съёмок боевика \"Звёздные войны: Старфайтер\" показал Райана Гослинга в чёрно-белом",
   "skip:https://www.kinonews.ru/news_144790/",
   "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-  "title:‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)"
+  "title:‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+  "skip:https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/",
+  "skip:https://www.kinonews.ru/news_144793/",
+  "skip:https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
+  "https://kg-portal.ru/comments/136377-poka-mstiteli-doktor-dum-sobirajut-sotni-millionov-v-marvel-uzhe-nametili-idei-dlja-filmov-do-2042-goda/",
+  "title:Пока \"Мстители: Доктор Дум\" собирают сотни миллионов, в Marvel уже наметили идеи для фильмов до 2042 года"
 ]

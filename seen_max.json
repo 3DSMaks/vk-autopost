@@ -1,7 +1,4 @@
 [
-  "title:Раскрыты первые подробности сюжета Injustice 3 - игра станет кульминацией серии файтингов NetherRealm",
-  "skip:https://kg-portal.ru/comments/136170-studija-universal-zhdet-chto-rezhisser-uzhastikov-my-i-proch-zajmetsja-svoimi-prjamymi-objazannostjami-letom-2027-goda/",
-  "skip:https://kg-portal.ru/comments/136169-est-1-milliard-rublej-boevik-golodnye-igry-rassvet-zhatvy-preodolel-novuju-kassovuju-otmetku/",
   "skip:https://www.film.ru/news/milliard-rubley-rassveta-zhatvy",
   "https://www.film.ru/news/mstiteli-i-betmen-v-nacionalnom-reestre-ssha",
   "title:Мстители и Бэтмен в Национальном реестре США",
@@ -998,5 +995,8 @@
   "title:The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
   "skip:https://www.playground.ru/witcher_4/news/rezhissyor_vedmaka_4_podtverdil_chto_ledi_gaga_ne_stanet_ispolnyat_pesni_v_igre-1901646#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170835/fanatyi-arc-raiders-mogut-sozdat-sobstvennyij-dizajn-dlya-oruzhiya/",
-  "title:Фанаты ARC Raiders могут создать собственный дизайн для оружия"
+  "title:Фанаты ARC Raiders могут создать собственный дизайн для оружия",
+  "skip:https://www.igromania.ru/news/170837/sozdatel-bioshock-i-judas-protiv-generativnogo-ii-no-schitaet-neroseti-poleznyimi/",
+  "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+  "title:The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window"
 ]

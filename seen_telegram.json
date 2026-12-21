@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-  "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
-  "title:Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
   "skip:https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
   "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
   "title:Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_oprovergla_vyvody_analitikov_o_slabyh_prodazhah_call_of_duty_modern_warfare_4-1901709#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Activision опровергла выводы аналитиков о слабых продажах Call of Duty: Modern Warfare 4",
   "https://www.igromania.ru/news/170844/u-tsiri-v-vedmake-4-budut-slozhnyie-otnosheniya-s-vedmachestvom-rasskazali-razrabotchiki/",
-  "title:У Цири в «Ведьмаке 4» будут сложные отношения с ведьмачеством, рассказали разработчики"
+  "title:У Цири в «Ведьмаке 4» будут сложные отношения с ведьмачеством, рассказали разработчики",
+  "skip:https://www.film.ru/news/nekrolog-lensa-henriksena",
+  "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+  "title:China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty"
 ]

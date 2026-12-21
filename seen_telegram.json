@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
-  "skip:https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/",
-  "skip:https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/",
   "skip:https://www.film.ru/news/universal-sobrala-2-mlrd-v-prokate-v-2026-godu",
   "https://www.film.ru/news/mstiteli-i-dyuna-3-mogut-sobrat-bolee-1-mlrd",
   "title:«Мстители» и «Дюна 3» могут собрать более $1 млрд",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/trehchasovye-gremliny-v-seti",
   "skip:https://kg-portal.ru/comments/136360-nedelja-kino-na-kg-glavnye-novosti-1420-dekabrja/",
   "https://www.kinonews.ru/news_144774/",
-  "title:\"Зима в Простоквашино\" возглавила российский прокат"
+  "title:\"Зима в Простоквашино\" возглавила российский прокат",
+  "skip:https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+  "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/remejk_star_wars_knights_of_the_old_republic_uchtyot_sobytiya_kotor_2_i_rasshirennuyu_istoriyu_vselennoj-1901776#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Ремейк Star Wars: Knights of the Old Republic учтёт события KOTOR 2 и расширенную историю вселенной"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
-  "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
-  "title:Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
   "skip:https://www.playground.ru/gta_6/news/red_dead_redemption_2_pomogla_rockstar_sdelat_sluchajnye_sobytiya_v_gta_6_bolee_estestvennymi-1899261#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/path_of_exile_2/news/path_of_exile_2_obnovila_rekord_onlajna_i_oboshla_neskolko_krupnyh_igr_v_steam-1899256#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Path of Exile 2 обновила рекорд онлайна и обошла несколько крупных игр в Steam",
@@ -998,5 +995,8 @@
   "title:У Цири в «Ведьмаке 4» будут сложные отношения с ведьмачеством, рассказали разработчики",
   "skip:https://www.film.ru/news/nekrolog-lensa-henriksena",
   "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
-  "title:China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty"
+  "title:China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+  "skip:https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
+  "https://www.film.ru/news/hudshie-serialy-variety-2026",
+  "title:Худшие сериалы Variety 2026"
 ]

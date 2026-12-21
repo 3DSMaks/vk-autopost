@@ -1,11 +1,4 @@
 [
-  "https://www.film.ru/news/samye-razyskivaemye-filmy-i-serialy-google",
-  "title:Самые разыскиваемые фильмы и сериалы Google",
-  "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
-  "title:‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
-  "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117/",
-  "title:Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
-  "https://www.film.ru/news/treyler-kriminala-s-charli-hannemom",
   "title:Трейлер Криминала с Чарли Ханнэмом",
   "skip:https://www.film.ru/news/prosba-bratev-russo-pered-doktorom-dumom",
   "https://deadline.com/2026/12/scrubs-zach-braff-season-2-finale-jd-elliot-season-3-1237241394/",
@@ -998,5 +991,12 @@
   "title:Theater Chains Celebrate As “Dunesday” Combo Shatters Weekend Records",
   "skip:https://www.kinonews.ru/news_144790/",
   "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-  "title:‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)"
+  "title:‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+  "skip:https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/",
+  "skip:https://www.kinonews.ru/news_144793/",
+  "skip:https://deadline.com/2026/12/primetime-robert-pattinson-hbo-max-streaming-release-date-1237255830/",
+  "skip:https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
+  "skip:https://variety.com/2026/film/news/primetime-hbo-max-release-date-streaming-robert-pattinson-1236930314/",
+  "https://www.kinonews.ru/news_144795/",
+  "title:Трейлер \"Изгоняющего дьявола: Мученики\" подтвердил родство героини Скарлетт Йоханссон"
 ]

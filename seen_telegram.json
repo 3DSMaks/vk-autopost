@@ -1,10 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
-  "skip:https://kg-portal.ru/comments/136266-nedelja-kino-na-kg-glavnye-novosti-713-dekabrja/",
-  "https://deadline.com/2026/12/meta-outages-worldwide-instagram-whatsapp-zuckerberg-1237249324/",
-  "title:Meta Mess: Outages Hinder Instagram, WhatsApp & Other Zuckerberg Platforms Worldwide",
-  "skip:https://www.playground.ru/escape_from_tarkov/news/vashi_profili_v_bezopasnosti_glava_battlestate_games_obyasnil_zatyanuvsheesya_otklyuchenie_escape_from_tarkov-1899457#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/war_of_the_worlds_siberia/news/v_vojnu_mirov_sibir_uzhe_mozhno_sygrat_publichnyj_plejtest_rossijskogo_ekshena_prodlitsya_do_kontsa_yanvarya-1899449#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
   "https://www.playground.ru/lords_of_the_fallen_2/news/konsolnye_versii_lords_of_the_fallen_2_poluchat_rezhim_proizvoditelnosti_v_den_reliza-1899430#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Консольные версии Lords of the Fallen 2 получат режим производительности в день релиза",
@@ -998,5 +992,11 @@
   "https://www.ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
   "title:GTA 6: Where to Find Those Gray Sweatpants for Jason",
   "https://www.playground.ru/stalker_2/news/dlya_s_t_a_l_k_e_r_2_na_pk_vyshel_patch_2_1_5_s_ispravleniem_vyletov_i_novymi_vozmozhnostyami_dlya_modderov-1901985#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для S.T.A.L.K.E.R. 2 на ПК вышел патч 2.1.5 с исправлением вылетов и новыми возможностями для моддеров"
+  "title:Для S.T.A.L.K.E.R. 2 на ПК вышел патч 2.1.5 с исправлением вылетов и новыми возможностями для моддеров",
+  "skip:https://www.kinonews.ru/news_144796/",
+  "skip:https://www.kinonews.ru/news_144795/",
+  "skip:https://kg-portal.ru/comments/136374-izgonjajuschij-djavola-mucheniki-trejler/",
+  "skip:https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
+  "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
+  "title:Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-  "https://gamemag.ru/news/202492/utechka-sostoyalsya-povtornyy-anons-remeyka-star-wars-knights-of-the-old-republic",
-  "title:Сразу в Game Pass: Состоялся повторный анонс ремейка Star Wars: Knights of the Old Republic",
-  "skip:https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
-  "skip:https://stopgame.ru/newsdata/73840/utechka_trailer_i_screenshots_remeyka_knights_of_the_old_republic",
   "skip:https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
   "https://www.playground.ru/gran_turismo_7/news/vyshlo_obnovlenie_1_73_dlya_gran_turismo_7_sem_novyh_avtomobilej_trassa_autumn_ring_semejnyj_rezhim_i_gt_sophy_3_0-1898266#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Вышло обновление 1.73 для Gran Turismo 7: семь новых автомобилей, трасса Autumn Ring, \"Семейный режим\" и GT Sophy 3.0",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
   "skip:https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
   "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
-  "title:Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’"
+  "title:Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
+  "skip:https://www.kinonews.ru/news_144799/",
+  "skip:https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
+  "skip:https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
+  "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
+  "title:David Corenswet Says ‘Man of Tomorrow’ Will ‘Develop’ Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not "
 ]

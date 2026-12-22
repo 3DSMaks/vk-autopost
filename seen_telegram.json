@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202562/endi-serkis-i-kolco-pervyy-tizer-filma-vlastelin-kolec-ohota-na-golluma",
-  "skip:https://www.ign.com/articles/lady-gaga-on-playing-aurelia-in-the-witcher-4-i-really-want-to-respect-and-honor-the-witcher-fans",
-  "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
-  "title:At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
   "skip:https://kg-portal.ru/comments/136272-molodoj-aragorn-idet-po-sledu-endi-serkisa-v-tizere-fentezi-vlastelin-kolec-ohota-za-gollumom/",
   "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
   "title:‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/gillian-anderson-london-critics-circle-awards-dilys-powell-1237256385/",
   "skip:https://www.kinonews.ru/news_144797/",
   "https://kg-portal.ru/comments/136388-kadry-iz-filma-zamri/",
-  "title:Американский солдат во время Второй мировой должен притворяться мёртвым на первых кадрах триллера от режиссёра \"Ручной клади\""
+  "title:Американский солдат во время Второй мировой должен притворяться мёртвым на первых кадрах триллера от режиссёра \"Ручной клади\"",
+  "skip:https://www.film.ru/news/nominanty-zolotogo-orla-2027",
+  "skip:https://deadline.com/2026/12/inside-flawless-ai-folding-michael-1237253057/",
+  "https://deadline.com/2026/12/jack-barton-graham-mctavish-alex-essoe-analog-sci-fi-film-1237256045/",
+  "title:Jack Barton, Graham McTavish & Alex Essoe Set For Dystopian Sci-fi Thriller ‘Analog’"
 ]

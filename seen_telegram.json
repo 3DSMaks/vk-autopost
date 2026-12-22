@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144667/",
-  "skip:https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
-  "skip:https://www.film.ru/news/gor-verbinski-pereosmyslit-svyatogo",
   "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
   "skip:https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/",
   "https://www.kinonews.ru/news_144666/",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer",
   "skip:https://www.ign.com/articles/exodus-demo-player-stats-good-options",
   "https://gamemag.ru/news/202657/witcher-4-quests-wont-hold-your-hand",
-  "title:В «Ведьмаке 4» игроков не будут вести за руку — CD Projekt RED меняет подход к созданию квестов"
+  "title:В «Ведьмаке 4» игроков не будут вести за руку — CD Projekt RED меняет подход к созданию квестов",
+  "skip:https://www.kinonews.ru/news_144810/",
+  "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+  "title:Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut"
 ]

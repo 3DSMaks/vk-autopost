@@ -1,7 +1,4 @@
 [
-  "title:‘Harry Potter’ Star Lox Pratt Says He Nearly Broke His NDA On A Train When Cast As Draco Malfoy",
-  "skip:https://www.igromania.ru/news/170601/control-resonant-poluchila-fotorezhim-syuzhetnyij-rezhim-i-demoversiyu-v-steam/",
-  "skip:https://stopgame.ru/newsdata/73845/halyava_v_steam_prohodit_razdacha_call_of_juarez_gunslinger",
   "skip:https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
   "skip:https://www.igromania.ru/news/170598/dzhensenu-huangu-umenshili-zarplatu-do-1-dollara-i-zapretili-poluchat-bonusyi-v-nvidia/",
   "skip:https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
   "skip:https://www.kinonews.ru/news_144797/",
   "https://kg-portal.ru/comments/136387-studija-disney-vpervye-za-15-let-prilozhila-vse-usilija-chtoby-nikto-ne-uznal-nastojaschij-bjudzhet-mstitelej-doktor-dum/",
-  "title:Студия Disney впервые за 15 лет приложила все усилия, чтобы никто не узнал настоящий бюджет \"Мстителей: Доктор Дум\""
+  "title:Студия Disney впервые за 15 лет приложила все усилия, чтобы никто не узнал настоящий бюджет \"Мстителей: Доктор Дум\"",
+  "skip:https://www.film.ru/news/nominanty-zolotogo-orla-2027",
+  "https://www.film.ru/news/tizer-horrora-sezona-ot-sozdatelya-kompanona",
+  "title:Тизер хоррора Сезона от создателя Компаньона"
 ]

@@ -1,12 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
-  "skip:https://www.igromania.ru/news/170598/dzhensenu-huangu-umenshili-zarplatu-do-1-dollara-i-zapretili-poluchat-bonusyi-v-nvidia/",
-  "skip:https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
-  "https://stopgame.ru/newsdata/73842/smi_onlayn_rezhim_dlya_gta_vi_vypustyat_ne_ranshe_leta_2027_go",
-  "title:СМИ: онлайн-режим для GTA VI выпустят не раньше лета 2027-го",
-  "skip:https://stopgame.ru/newsdata/73848/zarplata_dzhensena_huanga_upala_do_1_dollara_posle_vozvrascheniya_v_nvidia",
-  "skip:https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
-  "skip:https://www.ign.com/articles/disney-game-leak-appears-to-confirm-trailers-for-the-simpsons-hit-run-kingdom-hearts-4-and-more-at-the-game-awards-2026",
   "skip:https://www.igromania.ru/news/170592/disney-v-preddverii-tga-zaregistrirovala-trejleryi-the-simpsons-hit-and-run-i-eschyo-neskolkih-igr/",
   "https://gamemag.ru/news/202494/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever",
   "title:Владельцы PlayStation 5 и Xbox Series X|S купили 60 миллионов копий Grand Theft Auto VI — Alinea Analytics",
@@ -998,5 +990,13 @@
   "title:Студия Disney впервые за 15 лет приложила все усилия, чтобы никто не узнал настоящий бюджет \"Мстителей: Доктор Дум\"",
   "skip:https://www.film.ru/news/nominanty-zolotogo-orla-2027",
   "https://www.film.ru/news/tizer-horrora-sezona-ot-sozdatelya-kompanona",
-  "title:Тизер хоррора Сезона от создателя Компаньона"
+  "title:Тизер хоррора Сезона от создателя Компаньона",
+  "skip:https://stopgame.ru/newsdata/73975/remaster_shrek_2_code_violet_i_1348_ex_voto_popali_v_antireyting_metacritic_za_2026_god",
+  "skip:https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+  "skip:https://www.igromania.ru/news/170884/sozdateli-doom-rassmatrivali-vozmozhnost-razrabotki-sobstvennoj-igryi-perfect-dark/",
+  "skip:https://www.igromania.ru/news/170883/code-violet-i-agefield-high-stali-hudshimi-igrami-goda-na-metacritic-v-antitop-10-popal-i-shrek-2/",
+  "skip:https://gamemag.ru/news/202650/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
+  "skip:https://gamemag.ru/news/202647/the-elder-scrolls-vi-sentinel-mojet-ne-vyyti-daje-v-2028-godu",
+  "https://www.igromania.ru/news/170888/prodyuser-gta-6-rasskazal-o-vliyanii-gta-4-otkaze-ot-postgejma-i-muzyike/",
+  "title:Продюсер GTA 6 рассказал о влиянии GTA 4, отказе от постгейма и музыке"
 ]

@@ -1,9 +1,4 @@
 [
-  "https://www.playground.ru/witcher_4/news/aktsii_cd_projekt_red_podnyalis_do_pyatiletnego_maksimuma_posle_pokaza_trejlera_the_witcher_4_na_tga_2026-1899768#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Акции CD Projekt RED поднялись до пятилетнего максимума после показа трейлера The Witcher 4 на TGA 2026",
-  "skip:https://www.playground.ru/witcher_4/news/potryasayuschie_lyudi_i_svoboda_dejstvij_ledi_gaga_vysoko_otsenila_rabotu_s_cd_projekt_red_nad_the_witcher_4-1899775#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
-  "https://www.playground.ru/elder_scrolls_6/news/the_elder_scrolls_vi_mozhet_poluchit_nezametnye_zagruzochnye_ekrany_i_analogi_nanite_i_lumen_iz_unreal_engine_5-1899778#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Elder Scrolls VI может получить незаметные загрузочные экраны и аналоги Nanite и Lumen из Unreal Engine 5",
   "https://www.kinonews.ru/news_144670/",
   "title:Зендая и Том Холланд спорят о том чей киношный костюм хуже",
@@ -998,5 +993,10 @@
   "title:Бывший разработчик Rockstar Games считает, что Red Dead Redemption 3 уже создаётся",
   "skip:https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
   "https://www.playground.ru/red_dead_redemption_2/news/eks_razrabotchik_gta_5_schitaet_chto_red_dead_redemption_3_uzhe_v_proizvodstve_i_rockstar_uskorit_eyo_s_pomoschyu_ii-1902300#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Экс-разработчик GTA 5 считает, что Red Dead Redemption 3 уже в производстве и Rockstar ускорит её с помощью ИИ"
+  "title:Экс-разработчик GTA 5 считает, что Red Dead Redemption 3 уже в производстве и Rockstar ускорит её с помощью ИИ",
+  "skip:https://kg-portal.ru/comments/136399-dzhumandzhi-velikij-pobeg-zavel-franchajz-v-gluhoj-tupik-kritiki-ne-ponjali-smysla-filma/",
+  "skip:https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+  "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+  "video:2026-12-23:https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+  "title:MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige"
 ]

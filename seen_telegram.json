@@ -1,7 +1,4 @@
 [
-  "title:Skydance намерена продолжить \"Супермена\" Джеймса Ганна и \"Бэтмена\" Мэтта Ривза",
-  "skip:https://www.kinonews.ru/news_144645/",
-  "skip:https://kg-portal.ru/comments/136268-russkie-opjat-v-dele-rezhisser-novogo-bonda-s-robertom-pattinsonom-dovolen-naprjazhennoj-obstanovkoj-v-mire/",
   "https://www.kinonews.ru/news_144646/",
   "title:Роберт Дауни мл. объявил дату появления Доктора Дума в \"Fortnite\"",
   "skip:https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
@@ -998,5 +995,8 @@
   "skip:https://kg-portal.ru/comments/136383-semejnaja-komedija-zima-v-prostokvashino-sobiraet-dengi-nesravnenno-medlennee-pervoj-chasti/",
   "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
   "video:2026-12-22:https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
-  "title:Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’"
+  "title:Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’",
+  "skip:https://www.igromania.ru/news/170845/film-mstiteli-doktor-dum-zarabotal-975-mln-dollarov-za-pervyij-uikend/",
+  "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
+  "title:Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea"
 ]

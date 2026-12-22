@@ -1,7 +1,4 @@
 [
-  "title:Capcom добавила в Onimusha: Way of the Sword бесплатные предметы для всех игроков",
-  "skip:https://www.playground.ru/warhammer_40000_rogue_trader/news/rogue_trader_poluchila_krupnoe_obnovlenie_dlya_poslednego_dlc_stellu_mozhno_spasti_dazhe_na_putyah_shizmatika_i_eretika-1899769#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170709/v-warhammer-40000-rogue-trader-protsessiya-proklyatyih-dobavili-novyie-variantyi-vyibora-i-epilogov/",
   "https://www.playground.ru/witcher_4/news/aktsii_cd_projekt_red_podnyalis_do_pyatiletnego_maksimuma_posle_pokaza_trejlera_the_witcher_4_na_tga_2026-1899768#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Акции CD Projekt RED поднялись до пятилетнего максимума после показа трейлера The Witcher 4 на TGA 2026",
   "skip:https://www.playground.ru/witcher_4/news/potryasayuschie_lyudi_i_svoboda_dejstvij_ledi_gaga_vysoko_otsenila_rabotu_s_cd_projekt_red_nad_the_witcher_4-1899775#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/marvels_spider_man_miles_morales/news/marvels_spider_man_miles_morales_prinesla_839_mln_vyruchki_pri_18_2_mln_prodannyh_kopij-1902286#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202661/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockst",
   "video:2026-12-23:https://gamemag.ru/news/202661/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockst",
-  "title:Бывший разработчик Rockstar Games считает, что Red Dead Redemption 3 уже создаётся"
+  "title:Бывший разработчик Rockstar Games считает, что Red Dead Redemption 3 уже создаётся",
+  "skip:https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+  "https://www.playground.ru/red_dead_redemption_2/news/eks_razrabotchik_gta_5_schitaet_chto_red_dead_redemption_3_uzhe_v_proizvodstve_i_rockstar_uskorit_eyo_s_pomoschyu_ii-1902300#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Экс-разработчик GTA 5 считает, что Red Dead Redemption 3 уже в производстве и Rockstar ускорит её с помощью ИИ"
 ]

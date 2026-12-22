@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-  "https://www.igromania.ru/news/170586/street-fighter-6-kupili-uzhe-bolee-8-millionov-drachunov/",
-  "title:Street Fighter 6 купили уже более 8 миллионов драчунов",
   "skip:https://kg-portal.ru/comments/136187-kritiki-sochli-djunu-3-slishkom-epichnym-filmom-po-ocenkam-trikvel-ustupaet-pervym-dvum-chastjam/",
   "skip:https://www.kinonews.ru/news_144576/",
   "https://kg-portal.ru/comments/136185-scenarist-filma-nova-majkl-uoldron-sam-snimet-ego-dlja-marvel/",
@@ -998,5 +995,8 @@
   "https://stopgame.ru/newsdata/73968/rassledovaniya_v_the_witcher_4_obeschayut_sdelat_slozhnee_chem_v_trikvele",
   "title:Расследования в The Witcher 4 обещают сделать сложнее, чем в триквеле",
   "https://stopgame.ru/newsdata/73970/trilogiya_monster_hunter_stories_razoshlas_obschim_tirazhom_v_5_mln_kopiy",
-  "title:Трилогия Monster Hunter Stories разошлась общим тиражом в 5 млн копий"
+  "title:Трилогия Monster Hunter Stories разошлась общим тиражом в 5 млн копий",
+  "skip:https://www.kinonews.ru/news_144796/",
+  "https://kg-portal.ru/comments/136377-poka-mstiteli-doktor-dum-sobirajut-sotni-millionov-v-marvel-uzhe-nametili-idei-dlja-filmov-do-2042-goda/",
+  "title:Пока \"Мстители: Доктор Дум\" собирают сотни миллионов, в Marvel уже наметили идеи для фильмов до 2042 года"
 ]

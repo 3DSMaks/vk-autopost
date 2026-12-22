@@ -1,14 +1,4 @@
 [
-  "skip:https://www.film.ru/news/novaya-era-v-boks-ofise-ssha",
-  "skip:https://www.film.ru/news/nekrolog-li-meydzhorsa",
-  "https://deadline.com/2026/12/2028-democratic-national-convention-philadelphia-1237249297/",
-  "title:2028 Democratic National Convention Will Take Place In Philadelphia",
-  "posted:2026-12-14T07:01:12+00:00",
-  "skip:https://www.kinonews.ru/news_144642/",
-  "https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/",
-  "title:China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation",
-  "posted:2026-12-14T07:31:19+00:00",
-  "skip:https://deadline.com/2026/12/bbc-wont-be-funded-by-netflix-tax-andy-burnham-1237249334/",
   "https://deadline.com/2026/12/korean-streaming-watcha-kinolights-acquisition-1237249316/",
   "title:Korean Streaming Service Watcha Avoids Bankruptcy Following Kinolights Acquisition",
   "posted:2026-12-14T08:02:20+00:00",
@@ -998,5 +988,15 @@
   "title:Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
   "posted:2026-12-22T00:31:24+00:00",
   "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
-  "title:‘Doomsday’ Post Credits Scene Now Included On Standard Non-Infinity Vision Screens"
+  "title:‘Doomsday’ Post Credits Scene Now Included On Standard Non-Infinity Vision Screens",
+  "posted:2026-12-22T08:01:50+00:00",
+  "skip:https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+  "skip:https://www.film.ru/news/novaya-ekranizaciya-ot-tayki-vaytiti",
+  "skip:https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
+  "skip:https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
+  "skip:https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
+  "skip:https://www.film.ru/news/vtoroy-treyler-izgonyayushchego-dyavola",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+  "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+  "title:Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Be"
 ]

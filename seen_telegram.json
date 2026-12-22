@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
-  "skip:https://www.igromania.ru/news/170692/silver-palace-uzhe-dostupna-otpravlyaemsya-raskryivat-tajnyi-silvernii/",
-  "skip:https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
   "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko",
   "title:Больше деталей четвёртого «Ведьмака» — роль Иорвета, отношения с Геральтом и не только",
   "skip:https://www.kinonews.ru/news_144663/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/xbox_yakoby_zaplatila_za_pokaz_remejka_kotor_na_the_game_awards_posle_skandalnoj_utechki-1902065#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Xbox якобы заплатила за показ ремейка KOTOR на The Game Awards после скандальной утечки",
   "https://www.kinonews.ru/news_144800/",
-  "title:Дэвид Коренсвет пообещал вывести противостояние Супермена и Лекса Лютора на новый уровень"
+  "title:Дэвид Коренсвет пообещал вывести противостояние Супермена и Лекса Лютора на новый уровень",
+  "skip:https://www.igromania.ru/news/170884/sozdateli-doom-rassmatrivali-vozmozhnost-razrabotki-sobstvennoj-igryi-perfect-dark/",
+  "https://www.playground.ru/exodus/news/razrabotchiki_exodus_podelilis_statistikoj_demoversii_igroki_sdelali_305_mln_vystrelov_i_22_mln_raz_pobedili_vragov-1902108#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Разработчики Exodus поделились статистикой демоверсии: игроки сделали 305 млн выстрелов и 22 млн раз победили врагов"
 ]

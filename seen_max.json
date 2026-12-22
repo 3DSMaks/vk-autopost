@@ -1,7 +1,4 @@
 [
-  "title:Серия BioShock получила масштабное обновление Legacy Collection: 4K, 60 FPS и новые коллекционные предметы",
-  "skip:https://variety.com/2026/film/news/robert-pattinson-james-bond-news-20-minutes-before-announcement-1236971673/",
-  "skip:https://www.kinonews.ru/news_144595/",
   "skip:https://kg-portal.ru/comments/136196-kak-priruchit-drakona-2-trejler/",
   "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/",
   "title:Colin Farrell To Headline ‘We Begin At The End’ Drama Series At Prime Video",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202657/witcher-4-quests-wont-hold-your-hand",
   "skip:https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer",
   "https://www.playground.ru/metro_4/news/4a_games_pokazhet_syuzhetnyj_trejler_metro_2039_v_pervuyu_nedelyu_yanvarya-1902219#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:4A Games покажет сюжетный трейлер Metro 2039 в первую неделю января"
+  "title:4A Games покажет сюжетный трейлер Metro 2039 в первую неделю января",
+  "skip:https://gamemag.ru/specials/202653/sudnyy-den-marvel-obzor-filma-mstiteli-doktor-dum",
+  "https://www.playground.ru/max_payne/news/grafika_urovnya_alan_wake_2_insajder_raskryl_detali_remejkov_max_payne_1_2-1902231#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Графика уровня Alan Wake 2: инсайдер раскрыл детали ремейков Max Payne 1 & 2"
 ]

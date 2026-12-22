@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170712/odin-iz-rukovoditelej-epic-games-uveren-chto-ii-sozdast-igru-urovnya-gta-6-za-dva-goda/",
-  "skip:https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-  "skip:https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
-  "https://www.igromania.ru/news/170713/capcom-dobavila-v-onimusha-way-of-the-sword-besplatnyie-predmetyi-dlya-vseh-igrokov/",
   "title:Capcom добавила в Onimusha: Way of the Sword бесплатные предметы для всех игроков",
   "skip:https://www.playground.ru/warhammer_40000_rogue_trader/news/rogue_trader_poluchila_krupnoe_obnovlenie_dlya_poslednego_dlc_stellu_mozhno_spasti_dazhe_na_putyah_shizmatika_i_eretika-1899769#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170709/v-warhammer-40000-rogue-trader-protsessiya-proklyatyih-dobavili-novyie-variantyi-vyibora-i-epilogov/",
@@ -998,5 +994,9 @@
   "title:Эксперты из Digital Foundry назвали самые красивые игры 2026 года — Grand Theft Auto VI возглавила рейтинг",
   "skip:https://www.playground.ru/misc/news/kritiki_razgromili_dzhumandzhi_velikij_pobeg_film_stal_samoj_nizkootsenennoj_chastyu_novoj_trilogii-1902250#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170896/prodazhi-marvels-spider-man-miles-morales-prevyisili-182-mln-kopij-analitik/",
-  "title:Продажи Marvelʼs Spider-Man: Miles Morales превысили 18,2 млн копий — аналитик"
+  "title:Продажи Marvelʼs Spider-Man: Miles Morales превысили 18,2 млн копий — аналитик",
+  "skip:https://www.playground.ru/marvels_spider_man_miles_morales/news/marvels_spider_man_miles_morales_prinesla_839_mln_vyruchki_pri_18_2_mln_prodannyh_kopij-1902286#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://gamemag.ru/news/202661/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockst",
+  "video:2026-12-23:https://gamemag.ru/news/202661/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockst",
+  "title:Бывший разработчик Rockstar Games считает, что Red Dead Redemption 3 уже создаётся"
 ]

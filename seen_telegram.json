@@ -1,7 +1,4 @@
 [
-  "https://www.playground.ru/bioshock/news/zhurnalist_dzhejson_shrajer_rasskazal_o_tragedii_pri_razrabotke_remejka_bioshock_igru_fakticheski_otmetili-1899627#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Журналист Джейсон Шрайер рассказал о трагедии при разработке ремейка BioShock - игру фактически отметили",
-  "skip:https://kg-portal.ru/comments/136276-rezhisser-piratov-karibskogo-morja-gor-verbinski-pridumal-kak-zanovo-snjat-ekshentriller-svjatoj/",
   "skip:https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
   "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/",
   "title:‘Avengers’ Director Joe Russo Says Trolling Martin Scorsese Over Marvel Movie Criticisms Was a ‘Bad Joke’ but His Attacks ‘Seemed Curious and Also Tra",
@@ -998,5 +995,8 @@
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/",
   "skip:https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/",
   "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
-  "title:With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History"
+  "title:With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History",
+  "skip:https://variety.com/2026/film/box-office/uk-ireland-box-office-avengers-doomsday-records-dune-part-three-1236982783/",
+  "https://deadline.com/2026/12/digger-home-releae-date-1237256592/",
+  "title:Tom Cruise’s ‘Digger’ Finally Arriving In Homes Before End Of 2026"
 ]

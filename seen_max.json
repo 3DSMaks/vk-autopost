@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/dzhejms_kemeron_zaklyuchil_sdelku_so_skydance_i_snimet_dva_masshtabnyh_filma_dlya_kinoteatrov-1898394#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73850/avtory_mortal_shell_ii_otlozhili_reliz_krupnogo_obnovleniya_do_sleduyuschego_goda",
-  "skip:https://stopgame.ru/newsdata/73849/tencent_investiruet_esche_pochti_500_mln_dollarov_v_ubisoft",
-  "https://www.playground.ru/bioshock/news/seriya_bioshock_poluchila_masshtabnoe_obnovlenie_legacy_collection_4k_60_fps_i_novye_kollektsionnye_predmety-1898396#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Серия BioShock получила масштабное обновление Legacy Collection: 4K, 60 FPS и новые коллекционные предметы",
   "skip:https://variety.com/2026/film/news/robert-pattinson-james-bond-news-20-minutes-before-announcement-1236971673/",
   "skip:https://www.kinonews.ru/news_144595/",
@@ -998,5 +994,9 @@
   "skip:https://www.film.ru/news/legenda-o-zelde-poluchila-pervyy-treyler",
   "skip:https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
   "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/",
-  "title:‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill & Simon Helberg"
+  "title:‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill & Simon Helberg",
+  "skip:https://gamemag.ru/news/202657/witcher-4-quests-wont-hold-your-hand",
+  "skip:https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer",
+  "https://www.playground.ru/metro_4/news/4a_games_pokazhet_syuzhetnyj_trejler_metro_2039_v_pervuyu_nedelyu_yanvarya-1902219#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:4A Games покажет сюжетный трейлер Metro 2039 в первую неделю января"
 ]

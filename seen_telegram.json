@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
-  "skip:https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/",
-  "https://www.kinonews.ru/news_144666/",
-  "title:Назван режиссер нового фильма серии \"Чужой\"",
-  "skip:https://www.igromania.ru/news/170708/zvezda-saros-rahul-koli-zadumalsya-ob-uhode-iz-igrovoj-industrii-izza-kritiki/",
   "skip:https://gamemag.ru/news/202566/polygon-saros-rahul-kohli-may-quit-acting-in-video-games-the-audience-already-has-knives-out",
   "skip:https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
   "https://gamemag.ru/news/202567/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5",
@@ -998,5 +993,10 @@
   "title:В «Ведьмаке 4» игроков не будут вести за руку — CD Projekt RED меняет подход к созданию квестов",
   "skip:https://www.kinonews.ru/news_144810/",
   "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
-  "title:Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut"
+  "title:Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+  "skip:https://www.playground.ru/misc/news/fanaty_sporyat_dolzhen_li_link_razgovarivat_v_filme_the_legend_of_zelda-1902251#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+  "skip:https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+  "https://www.playground.ru/tomb_raider_1996/news/game_informer_pokazal_tomb_raider_legacy_of_atlantis_eksklyuzivnyj_gejmplej_iz_gretsii-1902253#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Game Informer показал Tomb Raider: Legacy of Atlantis - эксклюзивный геймплей из Греции"
 ]

@@ -1,10 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136187-kritiki-sochli-djunu-3-slishkom-epichnym-filmom-po-ocenkam-trikvel-ustupaet-pervym-dvum-chastjam/",
-  "skip:https://www.kinonews.ru/news_144576/",
-  "https://kg-portal.ru/comments/136185-scenarist-filma-nova-majkl-uoldron-sam-snimet-ego-dlja-marvel/",
-  "title:Сценарист фильма \"Нова\" Майкл Уолдрон сам снимет его для Marvel",
-  "skip:https://www.film.ru/news/google-nazval-luchshie-filmy-2026-goda",
-  "skip:https://www.film.ru/news/kritiki-neodnoznachno-ocenili-dyunu-3",
   "https://deadline.com/2026/12/black-doves-season-3-netflix-knightley-whishaw-barton-1237246480/",
   "title:‘Black Doves’ Renewed For Season 3 At Netflix",
   "skip:https://stopgame.ru/newsdata/73841/tirazh_street_fighter_6_dobralsya_do_8_millionov_kopiy",
@@ -998,5 +992,11 @@
   "title:Трилогия Monster Hunter Stories разошлась общим тиражом в 5 млн копий",
   "skip:https://www.kinonews.ru/news_144796/",
   "https://kg-portal.ru/comments/136377-poka-mstiteli-doktor-dum-sobirajut-sotni-millionov-v-marvel-uzhe-nametili-idei-dlja-filmov-do-2042-goda/",
-  "title:Пока \"Мстители: Доктор Дум\" собирают сотни миллионов, в Marvel уже наметили идеи для фильмов до 2042 года"
+  "title:Пока \"Мстители: Доктор Дум\" собирают сотни миллионов, в Marvel уже наметили идеи для фильмов до 2042 года",
+  "skip:https://www.kinonews.ru/news_144798/",
+  "skip:https://www.film.ru/news/novaya-ekranizaciya-ot-tayki-vaytiti",
+  "skip:https://www.film.ru/news/vtoroy-treyler-izgonyayushchego-dyavola",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+  "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+  "title:Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Be"
 ]

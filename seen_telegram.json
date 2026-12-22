@@ -1,7 +1,4 @@
 [
-  "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
-  "title:‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
-  "https://www.film.ru/news/treyler-seriala-car-pushka",
   "title:Трейлер сериала Царь пушка",
   "https://deadline.com/2026/12/nikolaj-coster-waldau-theo-rossi-cast-in-body-man-1237249487/",
   "title:‘Body Man’: Nikolaj Coster-Waldau, Maria Bakalova, Tom Glynn-Carney, Omar Benson Miller, Simon Rex & Theo Rossi Starring In Thriller",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/nekrolog-richarda-portnou",
   "skip:https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/",
   "https://www.film.ru/news/vtoroy-treyler-izgonyayushchego-dyavola",
-  "title:Второй трейлер Изгоняющего дьявола"
+  "title:Второй трейлер Изгоняющего дьявола",
+  "skip:https://www.kinonews.ru/news_144799/",
+  "https://www.film.ru/news/osnovnoy-treyler-tretego-pitta",
+  "title:Основной трейлер третьего Питта"
 ]

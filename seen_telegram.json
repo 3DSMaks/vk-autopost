@@ -1,8 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko",
-  "title:Больше деталей четвёртого «Ведьмака» — роль Иорвета, отношения с Геральтом и не только",
-  "skip:https://www.kinonews.ru/news_144663/",
-  "skip:https://www.film.ru/news/tizer-treyler-ohoty-na-golluma",
   "skip:https://kg-portal.ru/comments/136272-vlastelin-kolec-ohota-za-gollumom-tizer/",
   "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
   "title:Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount",
@@ -998,5 +994,9 @@
   "title:Дэвид Коренсвет пообещал вывести противостояние Супермена и Лекса Лютора на новый уровень",
   "skip:https://www.igromania.ru/news/170884/sozdateli-doom-rassmatrivali-vozmozhnost-razrabotki-sobstvennoj-igryi-perfect-dark/",
   "https://www.playground.ru/exodus/news/razrabotchiki_exodus_podelilis_statistikoj_demoversii_igroki_sdelali_305_mln_vystrelov_i_22_mln_raz_pobedili_vragov-1902108#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики Exodus поделились статистикой демоверсии: игроки сделали 305 млн выстрелов и 22 млн раз победили врагов"
+  "title:Разработчики Exodus поделились статистикой демоверсии: игроки сделали 305 млн выстрелов и 22 млн раз победили врагов",
+  "skip:https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
+  "skip:https://kg-portal.ru/comments/136387-studija-disney-vpervye-za-15-let-prilozhila-vse-usilija-chtoby-nikto-ne-uznal-nastojaschij-bjudzhet-mstitelej-doktor-dum/",
+  "https://www.film.ru/news/tizer-horrora-sezona-ot-sozdatelya-kompanona",
+  "title:Тизер хоррора Сезона от создателя Компаньона"
 ]

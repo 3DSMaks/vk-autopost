@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/mirovaya-premera-doktora-duma",
-  "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
-  "title:Трейлер второго Соседа Человека-паука",
   "skip:https://www.igromania.ru/news/170712/odin-iz-rukovoditelej-epic-games-uveren-chto-ii-sozdast-igru-urovnya-gta-6-za-dva-goda/",
   "skip:https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
   "skip:https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
@@ -998,5 +995,8 @@
   "skip:https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
   "skip:https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
   "https://gamemag.ru/news/202658/digital-foundrys-2026-graphics-of-the-year-awards",
-  "title:Эксперты из Digital Foundry назвали самые красивые игры 2026 года — Grand Theft Auto VI возглавила рейтинг"
+  "title:Эксперты из Digital Foundry назвали самые красивые игры 2026 года — Grand Theft Auto VI возглавила рейтинг",
+  "skip:https://www.playground.ru/misc/news/kritiki_razgromili_dzhumandzhi_velikij_pobeg_film_stal_samoj_nizkootsenennoj_chastyu_novoj_trilogii-1902250#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170896/prodazhi-marvels-spider-man-miles-morales-prevyisili-182-mln-kopij-analitik/",
+  "title:Продажи Marvelʼs Spider-Man: Miles Morales превысили 18,2 млн копий — аналитик"
 ]

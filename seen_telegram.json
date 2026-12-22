@@ -1,11 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202566/polygon-saros-rahul-kohli-may-quit-acting-in-video-games-the-audience-already-has-knives-out",
-  "skip:https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
-  "https://gamemag.ru/news/202567/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5",
-  "video:2026-12-15:https://gamemag.ru/news/202567/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5",
-  "title:Grand Theft Auto VI побудила сотни тысяч владельцев PlayStation 4 перейти на PlayStation 5 — аналитики",
-  "skip:https://www.kinonews.ru/news_144668/",
-  "skip:https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
   "skip:https://www.film.ru/news/mirovaya-premera-doktora-duma",
   "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
   "title:Трейлер второго Соседа Человека-паука",
@@ -998,5 +991,12 @@
   "skip:https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
   "skip:https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
   "https://www.playground.ru/tomb_raider_1996/news/game_informer_pokazal_tomb_raider_legacy_of_atlantis_eksklyuzivnyj_gejmplej_iz_gretsii-1902253#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Game Informer показал Tomb Raider: Legacy of Atlantis - эксклюзивный геймплей из Греции"
+  "title:Game Informer показал Tomb Raider: Legacy of Atlantis - эксклюзивный геймплей из Греции",
+  "skip:https://www.playground.ru/gta_6/news/polzovateli_gta_vi_ne_speshat_panikovat_iz_za_blokirovki_vodka_alternativnyj_port_lmb_mestami_dazhe_luchshe-1902281#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/gta_6/news/take_two_udalila_eschyo_bolee_2000_2000_repozitoriev_na_github_portov_gta_6_pod_udar_popal_populyarnyj_port_vodka-1902265#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/gta_6/news/take_two_provela_ocherednuyu_chistku_pk_portov_gta_6_s_github_udalili_populyarnuyu_vodka_i_bolee_2400_ee_kopij-1902263#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+  "skip:https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+  "https://gamemag.ru/news/202658/digital-foundrys-2026-graphics-of-the-year-awards",
+  "title:Эксперты из Digital Foundry назвали самые красивые игры 2026 года — Grand Theft Auto VI возглавила рейтинг"
 ]

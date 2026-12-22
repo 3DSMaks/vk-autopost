@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144664/",
-  "https://variety.com/2026/film/news/john-leguizamo-no-puppies-harmed-odyssey-actors-on-actors-1236974247/",
-  "title:John Leguizamo Says ‘I Was Joking’ About Throwing Real Puppies on ‘The Odyssey’ Set: ‘They Were Plastic and Then Made With CG’ (EXCLUSIVE)",
-  "skip:https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
-  "skip:https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii",
-  "skip:https://stopgame.ru/newsdata/73894/lords_of_the_fallen_ii_pervye_predzakazy_i_60_fps_na_konsolyah",
   "skip:https://www.igromania.ru/news/170688/razrabotchiki-vedmaka-4-rasskazali-o-roli-jorveta-politike-tsintryi/",
   "https://gamemag.ru/news/202565/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just",
   "video:2026-12-15:https://gamemag.ru/news/202565/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just",
@@ -998,5 +992,11 @@
   "skip:https://kg-portal.ru/comments/136391-legenda-o-zelde-trejler/",
   "skip:https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
   "https://kg-portal.ru/comments/136378-ispugannaja-molodezh-i-kusochki-zlodeja-na-kadrah-sleshera-dzhejson-perezapuska-pjatnicy-13go/",
-  "title:Испуганная молодёжь и кусочки злодея на кадрах слэшера \"Джейсон\", перезапуска \"Пятницы, 13-го\""
+  "title:Испуганная молодёжь и кусочки злодея на кадрах слэшера \"Джейсон\", перезапуска \"Пятницы, 13-го\"",
+  "skip:https://gamemag.ru/news/202654/spasti-hayrul-sony-pokazala-tizer-filma-the-legend-of-zelda",
+  "skip:https://www.playground.ru/legend_of_zelda_ocarina_of_time/news/hajrul_ozhivaet_smotrim_pervyj_trejler_filma_the_legend_of_zelda_premera_uzhe_v_aprele-1902177#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170891/link-zelda-krasotyi-i-probuzhdenie-zla-v-pervom-trejlere-ekranizatsii-the-legend-of-zelda/",
+  "skip:https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+  "https://www.igromania.ru/news/170890/prodazhi-lords-of-the-fallen-prevyisili-3-milliona-kopij-a-auditoriya-9-millionov-gejmerov/",
+  "title:Продажи Lords of the Fallen превысили 3 миллиона копий, а аудитория — 9 миллионов геймеров"
 ]

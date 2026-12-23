@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
-  "skip:https://www.igromania.ru/news/170724/sozdateli-tainted-grail-the-fall-of-avalon-anonsirovali-a-king-foretold-poslednee-priklyuchenie-v-mire-tainted-grai/",
-  "skip:https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
-  "https://gamemag.ru/news/202571/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield",
-  "title:Bethesda готовит масштабное обновление Creation Engine для The Elder Scrolls VI: Sentinel — эксперт",
   "skip:https://www.kinonews.ru/news_144686/",
   "https://kg-portal.ru/comments/136287-karosi-vtoroj-trejler-bez-cenzury/",
   "title:Корпоративная переработка заканчивается бойней в трейлере без цензуры экшена \"Кароси\" от создателей \"Джона Уика\"",
@@ -998,5 +993,10 @@
   "https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/",
   "title:‘Ray Gunn’: Read The Screenplay For Brad Bird’s Long-In-The-Works Take On Detective Noir And The Future",
   "https://deadline.com/2026/12/alex-schulman-adult-supervision-director-writes-family-drama-1237257248/",
-  "title:Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next"
+  "title:Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next",
+  "skip:https://www.igromania.ru/news/170916/shutki-o-linke-i-vajbyi-vlastelina-kolets-kak-prinyali-pervyij-trejler-filma-po-the-legend-of-zelda/",
+  "skip:https://gamemag.ru/news/202663/oficialno-anonsirovano-vtoroe-besplatnoe-dlc",
+  "skip:https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+  "https://www.igromania.ru/news/170918/avtoryi-resident-evil-requiem-rasskazali-o-dlc-i-pokazali-kostyumyi-babymetal-dlya-grejs-i-dmc-dlya-leona/",
+  "title:Авторы Resident Evil Requiem рассказали о DLC и показали костюмы BABYMETAL для Грейс и DMC для Леона"
 ]

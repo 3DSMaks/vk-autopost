@@ -1,11 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
-  "https://gamemag.ru/news/202526/tales-of-the-abyss-reprise-announced-for-ps5-xbox-series-switch-2-and-pc",
-  "title:Bandai Namco анонсировала полноценный ремейк Tales of the Abyss — выходит в 2027 году",
-  "skip:https://www.kinonews.ru/news_144599/",
-  "https://kg-portal.ru/comments/136166-stiv-rodzhers-prohodit-proverku-molotom-tora-v-otryvke-iz-kinokomiksa-mstiteli-doktor-dum/",
-  "title:Стив Роджерс проходит проверку молотом Тора в отрывке из кинокомикса \"Мстители: Доктор Дум\"",
-  "skip:https://www.playground.ru/witcher_4/news/cd_projekt_red_znachitelno_rasshirit_razlichiya_mezhdu_vedmachimi_shkolami_v_the_witcher_4-1898752#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/witcher_4/news/v_the_witcher_4_dag_kokl_vpervye_voplotit_geralta_s_pomoschyu_polnotsennogo_zahvata_aktyorskoj_igry-1898749#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/witcher_4/news/v_the_witcher_4_vernyotsya_triss_merigold_kotoraya_stanet_sovetnitsej_korolya_kovira-1898748#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/witcher_4/news/geroinya_ledi_gagi_v_the_witcher_4_okazalas_ne_obychnym_vampirom_a_sovershenno_novym_dlya_vselennoj_suschestvom-1898747#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +991,12 @@
   "skip:https://www.film.ru/news/skolko-na-samom-dele-stoit-doktor-dum",
   "skip:https://kg-portal.ru/comments/136395-postery-filma-tolko-ne-prizraki/",
   "https://deadline.com/2026/12/harold-perrineau-from-series-netflix-interview-1237246192/",
-  "title:Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season"
+  "title:Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season",
+  "skip:https://stopgame.ru/newsdata/73996/v_the_witcher_4_syuzhetnye_arki_kovira_i_cintry_budut_tesno_dopolnyat_drug_druga",
+  "skip:https://stopgame.ru/newsdata/73995/gta_vi_resident_evil_requiem_i_zelda_ocarina_of_time_vozglavili_spisok_igr_goda_ot_game_informer",
+  "skip:https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+  "skip:https://www.igromania.ru/news/170925/anime-sekiro-no-defeat-po-sekiro-shadows-die-twice-startuet-v-tsifre-6-yanvarya/",
+  "skip:https://www.igromania.ru/news/170923/vozrozhdeniem-mass-effect-gotova-zanyatsya-saber-interactive-zayavil-glava-kompanii/",
+  "https://gamemag.ru/news/202670/resident-evil-requiem-dlc-devil-may-cry-babymetal-costumes",
+  "title:Леон сможет сражаться мечом Данте в Resident Evil Requiem — Capcom показала новые костюмы для главных героев хоррора"
 ]

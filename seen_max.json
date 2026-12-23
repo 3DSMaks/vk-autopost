@@ -1,11 +1,4 @@
 [
-  "skip:https://www.playground.ru/witcher_4/news/geroinya_ledi_gagi_v_the_witcher_4_okazalas_ne_obychnym_vampirom_a_sovershenno_novym_dlya_vselennoj_suschestvom-1898747#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
-  "https://www.playground.ru/bioshock/news/remejk_bioshock_poluchit_novye_syuzhetnye_detali_i_igrovye_mehaniki_blagodarya_sovetam_kena_levina-1898755#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ремейк BioShock получит новые сюжетные детали и игровые механики благодаря советам Кена Левина",
-  "skip:https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
-  "skip:https://www.ign.com/articles/how-the-bioshock-remake-aims-to-improve-a-classic-if-we-werent-cataloging-the-biggest-criticisms-and-trying-to-address-them-we-would-be-making-a-mistake",
-  "skip:https://www.ign.com/articles/this-is-an-exploration-of-morality-and-mortality-bioshock-memento-mori-will-once-again-dig-into-bioshocks-most-fundamental-themes",
   "skip:https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you",
   "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii",
   "title:В HITMAN появится Джанкарло Эспозито — и другие новости о серии",
@@ -998,5 +991,12 @@
   "https://gamemag.ru/news/202670/resident-evil-requiem-dlc-devil-may-cry-babymetal-costumes",
   "title:Леон сможет сражаться мечом Данте в Resident Evil Requiem — Capcom показала новые костюмы для главных героев хоррора",
   "https://variety.com/2026/artisans/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/",
-  "title:‘Werwulf’: Aaron Taylor-Johnson Spent Six Months Learning to Contort and Move His Body in a ‘Feral’ Way"
+  "title:‘Werwulf’: Aaron Taylor-Johnson Spent Six Months Learning to Contort and Move His Body in a ‘Feral’ Way",
+  "skip:https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+  "skip:https://www.playground.ru/gta_6/news/trevis_skott_vypustil_klip_na_glavnyj_hit_iz_gta_6_manni_peres_snova_vernulas_k_roli_lusii-1902643#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73997/dlc_echoes_of_spencer_dlya_resident_evil_requiem_uzhe_mozhno_predzakazat",
+  "skip:https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+  "skip:https://gamemag.ru/news/202666/resident-evil-requiem-echoes-of-spencer-costs-10-producer-explains-choice-of-protagonist",
+  "https://gamemag.ru/news/202667/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+  "title:Nintendo продала за последние три года более 30 миллионов копий игр серии The Legend of Zelda"
 ]

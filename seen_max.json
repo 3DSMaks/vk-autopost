@@ -1,7 +1,4 @@
 [
-  "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года",
-  "skip:https://www.kinonews.ru/news_144601/",
-  "skip:https://www.kinonews.ru/news_144600/",
   "skip:https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
   "https://www.film.ru/news/vozvrashchenie-miss-marvel",
   "title:Возвращение Мисс Марвел",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144822/",
   "skip:https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
   "https://www.film.ru/news/kritiki-pro-finalnyy-dzhumandzhi",
-  "title:Критики про финальный Джуманджи"
+  "title:Критики про финальный Джуманджи",
+  "skip:https://www.kinonews.ru/news_144823/",
+  "https://www.film.ru/news/kliff-poyavilsya-v-seti",
+  "title:Клифф Бут появился в Сети"
 ]

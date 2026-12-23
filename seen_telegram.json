@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
-  "skip:https://www.film.ru/news/treyler-horrora-molodezh-s-nikol-kidman",
-  "skip:https://kg-portal.ru/comments/136292-intrigujuschij-tizer-uzhastika-molodezh-ot-avtora-sobiratelja-dush/",
-  "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
   "title:‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
   "skip:https://www.playground.ru/misc/news/kritiki_razgromili_mstitelej_doktor_dum_vsego_42_balla_na_metacritic_i_gniloj_status_na_rotten_tomatoes-1899999#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170717/kritik-nazval-mstiteli-doktor-dum-hudshim-filmom-kinovselennoj-marvel/",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/clint-eastwood-remembered-sergio-leone-don-siegel-1237257124/",
   "skip:https://variety.com/2026/film/news/cliff-booth-location-guide-tarantino-new-beverly-cinema-1236982174/",
   "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/",
-  "title:Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date"
+  "title:Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
+  "skip:https://variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821/",
+  "skip:https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/",
+  "https://deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450/",
+  "title:Francis Ford Coppola Brings ‘Megalopolis’ Back To Theaters For Alamo Drafthouse New Year’s Encore"
 ]

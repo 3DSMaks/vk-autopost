@@ -1,10 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/oscars-international-shortlist-la-bola-negra-all-of-a-sudden-1237251079/",
-  "skip:https://kg-portal.ru/comments/136288-stremnye-lica-aarona-tejloradzhonsona-lilirouz-depp-i-uillema-defo-na-posterah-uzhastika-vervulf/",
-  "skip:https://www.kinonews.ru/news_144691/",
-  "https://kg-portal.ru/comments/136287-karosi-vtoroj-trejler-bez-cenzury/",
-  "title:Корпоративная переработка заканчивается бойней в трейлере без цензуры экшена \"Кароси\" от создателей \"Джона Уика\"",
-  "posted:2026-12-15T21:31:15+00:00",
   "skip:https://kg-portal.ru/comments/136291-chuzhoj-bez-upominanij-ellen-ripli-i-vejlandjutani-revoljucionnyj-film-mozhet-snjat-rezhisser-zloveschih-mertvecov-peklo/",
   "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
   "title:Одиссея в шорт-листах Оскара-2027",
@@ -998,5 +992,11 @@
   "skip:https://deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450/",
   "skip:https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/",
   "https://deadline.com/2026/12/clarissa-script-read-the-screenplay-chuko-esiri-1237256012/",
-  "title:‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria"
+  "title:‘Clarissa’: Read The Screenplay That Found A Sublime Home For Mrs. Dalloway In Nigeria",
+  "posted:2026-12-23T20:01:45+00:00",
+  "skip:https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
+  "skip:https://variety.com/2026/artisans/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/",
+  "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
+  "title:‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028"
 ]

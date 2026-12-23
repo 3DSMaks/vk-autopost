@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170722/horror-reanimal-poluchil-dopolnenie-red-flags-o-novyih-priklyucheniyah-uznitsyi-i-soldatki/",
-  "skip:https://stopgame.ru/newsdata/73901/net_v_the_witcher_4_ne_dadut_poigrat_za_geralta",
   "skip:https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
   "https://www.playground.ru/gta_6/news/gta_6_stala_glavnym_pretendentom_na_pobedu_v_new_york_game_awards_2027-1899910#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA 6 стала главным претендентом на победу в New York Game Awards 2027",
@@ -998,5 +996,7 @@
   "skip:https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
   "skip:https://www.kinonews.ru/news_144812/",
   "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
-  "title:Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”"
+  "title:Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
+  "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
+  "title:Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96"
 ]

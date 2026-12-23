@@ -1,9 +1,4 @@
 [
-  "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/",
-  "title:Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
-  "skip:https://kg-portal.ru/comments/136291-chuzhoj-bez-upominanij-ellen-ripli-i-vejlandjutani-revoljucionnyj-film-mozhet-snjat-rezhisser-zloveschih-mertvecov-peklo/",
-  "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
-  "title:Одиссея в шорт-листах Оскара-2027",
   "skip:https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/",
   "skip:https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/",
   "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094/",
@@ -998,5 +993,10 @@
   "skip:https://www.playground.ru/basement_to_the_sky/news/strimer_xqc_vysmeyal_razrabotchika_nedovolnogo_kopirovaniem_ego_igry_nejrosetyu-1902512#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis",
   "https://www.igromania.ru/news/170917/novyie-razrabotchiki-halo-ischut-sotrudnikov-dlya-rabotyi-nad-sleduyuschej-igroj/",
-  "title:Новые разработчики Halo ищут сотрудников для работы над следующей игрой серии"
+  "title:Новые разработчики Halo ищут сотрудников для работы над следующей игрой серии",
+  "skip:https://gamemag.ru/news/202666/resident-evil-requiem-echoes-of-spencer-costs-10-producer-explains-choice-of-protagonist",
+  "skip:https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
+  "skip:https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
+  "https://www.playground.ru/witcher_4/news/the_witcher_4_sdelaet_upor_na_nelinejnoe_povestvovanie_igroki_sami_reshat_kak_raskryvat_istoriyu_tsiri-1902531#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири"
 ]

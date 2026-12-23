@@ -1,15 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73868/avtory_judas_obyavili_okno_reliza_2027_god",
-  "skip:https://stopgame.ru/newsdata/73856/grand_theft_auto_vi_stala_igroy_2026_goda_po_versii_the_game_awards",
-  "skip:https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
-  "skip:https://www.igromania.ru/news/170641/remejk-star-wars-knights-of-the-old-republic-povtorno-predstavili-na-tga-epichnyim-trejlerom/",
-  "skip:https://www.ign.com/articles/injustice-3-finally-officially-revealed-with-debut-trailer-first-look-at-playable-characters-and-more",
-  "skip:https://www.igromania.ru/news/170640/injustice-3-vyijdet-27-aprelya-2027-goda-betmen-betvumen-konstantin-i-drugie-geroi-v-pervom-trejlere/",
-  "https://www.playground.ru/witcher_4/news/novyj_trejler_the_witcher_4_byl_polnostyu_sobran_iz_igrovyh_resursov_v_tom_chisle_animatsii-1898581#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Новый трейлер The Witcher 4 был полностью собран из игровых ресурсов, в том числе анимации",
-  "skip:https://gamemag.ru/news/202516/spasi-chelovechestvo-judas-ot-sozdatelya-bioshock-vyhodit-v-2027-godu",
-  "skip:https://gamemag.ru/news/202529/crossfire-launches-in-2027",
-  "skip:https://gamemag.ru/news/202530/ballady-djonni-silverhenda-kianu-rivz-predstavil-multserial-cyberpunk-night-city-stories",
   "skip:https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
   "skip:https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
   "skip:https://www.igromania.ru/news/170638/shuter-crossfire-veteranov-naughty-dog-poluchil-novyij-trejler-na-tga-reliz-v-2027-godu/",
@@ -998,5 +987,16 @@
   "skip:https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
   "skip:https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
   "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-  "title:‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’"
+  "title:‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+  "skip:https://www.kinonews.ru/article_144821/",
+  "skip:https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
+  "skip:https://www.kinonews.ru/news_144819/",
+  "skip:https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
+  "skip:https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
+  "skip:https://www.film.ru/news/10-milliardov-v-boks-ofise-ssha",
+  "skip:https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
+  "skip:https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
+  "skip:https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
+  "https://www.film.ru/news/v-maykle-ispolzovalsya-ii",
+  "title:В Майкле использовался ИИ"
 ]

@@ -1,13 +1,4 @@
 [
-  "skip:https://www.film.ru/news/dzheyms-kemeron-v-skydance",
-  "https://www.film.ru/news/skorseze-dikaprio-i-polunochnaya-vendetta",
-  "title:Скорсезе, ДиКаприо и Полуночная вендетта",
-  "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/",
-  "title:‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
-  "skip:https://www.kinonews.ru/news_144596/",
-  "https://www.film.ru/news/treyler-vtorogo-rycarya-semi-korolevstv",
-  "title:Трейлер второго Рыцаря Семи Королевств",
-  "skip:https://stopgame.ru/newsdata/73873/saber_interactive_pokazala_remeyk_star_wars_knights_of_the_old_republic",
   "skip:https://stopgame.ru/newsdata/73868/avtory_judas_obyavili_okno_reliza_2027_god",
   "skip:https://stopgame.ru/newsdata/73856/grand_theft_auto_vi_stala_igroy_2026_goda_po_versii_the_game_awards",
   "skip:https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
@@ -998,5 +989,14 @@
   "title:MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
   "skip:https://www.film.ru/news/osnovnoy-treyler-tretego-pitta",
   "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
-  "title:I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’"
+  "title:I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
+  "skip:https://www.film.ru/news/nekrolog-klinta-istvuda",
+  "skip:https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
+  "skip:https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
+  "skip:https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
+  "skip:https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+  "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+  "title:‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’"
 ]

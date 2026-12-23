@@ -1,10 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202580/neyroslop-bratev-russo-kritiki-i-zriteli-razgromili-film-mstiteli-doktor-dum",
-  "https://stopgame.ru/newsdata/73913/tirazh_pragmata_pereshagnul_za_3_milliona_edinic",
-  "title:Тираж Pragmata перешагнул за 3 миллиона единиц",
-  "skip:https://www.igromania.ru/news/170743/slovno-vyi-igraete-s-chitami-sozdateli-total-war-warhammer-40000-pokazali-gejmplej-za-eldar/",
-  "skip:https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
-  "https://www.igromania.ru/news/170744/vedmak-4-oboshyol-vse-ostalnyie-prezentatsii-the-game-awards-2026-po-prosmotram-vishlistam-i-upominaniyam-analitiki/",
   "title:«Ведьмак 4» обошла все остальные презентации TGA 2026 по просмотрам, вишлистам и упоминаниям — аналитики",
   "skip:https://deadline.com/2026/12/avengers-doomsday-what-the-critics-are-saying-marvel-1237251886/",
   "skip:https://variety.com/2026/film/global/sebastien-vanicek-alien-movie-1236965690/",
@@ -998,5 +992,11 @@
   "skip:https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
   "skip:https://www.igromania.ru/news/170923/vozrozhdeniem-mass-effect-gotova-zanyatsya-saber-interactive-zayavil-glava-kompanii/",
   "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov",
-  "title:Lords of the Fallen разошлась тиражом в 3 млн копий и привлекла 9 млн игроков"
+  "title:Lords of the Fallen разошлась тиражом в 3 млн копий и привлекла 9 млн игроков",
+  "skip:https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+  "skip:https://www.playground.ru/gta_6/news/trevis_skott_vypustil_klip_na_glavnyj_hit_iz_gta_6_manni_peres_snova_vernulas_k_roli_lusii-1902643#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202667/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+  "https://gamemag.ru/news/202668/gta-6-generated-125-million-in-fifth-week",
+  "video:2026-12-24:https://gamemag.ru/news/202668/gta-6-generated-125-million-in-fifth-week",
+  "title:Grand Theft Auto VI продолжает приносить Rockstar Games огромные деньги спустя месяц после релиза"
 ]

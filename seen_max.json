@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170637/resident-evil-veronica-vyijdet-osenyu-2027-goda-smotrim-novyij-trejler/",
-  "skip:https://www.igromania.ru/news/170635/novuyu-armored-core-prosoners-vigil-studii-from-software-pokazali-na-gta-2026-reliz-v-2027/",
-  "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
-  "title:Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
-  "skip:https://www.playground.ru/witcher_4/news/the_witcher_4_poluchit_sopostavimyj_s_gta_5_i_gta_6_tehnologicheskij_skachok-1898692#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
   "skip:https://www.ign.com/articles/where-is-the-witcher-4-set-everything-we-know-about-the-map-and-world",
   "skip:https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170919/odin-iz-populyarnyih-pcportov-gta-6-poluchil-obnovlenie-posle-zakryitiya-po-trebovaniyu-taketwo/",
   "skip:https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
   "https://www.igromania.ru/news/170917/novyie-razrabotchiki-halo-ischut-sotrudnikov-dlya-rabotyi-nad-sleduyuschej-igroj/",
-  "title:Новые разработчики Halo ищут сотрудников для работы над следующей игрой серии"
+  "title:Новые разработчики Halo ищут сотрудников для работы над следующей игрой серии",
+  "skip:https://stopgame.ru/newsdata/73989/igry_s_luchshey_grafikoy_v_2026_godu_po_versii_digital_foundry",
+  "skip:https://www.ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+  "skip:https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
+  "https://www.playground.ru/witcher_4/news/the_witcher_4_sdelaet_upor_na_nelinejnoe_povestvovanie_igroki_sami_reshat_kak_raskryvat_istoriyu_tsiri-1902531#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири"
 ]

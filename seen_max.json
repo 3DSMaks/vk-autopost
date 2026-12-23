@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
-  "skip:https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
-  "skip:https://www.igromania.ru/news/170638/shuter-crossfire-veteranov-naughty-dog-poluchil-novyij-trejler-na-tga-reliz-v-2027-godu/",
-  "https://stopgame.ru/newsdata/73872/spyro_a_realm_beyond_vyydet_2_aprelya_2027_goda",
   "title:Spyro: A Realm Beyond выйдет 2 апреля 2027 года",
   "skip:https://www.kinonews.ru/news_144601/",
   "skip:https://www.kinonews.ru/news_144600/",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
   "skip:https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
   "https://www.film.ru/news/v-maykle-ispolzovalsya-ii",
-  "title:В Майкле использовался ИИ"
+  "title:В Майкле использовался ИИ",
+  "skip:https://www.kinonews.ru/news_144822/",
+  "skip:https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
+  "https://www.film.ru/news/kritiki-pro-finalnyy-dzhumandzhi",
+  "title:Критики про финальный Джуманджи"
 ]

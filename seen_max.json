@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
-  "https://www.playground.ru/monster_hunter_wilds/news/monster_hunter_wilds_ascendance_otkryla_ohotu_na_vyhodnye_capcom_zapustila_besplatnoe_beta_testirovanie_dopolneniya-1898459#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Monster Hunter Wilds: Ascendance открыла охоту на выходные - CAPCOM запустила бесплатное бета-тестирование дополнения",
   "skip:https://www.film.ru/news/dzheyms-kemeron-v-skydance",
   "https://www.film.ru/news/skorseze-dikaprio-i-polunochnaya-vendetta",
   "title:Скорсезе, ДиКаприо и Полуночная вендетта",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144812/",
   "skip:https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
   "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
-  "title:MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige"
+  "title:MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+  "skip:https://www.film.ru/news/osnovnoy-treyler-tretego-pitta",
+  "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
+  "title:I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’"
 ]

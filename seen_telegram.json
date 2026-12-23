@@ -1,9 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/",
-  "skip:https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/",
-  "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094/",
-  "title:‘Spaceship Earth’ Pilot Casts Alixandra Fuchs & Robert Buckley",
-  "skip:https://gamemag.ru/news/202576/until-dawn-2-is-30fps-on-ps5-and-ps5-pro",
   "skip:https://gamemag.ru/news/202575/rok-opera-o-sotvorenii-mira-novyy-treyler-filma-narniya-plemyannik-charodeya",
   "skip:https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson",
   "https://stopgame.ru/newsdata/73899/v_yanvare_iz_ps_plus_uberut_6_igr_vklyuchaya_resident_evil_village",
@@ -998,5 +993,10 @@
   "skip:https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
   "skip:https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
   "https://www.playground.ru/witcher_4/news/the_witcher_4_sdelaet_upor_na_nelinejnoe_povestvovanie_igroki_sami_reshat_kak_raskryvat_istoriyu_tsiri-1902531#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири"
+  "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири",
+  "skip:https://variety.com/2026/film/news/anything-but-ghosts-trailer-curry-barker-obsession-director-1236981495/",
+  "skip:https://www.film.ru/news/skolko-na-samom-dele-stoit-doktor-dum",
+  "https://deadline.com/2026/12/anything-but-ghosts-trailer-curry-barker-obsession-1237257287/",
+  "video:2026-12-23:https://deadline.com/2026/12/anything-but-ghosts-trailer-curry-barker-obsession-1237257287/",
+  "title:Curry Barker’s ‘Anything But Ghosts’ Drops Spooky Trailer"
 ]

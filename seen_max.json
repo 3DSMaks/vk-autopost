@@ -1,13 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
-  "skip:https://stopgame.ru/newsdata/73874/cdpr_poblizhe_poznakomila_s_novymi_personazhami_the_witcher_iv",
-  "https://stopgame.ru/newsdata/73870/injustice_3_uvidit_svet_27_aprelya_2027_goda",
-  "title:Injustice 3 увидит свет 27 апреля 2027 года",
-  "skip:https://www.kinonews.ru/news_144604/",
-  "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
-  "title:‘Sonic 4’ Trailer Speeds to Record-Breaking 161 Million Views in 24 Hours, Biggest Ever for a Video Game Movie (EXCLUSIVE)",
-  "skip:https://www.igromania.ru/news/170648/prodazhi-007-first-light-prevyisili-5-millionov-kopij/",
-  "skip:https://stopgame.ru/newsdata/73880/pervye_tri_bioshock_poluchili_besplatnoe_obnovlenie_do_legacy_edition",
   "skip:https://stopgame.ru/newsdata/73876/prodazhi_007_first_light_prevysili_5_mln_kopiy",
   "https://gamemag.ru/news/202526/tales-of-the-abyss-reprise-announced-for-ps5-xbox-series-switch-2-and-pc",
   "title:Bandai Namco анонсировала полноценный ремейк Tales of the Abyss — выходит в 2027 году",
@@ -998,5 +989,14 @@
   "https://www.playground.ru/witcher_4/news/the_witcher_4_sdelaet_upor_na_nelinejnoe_povestvovanie_igroki_sami_reshat_kak_raskryvat_istoriyu_tsiri-1902531#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири",
   "https://www.playground.ru/gta_6/news/game_informer_nazval_desyat_luchshih_igr_2026_goda_gta_6_zanyala_pervoe_mesto_resident_evil_requiem_stala_vtoroj-1902553#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Game Informer назвал десять лучших игр 2026 года - GTA 6 заняла первое место, Resident Evil Requiem стала второй"
+  "title:Game Informer назвал десять лучших игр 2026 года - GTA 6 заняла первое место, Resident Evil Requiem стала второй",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-dead-leonardo-dicaprio-tribute-j-edgar-1236983500/",
+  "skip:https://variety.com/2026/film/global/france-clint-eastwood-thierry-fremaux-claude-lelouch-cannes-1236983755/",
+  "skip:https://www.film.ru/articles/posledniy-kinokovboy-v-pamyat-o-klinte-istvude",
+  "skip:https://www.film.ru/news/treyler-horrora-vse-krome-prizrakov",
+  "skip:https://kg-portal.ru/comments/136407-tolko-ne-prizraki-trejler/",
+  "skip:https://www.film.ru/news/skolko-na-samom-dele-stoit-doktor-dum",
+  "skip:https://kg-portal.ru/comments/136395-postery-filma-tolko-ne-prizraki/",
+  "https://deadline.com/2026/12/harold-perrineau-from-series-netflix-interview-1237246192/",
+  "title:Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season"
 ]

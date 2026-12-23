@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
-  "skip:https://www.playground.ru/gta_6/news/rockstar_games_vypustila_ofitsialnyj_saundtrek_k_gta_6_s_uchastiem_the_weeknd_sza_i_tame_impala-1898766#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
   "title:Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
   "skip:https://www.kinonews.ru/news_144617/",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
   "skip:https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
   "https://gamemag.ru/news/202672/even-final-fantasy-7-remake-doubters-are-glad-its-split-into-3-parts-now-director-believes-after-a-t",
-  "title:Фанаты оценили решение превратить ремейк Final Fantasy VII в трилогию — Square Enix"
+  "title:Фанаты оценили решение превратить ремейк Final Fantasy VII в трилогию — Square Enix",
+  "https://gamemag.ru/news/202668/gta-6-generated-125-million-in-fifth-week",
+  "title:Grand Theft Auto VI продолжает приносить Rockstar Games огромные деньги спустя месяц после релиза"
 ]

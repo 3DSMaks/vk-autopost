@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you",
-  "https://stopgame.ru/newsdata/73879/v_hitman_poyavitsya_dzhankarlo_espozito_i_drugie_novosti_o_serii",
-  "title:В HITMAN появится Джанкарло Эспозито — и другие новости о серии",
-  "skip:https://www.playground.ru/spyro_a_realm_beyond/news/v_spyro_a_realm_beyond_predstavili_charodeya_krejga-1898770#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
   "skip:https://stopgame.ru/newsdata/73878/hollow_knight_silksong_poluchila_besplatnoe_dopolnenie_sea_of_sorrow",
   "skip:https://www.playground.ru/gta_6/news/rockstar_games_vypustila_ofitsialnyj_saundtrek_k_gta_6_s_uchastiem_the_weeknd_sza_i_tame_impala-1898766#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
@@ -998,5 +993,10 @@
   "skip:https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
   "skip:https://gamemag.ru/news/202666/resident-evil-requiem-echoes-of-spencer-costs-10-producer-explains-choice-of-protagonist",
   "https://gamemag.ru/news/202667/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-  "title:Nintendo продала за последние три года более 30 миллионов копий игр серии The Legend of Zelda"
+  "title:Nintendo продала за последние три года более 30 миллионов копий игр серии The Legend of Zelda",
+  "skip:https://gamemag.ru/news/202673/action-reinvented-where-platinumgames-stands-today-and-what-comes-next-project-g-g-on-hold-multiple",
+  "skip:https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
+  "skip:https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
+  "https://gamemag.ru/news/202672/even-final-fantasy-7-remake-doubters-are-glad-its-split-into-3-parts-now-director-believes-after-a-t",
+  "title:Фанаты оценили решение превратить ремейк Final Fantasy VII в трилогию — Square Enix"
 ]

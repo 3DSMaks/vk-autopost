@@ -1,9 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136279-indi-navarretti-snimetsja-u-pola-figa-v-ekranizacii-romana-kotoryj-ne-uspeli-prodat-izdateljam/",
-  "skip:https://www.film.ru/news/indi-navarretti-u-rezhissera-gornichnoy",
-  "skip:https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
-  "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
-  "video:2026-12-15:https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
   "title:Shah Rukh Khan Unveils Action Packed Trailer for ‘King’",
   "skip:https://www.igromania.ru/news/170721/sozdateli-call-of-duty-modern-warfare-4-smotryat-na-otzyivyi-i-gotovyatsya-k-hellouinu/",
   "skip:https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
@@ -998,5 +993,10 @@
   "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
   "title:Everything We Know About ‘The Pitt’ Season 3 So Far",
   "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
-  "title:Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO"
+  "title:Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
+  "skip:https://www.igromania.ru/news/170897/umer-legendarnyij-klint-istvud/",
+  "skip:https://www.playground.ru/resident_evil_requiem/news/otkrylis_predzakazy_syuzhetnogo_dlc_eho_spensera_dlya_resident_evil_requiem-1902329#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/kevin_fajgi_podtverdil_chto_mstiteli_sekretnye_vojny_zavershat_sagu_multivselennoj-1902327#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170900/prodazhi-vseh-igr-serii-the-legend-of-zelda-prevyisili-163-millionov-kopij/",
+  "title:Продажи всех игр серии The Legend of Zelda превысили 163 миллионов копий"
 ]

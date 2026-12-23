@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
-  "skip:https://gamemag.ru/news/202570/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-  "skip:https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
-  "https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
-  "video:2026-12-16:https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
   "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным",
   "https://www.igromania.ru/news/170720/razrabotchiki-armored-core-prisoners-vigil-rasskazali-ob-aktsente-na-syuzhet-i-prodolzhitelnosti-igryi/",
   "title:Разработчики Armored Core Prisonerʼs Vigil рассказали об акценте на сюжет и продолжительности игры",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/global/sergio-leone-family-tribute-clint-eastwood-westerns-1236983604/",
   "skip:https://kg-portal.ru/comments/136395-postery-filma-tolko-ne-prizraki/",
   "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
-  "title:Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Lik"
+  "title:Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Lik",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-dead-leonardo-dicaprio-tribute-j-edgar-1236983500/",
+  "skip:https://variety.com/2026/film/global/france-clint-eastwood-thierry-fremaux-claude-lelouch-cannes-1236983755/",
+  "skip:https://www.film.ru/articles/posledniy-kinokovboy-v-pamyat-o-klinte-istvude",
+  "https://deadline.com/2026/12/harold-perrineau-from-series-netflix-interview-1237246192/",
+  "title:Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season"
 ]

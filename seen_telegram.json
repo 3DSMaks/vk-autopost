@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144686/",
-  "https://kg-portal.ru/comments/136287-karosi-vtoroj-trejler-bez-cenzury/",
-  "title:Корпоративная переработка заканчивается бойней в трейлере без цензуры экшена \"Кароси\" от создателей \"Джона Уика\"",
-  "skip:https://www.kinonews.ru/news_144691/",
   "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/",
   "title:Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
   "skip:https://kg-portal.ru/comments/136291-chuzhoj-bez-upominanij-ellen-ripli-i-vejlandjutani-revoljucionnyj-film-mozhet-snjat-rezhisser-zloveschih-mertvecov-peklo/",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202663/oficialno-anonsirovano-vtoroe-besplatnoe-dlc",
   "skip:https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
   "https://www.igromania.ru/news/170918/avtoryi-resident-evil-requiem-rasskazali-o-dlc-i-pokazali-kostyumyi-babymetal-dlya-grejs-i-dmc-dlya-leona/",
-  "title:Авторы Resident Evil Requiem рассказали о DLC и показали костюмы BABYMETAL для Грейс и DMC для Леона"
+  "title:Авторы Resident Evil Requiem рассказали о DLC и показали костюмы BABYMETAL для Грейс и DMC для Леона",
+  "skip:https://www.playground.ru/basement_to_the_sky/news/strimer_xqc_vysmeyal_razrabotchika_nedovolnogo_kopirovaniem_ego_igry_nejrosetyu-1902512#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis",
+  "https://www.igromania.ru/news/170917/novyie-razrabotchiki-halo-ischut-sotrudnikov-dlya-rabotyi-nad-sleduyuschej-igroj/",
+  "title:Новые разработчики Halo ищут сотрудников для работы над следующей игрой серии"
 ]

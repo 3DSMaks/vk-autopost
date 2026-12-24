@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202533/resident-evil-requiem-dlc-echoes-of-spencer-details",
-  "skip:https://gamemag.ru/news/202523/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
   "skip:https://www.igromania.ru/news/170642/capcom-vozvraschaet-ace-attorney-novuyu-igru-anonsirovali-na-the-game-awards-2026/",
   "skip:https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
   "https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
@@ -998,5 +996,7 @@
   "skip:https://www.playground.ru/probably_stolen_cyberpunk_pawnshop_simulator/news/probably_stolen_poluchila_rozhdestvenskoe_obnovlenie_teper_magazin_mozhno_ukrasit_a_progress_sohranit_vruchnuyu-1902710#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170940/probably-stolen-obnovili-k-rozhdestvenskim-i-novogodnim-prazdnikam-s-ukrasheniyami-i-avtosohraneniem/",
   "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-  "title:Team Cherry delivers for the holidays: A new Silksong expansion is coming next year"
+  "title:Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+  "https://www.playground.ru/persona_4_revival/news/persona_4_revival_sobrala_bolee_dvuh_millionov_dobavlenij_v_spiski_zhelaemogo_atlus_otmetila_uspeh_novym_artom_margaret-1902729#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Persona 4 Revival собрала более двух миллионов добавлений в списки желаемого - Atlus отметила успех новым артом Маргарет"
 ]

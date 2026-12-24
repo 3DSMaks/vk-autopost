@@ -1,7 +1,4 @@
 [
-  "title:Звезда «Мстителей» Энтони Маки заявил, что поиграл в GTA 6 задолго до релиза",
-  "skip:https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
-  "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
   "skip:https://kg-portal.ru/comments/136306-zvezda-seriala-razdelenie-ozvuchil-droida-v-filme-zvezdnye-vojny-starfajter-foto/",
   "https://www.kinonews.ru/news_144717/",
   "title:Автор \"Судзумэ закрывает двери\" представил новый полнометражный аниме",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/gta_6/news/sozdatel_vodka_podtverdil_chto_svernul_pk_port_gta_6_iz_za_ugroz_ot_take_two_i_peredal_poslednie_slova_soobschestvu-1902861#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170955/populyarnyij-pcport-gta-6-pod-nazvaniem-vodka-zakryili/",
   "https://stopgame.ru/newsdata/74001/jurassic_park_survival_dolzhna_snesti_lyudyam_kryshu_uveren_boss_saber_interactive",
-  "title:Jurassic Park: Survival должна «снести людям крышу», уверен босс Saber Interactive"
+  "title:Jurassic Park: Survival должна «снести людям крышу», уверен босс Saber Interactive",
+  "skip:https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+  "https://gamemag.ru/news/202683/lusiya-protiv-vseh-trevis-skott-vypustil-klip-na-pesnyu-iz-gta-vi",
+  "title:Лусия против всех: Трэвис Скотт выпустил клип на песню из GTA VI"
 ]

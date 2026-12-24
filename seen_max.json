@@ -1,8 +1,4 @@
 [
-  "title:The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions",
-  "skip:https://www.ign.com/articles/path-of-exile-2-review",
-  "skip:https://stopgame.ru/newsdata/73881/path_of_exile_2_vyshla_v_polnocennyy_reliz_i_stala_besplatnoy",
-  "skip:https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
   "skip:https://www.igromania.ru/news/170647/v-seti-nedovolnyi-the-game-awards-2026-gta-6-ukrala-nagradyi-u-drugih-dostojnyih-igr/",
   "https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
   "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года",
@@ -998,5 +994,9 @@
   "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov",
   "title:Lords of the Fallen разошлась тиражом в 3 млн копий и привлекла 9 млн игроков",
   "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
-  "title:‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028"
+  "title:‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+  "skip:https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
+  "skip:https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
+  "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
+  "title:Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”"
 ]

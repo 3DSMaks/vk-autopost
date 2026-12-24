@@ -1,10 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170767/halo-studios-lishilas-svoego-rukovoditelya-a-komanda-novoj-igryi-serii-zapoluchila-veterana-bungie/",
-  "skip:https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
-  "skip:https://gamemag.ru/news/202589/bungie-anonsirovala-uslovno-besplatnuyu-versiyu-marathon",
-  "skip:https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
-  "skip:https://stopgame.ru/newsdata/73931/big_walk_pobedila_v_nominacii_igra_goda_ot_pc_gamer",
-  "https://www.igromania.ru/news/170774/zvezda-mstitelej-entoni-maki-zayavil-chto-poigral-v-gta-6-zadolgo-do-reliza/",
   "title:Звезда «Мстителей» Энтони Маки заявил, что поиграл в GTA 6 задолго до релиза",
   "skip:https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
   "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
@@ -998,5 +992,11 @@
   "title:Максим Аверин отправится в новогоднее путешествие в спин-оффе \"Склифосовского\"",
   "skip:https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
   "https://www.igromania.ru/news/170956/v-warhammer-40000-space-marine-2-startovalo-sobyitie-s-novogodnimi-ubijstvami-i-prizami/",
-  "title:В Warhammer 40,000: Space Marine 2 стартовало событие с «новогодними» убийствами и призами"
+  "title:В Warhammer 40,000: Space Marine 2 стартовало событие с «новогодними» убийствами и призами",
+  "skip:https://www.playground.ru/sea_of_stars/news/sea_of_stars_sunset_edition_stala_besplatnoj_igroj_v_epic_games_store_na_rozhdestvo-1902865#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
+  "skip:https://www.playground.ru/gta_6/news/sozdatel_vodka_podtverdil_chto_svernul_pk_port_gta_6_iz_za_ugroz_ot_take_two_i_peredal_poslednie_slova_soobschestvu-1902861#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170955/populyarnyij-pcport-gta-6-pod-nazvaniem-vodka-zakryili/",
+  "https://stopgame.ru/newsdata/74001/jurassic_park_survival_dolzhna_snesti_lyudyam_kryshu_uveren_boss_saber_interactive",
+  "title:Jurassic Park: Survival должна «снести людям крышу», уверен босс Saber Interactive"
 ]

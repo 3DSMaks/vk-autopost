@@ -1,7 +1,4 @@
 [
-  "https://variety.com/2026/artisans/news/society-of-composers-lyricists-awards-nominations-2027-1236976555/",
-  "title:Taylor Swift, Guitarricadelafuente and Ludwig Göransson Lead Society of Composers & Lyricists Awards Nominations",
-  "skip:https://www.playground.ru/gta_6/news/glavnaya_zvezda_mstitelej_priznalsya_chto_poluchil_gta_vi_za_neskolko_mesyatsev_do_ofitsialnogo_reliza-1900321#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/entoni_maki_poluchil_gta_6_za_neskolko_mesyatsev_do_reliza_blagodarya_znakomstvu_s_rukovodstvom_playstation-1900319#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202588/bloomberg-schreier-kotor-was-almost-pulled-from-game-awards-after-trailer-leak-geoff-asked-saber-to",
   "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/misc/news/hochu_ponyat_zamysel_geniev_marvel_dzhonatan_mejdzhors_vyskazalsya_o_mstitelyah_sudnyj_den-1902678#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
   "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/fanaty_podozrevayut_chto_remejk_kotor_vyjdet_uzhe_v_blizhajshie_dni-1902679#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Фанаты подозревают, что ремейк KOTOR выйдет уже в ближайшие дни"
+  "title:Фанаты подозревают, что ремейк KOTOR выйдет уже в ближайшие дни",
+  "skip:https://www.kinonews.ru/news_144843/",
+  "https://www.kinonews.ru/news_144846/",
+  "title:Дэвид Финчер объяснил разрыв с Netflix усталостью"
 ]

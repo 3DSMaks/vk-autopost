@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/",
-  "https://www.kinonews.ru/news_144658/",
-  "title:Кевин Файги объяснил, почему Роберт Дауни мл. стал идеальным Доктором Думом",
   "skip:https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
   "skip:https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/",
   "https://variety.com/2026/artisans/news/guillermo-del-toro-frankenstein-the-reborn-cut-january-1236976334/",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
   "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
   "video:2026-12-24:https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
-  "title:Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”"
+  "title:Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
+  "skip:https://www.kinonews.ru/news_144842/",
+  "https://kg-portal.ru/comments/136406-m-najt-shjamalan-esche-vernetsja-v-2028-godu-s-novym-sobytijnym-filmom/",
+  "title:М. Найт Шьямалан ещё вернётся в 2028 году с новым событийным фильмом"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170783/sozdatel-legendarnoj-myst-rend-miller-obyavil-ob-uhode-na-pensiyu/",
-  "skip:https://www.igromania.ru/news/170782/rezhissyor-filma-mstiteli-doktor-dum-zayavil-chto-eto-nebezopasnoe-kino/",
-  "https://www.playground.ru/gta_6/news/rockstar_vypustila_otkrovennuyu_pesnyu_iz_gta_vi_i_raskryla_kanonicheskij_vybor_dzhejsona-1900546#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Rockstar выпустила откровенную песню из GTA VI и раскрыла канонический выбор Джейсона",
   "skip:https://gamemag.ru/news/202590/sol-na-beregu-opublikovana-novaya-korotkometrajka-po-motivam-exodus",
   "skip:https://stopgame.ru/newsdata/73933/exodus_poluchila_sinematik_ob_osminoge_kompanone",
   "https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/",
   "skip:https://www.kinonews.ru/news_144853/",
   "https://www.kinonews.ru/news_144854/",
-  "title:Марго Робби может сыграть злодейку в новом фильме о Джеймсе Бонде Дени Вильнева"
+  "title:Марго Робби может сыграть злодейку в новом фильме о Джеймсе Бонде Дени Вильнева",
+  "skip:https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
+  "skip:https://www.kinonews.ru/news_144852/",
+  "https://www.film.ru/news/apple-tv-zakryla-serial-shugar",
+  "title:Apple TV закрыла сериал «Шугар»"
 ]

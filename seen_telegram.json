@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170756/prodazhi-gothic-1-remake-dostigli-1-milliona-kopij/",
-  "skip:https://stopgame.ru/newsdata/73918/electronic_arts_slivaetsya_s_arabskoy_savvy_games_group",
-  "skip:https://www.igromania.ru/news/170754/electronic-arts-obedinyayut-s-savvy-games-group-obrazovalas-savvy-entertainment-vo-glave-s-ispolnitelnyim-direktorom-ea/",
-  "https://www.playground.ru/witcher_4/news/cd_projekt_red_prodolzhit_razvivat_vedmachi_shkoly_v_the_witcher_4_nesmotrya_na_kritiku_sapkovskogo-1900328#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CD Projekt RED продолжит развивать ведьмачьи школы в The Witcher 4, несмотря на критику Сапковского",
   "skip:https://stopgame.ru/newsdata/73924/dokev_ot_avtorov_crimson_desert_vyydet_v_2028_m_smotrite_geympleynyy_trailer",
   "skip:https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
   "skip:https://gamemag.ru/news/202582/pragmata-has-sold-over-3-million-units",
@@ -998,5 +993,10 @@
   "skip:https://www.igromania.ru/news/170945/syigravshij-bubi-ajka-v-gta-6-aktyor-rasskazal-ob-ugrozah-ot-fanatov-lusii/",
   "skip:https://www.igromania.ru/news/170944/aktrisa-iz-gta-6-rasskazala-chto-ispolnitel-roli-dzhejsona-sovsem-ne-pohozh-na-svoego-geroya/",
   "https://www.playground.ru/final_fantasy_7/news/rezhissyor_final_fantasy_7_naoki_hamaguti_iznachalno_sefirot_ne_dolzhen_byl_poyavlyatsya_v_remejke-1902757#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Режиссёр Final Fantasy 7 Наоки Хамагути: изначально Сефирот не должен был появляться в ремейке"
+  "title:Режиссёр Final Fantasy 7 Наоки Хамагути: изначально Сефирот не должен был появляться в ремейке",
+  "skip:https://kg-portal.ru/comments/136411-kadry-iz-filma-sudnyj-den/",
+  "skip:https://www.film.ru/news/kritiki-ne-ocenili-vervulfa-roberta-eggersa",
+  "skip:https://www.kinonews.ru/news_144848/",
+  "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
+  "title:‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom fo"
 ]

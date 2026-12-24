@@ -1,7 +1,4 @@
 [
-  "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-  "title:What to Expect from GTA 6 in 2027",
-  "skip:https://www.igromania.ru/news/170769/big-walk-stala-igroj-goda-po-versii-pc-gamer/",
   "skip:https://www.igromania.ru/news/170767/halo-studios-lishilas-svoego-rukovoditelya-a-komanda-novoj-igryi-serii-zapoluchila-veterana-bungie/",
   "skip:https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
   "skip:https://gamemag.ru/news/202589/bungie-anonsirovala-uslovno-besplatnuyu-versiyu-marathon",
@@ -998,5 +995,8 @@
   "title:James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
   "skip:https://www.film.ru/articles/recenziya-na-film-basta-nachalo-igry-dramu-o-stanovlenii-molodogo-repera-v-rostove-na-donu",
   "https://www.kinonews.ru/news_144849/",
-  "title:Максим Аверин отправится в новогоднее путешествие в спин-оффе \"Склифосовского\""
+  "title:Максим Аверин отправится в новогоднее путешествие в спин-оффе \"Склифосовского\"",
+  "skip:https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+  "https://www.igromania.ru/news/170956/v-warhammer-40000-space-marine-2-startovalo-sobyitie-s-novogodnimi-ubijstvami-i-prizami/",
+  "title:В Warhammer 40,000: Space Marine 2 стартовало событие с «новогодними» убийствами и призами"
 ]

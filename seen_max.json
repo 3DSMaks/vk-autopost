@@ -1,8 +1,4 @@
 [
-  "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni",
-  "title:Новый трейлер мультфильма Не одни",
-  "skip:https://kg-portal.ru/comments/136243-dzhejms-kemeron-ushel-snimat-terminatora-3-potomu-chto-disney-ne-cenil-avatarov-i-isportil-prokat-plameni-i-pepla/",
-  "https://www.kinonews.ru/news_144619/",
   "title:Джеймс Кэмерон может вернуться к \"Терминатору\" и отложить \"Аватар 4\"",
   "https://www.kinonews.ru/article_144616/",
   "title:Роберт Дауни мл. о новых \"Мстителях\": Для меня это возможность начать с чистого листа",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
   "skip:https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
   "https://gamemag.ru/news/202683/lusiya-protiv-vseh-trevis-skott-vypustil-klip-na-pesnyu-iz-gta-vi",
-  "title:Лусия против всех: Трэвис Скотт выпустил клип на песню из GTA VI"
+  "title:Лусия против всех: Трэвис Скотт выпустил клип на песню из GTA VI",
+  "skip:https://www.film.ru/news/kogda-vyydet-novyy-film-shyamalana",
+  "skip:https://kg-portal.ru/comments/136419-tom-holland-povtorit-rol-chelovekapauka-v-krossovere-mstiteli-sekretnye-vojny/",
+  "https://kg-portal.ru/comments/136422-fantasticheskij-boevik-golodnye-igry-rassvet-zhatvy-vyjdet-v-cifre-v-konce-dekabrja/",
+  "title:Фантастический боевик \"Голодные игры: Рассвет Жатвы\" выйдет в \"цифре\" в конце декабря"
 ]

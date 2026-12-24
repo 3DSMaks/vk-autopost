@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170647/v-seti-nedovolnyi-the-game-awards-2026-gta-6-ukrala-nagradyi-u-drugih-dostojnyih-igr/",
-  "https://gamemag.ru/news/202525/zombi-morozy-i-bolota-shuter-back-4-blood-2-vyhodit-v-mae-2027-goda",
-  "title:Зомби, морозы и болота: Шутер Back 4 Blood 2 выходит в мае 2027 года",
-  "skip:https://stopgame.ru/newsdata/73875/sistemnye_trebovaniya_i_trailer_final_fantasy_vii_revelation",
-  "skip:https://gamemag.ru/news/202524/hobbitov-zabrali-v-izengard-anonsirovana-the-lord-of-the-rings-legolas-ot-crystal-dynamics",
   "skip:https://stopgame.ru/newsdata/73871/avtory_tomb_raider_gotovyat_igru_pro_legolasa_iz_vlastelina_kolec",
   "skip:https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
   "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
   "skip:https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
   "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
-  "title:Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”"
+  "title:Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
+  "skip:https://www.igromania.ru/news/170930/activision-vpervyie-prokommentirovala-prodazhi-call-of-duty-modern-warfare-4/",
+  "skip:https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+  "skip:https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+  "https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis",
+  "title:Исследование дворца царя Мидаса из Tomb Raider: Legacy of Atlantis"
 ]

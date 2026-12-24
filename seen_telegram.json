@@ -1,8 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136297-postery-filma-vechnyj-strannik/",
-  "title:Самый опасный парень Джонни Депп на постере триллера \"Вечный странник\"",
-  "skip:https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
-  "skip:https://www.playground.ru/witcher_4/news/v_cd_projekt_red_zayavili_o_planah_organichno_vpisat_v_syuzhet_the_witcher_4_vse_finaly_tretej_chasti-1900231#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73914/stranica_s_itogami_2026_goda_v_steam_uzhe_dostupna",
   "title:Страница с итогами 2026 года в Steam уже доступна",
   "skip:https://kg-portal.ru/comments/136301-absoljutnoe-dno-franchajza-mstiteli-doktor-dum-poluchili-razgromnye-otzyvy-kritikov/",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
   "title:Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
   "https://www.igromania.ru/news/170915/v-dying-light-the-beast-iznachalno-planirovali-dobavit-ochen-mnogo-vodyi/",
-  "title:В Dying Light: The Beast изначально планировали добавить много воды"
+  "title:В Dying Light: The Beast изначально планировали добавить много воды",
+  "skip:https://www.playground.ru/gta_6/news/vyshlo_krupnoe_obnovlenie_vodka_0_9_2_dlya_pk_porta_gta_6_uluchshena_grafika_i_frejmpejsing_dorabotana_podderzhka_dualsense-1902662#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/170919/odin-iz-populyarnyih-pcportov-gta-6-poluchil-obnovlenie-posle-zakryitiya-po-trebovaniyu-taketwo/",
+  "https://www.igromania.ru/news/170914/aktyor-v-roli-dzhejsona-v-grand-theft-auto-6-byil-shokirovan-kogda-fanatyi-gta-vyishli-na-ego-sled/",
+  "title:Актёр Джейсона в Grand Theft Auto 6 был шокирован, когда фанаты GTA вышли на его след"
 ]

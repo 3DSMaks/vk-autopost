@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144718/",
-  "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
-  "title:‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
-  "skip:https://stopgame.ru/newsdata/73935/soavtor_myst_rend_miller_obyavil_chto_pokidaet_cyan_worlds_i_uhodit_na_pensiyu",
   "skip:https://www.igromania.ru/news/170783/sozdatel-legendarnoj-myst-rend-miller-obyavil-ob-uhode-na-pensiyu/",
   "skip:https://www.igromania.ru/news/170782/rezhissyor-filma-mstiteli-doktor-dum-zayavil-chto-eto-nebezopasnoe-kino/",
   "https://www.playground.ru/gta_6/news/rockstar_vypustila_otkrovennuyu_pesnyu_iz_gta_vi_i_raskryla_kanonicheskij_vybor_dzhejsona-1900546#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "title:Глава Rockstar назвал возможность бросаться собачьими экскрементами в NPC одной из любимых деталей GTA 6",
   "skip:https://www.playground.ru/tomb_raider_1996/news/syuzhetnyj_trejler_tomb_raider_legacy_of_atlantis_nabral_pochti_20_mln_prosmotrov-1902924#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
-  "title:Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across"
+  "title:Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+  "skip:https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/",
+  "skip:https://www.kinonews.ru/news_144853/",
+  "https://www.kinonews.ru/news_144854/",
+  "title:Марго Робби может сыграть злодейку в новом фильме о Джеймсе Бонде Дени Вильнева"
 ]

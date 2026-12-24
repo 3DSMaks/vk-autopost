@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136301-absoljutnoe-dno-franchajza-mstiteli-doktor-dum-poluchili-razgromnye-otzyvy-kritikov/",
-  "skip:https://www.film.ru/news/treyler-bayopika-kostomarov-silnee-sudby",
-  "skip:https://www.kinonews.ru/news_144702/",
   "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
   "title:‘The Lincoln Lawyer’ Sets Premiere Date For Fifth & Final Season As First-Look Images Drop",
   "skip:https://www.kinonews.ru/news_144703/",
@@ -998,5 +995,8 @@
   "https://www.igromania.ru/news/170914/aktyor-v-roli-dzhejsona-v-grand-theft-auto-6-byil-shokirovan-kogda-fanatyi-gta-vyishli-na-ego-sled/",
   "title:Актёр Джейсона в Grand Theft Auto 6 был шокирован, когда фанаты GTA вышли на его след",
   "https://stopgame.ru/newsdata/73995/gta_vi_resident_evil_requiem_i_zelda_ocarina_of_time_vozglavili_spisok_igr_goda_ot_game_informer",
-  "title:GTA VI, Resident Evil Requiem и Zelda: Ocarina of Time возглавили список игр года от Game Informer"
+  "title:GTA VI, Resident Evil Requiem и Zelda: Ocarina of Time возглавили список игр года от Game Informer",
+  "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+  "video:2026-12-24:https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+  "title:Team Cherry delivers for the holidays: A new Silksong expansion is coming next year"
 ]

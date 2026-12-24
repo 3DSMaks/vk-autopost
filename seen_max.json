@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144623/",
-  "skip:https://www.kinonews.ru/news_144622/",
-  "skip:https://www.film.ru/news/shalame-v-kriminalnom-epike-guadanino",
-  "skip:https://www.film.ru/news/rolik-o-sozdanii-narnii-grety-gervig",
   "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni",
   "title:Новый трейлер мультфильма Не одни",
   "skip:https://kg-portal.ru/comments/136243-dzhejms-kemeron-ushel-snimat-terminatora-3-potomu-chto-disney-ne-cenil-avatarov-i-isportil-prokat-plameni-i-pepla/",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202680/fable-doesnt-restrict-how-many-npcs-you-can-romance-but-the-punishingly-expensive-divorce-and-blackm",
   "skip:https://www.igromania.ru/news/170955/populyarnyij-pcport-gta-6-pod-nazvaniem-vodka-zakryili/",
   "https://gamemag.ru/news/202678/activision-issued-a-statement-on-the-sales-of-mw4-to-ign-says-it-has-delivered-meaningful-year-over",
-  "title:Activision отреагировала на сообщения о падении популярности Call of Duty — компания гордится Modern Warfare 4"
+  "title:Activision отреагировала на сообщения о падении популярности Call of Duty — компания гордится Modern Warfare 4",
+  "skip:https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
+  "skip:https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+  "https://gamemag.ru/news/202683/lusiya-protiv-vseh-trevis-skott-vypustil-klip-na-pesnyu-iz-gta-vi",
+  "title:Лусия против всех: Трэвис Скотт выпустил клип на песню из GTA VI"
 ]

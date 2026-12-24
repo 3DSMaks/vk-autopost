@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202582/pragmata-has-sold-over-3-million-units",
-  "skip:https://www.ign.com/articles/pragmata-sells-over-3-million-copies",
-  "skip:https://www.igromania.ru/news/170755/vedmak-4-dobavili-v-spiski-zhelaemogo-uzhe-bolee-2-millionov-raz/",
-  "https://gamemag.ru/news/202587/prodano-20-millionov-kopiy-detroit-become-human",
   "title:Продажи Detroit: Become Human превысили 20 миллионов копий",
   "skip:https://www.kinonews.ru/news_144695/",
   "skip:https://www.kinonews.ru/news_144713/",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
   "title:‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom fo",
   "https://www.film.ru/news/v-maykle-byl-ispolzovan-ii",
-  "title:В «Майкле» был использован ИИ"
+  "title:В «Майкле» был использован ИИ",
+  "skip:https://stopgame.ru/newsdata/73998/lego_the_incredibles_vnezapno_ischezla_iz_steam_pryamo_vo_vremya_rasprodazhi",
+  "skip:https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_prodalas_tirazhom_bolee_2_5_mln_kopij_v_steam-1902779#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Call of Duty: Modern Warfare 4 продалась тиражом более 2,5 млн копий в Steam"
 ]

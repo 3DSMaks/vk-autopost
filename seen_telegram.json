@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-  "skip:https://stopgame.ru/newsdata/73919/shrayer_utekshiy_trailer_remeyka_kotor_chut_ne_ubrali_iz_programmy_tga",
-  "skip:https://www.igromania.ru/news/170757/shuter-squadron-42-vo-vselennoj-star-citizen-vyijdet-30-iyunya/",
-  "skip:https://gamemag.ru/news/202585/oficialno-saudovskaya-araviya-obedinyaet-ea-i-savy-games",
   "skip:https://www.igromania.ru/news/170756/prodazhi-gothic-1-remake-dostigli-1-milliona-kopij/",
   "skip:https://stopgame.ru/newsdata/73918/electronic_arts_slivaetsya_s_arabskoy_savvy_games_group",
   "skip:https://www.igromania.ru/news/170754/electronic-arts-obedinyayut-s-savvy-games-group-obrazovalas-savvy-entertainment-vo-glave-s-ispolnitelnyim-direktorom-ea/",
@@ -998,5 +994,9 @@
   "title:Фанаты оценили решение превратить ремейк Final Fantasy VII в трилогию — Square Enix",
   "skip:https://www.film.ru/news/sluhi-o-rezhisserskoy-versii-mstiteley-doktor-dum",
   "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
-  "title:‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’"
+  "title:‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+  "skip:https://www.igromania.ru/news/170945/syigravshij-bubi-ajka-v-gta-6-aktyor-rasskazal-ob-ugrozah-ot-fanatov-lusii/",
+  "skip:https://www.igromania.ru/news/170944/aktrisa-iz-gta-6-rasskazala-chto-ispolnitel-roli-dzhejsona-sovsem-ne-pohozh-na-svoego-geroya/",
+  "https://www.playground.ru/final_fantasy_7/news/rezhissyor_final_fantasy_7_naoki_hamaguti_iznachalno_sefirot_ne_dolzhen_byl_poyavlyatsya_v_remejke-1902757#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Режиссёр Final Fantasy 7 Наоки Хамагути: изначально Сефирот не должен был появляться в ремейке"
 ]

@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/data-tretego-sezona-raya",
-  "title:Дата третьего сезона Рая",
-  "https://www.film.ru/news/rolik-o-sozdanii-vervulfa",
   "title:Ролик о создании Вервульфа",
   "skip:https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
   "skip:https://www.playground.ru/gta_6/news/igrok_ustanovil_pervyj_rekord_spidrana_gta_6_ulozhivshis_menee_chem_v_24_chasa-1900364#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://kg-portal.ru/comments/136407-rezhisser-obsessii-nahodit-nastojaschih-zlyh-duhov-v-trejlere-komedijnogo-uzhastika-tolko-ne-prizraki/",
   "title:Режиссёр \"Обсессии\" находит настоящих злых духов в трейлере комедийного ужастика \"Только не призраки\"",
   "https://www.kinonews.ru/news_144844/",
-  "title:Джоэл Кортни и Селеста О`Коннор сыграют в фантастическом триллере \"UAP\""
+  "title:Джоэл Кортни и Селеста О`Коннор сыграют в фантастическом триллере \"UAP\"",
+  "skip:https://gamemag.ru/news/202671/sabers-ceo-kotor-ii-remake-is-a-logical-next-move",
+  "https://www.playground.ru/gta_6/news/entuziast_vosstanovil_vyrezannuyu_funktsiyu_povtornogo_prohozhdeniya_missij_v_gta_6-1902825#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Энтузиаст восстановил вырезанную функцию повторного прохождения миссий в GTA 6"
 ]

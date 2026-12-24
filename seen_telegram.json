@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/entoni_maki_poluchil_gta_6_za_neskolko_mesyatsev_do_reliza_blagodarya_znakomstvu_s_rukovodstvom_playstation-1900319#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202588/bloomberg-schreier-kotor-was-almost-pulled-from-game-awards-after-trailer-leak-geoff-asked-saber-to",
-  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
-  "skip:https://stopgame.ru/newsdata/73923/remeyk_gotiki_kupili_svyshe_milliona_raz",
   "skip:https://gamemag.ru/news/202586/ew-how-squadron-42-assembled-an-all-star-cast-releases-june-30th-2027",
   "skip:https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
@@ -998,5 +994,9 @@
   "title:Фанаты подозревают, что ремейк KOTOR выйдет уже в ближайшие дни",
   "skip:https://www.kinonews.ru/news_144843/",
   "https://www.kinonews.ru/news_144846/",
-  "title:Дэвид Финчер объяснил разрыв с Netflix усталостью"
+  "title:Дэвид Финчер объяснил разрыв с Netflix усталостью",
+  "skip:https://www.kinonews.ru/news_144845/",
+  "skip:https://deadline.com/feature/count-my-lies-adaptation-news-updates-1236783186/",
+  "https://www.kinonews.ru/news_144847/",
+  "title:Warner Bros. отменила фильм с Райаном Рейнольдсом и Джейсоном Момоа за месяц до релиза"
 ]

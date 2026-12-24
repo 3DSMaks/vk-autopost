@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202590/sol-na-beregu-opublikovana-novaya-korotkometrajka-po-motivam-exodus",
-  "skip:https://stopgame.ru/newsdata/73933/exodus_poluchila_sinematik_ob_osminoge_kompanone",
-  "https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
   "video:2026-12-17:https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
   "title:Киану Ривз рассказал о Джонни Сильверхенде из антологии Night City Stories",
   "skip:https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/",
   "skip:https://www.kinonews.ru/news_144852/",
   "https://www.film.ru/news/apple-tv-zakryla-serial-shugar",
-  "title:Apple TV закрыла сериал «Шугар»"
+  "title:Apple TV закрыла сериал «Шугар»",
+  "skip:https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
+  "https://kg-portal.ru/comments/136428-multfilm-tri-bogatyrja-i-gusilebedi-sobral-100-millionov-rublej-no-pokazal-sebja-huzhe-predshestvennikov/",
+  "title:Мультфильм \"Три богатыря и гуси-лебеди\" собрал 100 миллионов рублей, но показал себя хуже предшественников"
 ]

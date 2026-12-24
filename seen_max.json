@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170651/sozdateli-bioshock-memento-mori-smenili-nazvanie-i-obratilis-k-fanatam-serii-rasskazav-o-remejke/",
-  "https://www.igromania.ru/news/170659/k-metro-2039-vyipustili-mrachnyij-sinematik-shtorm-na-7-minut-ego-snyali-pryamo-v-igre/",
-  "title:К Metro 2039 выпустили мрачный синематик «Шторм» на 7 минут — его «сняли» прямо в игре",
-  "https://stopgame.ru/newsdata/73883/vedmak_4_poselilsya_v_millione_vishlistov",
   "title:«Ведьмак 4» поселился в миллионе вишлистов",
   "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
   "title:Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/fable_2026/news/razrabotchiki_fable_hotyat_pozvolit_igrokam_lomat_igrovye_sistemy_i_eksperimentirovat_bez_ogranichenij-1902923#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Разработчики Fable хотят позволить игрокам ломать игровые системы и экспериментировать без ограничений",
   "https://www.kinonews.ru/news_144854/",
-  "title:Марго Робби может сыграть злодейку в новом фильме о Джеймсе Бонде Дени Вильнева"
+  "title:Марго Робби может сыграть злодейку в новом фильме о Джеймсе Бонде Дени Вильнева",
+  "skip:https://www.kinonews.ru/news_144852/",
+  "skip:https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
+  "https://www.film.ru/news/warner-bros-otmenila-komediyu-s-rayanom-reynoldsom",
+  "title:Warner Bros. отменила комедию с Райаном Рейнольдсом"
 ]

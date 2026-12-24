@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170642/capcom-vozvraschaet-ace-attorney-novuyu-igru-anonsirovali-na-the-game-awards-2026/",
-  "skip:https://stopgame.ru/newsdata/73867/anonsirovana_armored_core_prisoner_s_vigil_novaya_chast_serii_startuet_v_2027_m",
-  "https://gamemag.ru/news/202518/persona-6-protagonist-appears-at-tga-2026",
   "title:Atlus впервые показала главного героя Persona 6 и представила музыку из долгожданной JRPG",
   "skip:https://www.film.ru/news/rekordnyy-treyler-sonika-4",
   "https://www.film.ru/news/kolin-farrell-v-novom-seriale",
@@ -998,5 +995,8 @@
   "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
   "title:Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
   "https://www.playground.ru/persona_4_revival/news/persona_4_revival_sobrala_bolee_dvuh_millionov_dobavlenij_v_spiski_zhelaemogo_atlus_otmetila_uspeh_novym_artom_margaret-1902729#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Persona 4 Revival собрала более двух миллионов добавлений в списки желаемого - Atlus отметила успех новым артом Маргарет"
+  "title:Persona 4 Revival собрала более двух миллионов добавлений в списки желаемого - Atlus отметила успех новым артом Маргарет",
+  "skip:https://www.film.ru/news/v-maykle-byl-ispolzovan-ii",
+  "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+  "title:Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Togethe"
 ]

@@ -1,8 +1,4 @@
 [
-  "video:2026-12-17:https://www.igromania.ru/news/170786/kianu-rivz-rasskazal-o-dzhonni-silverhende-iz-antologii-night-city-stories/",
-  "title:Киану Ривз рассказал о Джонни Сильверхенде из антологии Night City Stories",
-  "skip:https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
-  "skip:https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
   "skip:https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
   "skip:https://www.film.ru/news/del-toro-vypustit-novuyu-versiyu-frankenshteyna",
   "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
@@ -998,5 +994,9 @@
   "title:Apple TV закрыла сериал «Шугар»",
   "skip:https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
   "https://kg-portal.ru/comments/136428-multfilm-tri-bogatyrja-i-gusilebedi-sobral-100-millionov-rublej-no-pokazal-sebja-huzhe-predshestvennikov/",
-  "title:Мультфильм \"Три богатыря и гуси-лебеди\" собрал 100 миллионов рублей, но показал себя хуже предшественников"
+  "title:Мультфильм \"Три богатыря и гуси-лебеди\" собрал 100 миллионов рублей, но показал себя хуже предшественников",
+  "skip:https://kg-portal.ru/comments/136429-sportivnaja-drama-s-dzhennoj-ortegoj-i-rouz-birn-sohranila-svoe-merzkoe-nazvanie/",
+  "skip:https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
+  "https://kg-portal.ru/comments/136427-zvezda-tajn-smolvilja-majkl-rozenbaum-snimet-uzhastik-ozero-fletcher-po-sobstvennomu-scenariju/",
+  "title:Звезда \"Тайн Смолвиля\" Майкл Розенбаум снимет ужастик \"Озеро Флетчер\" по собственному сценарию"
 ]

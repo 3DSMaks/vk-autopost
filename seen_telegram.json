@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-  "skip:https://www.playground.ru/marathon/news/bungie_anonsirovala_besplatnuyu_startovuyu_versiyu_marathon_ona_vyjdet_v_marte_vmeste_s_obnovleniem_evolved-1900357#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73927/prodazhi_detroit_become_human_dostigli_20_millionov_kopiy",
-  "https://www.playground.ru/od/news/hideo_kodzima_obeschaet_neobychnoe_sochetanie_horrora_i_komedii_v_od_igra_pereshla_v_novuyu_fazu_razrabotki-1900360#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Хидэо Кодзима обещает необычное сочетание хоррора и комедии в OD - игра перешла в новую фазу разработки",
   "skip:https://www.film.ru/news/sebastian-sten-v-roli-zelenskogo",
   "https://www.film.ru/news/treyler-kazino-s-habenskim-i-troninoy",
@@ -998,5 +994,9 @@
   "title:Crimson Desert выйдет на Switch 2 в первой половине 2027 года",
   "skip:https://kg-portal.ru/comments/136415-mstiteli-demedzh-kontrol-rezhissery-filma-ne-hotjat-slyshat-pretenzii-vzroslyh-zritelej/",
   "https://www.film.ru/news/na-netflix-vyshel-final-emili-v-parizhe",
-  "title:На Netflix вышел финал «Эмили в Париже»"
+  "title:На Netflix вышел финал «Эмили в Париже»",
+  "skip:https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
+  "skip:https://www.film.ru/articles/recenziya-na-film-debyut-empaticheskuyu-chernuyu-komediyu-dzhessi-ayzenberga",
+  "https://kg-portal.ru/comments/136408-nikita-kologrivyj-sygral-agressivnogo-bojca-mma-v-komedii-pro-puteshestvie-vo-vremeni-neandertalec/",
+  "title:Никита Кологривый сыграл агрессивного бойца ММА в комедии про путешествие во времени \"Неандерталец\""
 ]

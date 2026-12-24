@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202586/ew-how-squadron-42-assembled-an-all-star-cast-releases-june-30th-2027",
-  "skip:https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
   "skip:https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
   "skip:https://www.igromania.ru/news/170758/prodazhi-detroit-become-human-prevyisili-20-millionov-kopij/",
   "skip:https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
@@ -998,5 +996,7 @@
   "skip:https://www.kinonews.ru/news_144845/",
   "skip:https://deadline.com/feature/count-my-lies-adaptation-news-updates-1236783186/",
   "https://www.kinonews.ru/news_144847/",
-  "title:Warner Bros. отменила фильм с Райаном Рейнольдсом и Джейсоном Момоа за месяц до релиза"
+  "title:Warner Bros. отменила фильм с Райаном Рейнольдсом и Джейсоном Момоа за месяц до релиза",
+  "https://gamemag.ru/news/202672/even-final-fantasy-7-remake-doubters-are-glad-its-split-into-3-parts-now-director-believes-after-a-t",
+  "title:Фанаты оценили решение превратить ремейк Final Fantasy VII в трилогию — Square Enix"
 ]

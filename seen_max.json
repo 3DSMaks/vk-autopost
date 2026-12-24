@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170658/trejler-vedmaka-4-s-ledi-gagoj-stal-samyim-populyarnyim-rolikom-s-the-game-awards-2026-na-kanale-tga/",
-  "skip:https://www.igromania.ru/news/170656/sozdateli-hitman-world-of-assassination-perenesli-vyihod-kooperativnogo-rezhima-na-2028-god/",
-  "skip:https://www.igromania.ru/news/170654/vesti-s-polej-vedmaka-4-novyie-podrobnosti-igra-ledi-gagi-i-1-mln-vishlistov-menee-chem-za-sutki/",
   "https://gamemag.ru/news/202535/armored-core-prisoners-vigil-new-from-software-details",
   "title:Самая масштабная игра в истории серии: FromSoftware раскрыла подробности Armored Core: Prisoner's Vigil",
   "skip:https://www.igromania.ru/news/170660/betmena-v-injustice-3-igraet-zvezda-assassins-creed-arkham-origins-i-franshizyi-o-sonike/",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/kritiki-ne-ocenili-vervulfa-roberta-eggersa",
   "skip:https://www.film.ru/news/sluhi-o-rezhisserskoy-versii-mstiteley-doktor-dum",
   "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
-  "title:‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom fo"
+  "title:‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom fo",
+  "skip:https://www.kinonews.ru/news_144848/",
+  "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
+  "title:All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale"
 ]

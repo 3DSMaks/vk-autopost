@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202593/kojima-od-2027",
-  "skip:https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
-  "https://www.igromania.ru/news/170788/horror-until-dawn-2-ushyol-na-zoloto-eksklyuziv-playstation-5-vyijdet-28-yanvarya/",
   "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января",
   "skip:https://www.film.ru/news/adam-skott-ozvuchil-droida-v-novyh-zvezdnyh-voynah",
   "https://kg-portal.ru/comments/136311-kadry-iz-filma-izgonjajuschij-djavola/",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/74009/sozdateli_ill_pozdravili_igrokov_s_nastupayuschimi_prazdnikami_v_novom_trailere",
   "https://gamemag.ru/news/202679/destiny-projects-now-majority-of-resources-and-focus-at-bungie",
   "video:2026-12-25:https://gamemag.ru/news/202679/destiny-projects-now-majority-of-resources-and-focus-at-bungie",
-  "title:Forbes: Destiny вновь становится главной франшизой Bungie"
+  "title:Forbes: Destiny вновь становится главной франшизой Bungie",
+  "skip:https://www.igromania.ru/news/170965/pugayuschij-shuter-ill-darit-prazdnichnoe-nastroenie-v-novom-trejlere/",
+  "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
+  "title:Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027"
 ]

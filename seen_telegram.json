@@ -1,10 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136315-ponchiki-eto-sila-v-finalnom-trejlere-dzhumandzhi-velikij-pobeg/",
-  "title:Пончики — это сила в финальном трейлере \"Джуманджи: Великий побег\"",
-  "skip:https://stopgame.ru/newsdata/73948/u_the_game_awards_snova_rekord_205_millionov_prosmotrov",
-  "skip:https://www.igromania.ru/news/170796/the-game-awards-2026-privlekla-rekordnoe-chislo-zritelej-dzheff-kili-podelilsya-statistikoj/",
-  "skip:https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-  "skip:https://www.igromania.ru/news/170795/star-wars-knights-of-the-old-republic-remake-popala-v-spiski-zhelaemogo-milliona-igrokov/",
   "https://gamemag.ru/news/202600/oficialno-prodaji-gothic-1-remake-prevysili-million-kopiy",
   "title:Официально: Продажи Gothic 1 Remake превысили миллион копий",
   "skip:https://www.kinonews.ru/news_144729/",
@@ -998,5 +992,11 @@
   "title:\"Синдром Нави\": Square Enix отреагировала на жалобы игроков на назойливую ИИ-помощницу в Final Fantasy VII Revelation",
   "skip:https://stopgame.ru/newsdata/74011/vozvraschenie_kontenta_v_destiny_2_sluzhit_ne_dlya_spaseniya_franshizy_zayavili_v_bungie",
   "https://gamemag.ru/news/202690/astro-bot-sales-5m",
-  "title:Успех Sony: Продажи PS5-эксклюзива Astro Bot приблизились к 5 миллионам копий — Alinea Analytics"
+  "title:Успех Sony: Продажи PS5-эксклюзива Astro Bot приблизились к 5 миллионам копий — Alinea Analytics",
+  "skip:https://www.film.ru/news/data-reliza-pyatyh-bridzhertonov",
+  "skip:https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+  "skip:https://www.kinonews.ru/news_144859/",
+  "skip:https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+  "https://www.film.ru/news/treyler-i-data-moshennika",
+  "title:Трейлер и дата Мошенника"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-  "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-  "title:CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
   "skip:https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
   "skip:https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
   "skip:https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/170965/pugayuschij-shuter-ill-darit-prazdnichnoe-nastroenie-v-novom-trejlere/",
   "skip:https://stopgame.ru/newsdata/74009/sozdateli_ill_pozdravili_igrokov_s_nastupayuschimi_prazdnikami_v_novom_trailere",
   "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-  "title:Path of Exile 2 review: The pinnacle of modern action RPGs has arrived"
+  "title:Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+  "skip:https://stopgame.ru/newsdata/74012/persona_4_revival_dobavili_v_zhelaemoe_2_mln_igrokov",
+  "https://stopgame.ru/newsdata/74010/gta_vi_vnov_priznali_igroy_goda_v_etot_raz_po_versii_zhurnala_edge",
+  "title:GTA VI вновь признали игрой года — в этот раз по версии журнала EDGE"
 ]

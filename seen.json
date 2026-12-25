@@ -1,10 +1,4 @@
 [
-  "posted:2026-12-17T08:32:14+00:00",
-  "skip:https://www.kinonews.ru/news_144717/",
-  "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
-  "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
-  "title:Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
-  "posted:2026-12-17T09:01:44+00:00",
   "skip:https://www.kinonews.ru/news_144719/",
   "https://www.kinonews.ru/news_144718/",
   "title:Кларка Гейбла \"воскресят\" с помощью ИИ для главной роли в сериале",
@@ -998,5 +992,11 @@
   "title:Трейлер и дата Мошенника",
   "posted:2026-12-25T11:01:48+00:00",
   "https://www.film.ru/news/novyy-treyler-zadachi-treh-tel",
-  "title:Новый трейлер Задачи трех тел"
+  "title:Новый трейлер Задачи трех тел",
+  "posted:2026-12-25T11:31:37+00:00",
+  "skip:https://www.film.ru/news/vervulf-startoval-v-prokate",
+  "skip:https://www.film.ru/articles/novye-filmy-kotorye-uzhe-mozhno-posmotret-onlayn-345",
+  "skip:https://www.film.ru/articles/recenziya-na-serial-ayda-pochemu-novyy-kriminal-pro-opg-ne-povtoril-uspeh-slova-pacana",
+  "https://kg-portal.ru/comments/136433-lazershou-tri-debila-vypusk-757-vyshli-mstiteli-i-djuna-skandal-s-narniej-rokki-eto-ja-rej-gann-betmen-tima-bertona/",
+  "title:Лазер-шоу \"Три дебила\". Выпуск 757: Вышли \"Мстители\" и \"Дюна\", скандал с \"Нарнией\", \"Рокки — это я\", \"Рэй Ганн\", \"Бэтмен\" Тима Бёртона"
 ]

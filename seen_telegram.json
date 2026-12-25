@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii",
-  "skip:https://www.igromania.ru/news/170803/demo-ace-combat-8-wings-of-theve-uzhe-dostupno-na-pc-i-konsolyah-s-prohozhdeniem-kampanii-do-4-missii/",
-  "skip:https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
   "skip:https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
   "skip:https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
   "skip:https://gamemag.ru/news/202604/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/heroes_of_might_and_magic_3/news/heroes_of_might_and_magic_iii_poluchila_sovremennyj_3d_renderer_hd_2d_karta_bitvy_i_vse_dvenadtsat_gorodov_v_obyome-1903239#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Heroes of Might and Magic III получила современный 3D-рендерер HD-2D: карта, битвы и все двенадцать городов в объёме",
   "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
-  "title:Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95"
+  "title:Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
+  "skip:https://www.playground.ru/heroes_of_might_and_magic_3/news/heroes_of_might_and_magic_iii_poluchila_sovremennyj_renderer_karta_bitvy_vse_goroda_v_obyome_s_trassirovkoj_luchej-1903239#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://stopgame.ru/newsdata/74016/v_fortnite_dobavyat_geroev_iz_vlastelina_kolec",
+  "title:В Fortnite добавят героев из «Властелина колец»"
 ]

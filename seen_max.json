@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/patrik-uilson-vnov-sygraet-u-dzheymsa-vana",
-  "skip:https://www.film.ru/news/dzhoan-rouling-propustit-garri-pottera",
   "https://kg-portal.ru/comments/136256-vsem-razreshat-posmotret-na-loschinu-sidni-suini-v-fevrale-2028-goda/",
   "title:Всем разрешат посмотреть на \"Лощину\" Сидни Суини в феврале 2028 года",
   "https://www.film.ru/news/tarantino-ne-nashel-muzhchin-v-gollivude",
@@ -998,5 +996,7 @@
   "title:Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
   "skip:https://www.kinonews.ru/news_144866/",
   "https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/",
-  "title:‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”"
+  "title:‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”",
+  "https://kg-portal.ru/comments/136428-multfilm-tri-bogatyrja-i-gusilebedi-sobral-100-millionov-rublej-no-pokazal-sebja-huzhe-predshestvennikov/",
+  "title:Мультфильм \"Три богатыря и гуси-лебеди\" собрал 100 миллионов рублей, но показал себя хуже предшественников"
 ]

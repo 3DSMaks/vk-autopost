@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
-  "skip:https://www.kinonews.ru/news_144627/",
   "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
   "title:Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
   "skip:https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
@@ -998,5 +996,7 @@
   "https://stopgame.ru/newsdata/74010/gta_vi_vnov_priznali_igroy_goda_v_etot_raz_po_versii_zhurnala_edge",
   "title:GTA VI вновь признали игрой года — в этот раз по версии журнала EDGE",
   "https://www.playground.ru/assassins_creed/news/nichto_ne_istinno_razrabotchiki_assassins_creed_raskryli_glubokij_smysl_devizov_bratstva-1903018#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:\"Ничто не истинно\": разработчики Assassin's Creed раскрыли глубокий смысл девизов Братства"
+  "title:\"Ничто не истинно\": разработчики Assassin's Creed раскрыли глубокий смысл девизов Братства",
+  "https://www.film.ru/news/garri-potter-startoval-na-hbo",
+  "title:Гарри Поттер стартовал на HBO"
 ]

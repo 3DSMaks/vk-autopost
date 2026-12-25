@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202609/glava-ryu-ga-gotoku-studio-oskandalilsya-vyskazyvaniem-o-jenskoy-auditorii-yakuza",
-  "skip:https://stopgame.ru/newsdata/73954/bandai_namco_vypustila_demoversiyu_ace_combat_8",
   "skip:https://www.igromania.ru/news/170807/sozdateli-lords-of-the-fallen-2-pokazali-samyij-brutalnyij-gejmplej-s-krovischej-i-dropkikom/",
   "skip:https://www.igromania.ru/news/170806/sozdatelnitsa-crusader-kings-i-europa-universalis-yakobyi-stavit-ii-ultimatum-svoim-sotrudnikam/",
   "skip:https://stopgame.ru/newsdata/73951/avtory_lords_of_the_fallen_ii_povedali_o_novoy_sisteme_agressii",
@@ -998,5 +996,7 @@
   "title:Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
   "https://gamemag.ru/news/202688/igry-ot-double-fine-productions-vnov-stali-dostupny-dlya-pokupki-v-rf",
   "video:2026-12-26:https://gamemag.ru/news/202688/igry-ot-double-fine-productions-vnov-stali-dostupny-dlya-pokupki-v-rf",
-  "title:Игры от Double Fine Productions вновь стали доступны для покупки в РФ"
+  "title:Игры от Double Fine Productions вновь стали доступны для покупки в РФ",
+  "https://www.playground.ru/heroes_of_might_and_magic_3/news/heroes_of_might_and_magic_iii_poluchila_sovremennyj_3d_renderer_hd_2d_karta_bitvy_i_vse_dvenadtsat_gorodov_v_obyome-1903239#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Heroes of Might and Magic III получила современный 3D-рендерер HD-2D: карта, битвы и все двенадцать городов в объёме"
 ]

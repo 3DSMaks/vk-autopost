@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73947/kompaniya_neon_snimet_polnometrazhnyy_film_po_outlast",
-  "https://gamemag.ru/news/202598/activision-oshiblas-call-of-duty-modern-warfare-4-ne-smogla-stat",
-  "video:2026-12-18:https://gamemag.ru/news/202598/activision-oshiblas-call-of-duty-modern-warfare-4-ne-smogla-stat",
-  "title:Activision просчиталась: The Legend of Zelda: Ocarina of Time обошла Call of Duty: Modern Warfare 4 по продажам в США",
   "skip:https://variety.com/lists/dune-3-cast-part-three/",
   "skip:https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
   "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
@@ -998,5 +994,9 @@
   "title:A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
   "skip:https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/",
   "https://www.kinonews.ru/news_144861/",
-  "title:Джо Руссо объяснил, почему \"Мстители: Секретные войны\" не перенесут"
+  "title:Джо Руссо объяснил, почему \"Мстители: Секретные войны\" не перенесут",
+  "skip:https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/",
+  "skip:https://www.film.ru/articles/kakimi-poluchilis-pervye-epizody-seriala-garri-potter-fokusy-hbo-ili-magiya-vernulas",
+  "https://www.kinonews.ru/news_144857/",
+  "title:Amazon отказалась от фильма с Юрой Борисовым \"Искусственный интеллект\" после просмотра"
 ]

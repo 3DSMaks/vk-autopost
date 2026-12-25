@@ -1,8 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136253-nuzhno-postaratsja-chtoby-tak-silno-oshibitsja-dzhejms-kemeron-oproverg-sluhi-ob-avatarnom-konflikte-s-disney/",
-  "title:Нужно постараться, чтобы так сильно ошибиться: Джеймс Кэмерон опроверг слухи об \"аватарном\" конфликте с Disney",
-  "skip:https://deadline.com/2026/12/al-leong-dead-1237248926/",
-  "https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/",
   "title:Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’",
   "skip:https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
   "https://www.playground.ru/devil_may_cry_5/news/devil_may_cry_mozhet_poluchit_prodolzhenie_posle_mnogoletnego_pereryva-1899015#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/gta_6/news/glava_rockstar_nazval_vozmozhnost_brosatsya_sobachimi_ekskrementami_v_npc_odnoj_iz_lyubimyh_detalej_gta_6-1902922#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Глава Rockstar назвал возможность бросаться собачьими экскрементами в NPC одной из любимых деталей GTA 6",
   "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
-  "title:Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across"
+  "title:Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+  "skip:https://www.kinonews.ru/news_144847/",
+  "skip:https://www.kinonews.ru/news_144853/",
+  "https://www.film.ru/news/apple-tv-zakryla-serial-shugar",
+  "title:Apple TV закрыла сериал «Шугар»"
 ]

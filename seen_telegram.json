@@ -1,7 +1,4 @@
 [
-  "https://gamemag.ru/news/202600/oficialno-prodaji-gothic-1-remake-prevysili-million-kopiy",
-  "title:Официально: Продажи Gothic 1 Remake превысили миллион копий",
-  "skip:https://www.kinonews.ru/news_144729/",
   "skip:https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
   "skip:https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
   "skip:https://www.kinonews.ru/news_144730/",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144859/",
   "skip:https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
   "https://www.film.ru/news/treyler-i-data-moshennika",
-  "title:Трейлер и дата Мошенника"
+  "title:Трейлер и дата Мошенника",
+  "skip:https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
+  "https://www.kinonews.ru/news_144860/",
+  "title:Виртуальный камин из \"Холодного сердца\" посмотрели более 17 миллионов часов"
 ]

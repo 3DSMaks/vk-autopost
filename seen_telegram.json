@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
-  "skip:https://www.film.ru/news/del-toro-vypustit-novuyu-versiyu-frankenshteyna",
-  "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
   "title:Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
   "skip:https://www.playground.ru/misc/news/gigabyte_tizerit_ultratonkij_igrovoj_noutbuk_aorus_master_na_intel_nova_lake-1900586#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
@@ -998,5 +995,8 @@
   "skip:https://kg-portal.ru/comments/136429-sportivnaja-drama-s-dzhennoj-ortegoj-i-rouz-birn-sohranila-svoe-merzkoe-nazvanie/",
   "skip:https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
   "https://kg-portal.ru/comments/136427-zvezda-tajn-smolvilja-majkl-rozenbaum-snimet-uzhastik-ozero-fletcher-po-sobstvennomu-scenariju/",
-  "title:Звезда \"Тайн Смолвиля\" Майкл Розенбаум снимет ужастик \"Озеро Флетчер\" по собственному сценарию"
+  "title:Звезда \"Тайн Смолвиля\" Майкл Розенбаум снимет ужастик \"Озеро Флетчер\" по собственному сценарию",
+  "skip:https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+  "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+  "title:Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
 ]

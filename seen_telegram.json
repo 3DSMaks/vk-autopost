@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144730/",
-  "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
-  "title:‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
-  "skip:https://www.kinonews.ru/news_144731/",
-  "https://kg-portal.ru/comments/136324-gollivudskuju-ekranizaciju-ataku-titanov-snimet-rezhisser-mira-jurskogo-perioda-2-huan-antonio-bajona/",
   "title:Голливудскую экранизацию \"Атаки титанов\" снимет режиссёр \"Мира Юрского периода 2\" Хуан Антонио Байона",
   "https://www.film.ru/news/operator-leviafana-porabotaet-s-robertom-eggersom",
   "title:Оператор «Левиафана» поработает с Робертом Эггерсом",
@@ -998,5 +993,10 @@
   "https://www.kinonews.ru/news_144860/",
   "title:Виртуальный камин из \"Холодного сердца\" посмотрели более 17 миллионов часов",
   "https://kg-portal.ru/comments/136436-kadry-iz-filma-spasenie/",
-  "title:В экшен-триллере про спасение похищенной дочери со звездой \"Горничной\" будет отсылка к боевикам с Лиамом Нисоном"
+  "title:В экшен-триллере про спасение похищенной дочери со звездой \"Горничной\" будет отсылка к боевикам с Лиамом Нисоном",
+  "skip:https://www.igromania.ru/news/170985/priklyuchenie-memoria-besplatno-otdayut-v-gog-zabrat-igru-mozhno-v-techenie-tryoh-dnej/",
+  "skip:https://www.playground.ru/misc/news/kritiki_nachali_vystavlyat_otsenki_serialu_garri_potter_ot_hbo_novinka_poluchila_83_svezhesti_na_rotten_tomatoes-1903142#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202692/pora-v-hogvarts-na-hbo-max-startoval-pokaz-seriala-garri-potter",
+  "https://www.playground.ru/gta_6/news/gta_6_zapustili_na_bezventilyatornom_macbook_air_s_16_gb_pamyati_s_generatsiej_kadrov_udalos_poluchit_pochti_40_fps-1903136#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:GTA 6 запустили на безвентиляторном MacBook Air с 16 ГБ памяти - с генерацией кадров удалось получить почти 40 FPS"
 ]

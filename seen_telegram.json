@@ -1,6 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-  "skip:https://variety.com/2026/film/features/avengers-doomsday-interview-chris-evans-hemsworth-russos-x-men-patrick-stewart-1236973642/",
   "skip:https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
   "skip:https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
   "https://deadline.com/2026/12/carrie-coon-cast-the-corrections-netflix-1237252657/",
@@ -998,5 +996,7 @@
   "title:\"Ничто не истинно\": разработчики Assassin's Creed раскрыли глубокий смысл девизов Братства",
   "skip:https://www.kinonews.ru/news_144856/",
   "https://www.film.ru/news/krasota-ostanetsya-bez-prodolzheniya",
-  "title:Красота останется без продолжения"
+  "title:Красота останется без продолжения",
+  "https://www.film.ru/news/garri-potter-startoval-na-hbo",
+  "title:Гарри Поттер стартовал на HBO"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170664/lords-of-the-fallen-2-predskazyivayut-v-dva-raza-chasche-pervoj-igryi/",
-  "skip:https://www.igromania.ru/news/170666/v-until-dawn-2-budet-polnyij-perevod-na-russkij-yazyik/",
-  "https://www.playground.ru/witcher_4/news/gejmdirektor_the_witcher_4_sopostavil_tehnologicheskij_progress_serii_s_evolyutsiej_gta-1899084#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Геймдиректор The Witcher 4 сопоставил технологический прогресс серии с эволюцией GTA",
   "skip:https://www.playground.ru/misc/news/dzho_karnahan_predlozhil_sony_stsenarij_plohih_parnej_5_napisannyj_pri_pomoschi_ii-1899106#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/max_payne/news/remejk_max_payne_mogut_otlozhit_do_2028_goda_rockstar_ne_hochet_sozdavat_konkurentsiyu_gta_6-1899097#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ремейк Max Payne могут отложить до 2028 года: Rockstar не хочет создавать конкуренцию GTA 6",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
   "skip:https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
   "https://www.film.ru/news/vervulf-startoval-v-prokate",
-  "title:Вервульф стартовал в прокате"
+  "title:Вервульф стартовал в прокате",
+  "skip:https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/",
+  "skip:https://www.film.ru/news/marvel-dlya-detey",
+  "https://kg-portal.ru/comments/136440-komedija-zima-v-prostokvashino-zarabotala-bolee-300-millionov-rublej/",
+  "title:Комедия \"Зима в Простоквашино\" заработала более 300 миллионов рублей"
 ]

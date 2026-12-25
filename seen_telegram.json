@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202594/clair-obscurs-paris-concert-sells-out-in-just-two-days",
-  "https://www.playground.ru/metro_4/news/inzheneriya_postapokalipsisa_avtory_metro_2039_raskryli_detali_proektirovaniya_arsenala_i_sistemy_kastomizatsii-1900694#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Инженерия постапокалипсиса: авторы Metro 2039 раскрыли детали проектирования арсенала и системы кастомизации",
   "skip:https://kg-portal.ru/comments/136319-triller-tajna-gornichnoj-s-sidni-suini-zakonchili-snimat-za-god-do-premery/",
   "skip:https://deadline.com/2026/12/paradise-release-date-final-season-3-1237253384/",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/novyy-treyler-zadachi-treh-tel",
   "title:Новый трейлер Задачи трех тел",
   "https://kg-portal.ru/comments/136435-kinovselennaja-marvel-vernetsja-k-osmyslennosti-posle-vyhoda-sledujuschih-mstitelej/",
-  "title:Киновселенная Marvel вернётся к осмысленности после выхода следующих \"Мстителей\""
+  "title:Киновселенная Marvel вернётся к осмысленности после выхода следующих \"Мстителей\"",
+  "skip:https://stopgame.ru/newsdata/74007/bolshe_milliona_matchey_chastyy_ban_nekropolya_i_drugoe_statistika_homm_olden_era_za_2026_y",
+  "https://www.playground.ru/final_fantasy_7_part_3/news/sindrom_navi_square_enix_otreagirovala_na_zhaloby_igrokov_na_nazojlivuyu_ii_pomoschnitsu_v_final_fantasy_vii_revelation-1903083#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:\"Синдром Нави\": Square Enix отреагировала на жалобы игроков на назойливую ИИ-помощницу в Final Fantasy VII Revelation"
 ]

@@ -1,7 +1,4 @@
 [
-  "title:Тарантино не нашел мужчин в Голливуде",
-  "skip:https://www.igromania.ru/news/170673/sozdateli-vedmaka-4-do-sih-por-cherpayut-vdohnovenie-iz-knig-sapkovskogo/",
-  "skip:https://www.igromania.ru/news/170675/prodyuser-gta-6-rasstroilsya-potomu-chto-ne-smog-posmotret-ves-kontent-igryi/",
   "skip:https://www.igromania.ru/news/170676/sluhi-o-the-elder-scrolls-vi-sentinel-raskryivayut-detali-o-boyovke-glavnom-geroe-i-drakonah/",
   "https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
   "title:Разработчики «Ведьмака 4» рассказали об отношениях Цири и Зейна из Школы Грифона",
@@ -998,5 +995,8 @@
   "title:Мультфильм \"Три богатыря и гуси-лебеди\" собрал 100 миллионов рублей, но показал себя хуже предшественников",
   "skip:https://www.igromania.ru/news/170987/v-fortnite-pribudut-geroi-vlastelina-kolets/",
   "https://www.igromania.ru/news/170983/dlya-remejka-resident-evil-2-vyishel-mod-vozvraschayuschij-mehaniku-dobivaniya-zombi-nogoj/",
-  "title:Для ремейка Resident Evil 2 вышел мод, возвращающий механику добивания зомби ногой"
+  "title:Для ремейка Resident Evil 2 вышел мод, возвращающий механику добивания зомби ногой",
+  "skip:https://kg-portal.ru/comments/136443-mstiteli-doktor-dum-ostajutsja-vne-konkurencii-v-kanun-rozhdestva/",
+  "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
+  "title:Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’"
 ]

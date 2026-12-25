@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/dzho_karnahan_predlozhil_sony_stsenarij_plohih_parnej_5_napisannyj_pri_pomoschi_ii-1899106#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/max_payne/news/remejk_max_payne_mogut_otlozhit_do_2028_goda_rockstar_ne_hochet_sozdavat_konkurentsiyu_gta_6-1899097#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ремейк Max Payne могут отложить до 2028 года: Rockstar не хочет создавать конкуренцию GTA 6",
-  "skip:https://www.igromania.ru/news/170669/sotrudniki-xbox-vsyo-menshe-doveryayut-rukovodstvu-kompanii/",
-  "skip:https://www.playground.ru/misc/news/utechka_vnutrennego_oprosa_sotrudniki_xbox_teryayut_doverie_k_rukovodstvu-1899120#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
   "https://www.playground.ru/until_dawn_2/news/kinematografichnye_30_fps_na_ps5_pro_i_russkaya_ozvuchka_avtory_until_dawn_2_raskryli_novye_detali-1899114#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Кинематографичные 30 FPS на PS5 Pro и русская озвучка - авторы Until Dawn 2 раскрыли новые детали",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/",
   "skip:https://www.film.ru/news/marvel-dlya-detey",
   "https://kg-portal.ru/comments/136440-komedija-zima-v-prostokvashino-zarabotala-bolee-300-millionov-rublej/",
-  "title:Комедия \"Зима в Простоквашино\" заработала более 300 миллионов рублей"
+  "title:Комедия \"Зима в Простоквашино\" заработала более 300 миллионов рублей",
+  "skip:https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/",
+  "skip:https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/",
+  "skip:https://www.film.ru/articles/kakimi-poluchilis-pervye-epizody-seriala-garri-potter-fokusy-hbo-ili-magiya-vernulas",
+  "https://www.kinonews.ru/news_144861/",
+  "title:Джо Руссо объяснил, почему \"Мстители: Секретные войны\" не перенесут"
 ]

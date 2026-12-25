@@ -1,7 +1,4 @@
 [
-  "https://kg-portal.ru/comments/136255-do-kinoprokatnogo-apokalipsisa-v-amerikanskih-kinoteatrah-lidiruet-film-o-rozhdenii-iisusa/",
-  "title:До кинопрокатного апокалипсиса в американских кинотеатрах лидирует фильм о рождении Иисуса",
-  "skip:https://gamemag.ru/news/202544/new-devil-may-cry-game-capcom-leaker-hint",
   "skip:https://gamemag.ru/news/202540/upominanie-xbox-game-pass-v-treylere-remeyka-star-wars-knights-of-the-old-republic-okazalos-oshibkoy",
   "skip:https://gamemag.ru/news/202542/developers-confirm-the-witcher-4-trailer-was-made-in-game",
   "https://www.playground.ru/gta_6/news/aktyor_ozvuchki_gta_6_nameknul_na_zhelanie_vernutsya_k_roli_rejmonda_v_buduschih_proektah_rockstar-1899064#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/misc/news/serial_hbo_po_garri_potteru_poluchil_vsego_5_2_balla_na_metacritic_pervye_zriteli_raskritikovali_perezapusk-1903053#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170981/dolgozhdannyij-serial-po-garri-potteru-uzhe-zdes-vyishli-pervyie-epizodyi/",
   "https://www.playground.ru/dark_souls/news/dark_souls_3_preobrazilas_spustya_10_let_vyshel_masshtabnyj_mod_s_trassirovkoj_puti_dlss_fsr_4_i_hdr-1903058#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Dark Souls 3 преобразилась спустя 10 лет - вышел масштабный мод с трассировкой пути, DLSS, FSR 4 и HDR"
+  "title:Dark Souls 3 преобразилась спустя 10 лет - вышел масштабный мод с трассировкой пути, DLSS, FSR 4 и HDR",
+  "skip:https://www.kinonews.ru/news_144855/",
+  "https://www.film.ru/news/novyy-treyler-zadachi-treh-tel",
+  "title:Новый трейлер Задачи трех тел"
 ]

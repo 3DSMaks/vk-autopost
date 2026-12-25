@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/del-toro-vypustit-novuyu-versiyu-frankenshteyna",
-  "skip:https://kg-portal.ru/comments/136313-djuna-3-ranshe-mstitelej-doktor-dum-nachala-predvaritelnye-pokazy-i-uzhe-zarabotala-bolshe-djuny-2/",
-  "skip:https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
   "https://deadline.com/2026/12/the-odyssey-london-critics-circle-film-award-nominations-1237253022/",
   "title:‘The Odyssey’ Leads London Critics’ Circle Film Award Nominations – Full List",
   "posted:2026-12-17T12:31:16+00:00",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/data-reliza-pyatyh-bridzhertonov",
   "skip:https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
   "https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
-  "title:‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027"
+  "title:‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
+  "posted:2026-12-25T15:31:42+00:00",
+  "https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/",
+  "title:A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir"
 ]

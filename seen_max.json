@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202540/upominanie-xbox-game-pass-v-treylere-remeyka-star-wars-knights-of-the-old-republic-okazalos-oshibkoy",
-  "skip:https://gamemag.ru/news/202542/developers-confirm-the-witcher-4-trailer-was-made-in-game",
-  "https://www.playground.ru/gta_6/news/aktyor_ozvuchki_gta_6_nameknul_na_zhelanie_vernutsya_k_roli_rejmonda_v_buduschih_proektah_rockstar-1899064#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Актёр озвучки GTA 6 намекнул на желание вернуться к роли Рэймонда в будущих проектах Rockstar",
   "skip:https://gamemag.ru/news/202545/details-the-lord-of-the-rings-legolas",
   "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
   "title:The Witcher 4's narrative director says, 'The books are our Bible'",
@@ -998,5 +994,9 @@
   "title:Dark Souls 3 преобразилась спустя 10 лет - вышел масштабный мод с трассировкой пути, DLSS, FSR 4 и HDR",
   "skip:https://www.kinonews.ru/news_144855/",
   "https://www.film.ru/news/novyy-treyler-zadachi-treh-tel",
-  "title:Новый трейлер Задачи трех тел"
+  "title:Новый трейлер Задачи трех тел",
+  "skip:https://www.kinonews.ru/news_144859/",
+  "skip:https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+  "https://kg-portal.ru/comments/136435-kinovselennaja-marvel-vernetsja-k-osmyslennosti-posle-vyhoda-sledujuschih-mstitelej/",
+  "title:Киновселенная Marvel вернётся к осмысленности после выхода следующих \"Мстителей\""
 ]

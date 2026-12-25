@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
-  "skip:https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
   "skip:https://www.kinonews.ru/news_144730/",
   "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
   "title:‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
@@ -998,5 +996,7 @@
   "title:Трейлер и дата Мошенника",
   "skip:https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
   "https://www.kinonews.ru/news_144860/",
-  "title:Виртуальный камин из \"Холодного сердца\" посмотрели более 17 миллионов часов"
+  "title:Виртуальный камин из \"Холодного сердца\" посмотрели более 17 миллионов часов",
+  "https://kg-portal.ru/comments/136436-kadry-iz-filma-spasenie/",
+  "title:В экшен-триллере про спасение похищенной дочери со звездой \"Горничной\" будет отсылка к боевикам с Лиамом Нисоном"
 ]

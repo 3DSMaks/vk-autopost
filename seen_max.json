@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73884/smi_doverie_sotrudnikov_xbox_k_rukovodstvu_prodolzhaet_padat",
-  "https://www.playground.ru/until_dawn_2/news/kinematografichnye_30_fps_na_ps5_pro_i_russkaya_ozvuchka_avtory_until_dawn_2_raskryli_novye_detali-1899114#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Кинематографичные 30 FPS на PS5 Pro и русская озвучка - авторы Until Dawn 2 раскрыли новые детали",
-  "skip:https://www.playground.ru/cyberpunk_2077/news/cd_projekt_dobavila_18_modderov_v_titry_cyberpunk_2077_za_vklad_v_razvitie_modifikatsij-1899144#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/tomb_raider_1996/news/v_tomb_raider_legacy_of_atlantis_ne_budet_variativnosti_i_moralnyh_vyborov_vliyayuschih_na_final-1899126#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В Tomb Raider: Legacy of Atlantis не будет вариативности и моральных выборов, влияющих на финал",
   "skip:https://www.film.ru/news/umer-kaskader-i-akter-krepkogo-oreshka-el-leong",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/",
   "skip:https://www.film.ru/articles/kakimi-poluchilis-pervye-epizody-seriala-garri-potter-fokusy-hbo-ili-magiya-vernulas",
   "https://www.kinonews.ru/news_144861/",
-  "title:Джо Руссо объяснил, почему \"Мстители: Секретные войны\" не перенесут"
+  "title:Джо Руссо объяснил, почему \"Мстители: Секретные войны\" не перенесут",
+  "skip:https://www.kinonews.ru/news_144856/",
+  "skip:https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+  "https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/",
+  "title:A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
-  "skip:https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-  "skip:https://gamemag.ru/news/202604/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
-  "skip:https://gamemag.ru/news/202603/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says",
   "https://stopgame.ru/newsdata/73953/remeyk_bioshock_dobavili_v_zhelaemoe_bolee_milliona_igrokov",
   "title:Ремейк BioShock добавили в желаемое более миллиона игроков",
   "skip:https://kg-portal.ru/comments/136334-robert-pattinson-i-mett-rivz-sprodjusirujut-klassicheskij-fanaticheskij-uzhastik-pro-zlogo-inoplanetnogo-sliznja/",
@@ -998,5 +994,9 @@
   "title:Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
   "skip:https://www.playground.ru/heroes_of_might_and_magic_3/news/heroes_of_might_and_magic_iii_poluchila_sovremennyj_renderer_karta_bitvy_vse_goroda_v_obyome_s_trassirovkoj_luchej-1903239#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/74016/v_fortnite_dobavyat_geroev_iz_vlastelina_kolec",
-  "title:В Fortnite добавят героев из «Властелина колец»"
+  "title:В Fortnite добавят героев из «Властелина колец»",
+  "skip:https://kg-portal.ru/comments/136443-mstiteli-doktor-dum-ostajutsja-vne-konkurencii-v-kanun-rozhdestva/",
+  "skip:https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+  "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
+  "title:Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’"
 ]

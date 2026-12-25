@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
-  "skip:https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
-  "https://deadline.com/2026/12/carrie-coon-cast-the-corrections-netflix-1237252657/",
-  "title:Carrie Coon Joins ‘The Corrections’ Netflix Series",
   "skip:https://www.playground.ru/misc/news/v_steam_startovala_zimnyaya_rasprodazha_2026_skidki_prodlyatsya_do_4_yanvarya_odnovremenno_nachalos_golosovanie_steam_awards-1900690#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170797/v-steam-nachalas-masshtabnaya-zimnyaya-rasprodazha-s-ogromnyimi-skidkami/",
   "skip:https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
@@ -998,5 +994,9 @@
   "https://www.film.ru/news/krasota-ostanetsya-bez-prodolzheniya",
   "title:Красота останется без продолжения",
   "https://www.film.ru/news/garri-potter-startoval-na-hbo",
-  "title:Гарри Поттер стартовал на HBO"
+  "title:Гарри Поттер стартовал на HBO",
+  "skip:https://www.igromania.ru/news/170981/dolgozhdannyij-serial-po-garri-potteru-uzhe-zdes-vyishli-pervyie-epizodyi/",
+  "skip:https://www.playground.ru/misc/news/serial_garri_potter_ot_hbo_startoval_pervye_dve_serii_uzhe_dostupny_na_russkom_yazyke-1903014#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/170983/dlya-remejka-resident-evil-2-vyishel-mod-vozvraschayuschij-mehaniku-dobivaniya-zombi-nogoj/",
+  "title:Для ремейка Resident Evil 2 вышел мод, возвращающий механику добивания зомби ногой"
 ]

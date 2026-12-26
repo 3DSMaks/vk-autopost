@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare",
-  "skip:https://www.igromania.ru/news/170802/netherrealm-vernyotsya-s-novostyami-o-supergerojskom-fajtinge-injustice-3-v-yanvare-zhdyom-gejmplej/",
   "skip:https://www.igromania.ru/news/170799/remejk-bioshock-dobavili-v-million-spiskov-zhelaemogo-za-nedelyu-s-anonsa/",
   "https://www.igromania.ru/news/170805/pobochkami-v-vedmake-4-zanimaetsya-otdelnaya-komanda-cdpr-vdohnovilas-red-dead-redemption-2/",
   "title:Побочками в «Ведьмаке 4» занимается отдельная команда — CDPR вдохновилась Red Dead Redemption 2",
@@ -998,5 +996,7 @@
   "https://www.playground.ru/crimson_desert/news/haker_voices38_povtorno_vzlomal_denuvo_v_crimson_desert_vypustiv_vzlom_dlya_izdaniya_enhanced-1903262#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Хакер voices38 повторно взломал Denuvo в Crimson Desert, выпустив взлом для издания Enhanced",
   "https://www.playground.ru/warhammer_online_age_of_reckoning/news/predstavlen_fanatskij_proekt_war_legacy_s_polnoj_peresborkoj_mmorpg_warhammer_online-1903244#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Представлен фанатский проект War Legacy с полной пересборкой MMORPG Warhammer Online"
+  "title:Представлен фанатский проект War Legacy с полной пересборкой MMORPG Warhammer Online",
+  "https://stopgame.ru/newsdata/74014/novye_podrobnosti_crossfire_odinochnogo_shutera_ot_vyhodcev_iz_naughty_dog",
+  "title:Новые подробности Crossfire — одиночного шутера от выходцев из Naughty Dog"
 ]

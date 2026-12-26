@@ -1,8 +1,4 @@
 [
-  "title:Знакомая история с новыми деталями: Saber Interactive рассказала о ремейке Star Wars: Knights of the Old Republic",
-  "skip:https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/",
-  "skip:https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
-  "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
   "title:‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
   "skip:https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/",
   "https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/",
@@ -998,5 +994,9 @@
   "title:Capcom усердно работает над тем, чтобы Resident Evil Veronica «понравилась каждому»",
   "skip:https://www.igromania.ru/news/171005/stoyaschaya-za-samson-boevikom-v-duhe-gta-4-soavtora-just-cause-i-mad-max-studiya-zakryila-dveri/",
   "https://www.playground.ru/tom_clancys_splinter_cell/news/ubisoft_podtverdila_aktivnuyu_razrabotku_remejka_splinter_cell_na_dvizhke_snowdrop_reliz_ozhidaetsya_v_2027_godu-1903383#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ubisoft подтвердила активную разработку ремейка Splinter Cell на движке Snowdrop релиз ожидается в 2027 году"
+  "title:Ubisoft подтвердила активную разработку ремейка Splinter Cell на движке Snowdrop релиз ожидается в 2027 году",
+  "skip:https://www.playground.ru/tom_clancys_splinter_cell/news/ubisoft_podtverdila_aktivnuyu_razrabotku_remejka_splinter_cell_na_dvizhke_snowdrop-1903383#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/171001/sea-of-thieves-mozhet-pereplyit-na-dvizhok-unreal-engine-5-fanatyi-prosyat-ostavit-xbox-one-za-bortom/",
+  "https://www.igromania.ru/news/170998/saundtrek-k-grand-theft-auto-6-preodolel-1-mlrd-proslushivanij-na-spotify/",
+  "title:Саундтрек к Grand Theft Auto 6 преодолел 1 млрд прослушиваний на Spotify"
 ]

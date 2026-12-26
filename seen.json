@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136320-mettju-makkonahi-na-dengi-netflix-gotov-stat-prezidentom-vljublennym-v-premerministra/",
-  "skip:https://www.kinonews.ru/news_144731/",
-  "skip:https://kg-portal.ru/comments/136324-gollivudskuju-ekranizaciju-ataku-titanov-snimet-rezhisser-mira-jurskogo-perioda-2-huan-antonio-bajona/",
   "https://www.film.ru/news/vyshel-treyler-sovremennoy-adaptacii-kurera",
   "title:Вышел трейлер современной адаптации «Курьера»",
   "posted:2026-12-17T22:01:57+00:00",
@@ -998,5 +995,8 @@
   "title:Трейлер Освальда Disney+",
   "posted:2026-12-26T13:31:16+00:00",
   "https://www.film.ru/news/bratya-bez-vtorogo-sezona",
-  "title:Братья без второго сезона"
+  "title:Братья без второго сезона",
+  "posted:2026-12-26T14:01:50+00:00",
+  "https://kg-portal.ru/comments/136452-trejler-potencialnogo-hita-tolko-ne-prizraki-ot-rezhissera-obsessii-postavil-rekord-po-prosmotram/",
+  "title:Трейлер потенциального хита \"Только не призраки\" от режиссёра \"Обсессии\" поставил рекорд по просмотрам"
 ]

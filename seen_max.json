@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144644/",
-  "skip:https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
   "https://www.kinonews.ru/news_144647/",
   "title:Skydance намерена продолжить \"Супермена\" Джеймса Ганна и \"Бэтмена\" Мэтта Ривза",
   "skip:https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
@@ -998,5 +996,7 @@
   "title:Тэцуя Номура пообещал, что финал Final Fantasy 7 Revelation раскроет одну из главных тайн оригинала",
   "skip:https://www.igromania.ru/news/171004/sozdateli-silent-hill-townfall-opublikovali-skrinshot-s-gnomom-i-poobeschali-osobyij-podarok/",
   "https://gamemag.ru/news/202702/only-11-8-percent-gta-vi-players-completed-story-on-ps5",
-  "title:Владельцы PlayStation 5 и Xbox Series X|S не спешат с прохождением Grand Theft Auto VI"
+  "title:Владельцы PlayStation 5 и Xbox Series X|S не спешат с прохождением Grand Theft Auto VI",
+  "https://www.playground.ru/gta_6/news/amerikanskie_vrachi_trebuyut_ot_rockstar_games_vyrezat_iz_gta_6_stseny_nasiliya_v_bolnitsah-1903540#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Американские врачи требуют от Rockstar Games вырезать из GTA 6 сцены насилия в больницах"
 ]

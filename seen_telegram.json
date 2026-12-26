@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144736/",
-  "skip:https://www.kinonews.ru/news_144735/",
-  "skip:https://www.kinonews.ru/article_144700/",
   "skip:https://www.film.ru/news/doktor-dum-vyshel-na-ekrany",
   "https://www.film.ru/news/ekranizaciya-outlast",
   "title:Экранизация Outlast",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/",
   "title:Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
   "https://kg-portal.ru/comments/136437-komedija-zhilbyl-pes-s-pavlom-priluchnym-nikitoj-kologrivym-i-volkom-iz-multfilma-vyjdet-zimoj-2027-goda/",
-  "title:Комедия \"Жил-был пёс\" с Павлом Прилучным, Никитой Кологривым и Волком из мультфильма выйдет зимой 2027 года"
+  "title:Комедия \"Жил-был пёс\" с Павлом Прилучным, Никитой Кологривым и Волком из мультфильма выйдет зимой 2027 года",
+  "https://gamemag.ru/news/202694/halo-nearly-100-million-sales-across-the-franchise",
+  "video:2026-12-26:https://gamemag.ru/news/202694/halo-nearly-100-million-sales-across-the-franchise",
+  "title:Продажи игр серии Halo превысили 90 миллионов копий — работа над новой частью набирает обороты"
 ]

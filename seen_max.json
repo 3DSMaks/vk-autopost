@@ -1,7 +1,4 @@
 [
-  "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
-  "title:Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Ador",
-  "skip:https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
   "https://gamemag.ru/news/202552/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb",
   "title:JRPG-гигант: ПК-версия Final Fantasy VII Revelation потребует четверть терабайта свободного места на SSD",
   "https://gamemag.ru/news/202551/bioshock-remake-includes-new-areas-enemies-and-choices-with-greater-weight-that-the-original-game-co",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/witcher_3_wild_hunt/news/cd_projekt_red_uluchshit_ii_i_povedenie_npc_v_dopolnenii_songs_of_the_past_dlya_the_witcher_3-1903412#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:CD Projekt RED улучшит ИИ и поведение NPC в дополнении Songs of the Past для The Witcher 3",
   "https://www.film.ru/news/anons-netflix-2027",
-  "title:Анонс Netflix 2027"
+  "title:Анонс Netflix 2027",
+  "skip:https://www.film.ru/news/kritiki-o-serialnom-garri-pottere",
+  "https://www.film.ru/news/treyler-osvalda-disney",
+  "title:Трейлер Освальда Disney+"
 ]

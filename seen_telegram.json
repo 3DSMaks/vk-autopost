@@ -1,8 +1,4 @@
 [
-  "title:Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ’12 Bullets’",
-  "skip:https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
-  "skip:https://www.igromania.ru/news/170814/sozdateli-007-first-light-anonsirovali-sikvel-on-budet-razvivat-idei-originala/",
-  "skip:https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
   "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
   "title:IO Interactive готовит сиквел 007 First Light",
   "skip:https://deadline.com/2026/12/warwick-thornton-simon-baker-luke-hemsworth-first-warrior-1237254202/",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/tom_clancys_splinter_cell/news/ubisoft_podtverdila_aktivnuyu_razrabotku_remejka_splinter_cell_na_dvizhke_snowdrop_reliz_ozhidaetsya_v_2027_godu-1903383#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ubisoft подтвердила активную разработку ремейка Splinter Cell на движке Snowdrop релиз ожидается в 2027 году",
   "https://www.playground.ru/elder_scrolls_5_skyrim/news/skyrim_poluchila_mod_s_polnoj_trassirovkoj_putej_geforce_rtx_5080_obespechivaet_do_90_fps_s_dlss_quality-1903370#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Skyrim получила мод с полной трассировкой путей: GeForce RTX 5080 обеспечивает до 90 FPS с DLSS Quality"
+  "title:Skyrim получила мод с полной трассировкой путей: GeForce RTX 5080 обеспечивает до 90 FPS с DLSS Quality",
+  "skip:https://www.playground.ru/tom_clancys_splinter_cell/news/ubisoft_podtverdila_aktivnuyu_razrabotku_remejka_splinter_cell_na_dvizhke_snowdrop-1903383#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/171001/sea-of-thieves-mozhet-pereplyit-na-dvizhok-unreal-engine-5-fanatyi-prosyat-ostavit-xbox-one-za-bortom/",
+  "https://stopgame.ru/newsdata/74019/take_two_registriruet_torgovyy_znak_sixm_analog_fivem_dlya_gta_vi",
+  "title:Take Two регистрирует торговый знак SixM — аналог FiveM для GTA VI"
 ]

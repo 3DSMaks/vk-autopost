@@ -1,7 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73957/io_interactive_gotovit_sikvel_007_first_light",
-  "title:IO Interactive готовит сиквел 007 First Light",
-  "skip:https://deadline.com/2026/12/warwick-thornton-simon-baker-luke-hemsworth-first-warrior-1237254202/",
   "skip:https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
   "https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/tom_clancys_splinter_cell/news/ubisoft_podtverdila_aktivnuyu_razrabotku_remejka_splinter_cell_na_dvizhke_snowdrop-1903383#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/171001/sea-of-thieves-mozhet-pereplyit-na-dvizhok-unreal-engine-5-fanatyi-prosyat-ostavit-xbox-one-za-bortom/",
   "https://stopgame.ru/newsdata/74019/take_two_registriruet_torgovyy_znak_sixm_analog_fivem_dlya_gta_vi",
-  "title:Take Two регистрирует торговый знак SixM — аналог FiveM для GTA VI"
+  "title:Take Two регистрирует торговый знак SixM — аналог FiveM для GTA VI",
+  "skip:https://www.film.ru/news/kritiki-o-serialnom-garri-pottere",
+  "https://www.film.ru/news/anons-netflix-2027",
+  "title:Анонс Netflix 2027"
 ]

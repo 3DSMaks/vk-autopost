@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/scenariy-plohih-parney-5-pri-pomoshchi-ii",
-  "title:Сценарий Плохих парней 5 при помощи ИИ",
-  "skip:https://www.kinonews.ru/news_144645/",
   "skip:https://www.kinonews.ru/news_144644/",
   "skip:https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/",
   "https://www.kinonews.ru/news_144647/",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202700/katsura-hashino-atlus-new-rpg-jrpg-3-0",
   "skip:https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
   "https://www.playground.ru/final_fantasy_7_part_3/news/tetsuya_nomura_poobeschal_chto_final_final_fantasy_7_revelation_raskroet_odnu_iz_glavnyh_tajn_originala-1903542#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Тэцуя Номура пообещал, что финал Final Fantasy 7 Revelation раскроет одну из главных тайн оригинала"
+  "title:Тэцуя Номура пообещал, что финал Final Fantasy 7 Revelation раскроет одну из главных тайн оригинала",
+  "skip:https://www.igromania.ru/news/171004/sozdateli-silent-hill-townfall-opublikovali-skrinshot-s-gnomom-i-poobeschali-osobyij-podarok/",
+  "https://gamemag.ru/news/202702/only-11-8-percent-gta-vi-players-completed-story-on-ps5",
+  "title:Владельцы PlayStation 5 и Xbox Series X|S не спешат с прохождением Grand Theft Auto VI"
 ]

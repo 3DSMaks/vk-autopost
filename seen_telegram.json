@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/vampire_survivors/news/sozdateli_vampire_survivors_vnezapno_vypustili_v_steam_besplatnuyu_prazdnichnuyu_igru_vampire_party-1901103#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-  "skip:https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
-  "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
   "video:2026-12-19:https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
   "title:Ace Combat 8: Wings of Theve launches a free demo on Steam",
   "skip:https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136458-mstiteli-doktor-dum-legko-ostajutsja-liderom-amerikanskogo-prokata/",
   "skip:https://www.kinonews.ru/news_144873/",
   "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/",
-  "title:‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale"
+  "title:‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
+  "skip:https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+  "skip:https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+  "https://www.playground.ru/final_fantasy_7_part_3/news/tetsuya_nomura_poobeschal_chto_final_final_fantasy_7_revelation_raskroet_odnu_iz_glavnyh_tajn_originala-1903542#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Тэцуя Номура пообещал, что финал Final Fantasy 7 Revelation раскроет одну из главных тайн оригинала"
 ]

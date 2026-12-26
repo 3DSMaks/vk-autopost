@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/doktor-dum-vyshel-na-ekrany",
-  "https://www.film.ru/news/ekranizaciya-outlast",
-  "title:Экранизация Outlast",
   "skip:https://www.playground.ru/gta_6/news/v_gta_6_nashli_sposob_navsegda_sohranit_tank_v_garazhe_igroki_mogut_registrirovat_dazhe_zapreschyonnyj_transport-1900937#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170804/outlast-vnov-pyitayutsya-ekranizirovat-so-stsenaristom-igr-i-prodyuserom-filma-resident-evil/",
   "https://www.playground.ru/resident_evil_requiem/news/resident_evil_requiem_stala_glavnoj_igroj_grand_game_awards_2026_a_crimson_desert_poluchila_priznanie_igrokov-1900927#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "title:Комедия \"Жил-был пёс\" с Павлом Прилучным, Никитой Кологривым и Волком из мультфильма выйдет зимой 2027 года",
   "https://gamemag.ru/news/202694/halo-nearly-100-million-sales-across-the-franchise",
   "video:2026-12-26:https://gamemag.ru/news/202694/halo-nearly-100-million-sales-across-the-franchise",
-  "title:Продажи игр серии Halo превысили 90 миллионов копий — работа над новой частью набирает обороты"
+  "title:Продажи игр серии Halo превысили 90 миллионов копий — работа над новой частью набирает обороты",
+  "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
+  "video:2026-12-26:https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
+  "title:Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’"
 ]

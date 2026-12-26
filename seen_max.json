@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
-  "skip:https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/",
-  "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
-  "title:Denis Villeneuve Reveals The “Most Important Decision” He’ll Make For His Bond Movie",
   "skip:https://www.playground.ru/witcher_4/news/v_cd_projekt_red_obyasnili_pochemu_vybrali_ledi_gagu_na_rol_aurelii_v_the_witcher_4-1899369#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
   "https://www.playground.ru/armored_core_prisoner_s_vigil/news/v_armored_core_prisoners_vigil_pilot_meha_budet_otrabatyvat_dolg_v_smertelno_opasnoj_tyurme-1899374#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "skip:https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
   "skip:https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
   "https://www.kinonews.ru/news_144872/",
-  "title:Маколей Калкин раскрыл, как Дональд Трамп попал в \"Один дома 2\""
+  "title:Маколей Калкин раскрыл, как Дональд Трамп попал в \"Один дома 2\"",
+  "skip:https://www.igromania.ru/news/171006/unbeatable-mozhno-besplatno-zabrat-v-epic-games-store/",
+  "skip:https://gamemag.ru/news/202697/udachlivyy-krolik-disney-pokazala-treyler-seriala-osvald",
+  "https://www.playground.ru/gta_6/news/v_gta_6_poyavitsya_vozmozhnost_umenshit_effekt_vinetirovaniya_no_poka_nastrojka_skryta-1903451#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В GTA 6 появится возможность уменьшить эффект виньетирования, но пока настройка скрыта"
 ]

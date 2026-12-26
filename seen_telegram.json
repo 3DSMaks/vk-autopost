@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170812/v-it-takes-another-two-ne-budet-perevoda-na-russkij-yazyik-no-budut-ukrainskij-cheshskij-i-polskij/",
-  "skip:https://gamemag.ru/news/202610/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-  "skip:https://gamemag.ru/news/202613/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
   "https://www.playground.ru/misc/news/until_dawn_2_god_of_war_laufey_i_final_fantasy_7_revelation_sony_predstavila_linejku_igr_na_2027_god-1900951#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Until Dawn 2, God of War Laufey и Final Fantasy 7 Revelation: Sony представила линейку игр на 2027 год",
   "skip:https://deadline.com/2026/12/costume-designers-guild-awards-2027-nominations-list-1237253797/",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
   "title:Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
   "https://www.playground.ru/resident_evil_requiem/news/v_capcom_obyasnili_pochemu_leon_kennedi_ne_ispytyvaet_straha_v_resident_evil_requiem-1903319#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Capcom объяснили, почему Леон Кеннеди не испытывает страха в Resident Evil Requiem"
+  "title:В Capcom объяснили, почему Леон Кеннеди не испытывает страха в Resident Evil Requiem",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/",
+  "https://kg-portal.ru/comments/136433-lazershou-tri-debila-vypusk-757-vyshli-mstiteli-i-djuna-skandal-s-narniej-rokki-eto-ja-rej-gann-betmen-tima-bertona/",
+  "title:Лазер-шоу \"Три дебила\". Выпуск 757: Вышли \"Мстители\" и \"Дюна\", скандал с \"Нарнией\", \"Рокки — это я\", \"Рэй Ганн\", \"Бэтмен\" Тима Бёртона"
 ]

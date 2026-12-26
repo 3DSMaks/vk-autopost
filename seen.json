@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144730/",
-  "https://variety.com/2026/film/news/sega-ceo-sonic-4-angry-birds-3-video-game-movies-1236976886/",
-  "title:Sega Bosses on Hollywood Takeover: ‘Angry Birds 3’ Revamp, Lessons Learned From ‘Iron Man 2’ Game, ‘Sonic’ Universe Expansion and Theme Park Plans",
   "posted:2026-12-17T20:32:00+00:00",
   "skip:https://kg-portal.ru/comments/136317-misticheskij-horror-drema-ot-rezhissera-korolja-i-shuta-poluchil-poster-v-chest-zavershenija-semok/",
   "skip:https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/kritiki-o-serialnom-garri-pottere",
   "https://www.kinonews.ru/news_144871/",
   "title:Джоан Роулинг заступилась за Паапу Эссьеду в роли Северуса Снейпа",
-  "skip:https://www.film.ru/news/anons-netflix-2027"
+  "skip:https://www.film.ru/news/anons-netflix-2027",
+  "posted:2026-12-26T11:01:50+00:00",
+  "https://kg-portal.ru/comments/136446-ot-novogo-ekshena-s-dzherardom-batlerom-i-hejli-etvell-budet-zaviset-sudba-novogo-amerikanskogo-prokatchika/",
+  "title:От нового экшена с Джерардом Батлером и Хейли Этвелл будет зависеть судьба нового американского прокатчика"
 ]

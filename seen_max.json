@@ -1,8 +1,4 @@
 [
-  "title:Иван Янковский, Сергей Безруков и другие на первых кадрах исторической сказки \"Аленький цветочек\"",
-  "skip:https://gamemag.ru/news/202546/interaktivnyy-koshmar-predstavlen-rasshirennyy-geympley-until-dawn",
-  "skip:https://www.igromania.ru/news/170668/razrabotchiki-halo-campaign-evolved-pokazali-trejler-masshtabnogo-obnovleniya-firefight/",
-  "skip:https://www.playground.ru/gta_6/news/red_dead_redemption_2_pomogla_rockstar_sdelat_sluchajnye_sobytiya_v_gta_6_bolee_estestvennymi-1899261#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://gamemag.ru/news/202547/halo-campaign-evolved-poluchit-besplatnyy-rejim-firefight-uje-15-dekabrya",
   "title:Halo: Campaign Evolved получит бесплатный режим Firefight уже 15 декабря",
   "skip:https://www.film.ru/news/universal-sobrala-2-mlrd-v-prokate-v-2026-godu",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/",
   "title:Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
   "https://gamemag.ru/news/202690/astro-bot-sales-5m",
-  "title:Успех Sony: Продажи PS5-эксклюзива Astro Bot приблизились к 5 миллионам копий — Alinea Analytics"
+  "title:Успех Sony: Продажи PS5-эксклюзива Astro Bot приблизились к 5 миллионам копий — Alinea Analytics",
+  "skip:https://www.playground.ru/gta_6/news/sorukovoditel_rockstar_north_nazval_samuyu_neozhidannuyu_mehaniku_v_gta_6_svoim_lichnym_favoritom-1903275#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/dzhoan_rouling_posmotrela_serial_garri_potter_i_ostalas_dovolna_pohvaliv_paapu_essedu_v_roli_snejpa-1903270#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://stopgame.ru/newsdata/74017/star_wars_knights_of_the_old_republic_poluchila_russkiy_dublyazh_spustya_16_let_s_momenta_anonsa",
+  "title:Star Wars: Knights of the Old Republic получила русский дубляж спустя 16 лет с момента анонса"
 ]

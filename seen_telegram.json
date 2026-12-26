@@ -1,7 +1,4 @@
 [
-  "https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/",
-  "title:Greta Gerwig and Lord & Miller on Ryan Gosling’s Mythic Talent, the Heartbreak of Comedy, and Dreaming Big for ‘Narnia’",
-  "skip:https://www.igromania.ru/news/170815/simulyator-upravleniya-restoranom-plateup-stal-novoj-besplatnoj-igroj-v-epic-games-store/",
   "skip:https://www.playground.ru/plateup/news/v_epic_games_store_nachalas_besplatnaya_razdacha_kulinarnogo_rogalika_plateup-1901011#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
   "video:2026-12-18:https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/anons-netflix-2027",
   "title:Анонс Netflix 2027",
   "https://www.film.ru/news/reliz-novogo-triggera",
-  "title:Релиз нового Триггера"
+  "title:Релиз нового Триггера",
+  "skip:https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie",
+  "https://www.playground.ru/witcher_3_wild_hunt/news/cd_projekt_red_uluchshit_ii_i_povedenie_npc_v_dopolnenii_songs_of_the_past_dlya_the_witcher_3-1903412#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:CD Projekt RED улучшит ИИ и поведение NPC в дополнении Songs of the Past для The Witcher 3"
 ]

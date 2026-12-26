@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202549/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down",
-  "skip:https://www.igromania.ru/news/170667/dzhoan-rouling-v-vostorge-ot-seriala-po-garri-potteru/",
-  "https://gamemag.ru/news/202550/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-h",
   "title:Знакомая история с новыми деталями: Saber Interactive рассказала о ремейке Star Wars: Knights of the Old Republic",
   "skip:https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/",
   "skip:https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144871/",
   "title:Джоан Роулинг заступилась за Паапу Эссьеду в роли Северуса Снейпа",
   "https://www.igromania.ru/news/171003/capcom-userdno-rabotaet-nad-tem-chtobyi-resident-evil-veronica-ponravilas-kazhdomu/",
-  "title:Capcom усердно работает над тем, чтобы Resident Evil Veronica «понравилась каждому»"
+  "title:Capcom усердно работает над тем, чтобы Resident Evil Veronica «понравилась каждому»",
+  "skip:https://www.igromania.ru/news/171005/stoyaschaya-za-samson-boevikom-v-duhe-gta-4-soavtora-just-cause-i-mad-max-studiya-zakryila-dveri/",
+  "https://www.playground.ru/tom_clancys_splinter_cell/news/ubisoft_podtverdila_aktivnuyu_razrabotku_remejka_splinter_cell_na_dvizhke_snowdrop_reliz_ozhidaetsya_v_2027_godu-1903383#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Ubisoft подтвердила активную разработку ремейка Splinter Cell на движке Snowdrop релиз ожидается в 2027 году"
 ]

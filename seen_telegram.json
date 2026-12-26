@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/plateup/news/v_epic_games_store_nachalas_besplatnaya_razdacha_kulinarnogo_rogalika_plateup-1901011#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
   "video:2026-12-18:https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
   "title:CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
   "skip:https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
@@ -998,5 +996,7 @@
   "title:Релиз нового Триггера",
   "skip:https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie",
   "https://www.playground.ru/witcher_3_wild_hunt/news/cd_projekt_red_uluchshit_ii_i_povedenie_npc_v_dopolnenii_songs_of_the_past_dlya_the_witcher_3-1903412#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:CD Projekt RED улучшит ИИ и поведение NPC в дополнении Songs of the Past для The Witcher 3"
+  "title:CD Projekt RED улучшит ИИ и поведение NPC в дополнении Songs of the Past для The Witcher 3",
+  "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5",
+  "title:Инсайд: Sea of Thieves переносят на Unreal Engine 5"
 ]

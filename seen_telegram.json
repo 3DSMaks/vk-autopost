@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
-  "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-record-previews-1236978222/",
   "https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/",
   "title:Greta Gerwig and Lord & Miller on Ryan Gosling’s Mythic Talent, the Heartbreak of Comedy, and Dreaming Big for ‘Narnia’",
   "skip:https://www.igromania.ru/news/170815/simulyator-upravleniya-restoranom-plateup-stal-novoj-besplatnoj-igroj-v-epic-games-store/",
@@ -998,5 +996,7 @@
   "title:Take Two регистрирует торговый знак SixM — аналог FiveM для GTA VI",
   "skip:https://www.film.ru/news/kritiki-o-serialnom-garri-pottere",
   "https://www.film.ru/news/anons-netflix-2027",
-  "title:Анонс Netflix 2027"
+  "title:Анонс Netflix 2027",
+  "https://www.film.ru/news/reliz-novogo-triggera",
+  "title:Релиз нового Триггера"
 ]

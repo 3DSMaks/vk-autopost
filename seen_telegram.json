@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
-  "skip:https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
-  "https://www.film.ru/articles/recenziya-na-7-y-sezon-seriala-strayk-sektantskiy-triller-ot-dzhk-rouling",
   "title:Рецензия на 7-й сезон сериала «Страйк» — сектантский триллер от Дж.К. Роулинг",
   "skip:https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
   "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/final_fantasy_7_part_3/news/tetsuya_nomura_poobeschal_chto_final_final_fantasy_7_revelation_raskroet_odnu_iz_glavnyh_tajn_originala-1903542#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Тэцуя Номура пообещал, что финал Final Fantasy 7 Revelation раскроет одну из главных тайн оригинала",
   "https://www.playground.ru/metaphor_refantazio/news/sozdatel_metaphor_refantazio_zayavil_chto_ego_sleduyuschaya_igra_vyjdet_neskoro_no_vyvedet_zhanr_jrpg_na_novyj_uroven-1903543#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Создатель Metaphor: ReFantazio заявил, что его следующая игра выйдет нескоро, но выведет жанр JRPG на новый уровень"
+  "title:Создатель Metaphor: ReFantazio заявил, что его следующая игра выйдет нескоро, но выведет жанр JRPG на новый уровень",
+  "skip:https://www.kinonews.ru/news_144874/",
+  "https://www.film.ru/news/bratya-bez-vtorogo-sezona",
+  "title:Братья без второго сезона"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/it-could-be-cool-io-interactive-ceo-isnt-ruling-out-a-crossover-between-lara-croft-and-james-bond",
-  "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
-  "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»",
-  "skip:https://www.kinonews.ru/news_144747/",
   "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
   "title:Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
   "skip:https://kg-portal.ru/comments/136335-personazh-timoti-shalame-iz-djuny-3-teper-ugrozhaet-gosudarstvennoj-bezopasnosti-kitaja-prokat-filma-mogut-otmenit/",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144872/",
   "skip:https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
   "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-  "title:‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office"
+  "title:‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+  "skip:https://www.playground.ru/gta_6/news/razrabotchiki_schitayut_gta_6_dokazatelstvom_prevoshodstva_chelovecheskogo_tvorchestva_nad_ii-1903498#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://gamemag.ru/news/202696/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-p",
+  "https://www.playground.ru/misc/news/ps6_mozhet_okazatsya_deshevle_chem_kazhetsya_sony_sdelaet_stavku_na_subsidiyu-1903506#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:PS6 может оказаться дешевле, чем кажется, - Sony сделает ставку на субсидию"
 ]

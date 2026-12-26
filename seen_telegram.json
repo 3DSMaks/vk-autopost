@@ -1,6 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-  "skip:https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
   "skip:https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
   "skip:https://gamemag.ru/news/202619/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week",
   "skip:https://www.igromania.ru/news/170816/filmu-po-the-legend-of-zelda-posvyatyat-nintendo-direct-na-sleduyuschej-nedele/",
@@ -998,5 +996,7 @@
   "title:Альманах \"Ёлки 13\" заработал более 600 миллионов рублей",
   "skip:https://gamemag.ru/news/202697/udachlivyy-krolik-disney-pokazala-treyler-seriala-osvald",
   "https://www.playground.ru/gta_6/news/v_gta_6_poyavitsya_vozmozhnost_umenshit_effekt_vinetirovaniya_no_poka_nastrojka_skryta-1903451#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В GTA 6 появится возможность уменьшить эффект виньетирования, но пока настройка скрыта"
+  "title:В GTA 6 появится возможность уменьшить эффект виньетирования, но пока настройка скрыта",
+  "https://www.playground.ru/silent_hill_shattered_memories/news/silent_hill_shattered_memories_poluchila_nativnuyu_pk_versiyu_s_podderzhkoj_4k_i_chastoty_do_240_fps-1903458#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Silent Hill: Shattered Memories получила нативную ПК-версию с поддержкой 4K и частоты до 240 FPS"
 ]

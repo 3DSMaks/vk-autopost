@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170676/sluhi-o-the-elder-scrolls-vi-sentinel-raskryivayut-detali-o-boyovke-glavnom-geroe-i-drakonah/",
-  "https://www.igromania.ru/news/170674/razrabotchiki-vedmaka-4-rasskazali-ob-otnosheniyah-tsiri-i-zejna-iz-shkolyi-grifona/",
-  "title:Разработчики «Ведьмака 4» рассказали об отношениях Цири и Зейна из Школы Грифона",
-  "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
   "title:‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
   "skip:https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
   "skip:https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
@@ -998,5 +994,9 @@
   "title:Для ремейка Resident Evil 2 вышел мод, возвращающий механику добивания зомби ногой",
   "skip:https://kg-portal.ru/comments/136443-mstiteli-doktor-dum-ostajutsja-vne-konkurencii-v-kanun-rozhdestva/",
   "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
-  "title:Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’"
+  "title:Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
+  "skip:https://gamemag.ru/news/202692/pora-v-hogvarts-na-hbo-max-startoval-pokaz-seriala-garri-potter",
+  "skip:https://gamemag.ru/news/202693/final-fantasy-vii-revelation-open-world-markers-exploration-guidance-toned-down-square-enix",
+  "https://www.igromania.ru/news/170986/shuter-deathloop-besplatno-otdayut-v-epic-games-store/",
+  "title:Шутер Deathloop бесплатно отдают в Epic Games Store"
 ]

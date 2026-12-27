@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202623/oficialnno-skydance-zanimaetsya-novymi-ekranizaciyami-halo-i-warcraft",
-  "skip:https://www.igromania.ru/news/170824/sosedstvo-gta-6-s-fortnite-i-bolshoj-interes-k-god-of-war-laufey-analitiki-podvodyat-itogi-goda/",
   "skip:https://www.igromania.ru/news/170819/po-vselennoj-world-of-warcraft-snimut-vyisokobyudzhetnyij-serial-a-po-halo-film/",
   "https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sekretnuyu_papku_kela_s_kompromatom_na_brajana-1901281#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Игроки GTA 6 нашли секретную папку Кэла с компроматом на Брайана",
@@ -998,5 +996,7 @@
   "https://www.playground.ru/cyberpunk_2077/news/modder_dobavil_v_cyberpunk_2077_vozmozhnost_pryatatsya_v_musorkah_morozilnikah_i_yaschikah-1903662#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Моддер добавил в Cyberpunk 2077 возможность прятаться в мусорках, морозильниках и ящиках",
   "https://www.kinonews.ru/news_144877/",
-  "title:Провал \"Дюны 3\" в США стал тревожным знаком для \"Властелина колец: Охота на Голлума\""
+  "title:Провал \"Дюны 3\" в США стал тревожным знаком для \"Властелина колец: Охота на Голлума\"",
+  "https://www.film.ru/news/garri-potter-pokazal-luchshiy-rezultat",
+  "title:«Гарри Поттер» показал лучший результат"
 ]

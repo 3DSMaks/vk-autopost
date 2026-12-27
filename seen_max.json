@@ -1,9 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144647/",
-  "title:Skydance намерена продолжить \"Супермена\" Джеймса Ганна и \"Бэтмена\" Мэтта Ривза",
-  "skip:https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
-  "skip:https://www.igromania.ru/news/170682/pragmata-mogli-otmenit-izza-uzhasnyih-rezultatov-pervyih-testov/",
-  "skip:https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
   "skip:https://www.igromania.ru/news/170681/gejmeryi-poluchayut-banyi-za-dostizhenie-v-gta-6-na-xbox/",
   "https://www.igromania.ru/news/170683/remejk-resident-evil-0-mozhet-vyijti-v-2028-godu-zayavil-insajder/",
   "title:Ремейк Resident Evil 0 может выйти в 2028 году, заявил инсайдер",
@@ -998,5 +993,10 @@
   "https://gamemag.ru/news/202702/only-11-8-percent-gta-vi-players-completed-story-on-ps5",
   "title:Владельцы PlayStation 5 и Xbox Series X|S не спешат с прохождением Grand Theft Auto VI",
   "https://www.playground.ru/gta_6/news/amerikanskie_vrachi_trebuyut_ot_rockstar_games_vyrezat_iz_gta_6_stseny_nasiliya_v_bolnitsah-1903540#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Американские врачи требуют от Rockstar Games вырезать из GTA 6 сцены насилия в больницах"
+  "title:Американские врачи требуют от Rockstar Games вырезать из GTA 6 сцены насилия в больницах",
+  "skip:https://www.kinonews.ru/news_144873/",
+  "skip:https://kg-portal.ru/comments/136458-mstiteli-doktor-dum-legko-ostajutsja-liderom-amerikanskogo-prokata/",
+  "skip:https://www.kinonews.ru/news_144874/",
+  "https://kg-portal.ru/comments/136459-postery-filma-izgonjajuschij-djavola-mucheniki/",
+  "title:Скарлетт Йоханссон преследует тьму на постерах ужастика \"Изгоняющий дьявола: Мученики\""
 ]

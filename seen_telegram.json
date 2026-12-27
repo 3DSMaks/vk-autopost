@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170821/sozdavshaya-vampire-survivors-studiya-vyipustila-pati-igru-v-kotoroj-nado-kidatsya-kamnyami/",
-  "skip:https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
-  "https://www.igromania.ru/news/170828/bethesda-nemnogo-rasskazala-o-tom-chto-zhdyot-fallout-76-v-nastupayuschem-2027-godu-i-ne-tolko/",
   "title:Bethesda немного рассказала о том, что ждёт Fallout 76﻿ в наступающем 2027 году и не только",
   "https://www.kinonews.ru/news_144752/",
   "title:Съемки фильма \"Мстители: Секретные войны\" еще не начались",
@@ -998,5 +995,8 @@
   "title:Оригинальная Crysis получила бета-версию мода с полноценной трассировкой путей, Vulkan и кооперативом на 20 игроков",
   "https://gamemag.ru/news/202698/hideaki-itsuno-hopes-to-reveal-new-game-in-2027",
   "video:2026-12-27:https://gamemag.ru/news/202698/hideaki-itsuno-hopes-to-reveal-new-game-in-2027",
-  "title:Создатель Devil May Cry 5 и Dragon's Dogma 2 хочет представить свою новую игру в 2027 году"
+  "title:Создатель Devil May Cry 5 и Dragon's Dogma 2 хочет представить свою новую игру в 2027 году",
+  "skip:https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
+  "https://kg-portal.ru/comments/136453-nominanty-na-zolotoj-globus-jura-borisov-i-endrju-garfild-na-novom-lokalizovannom-postere-iskusstvennogo-intellekta/",
+  "title:Номинанты на \"Золотой глобус\" Юра Борисов и Эндрю Гарфилд на новом локализованном постере \"Искусственного интеллекта\""
 ]

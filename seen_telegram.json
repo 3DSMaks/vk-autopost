@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
-  "skip:https://gamemag.ru/news/202626/id-software-next-game-teases-still-more-to-do-with-doom",
-  "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-  "title:Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-  "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
   "title:Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
   "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
   "title:Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly”",
@@ -998,5 +993,10 @@
   "https://www.playground.ru/walking_dead_season_4/news/entuziast_prevratil_the_walking_dead_ot_telltale_games_v_ekshen_s_rezhimom_vyzhivaniya_vidom_ot_pervogo_litsa_podderzhkoj_vr-1903831#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Энтузиаст превратил The Walking Dead от Telltale Games в экшен с режимом выживания, видом от первого лица, поддержкой VR",
   "https://www.playground.ru/ratchet_and_clank_up_your_arsenal/news/vyshel_fanatskij_pk_port_ratchet_clank_3_s_trassirovkoj_luchej_i_novymi_modelyami-1903790#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Вышел фанатский ПК-порт Ratchet & Clank 3 с трассировкой лучей и новыми моделями"
+  "title:Вышел фанатский ПК-порт Ratchet & Clank 3 с трассировкой лучей и новыми моделями",
+  "skip:https://kg-portal.ru/comments/136462-mstiteli-doktor-dum-stoicheski-perenesli-naskok-treh-novinok-v-amerikanskom-prokate-i-zarabotali-po-miru-bolshe-15-milliarda/",
+  "skip:https://www.film.ru/news/mstiteli-doktor-dum-pokorili-milliard",
+  "skip:https://www.kinonews.ru/news_144899/",
+  "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
+  "title:Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines"
 ]

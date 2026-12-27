@@ -1,7 +1,4 @@
 [
-  "title:Крис Авеллон раскрыл судьбу Карта, Бастилы и механику HK-47 в отмененной KotOR 3",
-  "skip:https://www.kinonews.ru/news_144754/",
-  "skip:https://kg-portal.ru/comments/136354-mstiteli-doktor-dum-stavjat-v-prokate-rekordy-djuna-chast-3-net/",
   "skip:https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
   "skip:https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
   "skip:https://www.film.ru/news/nekrolog-zhenevev-byuzho",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/metal_gear_solid_delta_snake_eater/news/entuziasty_adaptirovali_metal_gear_solid_3_dlya_android_s_podderzhkoj_sensornogo_upravleniya-1903749#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Энтузиасты адаптировали Metal Gear Solid 3 для Android с поддержкой сенсорного управления",
   "https://www.playground.ru/bloodborne/news/dlya_bloodborne_na_pk_vyshel_mod_trassirovki_putej_s_otrazheniyami_obyomnym_tumanom_i_dinamicheskim_osvescheniem-1903738#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для Bloodborne на ПК вышел мод трассировки путей - с отражениями, объёмным туманом и динамическим освещением"
+  "title:Для Bloodborne на ПК вышел мод трассировки путей - с отражениями, объёмным туманом и динамическим освещением",
+  "skip:https://www.igromania.ru/news/171014/dzhoan-rouling-rashvalila-novogo-severusa-snegga-v-seriale-garri-potter/",
+  "https://gamemag.ru/news/202707/leon-kennedy-chris-redfield-may-return-in-future-resident-evil-games",
+  "title:Леон Кеннеди и Крис Редфилд могут вернуться в новых частях серии Resident Evil"
 ]

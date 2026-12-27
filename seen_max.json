@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136276-rezhisser-piratov-karibskogo-morja-gor-verbinski-pridumal-kak-zanovo-snjat-ekshentriller-svjatoj/",
-  "skip:https://www.kinonews.ru/news_144664/",
-  "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
   "title:‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
   "skip:https://www.playground.ru/elden_ring/news/xbox_dobavila_elden_ring_i_drugie_igry_bandai_namco_v_programmu_perehoda_s_diska_na_tsifru-1899629#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/stali_izvestny_prichiny_perezapuska_remejka_kotor_playstation_lucasfilm_i_saber_byli_nedovolny_razrabotchikami-1899628#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/metal_gear_solid_delta_snake_eater/news/entuziasty_adaptirovali_metal_gear_solid_3_dlya_android_s_podderzhkoj_sensornogo_upravleniya-1903749#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Энтузиасты адаптировали Metal Gear Solid 3 для Android с поддержкой сенсорного управления",
   "https://gamemag.ru/news/202707/leon-kennedy-chris-redfield-may-return-in-future-resident-evil-games",
-  "title:Леон Кеннеди и Крис Редфилд могут вернуться в новых частях серии Resident Evil"
+  "title:Леон Кеннеди и Крис Редфилд могут вернуться в новых частях серии Resident Evil",
+  "skip:https://gamemag.ru/news/202709/intergalactic-the-heretic-prophet-fall-2027-release-insiders",
+  "https://gamemag.ru/news/202708/blood-of-dawnwalker-director-on-competition-with-the-witcher-4",
+  "title:«Найдётся место для обеих»: Разработчик The Blood of Dawnwalker высказался о конкуренции с The Witcher 4"
 ]

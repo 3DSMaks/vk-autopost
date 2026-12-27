@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170819/po-vselennoj-world-of-warcraft-snimut-vyisokobyudzhetnyij-serial-a-po-halo-film/",
-  "https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sekretnuyu_papku_kela_s_kompromatom_na_brajana-1901281#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Игроки GTA 6 нашли секретную папку Кэла с компроматом на Брайана",
   "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
   "title:Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
   "skip:https://www.playground.ru/misc/news/my_prodolzhim_sozdavat_igry_dlya_vzroslyh_muzhchin_glava_studii_yakuza_izvinilsya_za_slova_o_zhenschinah-1901325#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144877/",
   "title:Провал \"Дюны 3\" в США стал тревожным знаком для \"Властелина колец: Охота на Голлума\"",
   "https://www.film.ru/news/garri-potter-pokazal-luchshiy-rezultat",
-  "title:«Гарри Поттер» показал лучший результат"
+  "title:«Гарри Поттер» показал лучший результат",
+  "skip:https://www.igromania.ru/news/171015/intergalactic-the-heretic-prophet-mozhet-vyijti-osenyu-2027go/",
+  "https://www.playground.ru/gta_6/news/nemetskaya_rok_gruppa_electric_callboy_raskritikovala_hejterov_gta_6_za_nelepye_pretenzii_o_povestke-1903685#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Немецкая рок-группа Electric Callboy раскритиковала хейтеров GTA 6 за нелепые претензии о \"повестке\""
 ]

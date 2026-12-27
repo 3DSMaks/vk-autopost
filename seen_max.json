@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/eve_online/news/eve_online_stolknulas_s_utechkoj_dannyh_akkauntov_zloumyshlennik_poluchil_dostup_k_servisu_avtorizatsii-1899546#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-  "skip:https://www.playground.ru/escape_from_tarkov/news/escape_from_tarkov_ostayotsya_nedostupna_pochti_24_chasa_posle_vnezapnogo_otklyucheniya_serverov-1899545#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/v_remejke_knights_of_the_old_republic_budet_izmenena_sistema_povestvovaniya_i_vneseny_korrektivy_v_mifologiyu_zv-1899540#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://stopgame.ru/newsdata/73886/bolshe_detaley_chetvertogo_vedmaka_rol_iorveta_otnosheniya_s_geraltom_i_ne_tolko",
   "skip:https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
   "title:Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher ",
   "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods",
-  "title:FromSoftware показала атмосферную локацию из The Duskbloods"
+  "title:FromSoftware показала атмосферную локацию из The Duskbloods",
+  "skip:https://www.igromania.ru/news/171010/tsintra-i-kovir-v-vedmake-4-budut-ogromnyimi-zayavil-gejmdirektor/",
+  "https://www.playground.ru/intergalactic_the_heretic_prophet/news/reliznoe_okno_intergalactic_the_heretic_prophet_osenyu_2027_goda_podtverdil_eschyo_odin_insajder-1903613#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Релизное окно Intergalactic: The Heretic Prophet осенью 2027 года подтвердил ещё один инсайдер"
 ]

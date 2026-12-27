@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
-  "https://stopgame.ru/newsdata/73889/mundfish_priglashaet_na_zakrytoe_testirovanie_atomic_heart_the_cube",
-  "title:Mundfish приглашает на закрытое тестирование Atomic Heart: The CUBE",
   "https://gamemag.ru/news/202565/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just",
   "title:Официально: Геральт не будет играбельным персонажем в «Ведьмаке 4»",
   "skip:https://kg-portal.ru/comments/136276-rezhisser-piratov-karibskogo-morja-gor-verbinski-pridumal-kak-zanovo-snjat-ekshentriller-svjatoj/",
@@ -998,5 +995,8 @@
   "https://kg-portal.ru/comments/136460-ne-odni-finalnyj-trejler/",
   "title:Уже не такая впечатляющая фантастика с Тимоти Шаламе: трейлер мультфильма \"Не одни\"",
   "https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/",
-  "title:Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office"
+  "title:Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
+  "skip:https://www.igromania.ru/news/171020/golovolomka-monument-valley-3-stala-novoj-besplatnoj-igroj-v-epic-games-store/",
+  "https://www.playground.ru/metal_gear_solid_delta_snake_eater/news/entuziasty_adaptirovali_metal_gear_solid_3_dlya_android_s_podderzhkoj_sensornogo_upravleniya-1903749#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Энтузиасты адаптировали Metal Gear Solid 3 для Android с поддержкой сенсорного управления"
 ]

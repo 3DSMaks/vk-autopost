@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
-  "skip:https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
   "skip:https://www.film.ru/news/nekrolog-zhenevev-byuzho",
   "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
   "title:Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our M",
@@ -998,5 +996,7 @@
   "title:Для Bloodborne на ПК вышел мод трассировки путей - с отражениями, объёмным туманом и динамическим освещением",
   "skip:https://www.igromania.ru/news/171014/dzhoan-rouling-rashvalila-novogo-severusa-snegga-v-seriale-garri-potter/",
   "https://gamemag.ru/news/202707/leon-kennedy-chris-redfield-may-return-in-future-resident-evil-games",
-  "title:Леон Кеннеди и Крис Редфилд могут вернуться в новых частях серии Resident Evil"
+  "title:Леон Кеннеди и Крис Редфилд могут вернуться в новых частях серии Resident Evil",
+  "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+  "title:Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million"
 ]

@@ -1,10 +1,4 @@
 [
-  "https://stopgame.ru/newsdata/73894/lords_of_the_fallen_ii_pervye_predzakazy_i_60_fps_na_konsolyah",
-  "title:Lords of the Fallen II: первые предзаказы и 60 fps на консолях",
-  "skip:https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
-  "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
-  "title:Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’",
-  "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
   "title:‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
   "skip:https://www.film.ru/news/zvezdnyy-put-na-hbo",
   "https://kg-portal.ru/comments/136272-molodoj-aragorn-idet-po-sledu-endi-serkisa-v-tizere-fentezi-vlastelin-kolec-ohota-za-gollumom/",
@@ -998,5 +992,11 @@
   "skip:https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
   "skip:https://www.igromania.ru/news/171013/glava-razrabotki-dave-the-diver-gorditsya-tem-chto-gta-6-sdelali-bez-ii/",
   "https://www.playground.ru/misc/news/globalnaya_strategiya_tides_of_war_shogun_o_yaponii_epohi_sengoku_vyjdet_19_yanvarya_2027_goda-1903822#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Глобальная стратегия Tides of War: Shogun о Японии эпохи Сэнгоку выйдет 19 января 2027 года"
+  "title:Глобальная стратегия Tides of War: Shogun о Японии эпохи Сэнгоку выйдет 19 января 2027 года",
+  "skip:https://www.kinonews.ru/news_144899/",
+  "skip:https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+  "skip:https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/",
+  "skip:https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+  "https://www.film.ru/news/mstiteli-doktor-dum-pokorili-milliard",
+  "title:«Мстители: Доктор Дум» покорили миллиард"
 ]

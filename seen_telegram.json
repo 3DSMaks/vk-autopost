@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
-  "skip:https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/",
-  "skip:https://www.film.ru/news/otmena-pokazov-dyuny-v-kitae",
   "https://www.film.ru/news/remeyk-say-faya-skrytye-ot-roberta-pattinsona",
   "title:Ремейк сай-фая Скрытые от Роберта Паттинсона",
   "https://www.igromania.ru/news/170822/upitannyij-spajro-za-predzakaz-svezhij-rolik-spyro-a-realm-beyond-posvyatili-obliku-chonky-spyro/",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/james-garner-daughter-praises-david-boreanaz-rockford-files-1237258929/",
   "title:James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
   "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
-  "title:Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie"
+  "title:Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+  "skip:https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
+  "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+  "title:‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post"
 ]

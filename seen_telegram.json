@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/nekrolog-zhenevev-byuzho",
-  "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-  "title:Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our M",
-  "https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
-  "video:2026-12-20:https://gamemag.ru/news/202634/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage",
   "title:Nintendo предложила новый способ сжатия игр для Switch 2 без потери качества",
   "skip:https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
   "https://www.playground.ru/bioshock/news/sozdatel_bioshock_oproverg_svoyo_uchastie_v_razrabotke_remejka_pervoj_chasti-1901388#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "https://gamemag.ru/news/202707/leon-kennedy-chris-redfield-may-return-in-future-resident-evil-games",
   "title:Леон Кеннеди и Крис Редфилд могут вернуться в новых частях серии Resident Evil",
   "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
-  "title:Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million"
+  "title:Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+  "skip:https://gamemag.ru/news/202709/intergalactic-the-heretic-prophet-fall-2027-release-insiders",
+  "skip:https://www.playground.ru/misc/news/mstiteli_sudnyj_den_preodoleli_otmetku_v_1_5_milliarda_dollarov_mirovyh_kassovyh_sborov-1903774#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/171017/mstiteli-doktor-dum-s-pervogo-uikenda-poteryali-bolshe-60-auditorii/",
+  "https://gamemag.ru/news/202708/blood-of-dawnwalker-director-on-competition-with-the-witcher-4",
+  "title:«Найдётся место для обеих»: Разработчик The Blood of Dawnwalker высказался о конкуренции с The Witcher 4"
 ]

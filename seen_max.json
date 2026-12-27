@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
-  "skip:https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
-  "https://www.playground.ru/tomb_raider_1996/news/za_neskolko_dnej_syuzhetnyj_trejler_tomb_raider_legacy_of_atlantis_nabral_bolee_7_mln_prosmotrov-1899543#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:За несколько дней сюжетный трейлер Tomb Raider: Legacy of Atlantis набрал более 7 млн просмотров",
   "skip:https://www.kinonews.ru/news_144663/",
   "skip:https://www.film.ru/news/tizer-treyler-ohoty-na-golluma",
@@ -998,5 +995,8 @@
   "skip:https://gamemag.ru/news/202706/sony-may-heavily-subsidize-playstation-6-analyst",
   "skip:https://www.igromania.ru/news/171008/gejmdirektor-devil-may-cry-5-i-serii-dragons-dogma-hideaki-itsuno-anonsiruet-novuyu-igru-v-2027-godu/",
   "https://www.playground.ru/war_of_the_worlds_siberia/news/stsenarij_vojny_mirov_sibir_iznachalno_razdelili_na_3_igry-1903665#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Сценарий \"Войны Миров Сибирь\" изначально разделили на 3 игры"
+  "title:Сценарий \"Войны Миров Сибирь\" изначально разделили на 3 игры",
+  "skip:https://www.film.ru/news/garri-potter-pokazal-luchshiy-rezultat",
+  "https://www.kinonews.ru/news_144877/",
+  "title:Провал \"Дюны 3\" в США стал тревожным знаком для \"Властелина колец: Охота на Голлума\""
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
-  "skip:https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
-  "skip:https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
-  "skip:https://www.film.ru/news/reyting-marvel-ot-variety",
   "https://www.film.ru/news/kto-sygraet-v-remeyke-magii-sema-reymi",
   "title:Кто сыграет в ремейке Магии Сэма Рэйми",
   "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202700/katsura-hashino-atlus-new-rpg-jrpg-3-0",
   "https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
   "video:2026-12-27:https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
-  "title:Jurassic Park: Survival вызовет восторг у поклонников «Парка юрского периода» — Saber Interactive"
+  "title:Jurassic Park: Survival вызовет восторг у поклонников «Парка юрского периода» — Saber Interactive",
+  "skip:https://stopgame.ru/newsdata/74018/yaponskie_razrabotchiki_podelilis_planami_na_2027_god",
+  "skip:https://www.igromania.ru/news/170992/sozdateli-persona-final-fantasy-i-drugie-tvortsyi-yaponskogo-gejmdeva-raskryili-planyi-na-2027-god/",
+  "https://www.playground.ru/golden_eye_007/news/rannie_zapisi_pokazali_chto_kultovyj_shuter_goldeneye_007_iznachalno_zadumyvalsya_kak_klon_virtua_cop-1903559#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Ранние записи показали, что культовый шутер GoldenEye 007 изначально задумывался как клон Virtua Cop"
 ]

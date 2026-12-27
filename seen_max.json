@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73896/razrabotchiki_remeyka_star_wars_knights_of_the_old_republic_ne_ispolzuyut_ii",
-  "skip:https://www.playground.ru/star_wars_knights_of_the_old_republic/news/iz_ii_tolko_droidy_razrabotchiki_remejka_kotor_otritsayut_ispolzovanie_generativnogo_ii-1899578#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73892/sluh_rodzher_kreyg_smit_sygraet_betmena_v_novoy_arkham",
-  "skip:https://gamemag.ru/news/202559/resident-evil-zero-remake-delayed-2028-outsourcing-issues-dusk-golem",
   "skip:https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
   "skip:https://stopgame.ru/newsdata/73888/zavtra_halo_campaign_evolved_popolnitsya_rezhimom_firefight",
   "https://stopgame.ru/newsdata/73891/15_minut_geympleya_iz_dlc_racers_paradise_dlya_forza_horizon_6",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/171019/start-garri-pottera-pokazal-luchshij-rezultat-dlya-hbo-v-velikobritanii-posle-finala-igryi-prestolov/",
   "skip:https://www.igromania.ru/news/171015/intergalactic-the-heretic-prophet-mozhet-vyijti-osenyu-2027go/",
   "https://www.playground.ru/forza_horizon_6/news/forza_horizon_6_privlekla_9_4_mln_igrokov_cherez_game_pass_i_prodalas_tirazhom_9_1_mln_kopij_zarabotav_595_mln-1903716#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Forza Horizon 6 привлекла 9,4 млн игроков через Game Pass и продалась тиражом 9,1 млн копий, заработав $595 млн"
+  "title:Forza Horizon 6 привлекла 9,4 млн игроков через Game Pass и продалась тиражом 9,1 млн копий, заработав $595 млн",
+  "skip:https://www.igromania.ru/news/171012/jak-x-combat-racing-avtorov-the-last-of-us-neofitsialno-portirovali-na-pc/",
+  "skip:https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+  "https://www.playground.ru/fallout_4/news/fallout_4_dekompilirovali_neskolko_dnej_nazad_a_modder_uzhe_uskoril_eyo_vdvoe_s_dx12_trassirovkoj_luchej_dlss_i_hdr10-1903735#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Fallout 4 декомпилировали несколько дней назад, а моддер уже ускорил её вдвое с DX12, трассировкой лучей, DLSS и HDR10"
 ]

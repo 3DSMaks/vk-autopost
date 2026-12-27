@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/remeyk-say-faya-skrytye-ot-roberta-pattinsona",
-  "title:Ремейк сай-фая Скрытые от Роберта Паттинсона",
-  "https://www.igromania.ru/news/170822/upitannyij-spajro-za-predzakaz-svezhij-rolik-spyro-a-realm-beyond-posvyatili-obliku-chonky-spyro/",
   "title:Упитанный Спайро за предзаказ — свежий ролик Spyro: A Realm Beyond посвятили облику Chonky Spyro",
   "skip:https://www.igromania.ru/news/170829/sozdatelej-007-first-light-i-sleduyuschej-igryi-o-bonde-sprosili-o-vozmozhnom-krossovere-s-tomb-raider/",
   "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
@@ -998,5 +995,8 @@
   "title:Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
   "skip:https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
   "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-  "title:‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post"
+  "title:‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+  "skip:https://www.playground.ru/misc/news/serial_garri_potter_sobral_krupnejshuyu_auditoriyu_hbo_v_velikobritanii_so_vremyon_finala_igry_prestolov-1903571#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/final_fantasy_7_rebirth/news/mod_s_trassirovkoj_putej_preobrazhaet_grafiku_final_fantasy_vii_rebirth_digital_foundry_vpechatlena_rezultatom-1903577#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Мод с трассировкой путей преображает графику Final Fantasy VII Rebirth - Digital Foundry впечатлена результатом"
 ]

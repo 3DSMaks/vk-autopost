@@ -1,8 +1,4 @@
 [
-  "https://www.igromania.ru/news/170820/v-vyisokootsenyonnoj-call-of-duty-modern-warfare-4-prohodit-aktsiya-s-besplatnoj-igroj-do-21-dekabrya/",
-  "title:В высокооценённой Call of Duty: Modern Warfare 4 проходит акция с бесплатной игрой до 21 декабря",
-  "skip:https://www.kinonews.ru/news_144750/",
-  "skip:https://kg-portal.ru/comments/136337-poigraem-skydance-snimet-film-po-halo-i-serial-warcraft-ot-sozdatelej-follaut/",
   "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
   "skip:https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
   "skip:https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
@@ -998,5 +994,9 @@
   "https://www.igromania.ru/news/171006/unbeatable-mozhno-besplatno-zabrat-v-epic-games-store/",
   "title:Unbeatable можно бесплатно забрать в Epic Games Store",
   "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
-  "title:‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”"
+  "title:‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
+  "skip:https://gamemag.ru/news/202700/katsura-hashino-atlus-new-rpg-jrpg-3-0",
+  "https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
+  "video:2026-12-27:https://gamemag.ru/news/202703/jurassic-park-survival-must-blow-fans-away-saber-interactive",
+  "title:Jurassic Park: Survival вызовет восторг у поклонников «Парка юрского периода» — Saber Interactive"
 ]

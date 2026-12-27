@@ -1,10 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73825/sostoyalsya_reliz_detektivnoy_rpg_silver_palace",
-  "skip:https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
-  "skip:https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
-  "skip:https://www.igromania.ru/news/170692/silver-palace-uzhe-dostupna-otpravlyaemsya-raskryivat-tajnyi-silvernii/",
-  "skip:https://www.igromania.ru/news/170689/dannyie-gejmerov-v-eve-online-i-eve-vanguard-massovo-utekli-v-set/",
-  "skip:https://www.igromania.ru/news/170688/razrabotchiki-vedmaka-4-rasskazali-o-roli-jorveta-politike-tsintryi/",
   "skip:https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
   "skip:https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
   "https://www.playground.ru/tomb_raider_1996/news/za_neskolko_dnej_syuzhetnyj_trejler_tomb_raider_legacy_of_atlantis_nabral_bolee_7_mln_prosmotrov-1899543#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +992,11 @@
   "https://www.playground.ru/intergalactic_the_heretic_prophet/news/reliznoe_okno_intergalactic_the_heretic_prophet_osenyu_2027_goda_podtverdil_eschyo_odin_insajder-1903613#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Релизное окно Intergalactic: The Heretic Prophet осенью 2027 года подтвердил ещё один инсайдер",
   "https://www.film.ru/news/reliz-novogo-triggera",
-  "title:Релиз нового Триггера"
+  "title:Релиз нового Триггера",
+  "skip:https://www.igromania.ru/news/171014/dzhoan-rouling-rashvalila-novogo-severusa-snegga-v-seriale-garri-potter/",
+  "skip:https://www.igromania.ru/news/171011/ps6-mozhet-stoit-silno-deshevle-ozhidanij-zayavil-analitik/",
+  "skip:https://gamemag.ru/news/202706/sony-may-heavily-subsidize-playstation-6-analyst",
+  "skip:https://www.igromania.ru/news/171008/gejmdirektor-devil-may-cry-5-i-serii-dragons-dogma-hideaki-itsuno-anonsiruet-novuyu-igru-v-2027-godu/",
+  "https://www.playground.ru/war_of_the_worlds_siberia/news/stsenarij_vojny_mirov_sibir_iznachalno_razdelili_na_3_igry-1903665#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Сценарий \"Войны Миров Сибирь\" изначально разделили на 3 игры"
 ]

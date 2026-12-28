@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144754/",
-  "skip:https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-  "https://www.kinonews.ru/news_144753/",
   "title:Китай отменил премьеру \"Дюны: Часть третья\"",
   "posted:2026-12-19T21:31:14+00:00",
   "skip:https://kg-portal.ru/comments/136354-mstiteli-doktor-dum-stavjat-v-prokate-rekordy-djuna-chast-3-net/",
@@ -998,5 +995,8 @@
   "posted:2026-12-28T23:01:38+00:00",
   "skip:https://www.kinonews.ru/news_144911/",
   "https://deadline.com/feature/one-piece-season-3-news-updates-everything-we-know-1236864762/",
-  "title:Everything We Know About ‘One Piece’ Season 3 So Far"
+  "title:Everything We Know About ‘One Piece’ Season 3 So Far",
+  "posted:2026-12-28T23:31:31+00:00",
+  "https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/",
+  "title:‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple"
 ]

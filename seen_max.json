@@ -1,10 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027",
-  "skip:https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
-  "skip:https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
-  "skip:https://www.igromania.ru/news/170722/horror-reanimal-poluchil-dopolnenie-red-flags-o-novyih-priklyucheniyah-uznitsyi-i-soldatki/",
-  "https://stopgame.ru/newsdata/73909/gta_vi_poboretsya_za_shest_nagrad_na_the_new_york_game_awards_2027",
-  "title:GTA VI поборется за шесть наград на The New York Game Awards 2027",
   "skip:https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail",
   "skip:https://www.igromania.ru/news/170724/sozdateli-tainted-grail-the-fall-of-avalon-anonsirovali-a-king-foretold-poslednee-priklyuchenie-v-mire-tainted-grai/",
   "skip:https://gamemag.ru/news/202570/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
@@ -998,5 +992,11 @@
   "skip:https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
   "skip:https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
   "https://kg-portal.ru/comments/136461-felisha-dej-vzjala-mishu-kollinza-i-natana-filliona-v-film-gildija-na-srednevekovoj-jarmarke-po-svoemu-hitovomu-vebserialu/",
-  "title:Фелиша Дэй взяла Мишу Коллинза и Натана Филлиона в фильм \"Гильдия: На средневековой ярмарке\" по своему хитовому веб-сериалу"
+  "title:Фелиша Дэй взяла Мишу Коллинза и Натана Филлиона в фильм \"Гильдия: На средневековой ярмарке\" по своему хитовому веб-сериалу",
+  "skip:https://www.playground.ru/misc/news/hbo_pokazal_kadry_iz_sleduyuschih_serij_garri_pottera_vperedi_kviddich_drakon_hagrida_i_tyomnye_delishki_snejpa-1904044#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/final_fantasy_14_a_realm_reborn/news/doja_cat_izvinilas_pered_square_enix_i_priznalas_chto_eyo_obmanuli_fishery-1904041#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/171031/pevitsa-doja-cat-popalas-moshennikam-kotoryie-predstavilis-square-enix/",
+  "skip:https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+  "https://www.playground.ru/baldurs_gate_3/news/ispolnitel_roli_astariona_podderzhal_shourannera_seriala_po_baldurs_gate_3_i_prizval_fanatov_ne_speshit_s_kritikoj-1904027#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой"
 ]

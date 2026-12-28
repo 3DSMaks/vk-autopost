@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136291-chuzhoj-bez-upominanij-ellen-ripli-i-vejlandjutani-revoljucionnyj-film-mozhet-snjat-rezhisser-zloveschih-mertvecov-peklo/",
-  "skip:https://www.kinonews.ru/news_144686/",
-  "skip:https://www.kinonews.ru/news_144691/",
   "skip:https://www.kinonews.ru/news_144690/",
   "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
   "title:Одиссея в шорт-листах Оскара-2027",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/171043/srednevekovaya-pesochnitsa-the-end-of-history-vyijdet-iz-rannego-dostupa-11-yanvarya/",
   "skip:https://stopgame.ru/newsdata/74028/srednevekovaya_rpg_pesochnica_the_end_of_history_pokinet_ranniy_dostup_11_yanvarya",
   "https://www.igromania.ru/news/171042/rashvalennyij-horror-alien-isolation-stali-besplatno-otdavat-v-epic-games-store/",
-  "title:Расхваленный хоррор Alien: Isolation стали бесплатно отдавать в Epic Games Store"
+  "title:Расхваленный хоррор Alien: Isolation стали бесплатно отдавать в Epic Games Store",
+  "skip:https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
+  "https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/",
+  "title:‘Dune: Part Three’ Fastest In Franchise To Pass Imax $100 Million Mark"
 ]

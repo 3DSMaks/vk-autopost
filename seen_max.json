@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/mirovaya-premera-doktora-duma",
-  "skip:https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
-  "skip:https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
-  "skip:https://www.film.ru/news/gor-verbinski-pereosmyslit-svyatogo",
   "https://www.kinonews.ru/news_144666/",
   "title:Назван режиссер нового фильма серии \"Чужой\"",
   "skip:https://www.kinonews.ru/news_144668/",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/gta_6/news/ispolnitel_roli_kela_hemptona_rasskazal_kak_rockstar_sledila_za_sekretnostyu_gta_6-1903862#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Исполнитель роли Кэла Хэмптона рассказал, как Rockstar следила за секретностью GTA 6",
   "https://gamemag.ru/news/202711/shawn-layden-xbox-playstation-competition-makes-industry-stronger",
-  "title:«Нам нужны сильные платформы»: Шон Лейден назвал конкуренцию Xbox и PlayStation залогом развития индустрии"
+  "title:«Нам нужны сильные платформы»: Шон Лейден назвал конкуренцию Xbox и PlayStation залогом развития индустрии",
+  "skip:https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
+  "skip:https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+  "https://www.film.ru/news/deadline-sostavil-spisok-samyh-vliyatelnyh-filmov-xxi-veka",
+  "title:Deadline составил список самых влиятельных фильмов XXI века"
 ]

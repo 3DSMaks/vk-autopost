@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73910/vesnoy_vyydet_tainted_grail_a_king_foretold_poslednee_priklyuchenie_v_mire_tainted_grail",
-  "skip:https://www.igromania.ru/news/170724/sozdateli-tainted-grail-the-fall-of-avalon-anonsirovali-a-king-foretold-poslednee-priklyuchenie-v-mire-tainted-grai/",
   "skip:https://gamemag.ru/news/202570/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
   "skip:https://www.ign.com/articles/007-first-light-is-now-available-on-amazon-luna-its-free-with-prime",
   "skip:https://stopgame.ru/newsdata/73903/kreativnyy_direktor_epic_games_zayavil_chto_ii_pomozhet_sozdavat_igry_urovnya_gta_vi",
@@ -998,5 +996,7 @@
   "skip:https://www.igromania.ru/news/171031/pevitsa-doja-cat-popalas-moshennikam-kotoryie-predstavilis-square-enix/",
   "skip:https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
   "https://www.playground.ru/baldurs_gate_3/news/ispolnitel_roli_astariona_podderzhal_shourannera_seriala_po_baldurs_gate_3_i_prizval_fanatov_ne_speshit_s_kritikoj-1904027#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой"
+  "title:Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой",
+  "https://gamemag.ru/news/202713/final-fantasy-vii-revelation-ending-resolves-original-games-mystery",
+  "title:В Final Fantasy VII Revelation пообещали раскрыть тайну концовки оригинальной Final Fantasy VII"
 ]

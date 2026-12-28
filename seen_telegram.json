@@ -1,8 +1,4 @@
 [
-  "title:Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
-  "skip:https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
-  "skip:https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
-  "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
   "title:Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
   "skip:https://www.igromania.ru/news/170836/sozdatel-bioshock-ne-uchastvuet-v-razrabotke-remejka/",
   "https://www.playground.ru/legend_of_zelda_ocarina_of_time/news/uzhe_ne_v_toj_lige_igroki_vysmeyali_activision_za_popytku_postavit_call_of_duty_vyshe_remejka_zelda-1901426#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/misc/news/globalnaya_strategiya_tides_of_war_shogun_o_yaponii_epohi_sengoku_vyjdet_19_yanvarya_2027_goda-1903822#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Глобальная стратегия Tides of War: Shogun о Японии эпохи Сэнгоку выйдет 19 января 2027 года",
   "https://www.playground.ru/gta_6/news/neofitsialnyj_pk_port_gta_6_tequila_obnovilsya_do_versii_0_8_0_uluchshena_proizvoditelnost_dobavleny_novye_nastrojki-1903881#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Неофициальный ПК-порт GTA 6 Tequila обновился до версии 0.8.0: улучшена производительность, добавлены новые настройки"
+  "title:Неофициальный ПК-порт GTA 6 Tequila обновился до версии 0.8.0: улучшена производительность, добавлены новые настройки",
+  "skip:https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+  "skip:https://www.igromania.ru/news/171016/sozdatel-kingdom-come-deliverance-hvalit-generativnyij-ii-za-skorost-no-rugaet-za-kachestvo/",
+  "https://www.igromania.ru/news/171012/jak-x-combat-racing-avtorov-the-last-of-us-neofitsialno-portirovali-na-pc/",
+  "title:Jak X: Combat Racing авторов The Last of Us неофициально портировали на PC"
 ]

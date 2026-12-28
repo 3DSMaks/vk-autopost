@@ -1,7 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202566/polygon-saros-rahul-kohli-may-quit-acting-in-video-games-the-audience-already-has-knives-out",
-  "skip:https://www.ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
-  "https://www.playground.ru/007_first_light/news/podpischiki_amazon_prime_poluchili_besplatnyj_dostup_k_shpionskomu_boeviku_007_first_light-1899719#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Подписчики Amazon Prime получили бесплатный доступ к шпионскому боевику 007 First Light",
   "skip:https://www.kinonews.ru/news_144665/",
   "skip:https://www.film.ru/news/mirovaya-premera-doktora-duma",
@@ -998,5 +995,8 @@
   "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
   "title:Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
   "https://www.film.ru/news/final-dzhumandzhi-pokazal-rekordnyy-start-v-prokate",
-  "title:Финал «Джуманджи» показал рекордный старт в прокате"
+  "title:Финал «Джуманджи» показал рекордный старт в прокате",
+  "skip:https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+  "https://www.playground.ru/gta_6/news/ispolnitel_roli_kela_hemptona_rasskazal_kak_rockstar_sledila_za_sekretnostyu_gta_6-1903862#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Исполнитель роли Кэла Хэмптона рассказал, как Rockstar следила за секретностью GTA 6"
 ]

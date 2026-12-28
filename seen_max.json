@@ -1,7 +1,4 @@
 [
-  "https://www.kinonews.ru/news_144666/",
-  "title:Назван режиссер нового фильма серии \"Чужой\"",
-  "skip:https://www.kinonews.ru/news_144668/",
   "skip:https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
   "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
   "title:Трейлер второго Соседа Человека-паука",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
   "skip:https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
   "https://www.film.ru/news/deadline-sostavil-spisok-samyh-vliyatelnyh-filmov-xxi-veka",
-  "title:Deadline составил список самых влиятельных фильмов XXI века"
+  "title:Deadline составил список самых влиятельных фильмов XXI века",
+  "skip:https://www.igromania.ru/news/171017/mstiteli-doktor-dum-s-pervogo-uikenda-poteryali-bolshe-60-auditorii/",
+  "https://www.playground.ru/gta_6/news/neofitsialnyj_pk_port_gta_6_tequila_obnovilsya_do_versii_0_8_0_uluchshena_proizvoditelnost_dobavleny_novye_nastrojki-1903881#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Неофициальный ПК-порт GTA 6 Tequila обновился до версии 0.8.0: улучшена производительность, добавлены новые настройки"
 ]

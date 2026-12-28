@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/skydance_zabiraet_sebe_ekranizatsiyu_halo_i_serial_po_warcraft-1901425#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
   "https://www.playground.ru/gta_6/news/gta_6_spustya_tri_nedeli_posle_reliza_prodolzhaet_zanimat_55_igrovogo_vremeni_svoih_igrokov-1901441#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA 6 спустя три недели после релиза продолжает занимать 55% игрового времени своих игроков",
   "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
@@ -998,5 +995,8 @@
   "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
   "title:Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
   "https://www.playground.ru/vindictus_defying_fate/news/razrabotchiki_vindictus_defying_fate_byli_udivleny_statistikoj_okazyvaetsya_na_zapade_tozhe_lyubyat_krasivyh_personazhej-1903865#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики Vindictus: Defying Fate были удивлены статистикой: оказывается, на Западе тоже любят красивых персонажей"
+  "title:Разработчики Vindictus: Defying Fate были удивлены статистикой: оказывается, на Западе тоже любят красивых персонажей",
+  "skip:https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
+  "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
+  "title:Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73901/net_v_the_witcher_4_ne_dadut_poigrat_za_geralta",
-  "skip:https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
   "https://www.igromania.ru/news/170721/sozdateli-call-of-duty-modern-warfare-4-smotryat-na-otzyivyi-i-gotovyatsya-k-hellouinu/",
   "title:Создатели Call of Duty: Modern Warfare 4 смотрят на отзывы и готовятся к Хэллоуину",
   "skip:https://deadline.com/2026/12/sebastien-vanicek-new-alien-movie-the-dish-1237249764/",
@@ -998,5 +996,7 @@
   "skip:https://www.playground.ru/witcher_3_wild_hunt/news/povremenite_s_prohozhdeniem_gamesvoice_pokazala_kak_mozhet_zvuchat_vedmak_3_ballady_proshlogo_na_russkom-1903940#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/171022/gang-of-dragon-za-pyat-let-razrabotki-ne-ushla-dalshe-alfatestov-rasskazal-veteran-like-a-dragon/",
   "https://www.playground.ru/lords_of_the_fallen_2/news/avtory_lords_of_the_fallen_2_obyasnili_kak_v_igre_budut_otkryvatsya_novye_obryady_umbry-1903937#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Авторы Lords of the Fallen 2 объяснили, как в игре будут открываться новые Обряды Умбры"
+  "title:Авторы Lords of the Fallen 2 объяснили, как в игре будут открываться новые Обряды Умбры",
+  "https://www.playground.ru/witcher_3_wild_hunt/news/v_cd_projekt_red_obyasnili_pochemu_the_witcher_3_ostayotsya_populyarnoj_i_poluchaet_nagrady_spustya_11_let-1903951#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В CD Projekt Red объяснили, почему The Witcher 3 остаётся популярной и получает награды спустя 11 лет"
 ]

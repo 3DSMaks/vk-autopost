@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/gta_6/news/datamajner_raskryl_vozmozhnye_osobennosti_gta_6_online_krossplej_kooperativ_i_premialnaya_valyuta-1901647#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Датамайнер раскрыл возможные особенности GTA 6 Online: кроссплей, кооператив и премиальная валюта",
-  "https://www.playground.ru/gta_6/news/teper_igrabelno_gta_vi_poluchila_podderzhku_generatsii_kadrov_na_ps5_i_ps5_pro_novyj_mod_pozvolyaet_dostich_120_fps-1901629#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Теперь играбельно: GTA VI получила поддержку генерации кадров на PS5 и PS5 Pro - новый мод позволяет достичь 120 FPS",
   "https://www.igromania.ru/news/170835/fanatyi-arc-raiders-mogut-sozdat-sobstvennyij-dizajn-dlya-oruzhiya/",
   "title:Фанаты ARC Raiders могут создать собственный дизайн для оружия",
   "skip:https://www.playground.ru/misc/news/deni_vilnyov_podtverdil_chto_v_dyune_3_ne_ispolzovali_generativnyj_ii-1901667#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "video:2026-12-29:https://gamemag.ru/news/202716/adskaya-poezdka-sozdatel-just-cause-i-samson-obyavil-o-zakrytii-studii-liquid-swords",
   "title:«Адская поездка»: Создатель Just Cause и Samson объявил о закрытии студии Liquid Swords",
   "https://www.igromania.ru/news/171041/sotsseti-playstation-vnov-vyibesili-igrokov-teper-iz-za-instruktsii-po-poteri-garantii/",
-  "title:Соцсети PlayStation вновь выбесили игроков — теперь из-за инструкции по потери гарантии"
+  "title:Соцсети PlayStation вновь выбесили игроков — теперь из-за инструкции по потери гарантии",
+  "skip:https://gamemag.ru/news/202714/sony-playstation-privacy-policy-personal-data-ai-training",
+  "skip:https://www.igromania.ru/news/171029/stranger-than-heaven-dobavili-v-vishlistyi-15-mln-raz/",
+  "https://www.igromania.ru/news/171032/perfect-world-poluchila-krupnoe-obnovlenie-s-novyim-klassom-podzemelem-i-serverom-nereida/",
+  "title:Perfect World получила крупное обновление с новым классом, подземельем и сервером «Нереида»"
 ]

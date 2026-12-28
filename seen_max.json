@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/nolan-o-politike-v-svoih-filmah",
-  "https://www.film.ru/news/vtoroy-treyler-narnii",
-  "title:Второй трейлер Нарнии",
-  "skip:https://gamemag.ru/news/202572/ujasy-ofisa-horror-reanimal-poluchil-syujetnoe-dlc-red-flags",
   "skip:https://gamemag.ru/news/202571/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield",
   "skip:https://www.igromania.ru/news/170726/path-of-exile-2-i-pukey-goddess-shot-trick-raspolozhilis-na-vershine-svezhego-charta-steam/",
   "skip:https://www.igromania.ru/news/170725/v-fevrale-vampire-survivors-poluchit-dlc-krossover-s-terraria-a-posle-2027-goda-novogo-kontenta-ne-budet/",
@@ -998,5 +994,9 @@
   "title:В CD Projekt Red объяснили, почему The Witcher 3 остаётся популярной и получает награды спустя 11 лет",
   "skip:https://www.kinonews.ru/news_144903/",
   "https://www.film.ru/news/onlayn-reliz-zhestokoy-nochi-2",
-  "title:Онлайн-релиз Жестокой ночи 2"
+  "title:Онлайн-релиз Жестокой ночи 2",
+  "skip:https://kg-portal.ru/comments/136463-silno-otstavshaja-po-sboram-ot-pervogo-filma-zhestokaja-noch-2-vyjdet-na-cifre-v-nachale-janvarja-2027-goda/",
+  "skip:https://www.film.ru/news/kogda-dyuna-3-poyavitsya-v-seti",
+  "https://www.kinonews.ru/news_144904/",
+  "title:HBO раскрыл расписание выхода новых серий сериала \"Гарри Поттер\""
 ]

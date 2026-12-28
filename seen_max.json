@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170717/kritik-nazval-mstiteli-doktor-dum-hudshim-filmom-kinovselennoj-marvel/",
-  "https://stopgame.ru/newsdata/73899/v_yanvare_iz_ps_plus_uberut_6_igr_vklyuchaya_resident_evil_village",
-  "title:В январе из PS Plus уберут 6 игр, включая Resident Evil Village",
-  "https://gamemag.ru/news/202573/final-fantasy-vii-remake-is-a-sales-success",
   "title:В Square Enix назвали переосмысление Final Fantasy VII коммерчески успешным",
   "skip:https://www.igromania.ru/news/170727/exodus-poluchila-sinematik-o-razumnom-osminoge-solt-demo-igryi-skachali-bolee-650-tyisyach-raz/",
   "skip:https://www.playground.ru/exodus/news/v_exodus_rasskazali_istoriyu_sputnitsy_sol-1900003#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/witcher_4/news/cd_projekt_red_hochet_sdelat_ohotu_v_the_witcher_4_pohozhej_na_nastoyaschee_vedmache_remeslo_s_alhimiej_i_kovkoj_mechej-1904155#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:CD Projekt RED хочет сделать охоту в The Witcher 4 похожей на настоящее ведьмачье ремесло с алхимией и ковкой мечей",
   "https://www.igromania.ru/news/171037/v-gta-6-nashli-prorabotannyie-domiki-oni-mogut-byit-chastyu-vyirezannoj-mehaniki-arendyi/",
-  "title:В GTA 6 нашли проработанные домики — они могут быть частью вырезанной механики аренды"
+  "title:В GTA 6 нашли проработанные домики — они могут быть частью вырезанной механики аренды",
+  "skip:https://www.kinonews.ru/news_144913/",
+  "skip:https://www.kinonews.ru/news_144911/",
+  "https://www.kinonews.ru/news_144910/",
+  "title:Lucasfilm готовится возродить фильм о Лэндо Калриссиане с Дональдом Гловером"
 ]

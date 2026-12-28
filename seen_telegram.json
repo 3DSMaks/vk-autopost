@@ -1,8 +1,4 @@
 [
-  "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
-  "title:Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
-  "skip:https://www.playground.ru/misc/news/mstiteli_sudnyj_den_zarabotali_rekordnye_975_millionov_po_vsemu_miru_za_pervye_vyhodnye-1901580#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/misc/news/denni_bojl_sony_vzyala_pauzu_pered_tretej_chastyu_28_let_spustya_stsenarij_aleksa_garlanda_gotov-1901557#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/gta_3/news/sozdatel_resident_evil_ubedil_capcom_izdat_gta_iii_v_yaponii_s_pomoschyu_vhs_kassety-1901533#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Создатель Resident Evil убедил Capcom издать GTA III в Японии с помощью VHS-кассеты",
   "skip:https://www.film.ru/news/dyuna-3-startovala-huzhe-prognozov-analitikov",
@@ -998,5 +994,9 @@
   "title:В GTA 6 обнаружили обставленные безопасные дома с интерфейсом CribCrash: похоже, Rockstar вырезала систему аренды жилья",
   "skip:https://kg-portal.ru/comments/136468-skrudzh-dzhonni-deppa-isportil-malinu-drugomu-rezhisseru-i-akteru-mechtavshim-ekranizirovat-rasskaz-charlza-dikkensa/",
   "https://www.kinonews.ru/news_144904/",
-  "title:HBO раскрыл расписание выхода новых серий сериала \"Гарри Поттер\""
+  "title:HBO раскрыл расписание выхода новых серий сериала \"Гарри Поттер\"",
+  "skip:https://www.film.ru/news/disney-zarabotala-6-mlrd-v-mirovom-prokate",
+  "skip:https://www.kinonews.ru/news_144903/",
+  "https://www.film.ru/news/russkiy-treyler-sleygraunda",
+  "title:Русский трейлер Слэйграунда"
 ]

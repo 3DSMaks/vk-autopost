@@ -1,8 +1,4 @@
 [
-  "https://www.igromania.ru/news/170835/fanatyi-arc-raiders-mogut-sozdat-sobstvennyij-dizajn-dlya-oruzhiya/",
-  "title:Фанаты ARC Raiders могут создать собственный дизайн для оружия",
-  "skip:https://www.playground.ru/misc/news/deni_vilnyov_podtverdil_chto_v_dyune_3_ne_ispolzovali_generativnyj_ii-1901667#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/witcher_4/news/rezhissyor_vedmaka_4_podtverdil_chto_ledi_gaga_ne_stanet_ispolnyat_pesni_v_igre-1901646#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/misc/news/gejmery_sobrali_390000_podpisej_protiv_otkaza_sony_ot_diskov-1901665#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Геймеры собрали 390000 подписей против отказа Sony от дисков",
   "skip:https://www.kinonews.ru/news_144773/",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202714/sony-playstation-privacy-policy-personal-data-ai-training",
   "skip:https://www.igromania.ru/news/171029/stranger-than-heaven-dobavili-v-vishlistyi-15-mln-raz/",
   "https://www.igromania.ru/news/171032/perfect-world-poluchila-krupnoe-obnovlenie-s-novyim-klassom-podzemelem-i-serverom-nereida/",
-  "title:Perfect World получила крупное обновление с новым классом, подземельем и сервером «Нереида»"
+  "title:Perfect World получила крупное обновление с новым классом, подземельем и сервером «Нереида»",
+  "skip:https://www.kinonews.ru/news_144913/",
+  "skip:https://www.kinonews.ru/news_144911/",
+  "https://kg-portal.ru/comments/136472-kevin-fajgi-rasskazal-v-kakom-ritme-posle-mstitelej-doktor-dum-budut-vyhodit-proekty-marvel/",
+  "title:Кевин Файги рассказал, в каком ритме после \"Мстителей: Доктор Дум\" будут выходить проекты Marvel"
 ]

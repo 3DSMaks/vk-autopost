@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/misc/news/gejmery_sobrali_390000_podpisej_protiv_otkaza_sony_ot_diskov-1901665#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Геймеры собрали 390000 подписей против отказа Sony от дисков",
-  "skip:https://www.kinonews.ru/news_144773/",
-  "skip:https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
   "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
   "title:Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
   "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144913/",
   "skip:https://www.kinonews.ru/news_144911/",
   "https://kg-portal.ru/comments/136472-kevin-fajgi-rasskazal-v-kakom-ritme-posle-mstitelej-doktor-dum-budut-vyhodit-proekty-marvel/",
-  "title:Кевин Файги рассказал, в каком ритме после \"Мстителей: Доктор Дум\" будут выходить проекты Marvel"
+  "title:Кевин Файги рассказал, в каком ритме после \"Мстителей: Доктор Дум\" будут выходить проекты Marvel",
+  "skip:https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+  "skip:https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
+  "https://www.kinonews.ru/news_144910/",
+  "title:Lucasfilm готовится возродить фильм о Лэндо Калриссиане с Дональдом Гловером"
 ]

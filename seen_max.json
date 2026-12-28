@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
-  "https://www.film.ru/news/treyler-vtorogo-soseda-cheloveka-pauka",
   "title:Трейлер второго Соседа Человека-паука",
   "skip:https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
   "skip:https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
@@ -998,5 +996,7 @@
   "title:Deadline составил список самых влиятельных фильмов XXI века",
   "skip:https://www.igromania.ru/news/171017/mstiteli-doktor-dum-s-pervogo-uikenda-poteryali-bolshe-60-auditorii/",
   "https://www.playground.ru/gta_6/news/neofitsialnyj_pk_port_gta_6_tequila_obnovilsya_do_versii_0_8_0_uluchshena_proizvoditelnost_dobavleny_novye_nastrojki-1903881#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Неофициальный ПК-порт GTA 6 Tequila обновился до версии 0.8.0: улучшена производительность, добавлены новые настройки"
+  "title:Неофициальный ПК-порт GTA 6 Tequila обновился до версии 0.8.0: улучшена производительность, добавлены новые настройки",
+  "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+  "title:Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
 ]

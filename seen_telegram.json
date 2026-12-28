@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/dyuna-3-startovala-huzhe-prognozov-analitikov",
-  "skip:https://www.film.ru/news/mstiteli-doktor-dum-zahvatili-mirovoy-prokat",
   "skip:https://www.kinonews.ru/news_144768/",
   "skip:https://www.kinonews.ru/news_144767/",
   "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
@@ -998,5 +996,7 @@
   "https://www.film.ru/news/russkiy-treyler-sleygraunda",
   "title:Русский трейлер Слэйграунда",
   "https://deadline.com/2026/12/uk-tv-dramas-2027-1237233959/",
-  "title:Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breako"
+  "title:Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breako",
+  "https://www.film.ru/news/treyler-golema",
+  "title:Трейлер Голема"
 ]

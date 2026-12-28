@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-  "https://www.igromania.ru/news/170839/veteran-halo-schitaet-chto-novyie-tvortsyi-serii-ne-zainteresovanyi-v-pomoschi/",
-  "title:Ветеран Halo считает, что новые творцы серии не заинтересованы в помощи",
-  "https://www.kinonews.ru/news_144756/",
   "title:Съемки продолжения \"Дней грома\" с Томом Крузом и Энн Хэтэуэй начнутся в 2027 году",
   "https://www.film.ru/news/mstiteli-doktor-dum-pobili-rekord-cheloveka-pauka",
   "title:«Мстители: Доктор Дум» побили рекорд «Человека-паука»",
@@ -998,5 +994,9 @@
   "https://deadline.com/2026/12/denosh-bennett-dies-making-the-band-1237259043/",
   "title:Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50",
   "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
-  "title:China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame"
+  "title:China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
+  "skip:https://www.igromania.ru/news/171022/gang-of-dragon-za-pyat-let-razrabotki-ne-ushla-dalshe-alfatestov-rasskazal-veteran-like-a-dragon/",
+  "https://www.playground.ru/witcher_3_wild_hunt/news/povremenite_s_prohozhdeniem_gamesvoice_pokazala_kak_mozhet_zvuchat_vedmak_3_ballady_proshlogo_na_russkom-1903940#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "video:2026-12-28:https://www.playground.ru/witcher_3_wild_hunt/news/povremenite_s_prohozhdeniem_gamesvoice_pokazala_kak_mozhet_zvuchat_vedmak_3_ballady_proshlogo_na_russkom-1903940#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:\"Повремените с прохождением!\": GamesVoice показала, как может звучать \"Ведьмак 3: Баллады прошлого\" на русском"
 ]

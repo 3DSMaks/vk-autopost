@@ -1,7 +1,4 @@
 [
-  "https://www.igromania.ru/news/170721/sozdateli-call-of-duty-modern-warfare-4-smotryat-na-otzyivyi-i-gotovyatsya-k-hellouinu/",
-  "title:Создатели Call of Duty: Modern Warfare 4 смотрят на отзывы и готовятся к Хэллоуину",
-  "skip:https://deadline.com/2026/12/sebastien-vanicek-new-alien-movie-the-dish-1237249764/",
   "skip:https://www.film.ru/news/nolan-o-politike-v-svoih-filmah",
   "https://www.film.ru/news/vtoroy-treyler-narnii",
   "title:Второй трейлер Нарнии",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/lords_of_the_fallen_2/news/avtory_lords_of_the_fallen_2_obyasnili_kak_v_igre_budut_otkryvatsya_novye_obryady_umbry-1903937#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Авторы Lords of the Fallen 2 объяснили, как в игре будут открываться новые Обряды Умбры",
   "https://www.playground.ru/witcher_3_wild_hunt/news/v_cd_projekt_red_obyasnili_pochemu_the_witcher_3_ostayotsya_populyarnoj_i_poluchaet_nagrady_spustya_11_let-1903951#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В CD Projekt Red объяснили, почему The Witcher 3 остаётся популярной и получает награды спустя 11 лет"
+  "title:В CD Projekt Red объяснили, почему The Witcher 3 остаётся популярной и получает награды спустя 11 лет",
+  "skip:https://www.kinonews.ru/news_144903/",
+  "https://www.film.ru/news/onlayn-reliz-zhestokoy-nochi-2",
+  "title:Онлайн-релиз Жестокой ночи 2"
 ]

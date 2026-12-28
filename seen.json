@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/reyting-marvel-ot-variety",
-  "skip:https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/",
-  "skip:https://www.film.ru/news/otmena-pokazov-dyuny-v-kitae",
-  "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
   "title:Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”",
   "posted:2026-12-19T02:31:34+00:00",
   "skip:https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
@@ -998,5 +994,9 @@
   "title:Trump Declares “Precision Strike Against Cuba”; BBC First With News, As POTUS Promises More To Come If Island State “Makes Any Offensive Moves”",
   "posted:2026-12-28T08:31:46+00:00",
   "https://www.kinonews.ru/news_144901/",
-  "title:Фильм с Юрой Борисовым \"Искусственный интеллект\" уступил только \"Мстителям\""
+  "title:Фильм с Юрой Борисовым \"Искусственный интеллект\" уступил только \"Мстителям\"",
+  "posted:2026-12-28T09:02:07+00:00",
+  "skip:https://www.kinonews.ru/news_144900/",
+  "https://www.kinonews.ru/news_144902/",
+  "title:ТВ-3 приступил к работе над продолжением сериала \"Менталистка\""
 ]

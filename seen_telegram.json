@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170841/graveyard-keeper-otdayut-besplatno-v-epic-games-store/",
-  "skip:https://www.playground.ru/graveyard_keeper/news/v_epic_games_store_startovala_razdacha_simulyatora_upravleniya_kladbischem_graveyard_keeper-1901561#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.playground.ru/gta_6/news/ispolnitelnitsa_roli_valentiny_hochet_snova_porabotat_s_rockstar_nad_dopolneniyami_k_gta_6-1901526#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Исполнительница роли Валентины хочет снова поработать с Rockstar над дополнениями к GTA 6",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/kogda-dyuna-3-poyavitsya-v-seti",
   "title:Когда Дюна 3 появится в Сети",
   "https://www.igromania.ru/news/171030/razrabotchiki-gta-6-v-skryitom-obnovlenii-boryutsya-s-effektom-vinetirovaniya-zayavil-datamajner/",
-  "title:Разработчики GTA 6 в скрытом обновлении борются с эффектом виньетирования, заявил датамайнер"
+  "title:Разработчики GTA 6 в скрытом обновлении борются с эффектом виньетирования, заявил датамайнер",
+  "skip:https://gamemag.ru/news/202713/final-fantasy-vii-revelation-ending-resolves-original-games-mystery",
+  "https://www.playground.ru/wo_long_2_wings_of_ember/news/wo_long_2_wings_of_ember_poluchila_vozrastnoj_rejting_16_s_podrobnostyami_syuzheta_i_boevoj_sistemy-1903988#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Wo Long 2: Wings of Ember получила возрастной рейтинг 16+ с подробностями сюжета и боевой системы"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202571/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield",
-  "skip:https://www.igromania.ru/news/170726/path-of-exile-2-i-pukey-goddess-shot-trick-raspolozhilis-na-vershine-svezhego-charta-steam/",
-  "skip:https://www.igromania.ru/news/170725/v-fevrale-vampire-survivors-poluchit-dlc-krossover-s-terraria-a-posle-2027-goda-novogo-kontenta-ne-budet/",
-  "skip:https://stopgame.ru/newsdata/73908/poslednee_dopolnenie_dlya_vampire_survivors_predlozhit_kontent_iz_terraria",
   "skip:https://www.ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027",
   "skip:https://stopgame.ru/newsdata/73906/avtory_reanimal_obyavili_o_relize_dopolneniya_red_flags",
   "skip:https://stopgame.ru/newsdata/73905/path_of_exile_2_i_drunken_goddess_reflux_lidery_ezhenedelnogo_charta_steam",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136463-silno-otstavshaja-po-sboram-ot-pervogo-filma-zhestokaja-noch-2-vyjdet-na-cifre-v-nachale-janvarja-2027-goda/",
   "skip:https://www.film.ru/news/kogda-dyuna-3-poyavitsya-v-seti",
   "https://www.kinonews.ru/news_144904/",
-  "title:HBO раскрыл расписание выхода новых серий сериала \"Гарри Поттер\""
+  "title:HBO раскрыл расписание выхода новых серий сериала \"Гарри Поттер\"",
+  "skip:https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
+  "skip:https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
+  "https://kg-portal.ru/comments/136461-felisha-dej-vzjala-mishu-kollinza-i-natana-filliona-v-film-gildija-na-srednevekovoj-jarmarke-po-svoemu-hitovomu-vebserialu/",
+  "title:Фелиша Дэй взяла Мишу Коллинза и Натана Филлиона в фильм \"Гильдия: На средневековой ярмарке\" по своему хитовому веб-сериалу"
 ]

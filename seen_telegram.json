@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73965/servery_mobilnoy_destiny_rising_otklyuchat_v_fevrale_2027_go",
-  "skip:https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect",
-  "skip:https://www.igromania.ru/news/170853/mnogie-ispolzuyut-ii-no-boyatsya-v-etom-priznatsya-zayavil-veduschij-dizajner-gears-of-war/",
-  "skip:https://www.igromania.ru/news/170852/alfatest-fragmentary-order-otlozhili-dlya-dopolnitelnoj-optimizatsii/",
   "skip:https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
   "https://www.playground.ru/forza_horizon_6/news/forza_horizon_6_poluchila_16_minutnyj_rolik_o_kastomizatsii_avtomobilej_v_dopolnenii_racers_paradise-1901827#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Forza Horizon 6 получила 16-минутный ролик о кастомизации автомобилей в дополнении Racers Paradise",
@@ -998,5 +994,9 @@
   "skip:https://www.igromania.ru/news/171066/razrabotchik-demonschool-pohvalil-rockstar-za-vnimanie-k-otnosheniyam-geroev-v-gta-6/",
   "skip:https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
   "https://www.playground.ru/the_cube/news/mundfish_atomic_heart_the_cube_budet_pve_igroj_v_duhe_destiny_i_warframe_a_ne_ocherednym_pvpve_shuterom-1904385#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Mundfish: Atomic Heart: The Cube будет PvE-игрой в духе Destiny и Warframe, а не очередным PvPvE-шутером"
+  "title:Mundfish: Atomic Heart: The Cube будет PvE-игрой в духе Destiny и Warframe, а не очередным PvPvE-шутером",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/",
+  "skip:https://www.film.ru/articles/znamenitosti-kotorye-ushli-iz-zhizni-v-2026-godu",
+  "https://www.film.ru/news/greyhaund-2-poluchil-kadry-i-datu-reliza",
+  "title:Грейхаунд 2 получил кадры и дату релиза"
 ]

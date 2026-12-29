@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170756/prodazhi-gothic-1-remake-dostigli-1-milliona-kopij/",
-  "skip:https://www.igromania.ru/news/170755/vedmak-4-dobavili-v-spiski-zhelaemogo-uzhe-bolee-2-millionov-raz/",
   "skip:https://www.ign.com/articles/pragmata-sells-over-3-million-copies",
   "https://www.playground.ru/witcher_4/news/cd_projekt_red_prodolzhit_razvivat_vedmachi_shkoly_v_the_witcher_4_nesmotrya_na_kritiku_sapkovskogo-1900328#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:CD Projekt RED продолжит развивать ведьмачьи школы в The Witcher 4, несмотря на критику Сапковского",
@@ -998,5 +996,7 @@
   "skip:https://www.kinonews.ru/news_144929/",
   "skip:https://deadline.com/2026/12/spider-man-brand-new-day-script-read-the-screenplay-1237259590/",
   "https://www.film.ru/news/greyhaund-2-poluchil-kadry-i-datu-reliza",
-  "title:Грейхаунд 2 получил кадры и дату релиза"
+  "title:Грейхаунд 2 получил кадры и дату релиза",
+  "https://gamemag.ru/news/202721/konami-plans-second-and-third-waves-of-silent-hill-games",
+  "title:Konami поделится подробностями ремейка первой Silent Hill в 2027 году, готовятся совершенно новые части серии"
 ]

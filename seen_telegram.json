@@ -1,7 +1,4 @@
 [
-  "title:China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
-  "skip:https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
-  "https://www.film.ru/news/hudshie-serialy-variety-2026",
   "title:Худшие сериалы Variety 2026",
   "skip:https://www.film.ru/news/treyler-horrora-play-house",
   "skip:https://www.kinonews.ru/news_144777/",
@@ -998,5 +995,8 @@
   "title:В Pearl Abyss шутили о 10 миллионах проданных копий Crimson Desert - теперь до мечты осталось всего три",
   "skip:https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
   "https://www.kinonews.ru/news_144914/",
-  "title:Сериал \"Раскопки\" с Хью Лори и Эми Полер продлен на второй сезон"
+  "title:Сериал \"Раскопки\" с Хью Лори и Эми Полер продлен на второй сезон",
+  "skip:https://www.film.ru/news/statistika-novogo-garri-pottera",
+  "https://kg-portal.ru/comments/136479-predprodazhi-biletov-prinesli-filmu-cheburashka-3-bolee-100-millionov-rublej/",
+  "title:Предпродажи билетов принесли фильму \"Чебурашка 3\" более 100 миллионов рублей"
 ]

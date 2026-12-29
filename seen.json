@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/mstiteli-doktor-dum-pobili-rekord-cheloveka-pauka",
-  "skip:https://www.film.ru/news/eddi-myorfi-snimetsya-u-gaya-richi",
-  "https://www.film.ru/news/tretiy-sezon-gryzni-nahoditsya-v-razrabotke",
   "title:Третий сезон «Грызни» находится в разработке",
   "posted:2026-12-20T11:31:31+00:00",
   "https://www.kinonews.ru/news_144756/",
@@ -998,5 +995,8 @@
   "skip:https://www.film.ru/news/sikvel-umki",
   "skip:https://www.kinonews.ru/news_144917/",
   "https://www.film.ru/news/treyler-vtorogo-sezona-trassy",
-  "title:Трейлер второго сезона Трассы"
+  "title:Трейлер второго сезона Трассы",
+  "posted:2026-12-29T12:31:54+00:00",
+  "https://www.kinonews.ru/news_144918/",
+  "title:Netflix изменил ИИ-сцену из фильма Дэвида Финчера с Брэдом Питтом"
 ]

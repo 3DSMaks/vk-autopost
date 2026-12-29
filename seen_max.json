@@ -1,13 +1,4 @@
 [
-  "skip:https://www.playground.ru/exodus/news/exodus_dobavili_v_spisok_zhelaemogo_bolee_milliona_raz_v_nagradu_razrabotchiki_vylozhili_rolik_o_kompanone_solt-1899995#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/misc/news/v_steam_stali_dostupny_personalnye_itogi_goda_oni_pozvolyayut_uznat_igrovuyu_statistiku_za_2026_god_i_poluchit_znachok-1899994#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4",
-  "title:«Меня глубоко погрузили в процесс» — Леди Гага о своём участии в The Witcher 4",
-  "skip:https://deadline.com/2026/12/oscars-shortlist-filipinana-agapito-philippines-1237251838/",
-  "skip:https://www.kinonews.ru/news_144693/",
-  "https://kg-portal.ru/comments/136296-djuna-3-stala-samoj-dorogoj-chastju-trilogii-deni-vilnev-deneg-ne-zhaleet/",
-  "title:\"Дюна 3\" стала самой дорогой частью трилогии — Дени Вильнёв денег не жалел",
-  "skip:https://www.film.ru/news/chto-govoryat-kritiki-pro-doktora-duma",
   "https://kg-portal.ru/comments/136286-ciklop-i-gambit-srazhajutsja-protiv-sema-uilsona-i-shanchi-v-otryvke-iz-krossovera-mstiteli-doktor-dum/",
   "title:Циклоп и Гамбит сражаются против Сэма Уилсона и Шан-Чи в отрывке из кроссовера \"Мстители: Доктор Дум\"",
   "skip:https://deadline.com/2026/12/avengers-doomsday-what-the-critics-are-saying-marvel-1237251886/",
@@ -998,5 +989,14 @@
   "title:Зомби-мод в духе Undead Nightmare для Red Dead Redemption 2 оставил игроков в восторге",
   "skip:https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
   "https://www.kinonews.ru/news_144912/",
-  "title:\"Мстители: Доктор Дум\" заработали в Китае почти 150 миллионов долларов"
+  "title:\"Мстители: Доктор Дум\" заработали в Китае почти 150 миллионов долларов",
+  "skip:https://www.igromania.ru/news/171045/na-rockstar-podali-v-sud-aktyor-utverzhdaet-chto-ego-vneshnost-ispolzovali-v-gta-6-bez-soglasiya/",
+  "skip:https://www.playground.ru/gta_6/news/obnovlenie_pk_porta_gta_6_tequila_0_8_2_podderzhka_xess_i_xemfg_uskorennaya_zagruzka_i_mnozhestvo_graficheskih_ispravlenij-1904212#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/bloodborne/news/rezhissyor_nosferatu_ne_hochet_ekranizirovat_dark_souls_ili_bloodborne-1904209#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/onimusha_way_of_the_sword/news/gejmdirektor_onimusha_way_of_the_sword_rasskazali_chto_na_syomki_boevyh_stsen_potratili_160_chasov-1904207#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/gta_6/news/akter_dzhordzh_richardson_podal_v_sud_na_rockstar_obviniv_studiyu_v_krazhe_ego_vneshnosti_dlya_personazha_bubi_v_gta_6-1904204#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+  "skip:https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+  "https://gamemag.ru/news/202717/the-last-of-us-portirovali-na-nintendo-switch-i-playstation-vita",
+  "title:The Last of Us портировали на Nintendo Switch и PlayStation Vita"
 ]

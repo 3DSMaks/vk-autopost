@@ -1,7 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
-  "https://gamemag.ru/news/202582/pragmata-has-sold-over-3-million-units",
-  "title:Продажи Pragmata превысили 3 миллиона копий",
   "skip:https://www.playground.ru/gta_6/news/glavnaya_zvezda_mstitelej_priznalsya_chto_poluchil_gta_vi_za_neskolko_mesyatsev_do_ofitsialnogo_reliza-1900321#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/entoni_maki_poluchil_gta_6_za_neskolko_mesyatsev_do_reliza_blagodarya_znakomstvu_s_rukovodstvom_playstation-1900319#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202588/bloomberg-schreier-kotor-was-almost-pulled-from-game-awards-after-trailer-leak-geoff-asked-saber-to",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/treyler-karty-vremeni",
   "title:Трейлер Карты времени",
   "https://gamemag.ru/news/202724/demonschool-creator-hopes-gta-vi-teaches-young-men-to-respect-women",
-  "title:Grand Theft Auto VI может научить целое поколение молодых людей заботиться о своих девушках — разработчик"
+  "title:Grand Theft Auto VI может научить целое поколение молодых людей заботиться о своих девушках — разработчик",
+  "skip:https://www.kinonews.ru/news_144917/",
+  "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+  "title:‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release"
 ]

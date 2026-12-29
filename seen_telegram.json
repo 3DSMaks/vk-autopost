@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-  "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon",
-  "title:GTA VI — игра года по версии Polygon",
   "skip:https://variety.com/2026/film/news/marvel-kevin-feige-mcu-reset-avengers-doomsday-secret-wars-1236981252/",
   "https://kg-portal.ru/comments/136375-novyj-kadr-so-semok-boevika-zvezdnye-vojny-starfajter-pokazal-rajana-goslinga-v-chernobelom/",
   "title:Новый кадр со съёмок боевика \"Звёздные войны: Старфайтер\" показал Райана Гослинга в чёрно-белом",
@@ -998,5 +995,8 @@
   "title:Call of Duty: Modern Warfare 4 и Cyberpunk 2077 вернулись в топ-10 чартов Steam",
   "skip:https://www.playground.ru/resident_evil_requiem/news/portal_dsogaming_sostavil_top_10_samyh_krasivyh_igr_2026_goda_na_pk_pervoe_mesto_zanyala_resident_evil_requiem-1904496#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/assassins_creed_mirage/news/assassins_creed_mirage_neofitsialno_portirovali_na_android_dlya_zapuska_potrebuetsya_minimum_12_gb_ozu-1904487#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Assassin's Creed Mirage неофициально портировали на Android - для запуска потребуется минимум 12 ГБ ОЗУ"
+  "title:Assassin's Creed Mirage неофициально портировали на Android - для запуска потребуется минимум 12 ГБ ОЗУ",
+  "skip:https://www.kinonews.ru/news_144929/",
+  "https://deadline.com/2026/12/spider-man-brand-new-day-script-read-the-screenplay-1237259590/",
+  "title:‘Spider-Man: Brand New Day’: Read The Screenplay That Finds Tom Holland’s Peter Parker In A World That Has Forgotten Him"
 ]

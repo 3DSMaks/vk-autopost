@@ -1,6 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136365-zvezda-kerri-sammer-h-hauell-dzhozef-fajns-i-denni-dajer-popali-na-ostrov-sokrovisch-ridli-skotta/",
-  "skip:https://kg-portal.ru/comments/136366-tretja-ekranizacija-romana-chelovekamfibija-vyjdet-v-2029-godu/",
   "https://www.film.ru/news/treyler-bogov-knorozova",
   "title:Трейлер Богов Кнорозова",
   "skip:https://deadline.com/2026/12/make-up-artists-hair-stylists-guild-awards-2027-nominations-1237254771/",
@@ -998,5 +996,7 @@
   "https://www.igromania.ru/news/171062/aktyor-iz-grand-theft-auto-6-prosil-rockstar-snyat-film-po-gta/",
   "title:Актёр из Grand Theft Auto 6 просил Rockstar снять фильм по GTA",
   "https://www.film.ru/news/treyler-karty-vremeni",
-  "title:Трейлер Карты времени"
+  "title:Трейлер Карты времени",
+  "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+  "title:‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release"
 ]

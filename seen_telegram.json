@@ -1,11 +1,4 @@
 [
-  "https://www.film.ru/news/treyler-bogov-knorozova",
-  "title:Трейлер Богов Кнорозова",
-  "skip:https://deadline.com/2026/12/make-up-artists-hair-stylists-guild-awards-2027-nominations-1237254771/",
-  "skip:https://www.film.ru/news/chto-proishodilo-na-semkah-doktora-duma",
-  "https://kg-portal.ru/comments/136368-kak-zhe-inache-deni-vilnev-nazval-svoj-ljubimyj-film-pro-dzhejmsa-bonda-v-kotorom-razumeetsja-igraet-shon-konneri/",
-  "title:А как же иначе? Дени Вильнёв назвал свой любимый фильм про Джеймса Бонда, в котором, разумеется, играет Шон Коннери",
-  "skip:https://stopgame.ru/newsdata/73966/zapusk_alfa_versii_fragmentary_order_otlozhili_na_neopredelennyy_srok",
   "skip:https://stopgame.ru/newsdata/73965/servery_mobilnoy_destiny_rising_otklyuchat_v_fevrale_2027_go",
   "skip:https://stopgame.ru/newsdata/73964/umer_lens_henriksen_golos_admirala_haketta_iz_mass_effect",
   "skip:https://www.igromania.ru/news/170853/mnogie-ispolzuyut-ii-no-boyatsya-v-etom-priznatsya-zayavil-veduschij-dizajner-gears-of-war/",
@@ -998,5 +991,12 @@
   "https://www.film.ru/news/treyler-karty-vremeni",
   "title:Трейлер Карты времени",
   "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
-  "title:‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release"
+  "title:‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+  "skip:https://gamemag.ru/news/202724/demonschool-creator-hopes-gta-vi-teaches-young-men-to-respect-women",
+  "skip:https://gamemag.ru/news/202726/robert-eggers-not-interested-in-bloodborne-or-dark-souls-adaptations",
+  "skip:https://gamemag.ru/news/202725/playstation-uk-criticized-for-telling-ps5-owners-to-throw-away-console-boxes",
+  "skip:https://www.igromania.ru/news/171066/razrabotchik-demonschool-pohvalil-rockstar-za-vnimanie-k-otnosheniyam-geroev-v-gta-6/",
+  "skip:https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+  "https://www.playground.ru/the_cube/news/mundfish_atomic_heart_the_cube_budet_pve_igroj_v_duhe_destiny_i_warframe_a_ne_ocherednym_pvpve_shuterom-1904385#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Mundfish: Atomic Heart: The Cube будет PvE-игрой в духе Destiny и Warframe, а не очередным PvPvE-шутером"
 ]

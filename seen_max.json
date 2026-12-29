@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/exodus/news/v_exodus_rasskazali_istoriyu_sputnitsy_sol-1900003#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/misc/news/kritiki_razgromili_mstitelej_doktor_dum_vsego_42_balla_na_metacritic_i_gniloj_status_na_rotten_tomatoes-1899999#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
   "skip:https://www.playground.ru/exodus/news/exodus_dobavili_v_spisok_zhelaemogo_bolee_milliona_raz_v_nagradu_razrabotchiki_vylozhili_rolik_o_kompanone_solt-1899995#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/v_steam_stali_dostupny_personalnye_itogi_goda_oni_pozvolyayut_uznat_igrovuyu_statistiku_za_2026_god_i_poluchit_znachok-1899994#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://stopgame.ru/newsdata/73897/menya_gluboko_pogruzili_v_process_ledi_gaga_o_svoem_uchastii_v_the_witcher_4",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144910/",
   "title:Lucasfilm готовится возродить фильм о Лэндо Калриссиане с Дональдом Гловером",
   "https://www.igromania.ru/news/171040/zombi-mod-v-duhe-undead-nightmare-dlya-red-dead-redemption-2-ostavil-igrokov-v-vostorge/",
-  "title:Зомби-мод в духе Undead Nightmare для Red Dead Redemption 2 оставил игроков в восторге"
+  "title:Зомби-мод в духе Undead Nightmare для Red Dead Redemption 2 оставил игроков в восторге",
+  "skip:https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
+  "https://www.kinonews.ru/news_144912/",
+  "title:\"Мстители: Доктор Дум\" заработали в Китае почти 150 миллионов долларов"
 ]

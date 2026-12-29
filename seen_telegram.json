@@ -1,11 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
-  "https://www.playground.ru/forza_horizon_6/news/forza_horizon_6_poluchila_16_minutnyj_rolik_o_kastomizatsii_avtomobilej_v_dopolnenii_racers_paradise-1901827#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Forza Horizon 6 получила 16-минутный ролик о кастомизации автомобилей в дополнении Racers Paradise",
-  "skip:https://gamemag.ru/news/202643/oficialno-netease-svorachivaet-podderjku-destiny-rising",
-  "https://www.playground.ru/fable_2026/news/cmertonosnoe_glubokolese_s_derevnej_brajar_hill_svezhie_skrinshoty_i_lor_novoj_fable-1901822#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Cмертоносное Глубоколесье с деревней Брайар-Хилл - свежие скриншоты и лор новой Fable",
-  "skip:https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/",
   "skip:https://www.film.ru/news/vtoroy-sezon-harri-hole",
   "https://www.film.ru/news/dublirovannyy-treyler-talanta-k-ubiystvu",
   "title:Дублированный трейлер Таланта к убийству",
@@ -998,5 +991,12 @@
   "skip:https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/",
   "skip:https://www.film.ru/articles/znamenitosti-kotorye-ushli-iz-zhizni-v-2026-godu",
   "https://www.film.ru/news/greyhaund-2-poluchil-kadry-i-datu-reliza",
-  "title:Грейхаунд 2 получил кадры и дату релиза"
+  "title:Грейхаунд 2 получил кадры и дату релиза",
+  "skip:https://gamemag.ru/news/202727/owlcat-games-otlojila-reliz-warhammer-40000-dark-heresy-na-mesyac",
+  "skip:https://gamemag.ru/news/202722/harry-potter-series-record-hbo-premiere-46-million-viewers",
+  "skip:https://www.igromania.ru/news/171074/rolevuyu-igru-warhammer-40000-dark-heresy-perenesli-na-konets-fevralya/",
+  "skip:https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+  "skip:https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+  "https://www.playground.ru/misc/news/digital_foundry_protestirovali_qssr_novaya_tehnologiya_masshtabirovaniya_na_ps5_zametno_uluchshaet_kachestvo_izobrazheniya-1904444#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Digital Foundry протестировали QSSR: новая технология масштабирования на PS5 заметно улучшает качество изображения"
 ]

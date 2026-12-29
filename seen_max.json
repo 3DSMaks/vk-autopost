@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202585/oficialno-saudovskaya-araviya-obedinyaet-ea-i-savy-games",
-  "skip:https://stopgame.ru/newsdata/73918/electronic_arts_slivaetsya_s_arabskoy_savvy_games_group",
   "skip:https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
   "https://gamemag.ru/news/202582/pragmata-has-sold-over-3-million-units",
   "title:Продажи Pragmata превысили 3 миллиона копий",
@@ -998,5 +996,7 @@
   "title:Трейлер второго сезона Трассы",
   "skip:https://www.kinonews.ru/news_144918/",
   "https://www.film.ru/news/treyler-karty-vremeni",
-  "title:Трейлер Карты времени"
+  "title:Трейлер Карты времени",
+  "https://gamemag.ru/news/202724/demonschool-creator-hopes-gta-vi-teaches-young-men-to-respect-women",
+  "title:Grand Theft Auto VI может научить целое поколение молодых людей заботиться о своих девушках — разработчик"
 ]

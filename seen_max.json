@@ -1,10 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202588/bloomberg-schreier-kotor-was-almost-pulled-from-game-awards-after-trailer-leak-geoff-asked-saber-to",
-  "skip:https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
-  "skip:https://gamemag.ru/news/202587/prodano-20-millionov-kopiy-detroit-become-human",
-  "skip:https://stopgame.ru/newsdata/73922/u_squadron_42_poyavilas_tochnaya_data_reliza_30_iyunya_2027_go",
-  "skip:https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
-  "skip:https://www.igromania.ru/news/170758/prodazhi-detroit-become-human-prevyisili-20-millionov-kopij/",
   "skip:https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
   "skip:https://stopgame.ru/newsdata/73919/shrayer_utekshiy_trailer_remeyka_kotor_chut_ne_ubrali_iz_programmy_tga",
   "skip:https://www.igromania.ru/news/170757/shuter-squadron-42-vo-vselennoj-star-citizen-vyijdet-30-iyunya/",
@@ -998,5 +992,11 @@
   "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
   "title:‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
   "https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/",
-  "title:‘Doomsday’ Has Robust Second Monday Of $21M+, Ahead Of ‘Spider-Man: Brand New Day’ – Box Office"
+  "title:‘Doomsday’ Has Robust Second Monday Of $21M+, Ahead Of ‘Spider-Man: Brand New Day’ – Box Office",
+  "skip:https://gamemag.ru/news/202727/owlcat-games-otlojila-reliz-warhammer-40000-dark-heresy-na-mesyac",
+  "skip:https://gamemag.ru/news/202722/harry-potter-series-record-hbo-premiere-46-million-viewers",
+  "skip:https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
+  "skip:https://www.igromania.ru/news/171074/rolevuyu-igru-warhammer-40000-dark-heresy-perenesli-na-konets-fevralya/",
+  "https://www.playground.ru/baldurs_gate_3/news/baldurs_gate_3_vozglavila_zimnyuyu_rasprodazhu_steam_po_vyruchke_3_6_mln_za_nedelyu-1904478#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Baldur's Gate 3 возглавила зимнюю распродажу Steam по выручке - $3,6 млн за неделю"
 ]

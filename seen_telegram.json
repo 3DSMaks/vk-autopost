@@ -1,10 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144777/",
-  "https://kg-portal.ru/comments/136322-zlodej-v-maske-seet-haos-v-trejlere-istoricheskogo-boevika-fantomas-novyj-mir/",
-  "title:Злодей в маске сеет хаос в трейлере исторического боевика \"Фантомас. Новый мир\"",
-  "skip:https://www.playground.ru/monster_hunter_stories_3_wwisted_reflection/news/monster_hunter_stories_3_poluchila_krupnejshuyu_skidku_v_chest_dostizheniya_serii_otmetki_v_5_mln_prodannyh_kopij-1901758#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170848/prodazhi-serii-monster-hunter-stories-dobralis-do-otmetki-v-5-mln-kopij/",
-  "skip:https://www.igromania.ru/news/170847/sozdatel-bioshock-schitaet-chto-gta-6-tolknula-vsyu-industriyu-vperyod/",
   "skip:https://www.igromania.ru/news/170849/sozdateli-vedmaka-4-nameknuli-chto-ne-vseh-vazhnyih-sputnikov-tsiri-pokazali-na-tga/",
   "https://www.playground.ru/destiny_rising/news/destiny_rising_zakroyut_21_fevralya_2027_goda_i_uzhe_ubrali_iz_magazinov_ios_i_android-1901756#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Destiny: Rising закроют 21 февраля 2027 года и уже убрали из магазинов iOS и Android",
@@ -998,5 +992,11 @@
   "https://kg-portal.ru/comments/136479-predprodazhi-biletov-prinesli-filmu-cheburashka-3-bolee-100-millionov-rublej/",
   "title:Предпродажи билетов принесли фильму \"Чебурашка 3\" более 100 миллионов рублей",
   "https://www.film.ru/news/universal-kupila-novyy-film-s-timoti-shalame",
-  "title:Universal купила новый фильм с Тимоти Шаламе"
+  "title:Universal купила новый фильм с Тимоти Шаламе",
+  "skip:https://gamemag.ru/news/202720/oficialno-vlasti-rossii-priznali-studiyu-4a-games-nejelatelnoy-organizaciey",
+  "skip:https://www.igromania.ru/news/171065/deyatelnost-razrabotchikov-igr-serii-metro-priznali-nezhelatelnoj-v-rossii/",
+  "skip:https://www.igromania.ru/news/171064/activision-mogla-otkazatsya-ot-reliza-black-ops-7-v-2025-godu-ostaviv-mir-bez-novoj-call-of-duty/",
+  "skip:https://www.igromania.ru/news/171061/trejler-vedmaka-4-s-ledi-gagoj-poluchil-russkuyu-ozvuchku-gamesvoice/",
+  "https://www.playground.ru/kingdom_come_deliverance_2/news/dlya_kingdom_come_deliverance_2_vypustili_platnuyu_nejrosetevuyu_russkuyu_ozvuchku-1904304#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Для Kingdom Come: Deliverance 2 выпустили платную нейросетевую русскую озвучку"
 ]

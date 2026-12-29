@@ -1,7 +1,4 @@
 [
-  "https://www.playground.ru/spyro_a_realm_beyond/news/v_spyro_a_realm_beyond_kazhdyj_region_poluchit_sobstvennyj_harakter_razrabotchiki_obyasnili_ustrojstvo_mira-1901688#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Spyro: A Realm Beyond каждый регион получит собственный характер - разработчики объяснили устройство мира",
-  "https://www.playground.ru/squadron_42/news/kris_roberts_priznal_chto_proizvodstvo_squadron_42_zatyanulos_na_12_let_sleduyuschuyu_igru_on_nadeetsya_sdelat_bystree-1901682#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Крис Робертс признал, что производство Squadron 42 затянулось на 12 лет - следующую игру он надеется сделать быстрее",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/activision_oprovergla_vyvody_analitikov_o_slabyh_prodazhah_call_of_duty_modern_warfare_4-1901709#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Activision опровергла выводы аналитиков о слабых продажах Call of Duty: Modern Warfare 4",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/gta_6/news/akter_dzhordzh_richardson_podal_v_sud_na_rockstar_obviniv_studiyu_v_krazhe_ego_vneshnosti_dlya_personazha_bubi_v_gta_6-1904204#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
   "https://www.playground.ru/misc/news/v_2026_godu_steam_zahlestnulo_bolee_35_tysyachami_igr_v_sleduyuschem_godu_situatsiya_mozhet_stat_eschyo_huzhe-1904208#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В 2026 году Steam захлестнуло более 35 тысячами игр - в следующем году ситуация может стать ещё хуже"
+  "title:В 2026 году Steam захлестнуло более 35 тысячами игр - в следующем году ситуация может стать ещё хуже",
+  "skip:https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+  "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
+  "title:‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Rea"
 ]

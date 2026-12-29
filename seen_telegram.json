@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
-  "https://kg-portal.ru/comments/136377-poka-mstiteli-doktor-dum-sobirajut-sotni-millionov-v-marvel-uzhe-nametili-idei-dlja-filmov-do-2042-goda/",
-  "title:Пока \"Мстители: Доктор Дум\" собирают сотни миллионов, в Marvel уже наметили идеи для фильмов до 2042 года",
   "skip:https://stopgame.ru/newsdata/73973/prodazhi_mortal_shell_ii_prevysili_million_kopiy",
   "skip:https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
   "skip:https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
@@ -998,5 +995,8 @@
   "skip:https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam",
   "skip:https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
   "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam",
-  "title:EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam"
+  "title:EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam",
+  "skip:https://www.playground.ru/misc/news/marvel_pridumala_novyj_sposob_privlech_zritelej_na_povtornye_pokazy_mstitelej_sudnyj_den-1904554#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/gta_6/news/v_novom_patche_dlya_gta_6_skrytno_uslozhnili_sistemu_otnoshenij_dzhejsona_i_lusii-1904557#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии"
 ]

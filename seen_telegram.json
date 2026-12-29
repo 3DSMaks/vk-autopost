@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73973/prodazhi_mortal_shell_ii_prevysili_million_kopiy",
-  "skip:https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-  "skip:https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
-  "skip:https://www.igromania.ru/news/170864/rolevoj-ekshen-mortal-shell-2-prodalsya-tirazhom-v-million-kopij-za-chetyire-mesyatsa/",
-  "skip:https://www.igromania.ru/news/170861/syuzhet-gta-6-proshli-lish-okolo-11-igrokov-na-ps5-i-xbox-series-za-mesyats-s-momenta-reliza/",
   "https://stopgame.ru/newsdata/73974/fable_i_forza_horizon_6_voshli_v_chislo_samyh_predzakazyvaemyh_igr_2027_goda_na_ps5",
   "title:Fable и Forza Horizon 6 вошли в число самых предзаказываемых игр 2027 года на PS5",
   "skip:https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/",
@@ -998,5 +993,10 @@
   "title:EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam",
   "skip:https://www.playground.ru/misc/news/marvel_pridumala_novyj_sposob_privlech_zritelej_na_povtornye_pokazy_mstitelej_sudnyj_den-1904554#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/gta_6/news/v_novom_patche_dlya_gta_6_skrytno_uslozhnili_sistemu_otnoshenij_dzhejsona_i_lusii-1904557#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии"
+  "title:В новом патче для GTA 6 скрытно усложнили систему отношений Джейсона и Лусии",
+  "skip:https://www.playground.ru/mount_and_blade_2_bannerlord/news/populyarnyj_mod_po_igre_prestolov_dlya_mount_blade_2_udalili_posle_ugrozy_sudebnogo_iska-1904556#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/subnautica_2_crimson_desert_i_resident_evil_requiem_voshli_v_chislo_samyh_pribylnyh_igr_steam_v_2026_godu-1904529#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+  "https://www.igromania.ru/news/171078/resident-evil-requiem-subnautica-2-i-slay-the-spire-2-voshli-v-top-samyih-uspeshnyih-igr-2026-goda-v-steam/",
+  "title:Resident Evil Requiem, Subnautica 2 и Slay the Spire 2 вошли в топ самых успешных игр 2026 года в Steam"
 ]

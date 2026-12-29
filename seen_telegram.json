@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/demonic_mahjong/news/v_epic_games_store_startovala_razdacha_demonic_mahjong_rogalika_v_duhe_balatro-1901886#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202646/007-first-light-sequel-not-connected-to-next-film-as-ioi-notes-theyre-two-different-things",
-  "skip:https://www.igromania.ru/news/170862/kartochnyij-anime-rogalik-demonic-mahjong-stali-besplatno-otdavat-v-epic-games-store/",
   "skip:https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
   "https://stopgame.ru/newsdata/73969/gta_vi_igra_goda_po_versii_polygon",
   "title:GTA VI — игра года по версии Polygon",
@@ -998,5 +995,8 @@
   "video:2026-12-29:https://gamemag.ru/news/202723/bandai-namco-may-end-active-development-of-tekken-8",
   "title:Bandai Namco сворачивает контентную поддержку Tekken 8 и переключается на новую игру — слух",
   "https://www.igromania.ru/news/171073/call-of-duty-modern-warfare-4-i-cyberpunk-2077-vernulis-v-top-10-chartov-steam/",
-  "title:Call of Duty: Modern Warfare 4 и Cyberpunk 2077 вернулись в топ-10 чартов Steam"
+  "title:Call of Duty: Modern Warfare 4 и Cyberpunk 2077 вернулись в топ-10 чартов Steam",
+  "skip:https://www.playground.ru/resident_evil_requiem/news/portal_dsogaming_sostavil_top_10_samyh_krasivyh_igr_2026_goda_na_pk_pervoe_mesto_zanyala_resident_evil_requiem-1904496#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/assassins_creed_mirage/news/assassins_creed_mirage_neofitsialno_portirovali_na_android_dlya_zapuska_potrebuetsya_minimum_12_gb_ozu-1904487#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Assassin's Creed Mirage неофициально портировали на Android - для запуска потребуется минимум 12 ГБ ОЗУ"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73935/soavtor_myst_rend_miller_obyavil_chto_pokidaet_cyan_worlds_i_uhodit_na_pensiyu",
-  "skip:https://www.playground.ru/gta_6/news/rockstar_vypustila_otkrovennuyu_pesnyu_iz_gta_vi_i_raskryla_kanonicheskij_vybor_dzhejsona-1900546#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170783/sozdatel-legendarnoj-myst-rend-miller-obyavil-ob-uhode-na-pensiyu/",
-  "https://www.igromania.ru/news/170777/dlya-control-resonant-mogut-tizerit-dopolnitelnyij-kontent-s-namyokom-na-alan-wake/",
-  "title:Для Control Resonant﻿ могут тизерить дополнительный контент — с намёком на Alan Wake",
   "skip:https://www.igromania.ru/news/170785/u-persona-4-revival-poyavilis-sistemnyie-trebovaniya-no-poka-ne-vse/",
   "https://www.playground.ru/starfield/news/v_starfield_dobavili_polnotsennuyu_trassirovku_luchej_dazhe_rtx_5080_ne_spravlyaetsya_s_60_fps_v_1440p-1900570#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p",
@@ -998,5 +993,10 @@
   "title:Затраты на разработку новой Fable могли вынудить Microsoft отказаться от эксклюзивности для Xbox",
   "skip:https://gamemag.ru/news/202729/valve-podvela-itogi-2026-goda-v-steam",
   "https://gamemag.ru/news/202728/grand-theft-auto-vi-leads-2026-game-of-the-year-awards",
-  "title:Grand Theft Auto VI с огромным отрывом лидирует по количеству наград «Игра года» — рекорд Clair Obscur: Expedition 33 под угрозой"
+  "title:Grand Theft Auto VI с огромным отрывом лидирует по количеству наград «Игра года» — рекорд Clair Obscur: Expedition 33 под угрозой",
+  "skip:https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go",
+  "skip:https://www.ign.com/articles/relationship-level-patch-gta-6",
+  "skip:https://www.igromania.ru/news/171097/prodazhi-meccha-chameleon-dostigli-22-mln-kopij-eyo-sozdateli-rabotayut-nad-novoj-igroj/",
+  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/igroki_modern_warfare_4_udivilis_k_d_okolo_1_2_pozvolyaet_popast_v_top_9_i_vyshe-1904769#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Игроки Modern Warfare 4 удивились: K/D около 1,2 позволяет попасть в топ-9% и выше"
 ]

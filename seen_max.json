@@ -1,9 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73932/bungie_anonsirovala_besplatnuyu_versiyu_marathon",
-  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/infinity_ward_obyasnila_pochemu_v_call_of_duty_delayut_stavku_na_multipleer_a_ne_na_syuzhetnye_dlc-1900522#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Infinity Ward объяснила, почему в Call of Duty делают ставку на мультиплеер, а не на сюжетные DLC",
-  "skip:https://www.playground.ru/witcher_4/news/cd_projekt_red_prishlos_by_perepisat_syuzhet_the_witcher_4_v_sluchae_otkaza_ledi_gagi_ot_roli-1900540#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73934/pereizdanie_gungrave_gore_startuet_25_marta",
   "skip:https://www.igromania.ru/news/170775/adrenalinovyij-boevik-gungrave-gore-blood-heat-vyijdet-25-marta-2027-goda/",
   "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
   "title:Mega Man: Dual Override Gets April 23, 2027 Release Date",
@@ -998,5 +993,10 @@
   "title:French Box Office Rebounds In 2026 As Admissions Hit 190M; ‘Spider-Man: Brand New Day’ & ‘The ‘Odyssey’ Top Chart",
   "skip:https://www.film.ru/news/dyunu-3-pokazhut-v-kitae",
   "https://kg-portal.ru/comments/136497-rashvalennaja-kritikami-i-zriteljami-shpionskaja-komedija-s-dzhonom-malkovichem-i-semom-rokuellom-dikaja-loshad-nomer-devjat-skoro-vyjdet-na-cifre/",
-  "title:Расхваленная критиками и зрителями шпионская комедия с Джоном Малковичем и Сэмом Рокуэллом \"Дикая лошадь номер девять\" скоро выйдет на цифре"
+  "title:Расхваленная критиками и зрителями шпионская комедия с Джоном Малковичем и Сэмом Рокуэллом \"Дикая лошадь номер девять\" скоро выйдет на цифре",
+  "skip:https://www.igromania.ru/news/171106/fanatyi-gta-6-nashli-v-igre-namyoki-na-kontent-dlc/",
+  "skip:https://www.igromania.ru/news/171100/gejmdirektor-control-resonant-zayavil-chto-seriya-otkryita-k-eksperimentam/",
+  "skip:https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+  "https://www.playground.ru/fable_2026/news/zatraty_na_razrabotku_novoj_fable_mogli_vynudit_microsoft_otkazatsya_ot_eksklyuzivnosti_dlya_xbox-1904759#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Затраты на разработку новой Fable могли вынудить Microsoft отказаться от эксклюзивности для Xbox"
 ]

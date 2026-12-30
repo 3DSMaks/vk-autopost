@@ -1,7 +1,4 @@
 [
-  "skip:https://kg-portal.ru/comments/136374-izgonjajuschij-djavola-mucheniki-trejler/",
-  "skip:https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
-  "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
   "title:Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
   "skip:https://kg-portal.ru/comments/136383-semejnaja-komedija-zima-v-prostokvashino-sobiraet-dengi-nesravnenno-medlennee-pervoj-chasti/",
   "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/control_2/news/control_dlya_remedy_ostanetsya_rpg_seriej_u_razrabotchikov_uzhe_est_plany_na_sleduyuschuyu_chast-1904575#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Control для Remedy останется RPG-серией - у разработчиков уже есть планы на следующую часть",
   "https://kg-portal.ru/comments/136495-pojavilis-novye-kadry-so-semok-boevika-krasnyj-prizrak-1812-s-olegom-savostjukom-i-nikitoj-kologrivym/",
-  "title:Появились новые кадры со съёмок боевика \"Красный призрак 1812\" с Олегом Савостюком и Никитой Кологривым"
+  "title:Появились новые кадры со съёмок боевика \"Красный призрак 1812\" с Олегом Савостюком и Никитой Кологривым",
+  "skip:https://www.igromania.ru/news/171079/rockstar-izmenila-sistemu-otnoshenij-v-gta-6-no-ofitsialno-ob-etom-ne-rasskazala-datamajner/",
+  "https://www.playground.ru/clair_obscur_expedition_33/news/eks_glava_playstation_nazval_clair_obscur_expedition_33_idealnym_primerom_igry_s_nebolshim_byudzhetom-1904567#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Экс-глава PlayStation назвал Clair Obscur: Expedition 33 идеальным примером игры с небольшим бюджетом"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/legend_of_zelda_ocarina_of_time/news/hajrul_ozhivaet_smotrim_pervyj_trejler_filma_the_legend_of_zelda_premera_uzhe_v_aprele-1902177#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170891/link-zelda-krasotyi-i-probuzhdenie-zla-v-pervom-trejlere-ekranizatsii-the-legend-of-zelda/",
-  "skip:https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-  "https://www.igromania.ru/news/170890/prodazhi-lords-of-the-fallen-prevyisili-3-milliona-kopij-a-auditoriya-9-millionov-gejmerov/",
   "title:Продажи Lords of the Fallen превысили 3 миллиона копий, а аудитория — 9 миллионов геймеров",
   "skip:https://www.playground.ru/gta_6/news/digital_foundry_nazvala_grand_theft_auto_6_samoj_krasivoj_igroj_2026_goda-1902195#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170893/gta-6-i-gears-of-war-e-day-vozglavili-spisok-igr-2026-goda-s-nailuchshej-grafikoj/",
@@ -998,5 +994,9 @@
   "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
   "title:Resident Evil Requiem и Subnautuca 2 среди самых успешных игр в Steam за 2026-й",
   "https://www.playground.ru/gta_6/news/v_gta_6_obnaruzhili_neobychnuyu_reaktsiyu_na_nestandartnyj_postupok_igroka_rockstar_zapisala_otdelnuyu_kat_stsenu-1904861#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В GTA 6 обнаружили необычную реакцию на нестандартный поступок игрока - Rockstar записала отдельную кат-сцену"
+  "title:В GTA 6 обнаружили необычную реакцию на нестандартный поступок игрока - Rockstar записала отдельную кат-сцену",
+  "skip:https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/",
+  "skip:https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/",
+  "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019/",
+  "title:John Leguizamo To Receive American Cinematheque Retrospective"
 ]

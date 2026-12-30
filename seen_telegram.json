@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170884/sozdateli-doom-rassmatrivali-vozmozhnost-razrabotki-sobstvennoj-igryi-perfect-dark/",
-  "https://www.playground.ru/exodus/news/razrabotchiki_exodus_podelilis_statistikoj_demoversii_igroki_sdelali_305_mln_vystrelov_i_22_mln_raz_pobedili_vragov-1902108#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики Exodus поделились статистикой демоверсии: игроки сделали 305 млн выстрелов и 22 млн раз победили врагов",
-  "skip:https://deadline.com/2026/12/vue-cinema-mulls-sale-amid-box-office-bounce-1237256359/",
-  "skip:https://kg-portal.ru/comments/136387-studija-disney-vpervye-za-15-let-prilozhila-vse-usilija-chtoby-nikto-ne-uznal-nastojaschij-bjudzhet-mstitelej-doktor-dum/",
   "https://www.film.ru/news/tizer-horrora-sezona-ot-sozdatelya-kompanona",
   "title:Тизер хоррора Сезона от создателя Компаньона",
   "skip:https://deadline.com/2026/12/gillian-anderson-london-critics-circle-awards-dilys-powell-1237256385/",
@@ -998,5 +993,10 @@
   "skip:https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084/",
   "skip:https://www.film.ru/news/cifrovoy-reliz-dzhumandzhi-otkrytyy-mir",
   "https://www.film.ru/news/potencialnye-uchastniki-kann-2027-ot-variety",
-  "title:Потенциальные участники Канн-2027 от Variety"
+  "title:Потенциальные участники Канн-2027 от Variety",
+  "skip:https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry",
+  "skip:https://www.ign.com/articles/relationship-level-patch-gta-6",
+  "https://gamemag.ru/news/202728/grand-theft-auto-vi-leads-2026-game-of-the-year-awards",
+  "video:2026-12-30:https://gamemag.ru/news/202728/grand-theft-auto-vi-leads-2026-game-of-the-year-awards",
+  "title:Grand Theft Auto VI с огромным отрывом лидирует по количеству наград «Игра года» — рекорд Clair Obscur: Expedition 33 под угрозой"
 ]

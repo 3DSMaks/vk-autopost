@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
-  "skip:https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
-  "skip:https://www.film.ru/news/novaya-ekranizaciya-ot-tayki-vaytiti",
   "skip:https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
   "skip:https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
   "skip:https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144940/",
   "skip:https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
   "https://www.kinonews.ru/news_144938/",
-  "title:Создатели \"Пятницы 13\" обвинили Paramount в сокрытии миллионов долларов"
+  "title:Создатели \"Пятницы 13\" обвинили Paramount в сокрытии миллионов долларов",
+  "skip:https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+  "https://www.kinonews.ru/news_144944/",
+  "title:\"Человек-паук 4: Новый день\" вышел на Netflix в расширенной версии"
 ]

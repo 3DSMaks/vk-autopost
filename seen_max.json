@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170785/u-persona-4-revival-poyavilis-sistemnyie-trebovaniya-no-poka-ne-vse/",
-  "https://www.playground.ru/starfield/news/v_starfield_dobavili_polnotsennuyu_trassirovku_luchej_dazhe_rtx_5080_ne_spravlyaetsya_s_60_fps_v_1440p-1900570#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В Starfield добавили полноценную трассировку лучей - даже RTX 5080 не справляется с 60 FPS в 1440p",
-  "skip:https://www.igromania.ru/news/170787/pereizdanie-voennoj-strategii-company-of-heroes-vyijdet-11-fevralya-2027-goda-v-steam/",
-  "skip:https://www.playground.ru/company_of_heroes/news/company_of_heroes_vernyotsya_11_fevralya_definitive_edition_obnovit_grafiku_interfejs_i_iskusstvennyj_intellekt-1900582#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.igromania.ru/news/170788/horror-until-dawn-2-ushyol-na-zoloto-eksklyuziv-playstation-5-vyijdet-28-yanvarya/",
   "title:Хоррор Until Dawn 2 ушёл на золото — эксклюзив PlayStation 5 выйдет 28 января",
   "skip:https://www.playground.ru/gta_6/news/dozhdites_ofitsialnoj_versii_nexus_mods_predupredila_igrokov_ob_opasnosti_neofitsialnoj_gta_6_dlya_pk-1900604#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/relationship-level-patch-gta-6",
   "skip:https://www.igromania.ru/news/171097/prodazhi-meccha-chameleon-dostigli-22-mln-kopij-eyo-sozdateli-rabotayut-nad-novoj-igroj/",
   "https://www.playground.ru/call_of_duty_modern_warfare_4/news/igroki_modern_warfare_4_udivilis_k_d_okolo_1_2_pozvolyaet_popast_v_top_9_i_vyshe-1904769#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Игроки Modern Warfare 4 удивились: K/D около 1,2 позволяет попасть в топ-9% и выше"
+  "title:Игроки Modern Warfare 4 удивились: K/D около 1,2 позволяет попасть в топ-9% и выше",
+  "skip:https://www.igromania.ru/news/171107/fentezijnoe-priklyuchenie-annas-quest-besplatno-otdayut-v-gog/",
+  "skip:https://www.playground.ru/annas_quest/news/gog_razdayot_annas_quest_risovannyj_kvest_v_duhe_skazok_bratev_grimm-1904786#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+  "https://www.playground.ru/final_fantasy_7_part_3/news/square_enix_rasskazali_ob_osobennostyah_boevogo_stilya_sida_v_final_fantasy_vii_revelation-1904803#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Square Enix рассказали об особенностях боевого стиля Сида в Final Fantasy VII Revelation"
 ]

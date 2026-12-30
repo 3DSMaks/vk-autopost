@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/klarka-geybla-voskresili-s-pomoshchyu-ii",
-  "skip:https://www.kinonews.ru/news_144718/",
   "skip:https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
   "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
   "title:‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
@@ -998,5 +996,7 @@
   "title:Цифровой релиз Джуманджи: Открытый мир",
   "skip:https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/",
   "https://kg-portal.ru/comments/136504-po-pchelovod-2/",
-  "title:Голова Джейсона Стэйтема выглядит героически при любых ракурсах на постерах боевика \"Пчеловод 2\""
+  "title:Голова Джейсона Стэйтема выглядит героически при любых ракурсах на постерах боевика \"Пчеловод 2\"",
+  "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/",
+  "title:James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri"
 ]

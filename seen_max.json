@@ -1,9 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
-  "https://stopgame.ru/newsdata/73927/prodazhi_detroit_become_human_dostigli_20_millionov_kopiy",
-  "title:Продажи Detroit: Become Human достигли 20 миллионов копий",
-  "skip:https://www.igromania.ru/news/170767/halo-studios-lishilas-svoego-rukovoditelya-a-komanda-novoj-igryi-serii-zapoluchila-veterana-bungie/",
-  "skip:https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
   "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
   "title:Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
   "skip:https://www.kinonews.ru/news_144719/",
@@ -998,5 +993,10 @@
   "skip:https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
   "skip:https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
   "https://kg-portal.ru/comments/136488-vmeste-s-rasselom-krou-i-prijankoj-choproj-v-dzhungljah-kongo-s-uma-budut-shodit-i-drugie-aktery/",
-  "title:Вместе с Расселом Кроу и Приянкой Чопрой в джунглях Конго с ума будут сходить и другие актёры"
+  "title:Вместе с Расселом Кроу и Приянкой Чопрой в джунглях Конго с ума будут сходить и другие актёры",
+  "skip:https://www.kinonews.ru/news_144944/",
+  "skip:https://www.kinonews.ru/news_144942/",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
+  "https://www.kinonews.ru/news_144943/",
+  "title:\"Дюна: Часть третья\" избежала полного запрета в Китае"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144793/",
-  "skip:https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/",
-  "skip:https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
-  "skip:https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
   "https://variety.com/2026/film/news/the-angry-birds-movie-3-review-1236981186/",
   "title:‘The Angry Birds Movie 3’ Review: As the Birds Lose Their Rage, an Animated Franchise Loses Its Mojo",
   "posted:2026-12-21T20:02:33+00:00",
@@ -998,5 +994,9 @@
   "posted:2026-12-30T16:32:26+00:00",
   "skip:https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/",
   "https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/",
-  "title:‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’"
+  "title:‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’",
+  "posted:2026-12-30T17:03:22+00:00",
+  "skip:https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
+  "https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019/",
+  "title:John Leguizamo To Receive American Cinematheque Retrospective"
 ]

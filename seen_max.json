@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170775/adrenalinovyij-boevik-gungrave-gore-blood-heat-vyijdet-25-marta-2027-goda/",
-  "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
-  "title:Mega Man: Dual Override Gets April 23, 2027 Release Date",
   "skip:https://stopgame.ru/newsdata/73935/soavtor_myst_rend_miller_obyavil_chto_pokidaet_cyan_worlds_i_uhodit_na_pensiyu",
   "skip:https://www.playground.ru/gta_6/news/rockstar_vypustila_otkrovennuyu_pesnyu_iz_gta_vi_i_raskryla_kanonicheskij_vybor_dzhejsona-1900546#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170783/sozdatel-legendarnoj-myst-rend-miller-obyavil-ob-uhode-na-pensiyu/",
@@ -998,5 +995,8 @@
   "skip:https://www.igromania.ru/news/171100/gejmdirektor-control-resonant-zayavil-chto-seriya-otkryita-k-eksperimentam/",
   "skip:https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
   "https://www.playground.ru/fable_2026/news/zatraty_na_razrabotku_novoj_fable_mogli_vynudit_microsoft_otkazatsya_ot_eksklyuzivnosti_dlya_xbox-1904759#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Затраты на разработку новой Fable могли вынудить Microsoft отказаться от эксклюзивности для Xbox"
+  "title:Затраты на разработку новой Fable могли вынудить Microsoft отказаться от эксклюзивности для Xbox",
+  "skip:https://gamemag.ru/news/202729/valve-podvela-itogi-2026-goda-v-steam",
+  "https://gamemag.ru/news/202728/grand-theft-auto-vi-leads-2026-game-of-the-year-awards",
+  "title:Grand Theft Auto VI с огромным отрывом лидирует по количеству наград «Игра года» — рекорд Clair Obscur: Expedition 33 под угрозой"
 ]

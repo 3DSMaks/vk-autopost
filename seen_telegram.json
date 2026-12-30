@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170845/film-mstiteli-doktor-dum-zarabotal-975-mln-dollarov-za-pervyij-uikend/",
-  "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
-  "title:Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
-  "skip:https://www.kinonews.ru/news_144798/",
   "skip:https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
   "skip:https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
   "skip:https://www.film.ru/news/novaya-ekranizaciya-ot-tayki-vaytiti",
@@ -998,5 +994,9 @@
   "title:Продажи GTA 6, с релиза которой прошло чуть больше месяца, составили 65,4 млн копий — аналитики",
   "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
   "video:2026-12-30:https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
-  "title:Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise"
+  "title:Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+  "skip:https://www.kinonews.ru/news_144940/",
+  "skip:https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
+  "https://www.kinonews.ru/news_144938/",
+  "title:Создатели \"Пятницы 13\" обвинили Paramount в сокрытии миллионов долларов"
 ]

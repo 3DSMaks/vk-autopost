@@ -1,8 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
-  "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
-  "skip:https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
-  "https://www.kinonews.ru/news_144716/",
   "title:Джозеф Файнс присоединился к \"Острову сокровищ\" Ридли Скотта",
   "skip:https://www.igromania.ru/news/170776/razrabotchiki-vedmaka-4-zayavili-chto-u-nih-svoj-kanon-v-kotorom-razvivayutsya-vedmachi-shkolyi/",
   "skip:https://gamemag.ru/news/202589/bungie-anonsirovala-uslovno-besplatnuyu-versiyu-marathon",
@@ -998,5 +994,9 @@
   "skip:https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
   "skip:https://www.film.ru/news/potencialnye-uchastniki-kann-2027-ot-variety",
   "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
-  "title:‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’"
+  "title:‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
+  "skip:https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
+  "skip:https://kg-portal.ru/comments/136496-poslednee-pohozhdenie-finchera-na-netflix-film-pro-kaskadera-kliffa-buta-s-bredom-pittom-pokazal-skromnyj-rezultat/",
+  "https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/",
+  "title:French Box Office Rebounds In 2026 As Admissions Hit 190M; ‘Spider-Man: Brand New Day’ & ‘The ‘Odyssey’ Top Chart"
 ]

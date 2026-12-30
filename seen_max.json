@@ -1,8 +1,4 @@
 [
-  "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
-  "title:Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
-  "skip:https://www.kinonews.ru/news_144719/",
-  "skip:https://www.kinonews.ru/news_144717/",
   "skip:https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
   "skip:https://deadline.com/2026/12/crunchyroll-reveals-makoto-shinkai-film-window-between-us-1237252865/",
   "skip:https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
@@ -998,5 +994,9 @@
   "skip:https://www.kinonews.ru/news_144942/",
   "skip:https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
   "https://www.kinonews.ru/news_144943/",
-  "title:\"Дюна: Часть третья\" избежала полного запрета в Китае"
+  "title:\"Дюна: Часть третья\" избежала полного запрета в Китае",
+  "skip:https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+  "skip:https://www.film.ru/news/potencialnye-uchastniki-kann-2027-ot-variety",
+  "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
+  "title:‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’"
 ]

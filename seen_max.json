@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/adam-skott-ozvuchil-droida-v-novyh-zvezdnyh-voynah",
-  "https://deadline.com/2026/12/glen-powell-chad-powers-renewed-third-final-season-hulu-1237252748/",
-  "title:Glen Powell’s ‘Chad Powers’ Renewed For Third & Final Season At Hulu",
   "skip:https://www.film.ru/news/klarka-geybla-voskresili-s-pomoshchyu-ii",
   "skip:https://www.kinonews.ru/news_144718/",
   "skip:https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215/",
@@ -998,5 +995,8 @@
   "skip:https://kg-portal.ru/comments/136502-djuna-3-posle-sorvannoj-premery-i-nerealizovannoj-reklamnoj-kampanii-oficialno-vyhodit-v-kitae/",
   "skip:https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/",
   "https://www.film.ru/news/cifrovoy-reliz-dzhumandzhi-otkrytyy-mir",
-  "title:Цифровой релиз Джуманджи: Открытый мир"
+  "title:Цифровой релиз Джуманджи: Открытый мир",
+  "skip:https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/",
+  "https://kg-portal.ru/comments/136504-po-pchelovod-2/",
+  "title:Голова Джейсона Стэйтема выглядит героически при любых ракурсах на постерах боевика \"Пчеловод 2\""
 ]

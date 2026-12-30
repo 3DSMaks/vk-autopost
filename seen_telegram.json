@@ -1,10 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202650/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
-  "https://www.igromania.ru/news/170872/gta-6-za-proshluyu-nedelyu-zarabotala-bolshe-chem-marathon-i-gears-of-war-eday-s-momenta-reliza-zayavil-analitik/",
-  "title:GTA 6 за прошлую неделю заработала больше, чем Marathon и Gears of War: E‑Day с момента релиза, заявил аналитик",
-  "skip:https://www.film.ru/news/nekrolog-richarda-portnou",
-  "skip:https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/",
-  "https://www.film.ru/news/vtoroy-treyler-izgonyayushchego-dyavola",
   "title:Второй трейлер Изгоняющего дьявола",
   "skip:https://www.kinonews.ru/news_144799/",
   "https://www.film.ru/news/osnovnoy-treyler-tretego-pitta",
@@ -998,5 +992,11 @@
   "title:\"Дюна: Часть третья\" избежала полного запрета в Китае",
   "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
   "video:2026-12-30:https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
-  "title:Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)"
+  "title:Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
+  "skip:https://www.playground.ru/gta_6/news/fanaty_gta_6_nashli_sledy_vyrezannyh_gorodov_i_territorij_kotorye_mogut_vernutsya_v_dlc-1904684#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/171100/gejmdirektor-control-resonant-zayavil-chto-seriya-otkryita-k-eksperimentam/",
+  "skip:https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+  "skip:https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+  "https://www.playground.ru/final_fantasy_7_rebirth/news/dlya_final_fantasy_vii_rebirth_na_pk_razrabatyvayut_multipleernyj_mod_na_devyat_igrokov-1904667#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Для Final Fantasy VII Rebirth на ПК разрабатывают мультиплеерный мод на девять игроков"
 ]

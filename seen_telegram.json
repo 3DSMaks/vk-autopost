@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144796/",
-  "skip:https://www.kinonews.ru/news_144795/",
   "skip:https://kg-portal.ru/comments/136374-izgonjajuschij-djavola-mucheniki-trejler/",
   "skip:https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
   "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
@@ -998,5 +996,7 @@
   "skip:https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral",
   "skip:https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
   "https://www.playground.ru/control_2/news/control_dlya_remedy_ostanetsya_rpg_seriej_u_razrabotchikov_uzhe_est_plany_na_sleduyuschuyu_chast-1904575#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Control для Remedy останется RPG-серией - у разработчиков уже есть планы на следующую часть"
+  "title:Control для Remedy останется RPG-серией - у разработчиков уже есть планы на следующую часть",
+  "https://kg-portal.ru/comments/136495-pojavilis-novye-kadry-so-semok-boevika-krasnyj-prizrak-1812-s-olegom-savostjukom-i-nikitoj-kologrivym/",
+  "title:Появились новые кадры со съёмок боевика \"Красный призрак 1812\" с Олегом Савостюком и Никитой Кологривым"
 ]

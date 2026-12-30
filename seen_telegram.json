@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/xbox_yakoby_zaplatila_za_pokaz_remejka_kotor_na_the_game_awards_posle_skandalnoj_utechki-1902065#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Xbox якобы заплатила за показ ремейка KOTOR на The Game Awards после скандальной утечки",
-  "https://www.kinonews.ru/news_144800/",
-  "title:Дэвид Коренсвет пообещал вывести противостояние Супермена и Лекса Лютора на новый уровень",
   "skip:https://www.igromania.ru/news/170884/sozdateli-doom-rassmatrivali-vozmozhnost-razrabotki-sobstvennoj-igryi-perfect-dark/",
   "https://www.playground.ru/exodus/news/razrabotchiki_exodus_podelilis_statistikoj_demoversii_igroki_sdelali_305_mln_vystrelov_i_22_mln_raz_pobedili_vragov-1902108#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Разработчики Exodus поделились статистикой демоверсии: игроки сделали 305 млн выстрелов и 22 млн раз победили врагов",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/",
   "title:Janet McTeer, Who Plays Professor McGonagall in ‘Harry Potter’ Series, Says She ‘Can’t Out-Maggie’ Maggie Smith, Who Played Her in Films",
   "https://www.playground.ru/fable_2026/news/zatraty_na_razrabotku_novoj_fable_mogli_vynudit_microsoft_otkazatsya_ot_eksklyuzivnosti_dlya_xbox-1904759#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Затраты на разработку новой Fable могли вынудить Microsoft отказаться от эксклюзивности для Xbox"
+  "title:Затраты на разработку новой Fable могли вынудить Microsoft отказаться от эксклюзивности для Xbox",
+  "skip:https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084/",
+  "skip:https://www.film.ru/news/cifrovoy-reliz-dzhumandzhi-otkrytyy-mir",
+  "https://www.film.ru/news/potencialnye-uchastniki-kann-2027-ot-variety",
+  "title:Потенциальные участники Канн-2027 от Variety"
 ]

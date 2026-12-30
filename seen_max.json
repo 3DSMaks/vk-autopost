@@ -1,9 +1,4 @@
 [
-  "skip:https://www.playground.ru/marathon/news/bungie_anonsirovala_besplatnuyu_startovuyu_versiyu_marathon_ona_vyjdet_v_marte_vmeste_s_obnovleniem_evolved-1900357#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
-  "skip:https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-  "https://www.playground.ru/halo_combat_evolved/news/k_sozdaniyu_novoj_halo_podklyuchilsya_odin_iz_klyuchevyh_avtorov_originalnoj_serii-1900362#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:К созданию новой Halo подключился один из ключевых авторов оригинальной серии",
   "skip:https://kg-portal.ru/comments/136304-1-janvarja-2027-goda-netflix-ozhivit-rezhisserskuju-versiju-frankenshtejna-gilermo-del-toro/",
   "skip:https://www.film.ru/news/sebastian-sten-v-roli-zelenskogo",
   "skip:https://www.kinonews.ru/news_144702/",
@@ -998,5 +993,10 @@
   "skip:https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
   "skip:https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
   "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam",
-  "title:EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam"
+  "title:EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam",
+  "skip:https://www.playground.ru/gta_6/news/sudebnye_dokumenty_raskryli_perepisku_rockstar_s_aktyorom_obvinivshim_studiyu_v_ispolzovanii_ego_vneshnosti-1904566#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+  "skip:https://www.playground.ru/misc/news/marvel_pridumala_novyj_sposob_privlech_zritelej_na_povtornye_pokazy_mstitelej_sudnyj_den-1904554#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/171078/resident-evil-requiem-subnautica-2-i-slay-the-spire-2-voshli-v-top-samyih-uspeshnyih-igr-2026-goda-v-steam/",
+  "title:Resident Evil Requiem, Subnautica 2 и Slay the Spire 2 вошли в топ самых успешных игр 2026 года в Steam"
 ]

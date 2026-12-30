@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
-  "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
-  "video:2026-12-22:https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
   "title:Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Be",
   "skip:https://www.igromania.ru/news/170876/na-buduschee-destiny-2-napravyat-bolshuyu-chast-sil-bungie-zayavil-veduschij-razrabotchik/",
   "skip:https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
@@ -998,5 +995,8 @@
   "title:\"Человек-паук 4: Новый день\" вышел на Netflix в расширенной версии",
   "skip:https://gamemag.ru/news/202729/valve-podvela-itogi-2026-goda-v-steam",
   "https://www.playground.ru/gta_6/news/instrument_enginehook_pozvolil_zapustit_gta_vi_na_pk_s_60_fps_bez_generatsii_kadrov_i_s_menshim_chislom_mikrofrizov-1904657#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Инструмент EngineHook позволил запустить GTA VI на ПК с 60 FPS без генерации кадров и с меньшим числом микрофризов"
+  "title:Инструмент EngineHook позволил запустить GTA VI на ПК с 60 FPS без генерации кадров и с меньшим числом микрофризов",
+  "skip:https://www.kinonews.ru/news_144946/",
+  "https://www.kinonews.ru/news_144943/",
+  "title:\"Дюна: Часть третья\" избежала полного запрета в Китае"
 ]

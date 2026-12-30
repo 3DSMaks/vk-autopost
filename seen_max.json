@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
-  "https://stopgame.ru/newsdata/73936/avtory_persona_4_revival_podelilis_sistemnymi_trebovaniyami",
-  "title:Авторы Persona 4 Revival поделились системными требованиями",
-  "skip:https://www.playground.ru/queens_domain/news/prodazhi_queens_domain_dostigli_500_tysyach_kopij-1900617#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170789/rolevoj-ekshen-queens-domain-dobralsya-do-500-tyisyach-prodannyih-kopij/",
   "skip:https://stopgame.ru/newsdata/73941/until_dawn_2_ushla_na_zoloto",
   "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
@@ -998,5 +994,9 @@
   "title:Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve",
   "skip:https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
   "https://www.playground.ru/gta_6/news/v_gta_6_obnaruzhili_neobychnuyu_reaktsiyu_na_nestandartnyj_postupok_igroka_rockstar_zapisala_otdelnuyu_kat_stsenu-1904861#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:В GTA 6 обнаружили необычную реакцию на нестандартный поступок игрока - Rockstar записала отдельную кат-сцену"
+  "title:В GTA 6 обнаружили необычную реакцию на нестандартный поступок игрока - Rockstar записала отдельную кат-сцену",
+  "skip:https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219/",
+  "skip:https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/",
+  "https://www.film.ru/news/dom-drakona-pobedil-u-piratov",
+  "title:Дом Дракона победил у пиратов"
 ]

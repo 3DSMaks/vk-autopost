@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/",
-  "skip:https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
-  "skip:https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
   "skip:https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
   "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
   "video:2026-12-22:https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
@@ -998,5 +995,8 @@
   "title:Создатели \"Пятницы 13\" обвинили Paramount в сокрытии миллионов долларов",
   "skip:https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
   "https://www.kinonews.ru/news_144944/",
-  "title:\"Человек-паук 4: Новый день\" вышел на Netflix в расширенной версии"
+  "title:\"Человек-паук 4: Новый день\" вышел на Netflix в расширенной версии",
+  "skip:https://gamemag.ru/news/202729/valve-podvela-itogi-2026-goda-v-steam",
+  "https://www.playground.ru/gta_6/news/instrument_enginehook_pozvolil_zapustit_gta_vi_na_pk_s_60_fps_bez_generatsii_kadrov_i_s_menshim_chislom_mikrofrizov-1904657#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Инструмент EngineHook позволил запустить GTA VI на ПК с 60 FPS без генерации кадров и с меньшим числом микрофризов"
 ]

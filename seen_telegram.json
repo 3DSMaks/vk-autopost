@@ -1,8 +1,4 @@
 [
-  "https://www.igromania.ru/news/170888/prodyuser-gta-6-rasskazal-o-vliyanii-gta-4-otkaze-ot-postgejma-i-muzyike/",
-  "title:Продюсер GTA 6 рассказал о влиянии GTA 4, отказе от постгейма и музыке",
-  "skip:https://www.kinonews.ru/news_144805/",
-  "skip:https://www.film.ru/news/legenda-o-zelde-poluchila-pervyy-treyler",
   "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/",
   "video:2026-12-22:https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/",
   "title:‘The Legend Of Zelda’ Trailer: Nintendo Confirms Additional Cast Including Sam Neill & Simon Helberg",
@@ -998,5 +994,9 @@
   "skip:https://kg-portal.ru/comments/136502-djuna-3-posle-sorvannoj-premery-i-nerealizovannoj-reklamnoj-kampanii-oficialno-vyhodit-v-kitae/",
   "skip:https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/",
   "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
-  "title:French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’"
+  "title:French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’",
+  "skip:https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+  "skip:https://www.igromania.ru/news/171111/kena-bridge-of-spirits-ghost-of-yotei-legends-i-party-animals-voshli-v-ps-plus-v-yanvare/",
+  "https://www.playground.ru/gta_6/news/glava_bithell_games_i_rezhissyor_john_wick_hex_majk_bithell_nazval_gta_6_umnoj_igroj_dlya_umnyh_igrokov-1904860#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Глава Bithell Games и режиссёр John Wick Hex Майк Битхелл назвал GTA 6 \"умной игрой для умных игроков\""
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/v_steam_startovala_zimnyaya_rasprodazha_2026_skidki_prodlyatsya_do_4_yanvarya_odnovremenno_nachalos_golosovanie_steam_awards-1900690#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202599/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record",
   "skip:https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
   "skip:https://www.igromania.ru/news/170791/vyihod-gta-6-i-remejka-ocarina-of-time-privyol-k-rekordnyim-rashodam-na-videoigryi-v-ssha/",
   "skip:https://www.igromania.ru/news/170795/star-wars-knights-of-the-old-republic-remake-popala-v-spiski-zhelaemogo-milliona-igrokov/",
@@ -998,5 +996,7 @@
   "skip:https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
   "skip:https://www.igromania.ru/news/171111/kena-bridge-of-spirits-ghost-of-yotei-legends-i-party-animals-voshli-v-ps-plus-v-yanvare/",
   "https://www.igromania.ru/news/171104/gears-of-war-judgment-vyipustili-na-pc-blagodarya-modderam/",
-  "title:Gears of War: Judgment выпустили на PC благодаря моддерам"
+  "title:Gears of War: Judgment выпустили на PC благодаря моддерам",
+  "https://gamemag.ru/news/202732/playstation-plus-essential-january-2027-games",
+  "title:Игры для подписчиков PlayStation Plus Essential на январь 2027 года раскрыты: Чем порадует Sony"
 ]

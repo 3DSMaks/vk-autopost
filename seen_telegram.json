@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/tomb_raider_1996/news/game_informer_pokazal_tomb_raider_legacy_of_atlantis_eksklyuzivnyj_gejmplej_iz_gretsii-1902253#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Game Informer показал Tomb Raider: Legacy of Atlantis - эксклюзивный геймплей из Греции",
-  "skip:https://www.playground.ru/gta_6/news/polzovateli_gta_vi_ne_speshat_panikovat_iz_za_blokirovki_vodka_alternativnyj_port_lmb_mestami_dazhe_luchshe-1902281#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.playground.ru/gta_6/news/take_two_udalila_eschyo_bolee_2000_2000_repozitoriev_na_github_portov_gta_6_pod_udar_popal_populyarnyj_port_vodka-1902265#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/take_two_provela_ocherednuyu_chistku_pk_portov_gta_6_s_github_udalili_populyarnuyu_vodka_i_bolee_2400_ee_kopij-1902263#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
   "skip:https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
@@ -998,5 +994,9 @@
   "skip:https://gamemag.ru/news/202732/playstation-plus-essential-january-2027-games",
   "skip:https://gamemag.ru/reviews/igra-v-kotoroy-mojno-obzor-grand-theft-auto-vi",
   "https://www.playground.ru/slitterhead/news/slitterhead_mozhet_vyjti_na_nintendo_switch_2_igru_obnaruzhili_v_baze_tajvanskogo_vozrastnogo_rejtinga-1904929#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Slitterhead может выйти на Nintendo Switch 2 - игру обнаружили в базе тайваньского возрастного рейтинга"
+  "title:Slitterhead может выйти на Nintendo Switch 2 - игру обнаружили в базе тайваньского возрастного рейтинга",
+  "skip:https://www.playground.ru/misc/news/dyuna_chast_tretya_pobila_rekordy_imax_i_sobrala_405_mln_odnako_proekt_ostaetsya_pod_ugrozoj_ubytkov-1904946#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/misc/news/dzhejms_kemeron_vyigral_federalnyj_sud_po_isku_o_nezakonnom_ispolzovanii_vneshnosti_v_avatare-1904944#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/lords_of_the_fallen_2/news/predzakazy_lords_of_the_fallen_2_na_ps5_i_v_steam_utroilis_na_fone_pokazatelej_proshloj_chasti-1904951#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Предзаказы Lords of the Fallen 2 на PS5 и в Steam утроились на фоне показателей прошлой части"
 ]

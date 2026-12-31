@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/kevin_fajgi_podtverdil_chto_mstiteli_sekretnye_vojny_zavershat_sagu_multivselennoj-1902327#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://www.igromania.ru/news/170900/prodazhi-vseh-igr-serii-the-legend-of-zelda-prevyisili-163-millionov-kopij/",
-  "title:Продажи всех игр серии The Legend of Zelda превысили 163 миллионов копий",
-  "skip:https://stopgame.ru/newsdata/73986/dlya_hollow_knight_silksong_anonsirovali_besplatnoe_rasshirenie_steelslayer",
   "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
   "title:Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
   "skip:https://www.film.ru/news/kritiki-pro-finalnyy-dzhumandzhi",
@@ -998,5 +994,9 @@
   "skip:https://www.playground.ru/world_of_warcraft/news/populyarnyj_mod_taksi_wuber_dlya_world_of_warcraft_forever_pojmali_na_skrytom_prodvizhenii_platnyh_donaterov-1905059#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
   "https://www.playground.ru/gta_6/news/gta_vi_sobrala_373_nagrady_igra_goda_i_zanyala_vtoroe_mesto_po_dole_pobed_za_vsyu_istoriyu-1905063#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA VI собрала 373 награды \"Игра года\" и заняла второе место по доле побед за всю историю"
+  "title:GTA VI собрала 373 награды \"Игра года\" и заняла второе место по доле побед за всю историю",
+  "skip:https://www.playground.ru/dead_island_2/news/dead_island_2_mozhet_vyjti_na_nintendo_switch_2_igru_obnaruzhili_v_baze_tajvanskogo_rejtingovogo_agentstva-1905071#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.igromania.ru/news/171114/zombi-ekshen-dead-island-2-poluchila-rejting-dlya-nintendo-switch-2-reliz-ne-za-gorami/",
+  "https://www.playground.ru/nier_automata/news/studiya_mechanics_voiceover_prodemonstrirovala_rabotu_nad_ozvuchkoj_9s_iz_nier_automata_i_nazvala_reliznoe_okno-1905050#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Студия Mechanics VoiceOver продемонстрировала работу над озвучкой 9S из NieR: Automata и назвала релизное окно"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170808/sozdateli-dispatch-i-nintendo-obyavili-chto-igra-budet-dostupna-na-obeih-switch-bez-tsenzuryi/",
-  "skip:https://www.igromania.ru/news/170806/sozdatelnitsa-crusader-kings-i-europa-universalis-yakobyi-stavit-ii-ultimatum-svoim-sotrudnikam/",
   "skip:https://www.igromania.ru/news/170805/pobochkami-v-vedmake-4-zanimaetsya-otdelnaya-komanda-cdpr-vdohnovilas-red-dead-redemption-2/",
   "skip:https://www.igromania.ru/news/170804/outlast-vnov-pyitayutsya-ekranizirovat-so-stsenaristom-igr-i-prodyuserom-filma-resident-evil/",
   "skip:https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
@@ -998,5 +996,7 @@
   "https://kg-portal.ru/comments/136513-glavnaja-geroinja-chuzhogo-romul-tozhe-zhdet-novostej-o-sikvele/",
   "title:Главная героиня \"Чужого: Ромул\" тоже ждёт новостей о сиквеле",
   "https://gamemag.ru/news/202733/sam-lake-is-focused-on-alan-wake-franchise",
-  "title:Alan Wake 3 находится в разработке?"
+  "title:Alan Wake 3 находится в разработке?",
+  "https://www.igromania.ru/news/171116/payday-3-mozhno-besplatno-zabrat-v-epic-games-store-v-techenie-nedeli/",
+  "title:Payday 3 можно бесплатно забрать в Epic Games Store в течение недели"
 ]

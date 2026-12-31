@@ -1,8 +1,4 @@
 [
-  "skip:https://www.film.ru/news/10-milliardov-v-boks-ofise-ssha",
-  "skip:https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
-  "skip:https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-  "skip:https://www.kinonews.ru/news_144812/",
   "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
   "title:Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
   "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/order_1886/news/vyshla_uluchshennaya_versiya_pk_porta_the_order_1886_rtx_enhanced_s_trassirovkoj_luchej_dlss_5_i_generatsiej_kadrov-1905117#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Вышла улучшенная версия ПК-порта The Order: 1886 RTX Enhanced с трассировкой лучей, DLSS 5 и генерацией кадров",
   "https://www.playground.ru/gta_5/news/dlya_gta_5_vyshel_globalnyj_mod_polnostyu_perenosyaschij_kartu_syuzhetnuyu_kampaniyu_i_kat_stseny_iz_gta_3-1905124#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Для GTA 5 вышел глобальный мод, полностью переносящий карту, сюжетную кампанию и кат-сцены из GTA 3"
+  "title:Для GTA 5 вышел глобальный мод, полностью переносящий карту, сюжетную кампанию и кат-сцены из GTA 3",
+  "skip:https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
+  "skip:https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
+  "https://kg-portal.ru/comments/136513-glavnaja-geroinja-chuzhogo-romul-tozhe-zhdet-novostej-o-sikvele/",
+  "title:Главная героиня \"Чужого: Ромул\" тоже ждёт новостей о сиквеле"
 ]

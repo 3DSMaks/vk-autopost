@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202663/oficialno-anonsirovano-vtoroe-besplatnoe-dlc",
-  "skip:https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
   "https://www.igromania.ru/news/170918/avtoryi-resident-evil-requiem-rasskazali-o-dlc-i-pokazali-kostyumyi-babymetal-dlya-grejs-i-dmc-dlya-leona/",
   "title:Авторы Resident Evil Requiem рассказали о DLC и показали костюмы BABYMETAL для Грейс и DMC для Леона",
   "skip:https://www.playground.ru/basement_to_the_sky/news/strimer_xqc_vysmeyal_razrabotchika_nedovolnogo_kopirovaniem_ego_igry_nejrosetyu-1902512#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +996,7 @@
   "https://www.playground.ru/ace_combat_8/news/rezhissyor_ace_combat_8_obyasnil_uspeh_igry_priverzhennostyu_tryom_bazovym_kontseptsiyam_serii-1905171#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Режиссёр Ace Combat 8 объяснил успех игры приверженностью трём базовым концепциям серии",
   "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-  "title:Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
+  "title:Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+  "https://kg-portal.ru/comments/136510-komedija-elki-13-zarabotala-bolee-800-millionov-rublej-i-oboshla-predyduschuju-chast-po-sboram/",
+  "title:Комедия \"Ёлки 13\" заработала более 800 миллионов рублей и обошла предыдущую часть по сборам"
 ]

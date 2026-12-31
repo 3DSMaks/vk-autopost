@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
-  "skip:https://www.kinonews.ru/news_144730/",
-  "https://kg-portal.ru/comments/136319-triller-tajna-gornichnoj-s-sidni-suini-zakonchili-snimat-za-god-do-premery/",
-  "title:Триллер \"Тайна горничной\" с Сидни Суини закончили снимать за год до премьеры",
   "skip:https://stopgame.ru/newsdata/73948/u_the_game_awards_snova_rekord_205_millionov_prosmotrov",
   "skip:https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
   "skip:https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
@@ -998,5 +994,9 @@
   "https://www.playground.ru/gran_turismo_7/news/v_gran_turismo_7_dobavili_family_mode_chtoby_deti_i_novichki_ne_pugalis_slozhnogo_upravleniya-1904988#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:В Gran Turismo 7 добавили Family Mode, чтобы дети и новички не пугались сложного управления",
   "https://www.playground.ru/pragmata/news/diana_vyzyvala_spory_u_razrabotchikov_pragmata_polovina_komandy_schitala_chto_robota_nelzya_vosprinimat_kak_cheloveka-1905015#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Диана вызывала споры у разработчиков Pragmata: половина команды считала, что робота нельзя воспринимать как человека"
+  "title:Диана вызывала споры у разработчиков Pragmata: половина команды считала, что робота нельзя воспринимать как человека",
+  "skip:https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
+  "skip:https://www.film.ru/news/margo-robbi-vozglavit-piratov-karibskogo-morya-6",
+  "https://www.film.ru/news/konnor-storri-sygraet-zlodeya-v-prizrachnom-gonshchike",
+  "title:Коннор Сторри сыграет злодея в «Призрачном гонщике»"
 ]

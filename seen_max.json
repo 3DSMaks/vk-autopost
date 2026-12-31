@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170798/resident-evil-requiem-007-first-light-i-crimson-desert-pretenduyut-na-igru-goda-v-ramkah-steam-awards-2026/",
-  "skip:https://www.igromania.ru/news/170797/v-steam-nachalas-masshtabnaya-zimnyaya-rasprodazha-s-ogromnyimi-skidkami/",
-  "skip:https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-  "https://stopgame.ru/newsdata/73944/geympleynaya_nelineynost_i_rdr2_kak_istochnik_vdohnoveniya_interview_s_avtorami_vedmaka_4",
   "title:Геймплейная нелинейность и RDR2 как источник вдохновения — интервью с авторами «Ведьмака 4»",
   "skip:https://gamemag.ru/news/202597/stranger-than-heaven-prologue-demo-available-now-on-ps5-and-xbox-series",
   "skip:https://stopgame.ru/newsdata/73942/na_konsolyah_vyshla_demoversiya_stranger_than_heaven",
@@ -998,5 +994,9 @@
   "title:Ветеран Rockstar признался, что при создании GTA 4 студия не испытывала давления из-за прошлых успехов серии",
   "skip:https://www.igromania.ru/news/171114/zombi-ekshen-dead-island-2-poluchila-rejting-dlya-nintendo-switch-2-reliz-ne-za-gorami/",
   "https://www.playground.ru/halo_combat_evolved/news/vakansii_methodical_games_nameknuli_na_odinochnuyu_kampaniyu_i_kooperativ_v_novoj_halo-1905073#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Вакансии Methodical Games намекнули на одиночную кампанию и кооператив в новой Halo"
+  "title:Вакансии Methodical Games намекнули на одиночную кампанию и кооператив в новой Halo",
+  "skip:https://www.kinonews.ru/news_144959/",
+  "skip:https://kg-portal.ru/comments/136512-na-roli-gambita-i-zverja-ischut-novyh-akterov-poetomu-chenning-tatum-i-kelsi-gremmer-ne-vernutsja-v-ljudjah-iks-2028-goda/",
+  "https://www.kinonews.ru/news_144960/",
+  "title:Паапа Эссьеду рассказал о съемках второго сезона \"Гарри Поттера\""
 ]

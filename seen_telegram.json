@@ -1,9 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/article_144821/",
-  "skip:https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
-  "skip:https://www.kinonews.ru/news_144819/",
-  "skip:https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
-  "skip:https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
   "skip:https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
   "skip:https://www.film.ru/news/nekrolog-klinta-istvuda",
   "skip:https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
@@ -998,5 +993,10 @@
   "https://www.playground.ru/misc/news/nintendo_switch_2_stala_samoj_prodavaemoj_konsolyu_2026_goda_v_ssha_velikobritanii_i_yaponii-1905075#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Nintendo Switch 2 стала самой продаваемой консолью 2026 года в США, Великобритании и Японии",
   "https://www.playground.ru/payday_3/news/poslednej_besplatnoj_igroj_rozhdestvenskoj_razdachi_epic_games_store_stala_payday_3_zabrat_podarok_mozhno_do_7_yanvarya-1905093#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Последней бесплатной игрой рождественской раздачи Epic Games Store стала PAYDAY 3 - забрать подарок можно до 7 января"
+  "title:Последней бесплатной игрой рождественской раздачи Epic Games Store стала PAYDAY 3 - забрать подарок можно до 7 января",
+  "skip:https://www.kinonews.ru/news_144959/",
+  "skip:https://www.kinonews.ru/news_144958/",
+  "skip:https://kg-portal.ru/comments/136512-na-roli-gambita-i-zverja-ischut-novyh-akterov-poetomu-chenning-tatum-i-kelsi-gremmer-ne-vernutsja-v-ljudjah-iks-2028-goda/",
+  "https://www.kinonews.ru/news_144960/",
+  "title:Паапа Эссьеду рассказал о съемках второго сезона \"Гарри Поттера\""
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.playground.ru/marvels_spider_man_miles_morales/news/marvels_spider_man_miles_morales_prinesla_839_mln_vyruchki_pri_18_2_mln_prodannyh_kopij-1902286#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://gamemag.ru/news/202661/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockst",
-  "video:2026-12-23:https://gamemag.ru/news/202661/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockst",
-  "title:Бывший разработчик Rockstar Games считает, что Red Dead Redemption 3 уже создаётся",
   "skip:https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
   "https://www.playground.ru/red_dead_redemption_2/news/eks_razrabotchik_gta_5_schitaet_chto_red_dead_redemption_3_uzhe_v_proizvodstve_i_rockstar_uskorit_eyo_s_pomoschyu_ii-1902300#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Экс-разработчик GTA 5 считает, что Red Dead Redemption 3 уже в производстве и Rockstar ускорит её с помощью ИИ",
@@ -998,5 +994,9 @@
   "skip:https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
   "skip:https://www.kinonews.ru/news_144956/",
   "https://kg-portal.ru/comments/136501-film-zima-v-prostokvashino-sobral-bolee-polumilliarda-rublej/",
-  "title:Фильм \"Зима в Простоквашино\" собрал более полумиллиарда рублей"
+  "title:Фильм \"Зима в Простоквашино\" собрал более полумиллиарда рублей",
+  "skip:https://kg-portal.ru/comments/136509-dzhonni-depp-vernetsja-v-piraty-karibskogo-morja-6-na-vtoryh-roljah-rjadom-s-margo-robbi/",
+  "skip:https://www.film.ru/news/margo-robbi-vozglavit-piratov-karibskogo-morya-6",
+  "https://www.film.ru/news/novye-pohozhdeniya-kliffa-buta-v-tope-netflix",
+  "title:«Новые похождения Клиффа Бута» в топе Netflix"
 ]

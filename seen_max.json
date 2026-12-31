@@ -1,8 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-  "skip:https://www.igromania.ru/news/170791/vyihod-gta-6-i-remejka-ocarina-of-time-privyol-k-rekordnyim-rashodam-na-videoigryi-v-ssha/",
-  "skip:https://www.igromania.ru/news/170795/star-wars-knights-of-the-old-republic-remake-popala-v-spiski-zhelaemogo-milliona-igrokov/",
-  "https://www.playground.ru/witcher_4/news/3d_skanirovanie_i_tronnyj_zal_kovira_cd_projekt_red_pokazala_protsess_sozdaniya_korolya_tankreda_dlya_the_witcher_4-1900691#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:3D-сканирование и тронный зал Ковира: CD Projekt RED показала процесс создания короля Танкреда для The Witcher 4",
   "skip:https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
   "https://kg-portal.ru/comments/136315-ponchiki-eto-sila-v-finalnom-trejlere-dzhumandzhi-velikij-pobeg/",
@@ -998,5 +994,9 @@
   "https://www.igromania.ru/news/171104/gears-of-war-judgment-vyipustili-na-pc-blagodarya-modderam/",
   "title:Gears of War: Judgment выпустили на PC благодаря моддерам",
   "https://gamemag.ru/news/202732/playstation-plus-essential-january-2027-games",
-  "title:Игры для подписчиков PlayStation Plus Essential на январь 2027 года раскрыты: Чем порадует Sony"
+  "title:Игры для подписчиков PlayStation Plus Essential на январь 2027 года раскрыты: Чем порадует Sony",
+  "skip:https://www.kinonews.ru/news_144946/",
+  "skip:https://www.kinonews.ru/news_144956/",
+  "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+  "title:Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit"
 ]

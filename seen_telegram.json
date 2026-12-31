@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/take_two_provela_ocherednuyu_chistku_pk_portov_gta_6_s_github_udalili_populyarnuyu_vodka_i_bolee_2400_ee_kopij-1902263#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
   "skip:https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
   "https://gamemag.ru/news/202658/digital-foundrys-2026-graphics-of-the-year-awards",
   "title:Эксперты из Digital Foundry назвали самые красивые игры 2026 года — Grand Theft Auto VI возглавила рейтинг",
@@ -998,5 +996,7 @@
   "skip:https://www.playground.ru/misc/news/dyuna_chast_tretya_pobila_rekordy_imax_i_sobrala_405_mln_odnako_proekt_ostaetsya_pod_ugrozoj_ubytkov-1904946#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/misc/news/dzhejms_kemeron_vyigral_federalnyj_sud_po_isku_o_nezakonnom_ispolzovanii_vneshnosti_v_avatare-1904944#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "https://www.playground.ru/lords_of_the_fallen_2/news/predzakazy_lords_of_the_fallen_2_na_ps5_i_v_steam_utroilis_na_fone_pokazatelej_proshloj_chasti-1904951#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Предзаказы Lords of the Fallen 2 на PS5 и в Steam утроились на фоне показателей прошлой части"
+  "title:Предзаказы Lords of the Fallen 2 на PS5 и в Steam утроились на фоне показателей прошлой части",
+  "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
+  "title:1,9 млрд убийств и 82 млн смертей в статистке Assassin's Creed: Black Flag Resynced"
 ]

@@ -1,8 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170805/pobochkami-v-vedmake-4-zanimaetsya-otdelnaya-komanda-cdpr-vdohnovilas-red-dead-redemption-2/",
-  "skip:https://www.igromania.ru/news/170804/outlast-vnov-pyitayutsya-ekranizirovat-so-stsenaristom-igr-i-prodyuserom-filma-resident-evil/",
-  "skip:https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
-  "skip:https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
   "https://stopgame.ru/newsdata/73953/remeyk_bioshock_dobavili_v_zhelaemoe_bolee_milliona_igrokov",
   "title:Ремейк BioShock добавили в желаемое более миллиона игроков",
   "skip:https://www.kinonews.ru/article_144700/",
@@ -998,5 +994,9 @@
   "https://gamemag.ru/news/202733/sam-lake-is-focused-on-alan-wake-franchise",
   "title:Alan Wake 3 находится в разработке?",
   "https://www.igromania.ru/news/171116/payday-3-mozhno-besplatno-zabrat-v-epic-games-store-v-techenie-nedeli/",
-  "title:Payday 3 можно бесплатно забрать в Epic Games Store в течение недели"
+  "title:Payday 3 можно бесплатно забрать в Epic Games Store в течение недели",
+  "skip:https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
+  "skip:https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
+  "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
+  "title:Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)"
 ]

@@ -1,9 +1,4 @@
 [
-  "skip:https://www.film.ru/news/nekrolog-klinta-istvuda",
-  "skip:https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
-  "skip:https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
-  "skip:https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
-  "skip:https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
   "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
   "title:Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
   "posted:2026-12-23T08:02:23+00:00",
@@ -998,5 +993,10 @@
   "title:Новый хоррор от режиссера «Одно целое»",
   "posted:2026-12-31T22:31:13+00:00",
   "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
-  "title:Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty"
+  "title:Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
+  "posted:2026-12-31T23:01:29+00:00",
+  "skip:https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/",
+  "skip:https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
+  "https://deadline.com/2026/12/gregg-wallace-youtube-video-naked-reflection-masterchef-1237260740/",
+  "title:Former ‘MasterChef’ Host Gregg Wallace Edits YouTube Video After Viewers Spot His Naked Reflection In Hotel Kettle"
 ]

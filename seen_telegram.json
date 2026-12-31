@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-  "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
-  "video:2026-12-23:https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
   "title:MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
   "skip:https://www.playground.ru/gta_6/news/rockstar_obyasnila_pochemu_vernula_niko_bellika_v_gta_6-1902305#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/gta_6/news/rockstar_rassmatrivala_neskolko_variantov_endgejma_gta_6_no_otkazalas_ot_nih_iz_za_syuzheta-1902303#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.kinonews.ru/news_144957/",
   "title:Алан Ричсон предложил свою кандидатуру на роль Тора и высмеял Криса Хемсворта",
   "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/",
-  "title:Susan Boyle Says She Wants to Sing James Bond Theme"
+  "title:Susan Boyle Says She Wants to Sing James Bond Theme",
+  "skip:https://www.playground.ru/misc/news/film_roberta_eggersa_vervulf_ne_dopustili_k_pokazu_v_indii_iz_za_chrezmernoj_zhestokosti-1905016#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/shadow_of_the_colossus/news/remejk_shadow_of_the_colossus_poluchil_neofitsialnyj_pk_port_s_trassirovkoj_luchej_dlss_i_proizvoditelnostyu_do_275_fps-1905022#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Ремейк Shadow of the Colossus получил неофициальный ПК-порт с трассировкой лучей, DLSS и производительностью до 275 FPS"
 ]

@@ -1,7 +1,4 @@
 [
-  "title:Activision просчиталась: The Legend of Zelda: Ocarina of Time обошла Call of Duty: Modern Warfare 4 по продажам в США",
-  "skip:https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam",
-  "skip:https://stopgame.ru/newsdata/73949/v_steam_startovala_zimnyaya_rasprodazha",
   "skip:https://www.igromania.ru/news/170798/resident-evil-requiem-007-first-light-i-crimson-desert-pretenduyut-na-igru-goda-v-ramkah-steam-awards-2026/",
   "skip:https://www.igromania.ru/news/170797/v-steam-nachalas-masshtabnaya-zimnyaya-rasprodazha-s-ogromnyimi-skidkami/",
   "skip:https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
@@ -998,5 +995,8 @@
   "skip:https://www.playground.ru/world_of_warcraft/news/populyarnyj_mod_taksi_wuber_dlya_world_of_warcraft_forever_pojmali_na_skrytom_prodvizhenii_platnyh_donaterov-1905059#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
   "https://www.playground.ru/gta_4/news/veteran_rockstar_priznalsya_chto_pri_sozdanii_gta_4_studiya_ne_ispytyvala_davleniya_iz_za_proshlyh_uspehov_serii-1905062#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Ветеран Rockstar признался, что при создании GTA 4 студия не испытывала давления из-за прошлых успехов серии"
+  "title:Ветеран Rockstar признался, что при создании GTA 4 студия не испытывала давления из-за прошлых успехов серии",
+  "skip:https://www.igromania.ru/news/171114/zombi-ekshen-dead-island-2-poluchila-rejting-dlya-nintendo-switch-2-reliz-ne-za-gorami/",
+  "https://www.playground.ru/halo_combat_evolved/news/vakansii_methodical_games_nameknuli_na_odinochnuyu_kampaniyu_i_kooperativ_v_novoj_halo-1905073#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Вакансии Methodical Games намекнули на одиночную кампанию и кооператив в новой Halo"
 ]

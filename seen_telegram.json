@@ -1,7 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
-  "https://kg-portal.ru/comments/136405-kadry-iz-filma-russkoe-nazvanie/",
-  "title:Крис Хемсворт на дне: первые кадры из реалистичного боевика для сказочного Тора \"Погружение\"",
   "skip:https://www.kinonews.ru/news_144822/",
   "skip:https://www.film.ru/news/v-maykle-ispolzovalsya-ii",
   "skip:https://www.film.ru/news/10-milliardov-v-boks-ofise-ssha",
@@ -998,5 +995,8 @@
   "title:GTA 6 — «это умная игра, которая предполагает, что её игроки тоже умны», говорит разработчик John Wick Hex и TRON: Catalyst",
   "skip:https://variety.com/2026/film/news/denis-villeneuve-james-bond-oscars-director-glory-1236985542/",
   "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/",
-  "title:‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales"
+  "title:‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales",
+  "skip:https://www.playground.ru/gta_4/news/sozdateli_gta_4_ne_zahoteli_vozvraschatsya_k_fizike_san_andreas_dazhe_rukovodstvo_rockstar_prishlos_smiritsya-1905109#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/order_1886/news/vyshla_uluchshennaya_versiya_pk_porta_the_order_1886_rtx_enhanced_s_trassirovkoj_luchej_dlss_5_i_generatsiej_kadrov-1905117#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Вышла улучшенная версия ПК-порта The Order: 1886 RTX Enhanced с трассировкой лучей, DLSS 5 и генерацией кадров"
 ]

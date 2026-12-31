@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/rockstar_rassmatrivala_neskolko_variantov_endgejma_gta_6_no_otkazalas_ot_nih_iz_za_syuzheta-1902303#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
   "https://www.ign.com/articles/cd-projekt-red-has-a-multiversal-way-of-acknowledging-the-witcher-3s-endings",
   "title:CD Projekt Red Has a Multiversal Way of Acknowledging The Witcher 3's Endings",
   "skip:https://kg-portal.ru/comments/136396-milliard-za-shest-dnej-doktor-dum-povtoril-dostizhenie-chelovekapauka/",
@@ -998,5 +996,7 @@
   "https://www.playground.ru/shadow_of_the_colossus/news/remejk_shadow_of_the_colossus_poluchil_neofitsialnyj_pk_port_s_trassirovkoj_luchej_dlss_i_proizvoditelnostyu_do_275_fps-1905022#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Ремейк Shadow of the Colossus получил неофициальный ПК-порт с трассировкой лучей, DLSS и производительностью до 275 FPS",
   "https://www.playground.ru/gta_6/news/izdanie_eurogamer_priznalo_gta_6_igroj_goda_otmetiv_eyo_masshtab_glubinu_i_vnimanie_k_detalyam-1905033#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Издание Eurogamer признало GTA 6 игрой года, отметив её масштаб, глубину и внимание к деталям"
+  "title:Издание Eurogamer признало GTA 6 игрой года, отметив её масштаб, глубину и внимание к деталям",
+  "https://www.film.ru/news/konnor-storri-sygraet-zlodeya-v-prizrachnom-gonshchike",
+  "title:Коннор Сторри сыграет злодея в «Призрачном гонщике»"
 ]

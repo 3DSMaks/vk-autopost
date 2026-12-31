@@ -1,6 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/article_144700/",
-  "skip:https://kg-portal.ru/comments/136333-mstiteli-doktor-dum-poluchaet-horoshie-zritelskie-ocenki-i-pervye-rekordnye-sbory/",
   "skip:https://www.film.ru/news/doktor-dum-vyshel-na-ekrany",
   "skip:https://www.film.ru/news/rezhisser-dlya-ataki-titanov",
   "skip:https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
@@ -998,5 +996,7 @@
   "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
   "title:Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
   "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
-  "title:1,9 млрд убийств и 82 млн смертей в статистке Assassin's Creed: Black Flag Resynced"
+  "title:1,9 млрд убийств и 82 млн смертей в статистке Assassin's Creed: Black Flag Resynced",
+  "https://www.playground.ru/ace_combat_8/news/rezhissyor_ace_combat_8_obyasnil_uspeh_igry_priverzhennostyu_tryom_bazovym_kontseptsiyam_serii-1905171#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Режиссёр Ace Combat 8 объяснил успех игры приверженностью трём базовым концепциям серии"
 ]

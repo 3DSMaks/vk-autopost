@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202601/microsoft-promenyala-glavu-halo-studios-na-scenarista-destiny",
-  "skip:https://www.igromania.ru/news/170796/the-game-awards-2026-privlekla-rekordnoe-chislo-zritelej-dzheff-kili-podelilsya-statistikoj/",
-  "skip:https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
-  "skip:https://www.playground.ru/injustice_3/news/injustice_3_poluchit_novye_podrobnosti_uzhe_v_yanvare_2027_goda-1900753#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "https://gamemag.ru/news/202598/activision-oshiblas-call-of-duty-modern-warfare-4-ne-smogla-stat",
   "title:Activision просчиталась: The Legend of Zelda: Ocarina of Time обошла Call of Duty: Modern Warfare 4 по продажам в США",
   "skip:https://stopgame.ru/newsdata/73950/nachalos_golosovanie_za_nominantov_na_premiyu_steam",
   "skip:https://stopgame.ru/newsdata/73949/v_steam_startovala_zimnyaya_rasprodazha",
@@ -998,5 +993,10 @@
   "title:Коннор Сторри сыграет злодея в «Призрачном гонщике»",
   "skip:https://kg-portal.ru/comments/136509-dzhonni-depp-vernetsja-v-piraty-karibskogo-morja-6-na-vtoryh-roljah-rjadom-s-margo-robbi/",
   "https://kg-portal.ru/comments/136507-zvezda-filmov-mortal-kombat-ljuis-tan-podelilsja-novymi-podrobnostjami-tretej-chasti/",
-  "title:Звезда фильмов \"Мортал Комбат\" Льюис Тан поделился новыми подробностями третьей части"
+  "title:Звезда фильмов \"Мортал Комбат\" Льюис Тан поделился новыми подробностями третьей части",
+  "skip:https://www.playground.ru/gta_6/news/gta_vi_sobrala_373_nagrady_igra_goda_i_zanyala_vtoroe_mesto_po_dole_pobed_za_vsyu_istoriyu-1905063#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.playground.ru/world_of_warcraft/news/populyarnyj_mod_taksi_wuber_dlya_world_of_warcraft_forever_pojmali_na_skrytom_prodvizhenii_platnyh_donaterov-1905059#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+  "https://www.playground.ru/gta_4/news/veteran_rockstar_priznalsya_chto_pri_sozdanii_gta_4_studiya_ne_ispytyvala_davleniya_iz_za_proshlyh_uspehov_serii-1905062#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Ветеран Rockstar признался, что при создании GTA 4 студия не испытывала давления из-за прошлых успехов серии"
 ]

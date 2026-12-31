@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/gerard-butler-movie-empire-city-sells-amc-leawood-lionsgate-1237256472/",
-  "https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/",
-  "title:‘Jumanji: Open World’ Review: This Dull Fantasy Franchise Reboot Threequel Must Have Seemed Like A Good Idea At The Time…",
-  "skip:https://stopgame.ru/newsdata/73984/v_divinity_original_sin_ii_dobavili_podderzhku_krossgennogo_multipleera_na_ps_i_switch",
   "skip:https://stopgame.ru/newsdata/73983/avtory_exodus_podelilis_statistikoy_igrokov_iz_demoversii",
   "skip:https://stopgame.ru/newsdata/73978/film_po_the_legend_of_zelda_poluchil_polnocennyy_trailer",
   "skip:https://www.ign.com/articles/exodus-demo-player-stats-good-options",
@@ -998,5 +994,9 @@
   "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/",
   "title:James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
   "https://variety.com/lists/best-movies-of-2026-streaming/",
-  "title:Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More"
+  "title:Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More",
+  "skip:https://stopgame.ru/newsdata/74033/tirazh_meccha_chameleon_prevysil_22_milliona_kopiy_k_koncu_2026_go",
+  "skip:https://www.igromania.ru/news/171097/prodazhi-meccha-chameleon-dostigli-22-mln-kopij-eyo-sozdateli-rabotayut-nad-novoj-igroj/",
+  "https://www.igromania.ru/news/171099/sozdateli-atom-rpg-2-planiruyut-otkryit-rannij-dostup-dlya-vseh-igrokov-v-aprele/",
+  "title:Создатели ATOM RPG 2 планируют открыть ранний доступ для всех игроков в апреле"
 ]

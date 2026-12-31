@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
-  "skip:https://www.film.ru/news/nekrolog-klinta-istvuda",
-  "skip:https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
   "skip:https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
   "skip:https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
   "skip:https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
@@ -998,5 +995,8 @@
   "skip:https://www.kinonews.ru/news_144958/",
   "skip:https://kg-portal.ru/comments/136512-na-roli-gambita-i-zverja-ischut-novyh-akterov-poetomu-chenning-tatum-i-kelsi-gremmer-ne-vernutsja-v-ljudjah-iks-2028-goda/",
   "https://www.kinonews.ru/news_144960/",
-  "title:Паапа Эссьеду рассказал о съемках второго сезона \"Гарри Поттера\""
+  "title:Паапа Эссьеду рассказал о съемках второго сезона \"Гарри Поттера\"",
+  "skip:https://www.igromania.ru/news/171116/payday-3-mozhno-besplatno-zabrat-v-epic-games-store-v-techenie-nedeli/",
+  "https://www.igromania.ru/news/171115/gta-6-eto-umnaya-igra-kotoraya-predpolagaet-chto-eyo-igroki-tozhe-umnyi-govorit-razrabotchik-john-wick-hex-i-tron-catalyst/",
+  "title:GTA 6 — «это умная игра, которая предполагает, что её игроки тоже умны», говорит разработчик John Wick Hex и TRON: Catalyst"
 ]

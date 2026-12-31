@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73948/u_the_game_awards_snova_rekord_205_millionov_prosmotrov",
-  "skip:https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
-  "skip:https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
   "skip:https://gamemag.ru/news/202601/microsoft-promenyala-glavu-halo-studios-na-scenarista-destiny",
   "skip:https://www.igromania.ru/news/170796/the-game-awards-2026-privlekla-rekordnoe-chislo-zritelej-dzheff-kili-podelilsya-statistikoj/",
   "skip:https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
@@ -998,5 +995,8 @@
   "skip:https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/",
   "skip:https://www.film.ru/news/margo-robbi-vozglavit-piratov-karibskogo-morya-6",
   "https://www.film.ru/news/konnor-storri-sygraet-zlodeya-v-prizrachnom-gonshchike",
-  "title:Коннор Сторри сыграет злодея в «Призрачном гонщике»"
+  "title:Коннор Сторри сыграет злодея в «Призрачном гонщике»",
+  "skip:https://kg-portal.ru/comments/136509-dzhonni-depp-vernetsja-v-piraty-karibskogo-morja-6-na-vtoryh-roljah-rjadom-s-margo-robbi/",
+  "https://kg-portal.ru/comments/136507-zvezda-filmov-mortal-kombat-ljuis-tan-podelilsja-novymi-podrobnostjami-tretej-chasti/",
+  "title:Звезда фильмов \"Мортал Комбат\" Льюис Тан поделился новыми подробностями третьей части"
 ]

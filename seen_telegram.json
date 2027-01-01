@@ -1,7 +1,4 @@
 [
-  "skip:https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-  "skip:https://www.igromania.ru/news/170923/vozrozhdeniem-mass-effect-gotova-zanyatsya-saber-interactive-zayavil-glava-kompanii/",
-  "https://stopgame.ru/newsdata/73993/lords_of_the_fallen_razoshlas_tirazhom_v_3_mln_kopiy_i_privlekla_9_mln_igrokov",
   "title:Lords of the Fallen разошлась тиражом в 3 млн копий и привлекла 9 млн игроков",
   "skip:https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
   "skip:https://www.playground.ru/gta_6/news/trevis_skott_vypustil_klip_na_glavnyj_hit_iz_gta_6_manni_peres_snova_vernulas_k_roli_lusii-1902643#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +995,8 @@
   "https://www.film.ru/news/indiya-zapretila-pokaz-vervulfa-roberta-eggersa",
   "title:Индия запретила показ «Вервульфа» Роберта Эггерса",
   "https://www.kinonews.ru/news_144980/",
-  "title:Netflix завершил 2026 год с падением акций на треть"
+  "title:Netflix завершил 2026 год с падением акций на треть",
+  "skip:https://www.igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda/",
+  "https://www.playground.ru/sacred/news/dlya_sacred_gold_vyshla_beta_0_9_8_5_fanatskogo_remastera_sacra_ancaria_s_4k_60_fps_i_novym_kontentom-1905281#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Для Sacred Gold вышла бета 0.9.8.5 фанатского ремастера Sacra Ancaria с 4K, 60 FPS и новым контентом"
 ]

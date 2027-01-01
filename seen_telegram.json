@@ -1,8 +1,4 @@
 [
-  "skip:https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
-  "https://www.playground.ru/witcher_4/news/the_witcher_4_sdelaet_upor_na_nelinejnoe_povestvovanie_igroki_sami_reshat_kak_raskryvat_istoriyu_tsiri-1902531#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири",
-  "skip:https://variety.com/2026/film/news/anything-but-ghosts-trailer-curry-barker-obsession-director-1236981495/",
   "skip:https://www.film.ru/news/skolko-na-samom-dele-stoit-doktor-dum",
   "https://deadline.com/2026/12/anything-but-ghosts-trailer-curry-barker-obsession-1237257287/",
   "video:2026-12-23:https://deadline.com/2026/12/anything-but-ghosts-trailer-curry-barker-obsession-1237257287/",
@@ -998,5 +994,9 @@
   "https://www.film.ru/news/film-po-elden-ring-sravnili-s-tvorchestvom-lincha",
   "title:Фильм по Elden Ring сравнили с творчеством Линча",
   "https://www.film.ru/news/novyy-horror-ot-rezhissera-odno-celoe",
-  "title:Новый хоррор от режиссера «Одно целое»"
+  "title:Новый хоррор от режиссера «Одно целое»",
+  "skip:https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+  "https://gamemag.ru/specials/202608/goty-2026-gamemag-top",
+  "video:2027-01-01:https://gamemag.ru/specials/202608/goty-2026-gamemag-top",
+  "title:Лучшие игры 2026 года — топ редакции GameMAG.ru"
 ]

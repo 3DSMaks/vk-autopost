@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/gta_6/news/v_gta_6_nashli_sposob_navsegda_sohranit_tank_v_garazhe_igroki_mogut_registrirovat_dazhe_zapreschyonnyj_transport-1900937#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://gamemag.ru/news/202610/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
   "skip:https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
   "skip:https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
   "skip:https://www.igromania.ru/news/170799/remejk-bioshock-dobavili-v-million-spiskov-zhelaemogo-za-nedelyu-s-anonsa/",
@@ -998,5 +996,7 @@
   "title:Новый хоррор от режиссера «Одно целое»",
   "skip:https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/",
   "https://kg-portal.ru/comments/136510-komedija-elki-13-zarabotala-bolee-800-millionov-rublej-i-oboshla-predyduschuju-chast-po-sboram/",
-  "title:Комедия \"Ёлки 13\" заработала более 800 миллионов рублей и обошла предыдущую часть по сборам"
+  "title:Комедия \"Ёлки 13\" заработала более 800 миллионов рублей и обошла предыдущую часть по сборам",
+  "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
+  "title:Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)"
 ]

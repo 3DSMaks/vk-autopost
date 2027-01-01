@@ -1,7 +1,4 @@
 [
-  "https://www.film.ru/news/ekranizaciya-outlast",
-  "title:Экранизация Outlast",
-  "skip:https://deadline.com/2026/12/genevieve-bujold-dead-1237254512/",
   "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
   "title:‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
   "skip:https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
@@ -998,5 +995,8 @@
   "title:Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
   "skip:https://www.igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda/",
   "https://www.playground.ru/gta_6/news/gta_6_vyshla_poltora_mesyatsa_nazad_no_uzhe_stala_devyatoj_samoj_prodavaemoj_igroj_v_istorii_obojdya_skyrim_i_the_witcher_3-1905300#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA 6 вышла полтора месяца назад, но уже стала девятой самой продаваемой игрой в истории, обойдя Skyrim и The Witcher 3"
+  "title:GTA 6 вышла полтора месяца назад, но уже стала девятой самой продаваемой игрой в истории, обойдя Skyrim и The Witcher 3",
+  "skip:https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+  "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
+  "title:Final Fantasy Resonance Map and Guide: Your 100% Completion Companion"
 ]

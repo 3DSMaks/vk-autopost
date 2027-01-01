@@ -1,7 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-  "skip:https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
-  "skip:https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/",
   "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
   "title:Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Togethe",
   "skip:https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/gta_6/news/gta_6_vyshla_poltora_mesyatsa_nazad_no_uzhe_stala_devyatoj_samoj_prodavaemoj_igroj_v_istorii_obojdya_skyrim_i_the_witcher_3-1905300#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:GTA 6 вышла полтора месяца назад, но уже стала девятой самой продаваемой игрой в истории, обойдя Skyrim и The Witcher 3",
   "https://www.playground.ru/intergalactic_the_heretic_prophet/news/nil_drakmann_nameknul_v_novogodnem_poste_na_vyhod_intergalactic_the_heretic_prophet_v_2027_godu-1905321#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Нил Дракманн намекнул в новогоднем посте на выход Intergalactic: The Heretic Prophet в 2027 году"
+  "title:Нил Дракманн намекнул в новогоднем посте на выход Intergalactic: The Heretic Prophet в 2027 году",
+  "skip:https://www.film.ru/news/umerla-scenaristka-koshmara-pered-rozhdestvom",
+  "https://www.film.ru/news/vtoroy-sezon-garri-pottera-mozhet-vyyti-ranshe",
+  "title:Второй сезон «Гарри Поттера» может выйти раньше"
 ]

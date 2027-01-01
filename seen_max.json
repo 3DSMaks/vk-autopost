@@ -1,7 +1,4 @@
 [
-  "https://www.igromania.ru/news/170814/sozdateli-007-first-light-anonsirovali-sikvel-on-budet-razvivat-idei-originala/",
-  "title:Создатели 007 First Light анонсировали сиквел — он будет развивать идеи оригинала",
-  "skip:https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
   "https://www.film.ru/news/ekranizaciya-outlast",
   "title:Экранизация Outlast",
   "skip:https://deadline.com/2026/12/genevieve-bujold-dead-1237254512/",
@@ -998,5 +995,8 @@
   "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
   "title:Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
   "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
-  "title:Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences"
+  "title:Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+  "skip:https://www.igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda/",
+  "https://www.playground.ru/gta_6/news/gta_6_vyshla_poltora_mesyatsa_nazad_no_uzhe_stala_devyatoj_samoj_prodavaemoj_igroj_v_istorii_obojdya_skyrim_i_the_witcher_3-1905300#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:GTA 6 вышла полтора месяца назад, но уже стала девятой самой продаваемой игрой в истории, обойдя Skyrim и The Witcher 3"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73990/saber_mozhet_vzyatsya_za_remeyk_knights_of_the_old_republic_2_zayavil_glava_kompanii",
-  "skip:https://www.igromania.ru/news/170925/anime-sekiro-no-defeat-po-sekiro-shadows-die-twice-startuet-v-tsifre-6-yanvarya/",
-  "https://stopgame.ru/newsdata/73996/v_the_witcher_4_syuzhetnye_arki_kovira_i_cintry_budut_tesno_dopolnyat_drug_druga",
   "title:В The Witcher 4 сюжетные арки Ковира и Цинтры будут тесно дополнять друг друга",
   "skip:https://gamemag.ru/news/202674/gears-of-war-creator-everyone-is-using-ai",
   "skip:https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
@@ -998,5 +995,8 @@
   "title:GTA 6 стала главным фаворитом читателей Eurogamer в рейтинге лучших игр 2026 года",
   "https://www.playground.ru/final_fantasy_7/news/sorezhissyor_ff7_remake_vspomnil_kak_volnovalsya_pered_vyhodom_originalnoj_ff7_iz_za_prodazh_v_kruglosutochnyh_magazinah-1905236#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "video:2027-01-01:https://www.playground.ru/final_fantasy_7/news/sorezhissyor_ff7_remake_vspomnil_kak_volnovalsya_pered_vyhodom_originalnoj_ff7_iz_za_prodazh_v_kruglosutochnyh_magazinah-1905236#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Сорежиссёр FF7 Remake вспомнил, как волновался перед выходом оригинальной FF7 из-за продаж в круглосуточных магазинах"
+  "title:Сорежиссёр FF7 Remake вспомнил, как волновался перед выходом оригинальной FF7 из-за продаж в круглосуточных магазинах",
+  "skip:https://www.kinonews.ru/news_144981/",
+  "https://www.film.ru/news/indiya-zapretila-pokaz-vervulfa-roberta-eggersa",
+  "title:Индия запретила показ «Вервульфа» Роберта Эггерса"
 ]

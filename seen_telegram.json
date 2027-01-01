@@ -1,7 +1,4 @@
 [
-  "video:2026-12-24:https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-  "title:Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-  "skip:https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
   "https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
   "video:2026-12-24:https://deadline.com/2026/12/kevin-feige-avengers-secret-wars-end-multiverse-saga-1237257054/",
   "title:Kevin Feige Reveals ‘Avengers: Secret Wars’ Is “The End Of Our Multiverse Saga”",
@@ -998,5 +995,8 @@
   "title:Автор масштабного мода Fallout: Beijing для Fallout 4 показал 37 минут геймплея в разрушенном Пекине",
   "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
   "video:2027-01-01:https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
-  "title:It's happening! Skyblivion finally has a release date"
+  "title:It's happening! Skyblivion finally has a release date",
+  "skip:https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+  "https://www.kinonews.ru/news_144987/",
+  "title:Николас Кейдж хочет сняться в продолжении \"Закулисья реальности\""
 ]

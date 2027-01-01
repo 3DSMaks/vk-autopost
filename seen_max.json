@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/vampire_survivors/news/sozdateli_vampire_survivors_vnezapno_vypustili_v_steam_besplatnuyu_prazdnichnuyu_igru_vampire_party-1901103#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-  "https://www.igromania.ru/news/170817/svezhij-trejler-heroes-of-might-and-magic-iii-remake-posvyatili-fraktsii-bashnya/",
   "title:Свежий трейлер Heroes of Might and Magic III Remake посвятили фракции «Башня»",
   "skip:https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
   "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/fallout_4/news/avtor_masshtabnogo_moda_fallout_beijing_dlya_fallout_4_pokazal_37_minut_gejmpleya_v_razrushennom_pekine-1905384#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Автор масштабного мода Fallout: Beijing для Fallout 4 показал 37 минут геймплея в разрушенном Пекине",
   "https://www.playground.ru/castlevania_belmont_s_curse/news/sozdatel_klassicheskih_castlevania_pohvalil_belmonts_curse_no_pozhalovalsya_na_vysokuyu_slozhnost-1905375#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Создатель классических Castlevania похвалил Belmont's Curse, но пожаловался на высокую сложность"
+  "title:Создатель классических Castlevania похвалил Belmont's Curse, но пожаловался на высокую сложность",
+  "skip:https://variety.com/lists/best-movies-streaming-january-2027/",
+  "https://www.kinonews.ru/news_144995/",
+  "title:Ноя Шнаппа раскритиковали за посещения съемочной площадки сериала \"Гарри Поттер\""
 ]

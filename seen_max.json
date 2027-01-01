@@ -1,9 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170811/playstation-predstavila-trejler-relizov-na-ps5-v-2027-godu-bez-fable-i-nekotoryih-drugih-igr/",
-  "skip:https://gamemag.ru/news/202613/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
-  "skip:https://www.igromania.ru/news/170809/dela-u-ps5-idut-ochen-horosho-prezident-sony-nameknul-chto-playstation-6-vyijdet-eschyo-ne-skoro/",
-  "skip:https://stopgame.ru/newsdata/73955/netherrealm_raskroet_detali_injustice_3_v_yanvare",
-  "skip:https://stopgame.ru/newsdata/73954/bandai_namco_vypustila_demoversiyu_ace_combat_8",
   "skip:https://www.igromania.ru/news/170803/demo-ace-combat-8-wings-of-theve-uzhe-dostupno-na-pc-i-konsolyah-s-prohozhdeniem-kampanii-do-4-missii/",
   "skip:https://www.igromania.ru/news/170802/netherrealm-vernyotsya-s-novostyami-o-supergerojskom-fajtinge-injustice-3-v-yanvare-zhdyom-gejmplej/",
   "skip:https://www.igromania.ru/news/170800/atomic-heart-the-cube-sravnili-s-destiny-i-pohvalili-za-yarkij-mir-i-solo-igru-v-prevyu/",
@@ -998,5 +993,10 @@
   "https://gamemag.ru/news/202736/eks-sotrudnik-epic-games-portiroval-fortnite-na-snes",
   "title:Экс-сотрудник Epic Games портировал Fortnite на SNES",
   "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
-  "title:Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect"
+  "title:Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
+  "skip:https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik",
+  "skip:https://www.playground.ru/queens_domain/news/avtory_rolevoj_igry_queens_domain_otkazalis_ot_sozdaniya_sikvelov_i_zadumali_sleduyuschij_proekt_v_duhe_resident_evil-1905200#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "skip:https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+  "https://www.playground.ru/war_of_the_worlds_siberia/news/v_the_war_of_the_worlds_siberia_pokazali_boi_s_kultistami-1905183#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:В The War of the Worlds: Siberia показали бои с культистами"
 ]

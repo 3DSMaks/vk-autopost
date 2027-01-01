@@ -1,6 +1,4 @@
 [
-  "skip:https://www.film.ru/news/treyler-horrora-vse-krome-prizrakov",
-  "skip:https://kg-portal.ru/comments/136407-tolko-ne-prizraki-trejler/",
   "skip:https://deadline.com/2026/12/box-office-doomsday-dune-3-tuesday-record-1237257314/",
   "https://kg-portal.ru/comments/136362-marinett-protiv-novoj-zlodejki-v-dublirovannom-trejlere-multfilma-ledi-bag-i-superkot-vozvraschenie/",
   "title:Маринетт против новой злодейки в дублированном трейлере мультфильма \"Леди Баг и Супер-Кот. Возвращение\"",
@@ -998,5 +996,7 @@
   "https://www.playground.ru/elder_scrolls_4_oblivion/news/skyblivion_vyjdet_20_marta_2027_goda_komanda_pokazala_finalnyj_dnevnik_razrabotki-1905177#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Skyblivion выйдет 20 марта 2027 года - команда показала финальный дневник разработки",
   "https://www.playground.ru/od/news/hideo_kodzima_pozdravil_fanatov_s_novym_godom_i_rasskazal_o_razrabotke_horrora_od-1905188#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Хидео Кодзима поздравил фанатов с Новым годом и рассказал о разработке хоррора OD"
+  "title:Хидео Кодзима поздравил фанатов с Новым годом и рассказал о разработке хоррора OD",
+  "https://www.film.ru/news/florens-pyu-sygraet-sester-bliznecov",
+  "title:Флоренс Пью сыграет сестер-близнецов"
 ]

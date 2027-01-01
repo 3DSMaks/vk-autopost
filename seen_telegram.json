@@ -1,6 +1,4 @@
 [
-  "skip:https://www.playground.ru/basement_to_the_sky/news/strimer_xqc_vysmeyal_razrabotchika_nedovolnogo_kopirovaniem_ego_igry_nejrosetyu-1902512#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://stopgame.ru/newsdata/73987/issledovanie_dvorca_carya_midasa_iz_tomb_raider_legacy_of_atlantis",
   "https://www.igromania.ru/news/170917/novyie-razrabotchiki-halo-ischut-sotrudnikov-dlya-rabotyi-nad-sleduyuschej-igroj/",
   "title:Новые разработчики Halo ищут сотрудников для работы над следующей игрой серии",
   "skip:https://gamemag.ru/news/202666/resident-evil-requiem-echoes-of-spencer-costs-10-producer-explains-choice-of-protagonist",
@@ -998,5 +996,7 @@
   "https://kg-portal.ru/comments/136510-komedija-elki-13-zarabotala-bolee-800-millionov-rublej-i-oboshla-predyduschuju-chast-po-sboram/",
   "title:Комедия \"Ёлки 13\" заработала более 800 миллионов рублей и обошла предыдущую часть по сборам",
   "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
-  "title:Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance"
+  "title:Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+  "https://gamemag.ru/news/202736/eks-sotrudnik-epic-games-portiroval-fortnite-na-snes",
+  "title:Экс-сотрудник Epic Games портировал Fortnite на SNES"
 ]

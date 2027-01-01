@@ -1,7 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144739/",
-  "https://www.kinonews.ru/news_144735/",
-  "title:Х.А. Байона экранизирует \"Атаку титанов\" для Warner Bros.",
   "skip:https://www.playground.ru/gta_6/news/v_gta_6_nashli_sposob_navsegda_sohranit_tank_v_garazhe_igroki_mogut_registrirovat_dazhe_zapreschyonnyj_transport-1900937#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202610/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
   "skip:https://gamemag.ru/news/202612/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/fable_2026/news/fable_vozglavila_rejting_samyh_bystrorastuschih_igr_po_dobavleniyam_v_vishlist_steam-1905213#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Fable возглавила рейтинг самых быстрорастущих игр по добавлениям в вишлист Steam",
   "https://www.film.ru/news/novyy-horror-ot-rezhissera-odno-celoe",
-  "title:Новый хоррор от режиссера «Одно целое»"
+  "title:Новый хоррор от режиссера «Одно целое»",
+  "skip:https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/",
+  "https://kg-portal.ru/comments/136510-komedija-elki-13-zarabotala-bolee-800-millionov-rublej-i-oboshla-predyduschuju-chast-po-sboram/",
+  "title:Комедия \"Ёлки 13\" заработала более 800 миллионов рублей и обошла предыдущую часть по сборам"
 ]

@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170799/remejk-bioshock-dobavili-v-million-spiskov-zhelaemogo-za-nedelyu-s-anonsa/",
-  "https://www.playground.ru/misc/news/until_dawn_2_god_of_war_laufey_i_final_fantasy_7_revelation_sony_predstavila_linejku_igr_na_2027_god-1900951#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Until Dawn 2, God of War Laufey и Final Fantasy 7 Revelation: Sony представила линейку игр на 2027 год",
   "https://kg-portal.ru/comments/136326-kadry-iz-filma-grejhaund-2/",
   "title:Том Хэнкс опять уходит воевать на Вторую мировую: первые кадры фильма \"Грейхаунд 2\"",
   "skip:https://www.igromania.ru/news/170813/gta-6-pobedila-vo-vseh-svoih-nominatsiyah-v-golosovanii-igrokov-na-playstation-blog-eto-igra-goda/",
@@ -998,5 +995,8 @@
   "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
   "title:Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
   "https://www.playground.ru/simpsons_hit_and_run/news/rejting_esrb_raskryl_novye_podrobnosti_remastera_the_simpsons_hit_run-1905252#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Рейтинг ESRB раскрыл новые подробности ремастера The Simpsons: Hit & Run"
+  "title:Рейтинг ESRB раскрыл новые подробности ремастера The Simpsons: Hit & Run",
+  "skip:https://www.kinonews.ru/news_144981/",
+  "https://www.film.ru/news/indiya-zapretila-pokaz-vervulfa-roberta-eggersa",
+  "title:Индия запретила показ «Вервульфа» Роберта Эггерса"
 ]

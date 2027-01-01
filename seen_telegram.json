@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202666/resident-evil-requiem-echoes-of-spencer-costs-10-producer-explains-choice-of-protagonist",
-  "skip:https://stopgame.ru/newsdata/73988/platinumgames_zamorozila_razrabotku_project_gg",
   "skip:https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
   "https://www.playground.ru/witcher_4/news/the_witcher_4_sdelaet_upor_na_nelinejnoe_povestvovanie_igroki_sami_reshat_kak_raskryvat_istoriyu_tsiri-1902531#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:The Witcher 4 сделает упор на нелинейное повествование - игроки сами решат, как раскрывать историю Цири",
@@ -998,5 +996,7 @@
   "https://gamemag.ru/news/202736/eks-sotrudnik-epic-games-portiroval-fortnite-na-snes",
   "title:Экс-сотрудник Epic Games портировал Fortnite на SNES",
   "https://www.film.ru/news/film-po-elden-ring-sravnili-s-tvorchestvom-lincha",
-  "title:Фильм по Elden Ring сравнили с творчеством Линча"
+  "title:Фильм по Elden Ring сравнили с творчеством Линча",
+  "https://www.film.ru/news/novyy-horror-ot-rezhissera-odno-celoe",
+  "title:Новый хоррор от режиссера «Одно целое»"
 ]

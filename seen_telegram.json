@@ -1,7 +1,4 @@
 [
-  "skip:https://www.playground.ru/misc/news/hochu_ponyat_zamysel_geniev_marvel_dzhonatan_mejdzhors_vyskazalsya_o_mstitelyah_sudnyj_den-1902678#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-  "https://www.playground.ru/star_wars_knights_of_the_old_republic/news/fanaty_podozrevayut_chto_remejk_kotor_vyjdet_uzhe_v_blizhajshie_dni-1902679#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Фанаты подозревают, что ремейк KOTOR выйдет уже в ближайшие дни",
   "skip:https://www.kinonews.ru/news_144843/",
   "https://www.kinonews.ru/news_144846/",
@@ -998,5 +995,8 @@
   "title:Ноя Шнаппа раскритиковали за посещения съемочной площадки сериала \"Гарри Поттер\"",
   "skip:https://variety.com/lists/best-movies-streaming-january-2027/",
   "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
-  "title:‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal"
+  "title:‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+  "skip:https://www.film.ru/news/ilon-mask-ne-uspel-vypustit-ii-ekranizaciyu-odissei",
+  "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
+  "title:Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’"
 ]

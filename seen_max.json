@@ -1,8 +1,4 @@
 [
-  "skip:https://www.kinonews.ru/news_144738/",
-  "https://www.film.ru/news/reyting-marvel-ot-variety",
-  "title:Рейтинг Marvel от Variety",
-  "skip:https://www.playground.ru/misc/news/mstiteli_sudnyj_den_poluchili_hudshuyu_otsenku_zritelej_v_istorii_franshizy_film_zarabotal_b_po_cinemascore-1901177#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://gamemag.ru/news/202621/vylazka-likvidatorov-predstavleno-25-minut-geympleya-atomic-heart-the-cube",
   "skip:https://www.igromania.ru/news/170820/v-vyisokootsenyonnoj-call-of-duty-modern-warfare-4-prohodit-aktsiya-s-besplatnoj-igroj-do-21-dekabrya/",
   "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
@@ -998,5 +994,9 @@
   "skip:https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
   "skip:https://www.pcgamer.com/games/new-cozy-games-january-2027/",
   "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
-  "title:EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs"
+  "title:EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+  "skip:https://variety.com/lists/biggest-movies-2027-most-anticipated/",
+  "skip:https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+  "https://www.film.ru/news/vtoroy-sezon-garri-pottera-mozhet-vyyti-ranshe",
+  "title:Второй сезон «Гарри Поттера» может выйти раньше"
 ]

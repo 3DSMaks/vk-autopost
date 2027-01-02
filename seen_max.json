@@ -1,8 +1,4 @@
 [
-  "skip:https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
-  "skip:https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
-  "skip:https://www.kinonews.ru/news_144748/",
-  "skip:https://www.kinonews.ru/news_144747/",
   "skip:https://www.kinonews.ru/news_144738/",
   "https://www.film.ru/news/reyting-marvel-ot-variety",
   "title:Рейтинг Marvel от Variety",
@@ -998,5 +994,9 @@
   "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
   "title:Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year’s Eve: Celeb Red Carpet Photos (December 2026)",
   "https://www.playground.ru/tales_of_the_abyss_reprise/news/prodyuser_serii_tales_of_podtverdil_razrabotku_novoj_originalnoj_igry_naryadu_s_remejkom_tales_of_the_abyss-1905401#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Продюсер серии Tales of подтвердил разработку новой оригинальной игры наряду с ремейком Tales of the Abyss"
+  "title:Продюсер серии Tales of подтвердил разработку новой оригинальной игры наряду с ремейком Tales of the Abyss",
+  "skip:https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+  "skip:https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+  "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+  "title:EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs"
 ]

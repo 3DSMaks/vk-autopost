@@ -1,6 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202621/vylazka-likvidatorov-predstavleno-25-minut-geympleya-atomic-heart-the-cube",
-  "skip:https://www.igromania.ru/news/170820/v-vyisokootsenyonnoj-call-of-duty-modern-warfare-4-prohodit-aktsiya-s-besplatnoj-igroj-do-21-dekabrya/",
   "https://stopgame.ru/newsdata/73959/vo_vtornik_nintendo_provedet_efir_o_filme_the_legend_of_zelda",
   "title:Во вторник Nintendo проведёт эфир о фильме The Legend of Zelda",
   "skip:https://www.igromania.ru/news/170829/sozdatelej-007-first-light-i-sleduyuschej-igryi-o-bonde-sprosili-o-vozmozhnom-krossovere-s-tomb-raider/",
@@ -998,5 +996,7 @@
   "skip:https://variety.com/lists/biggest-movies-2027-most-anticipated/",
   "skip:https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
   "https://www.film.ru/news/vtoroy-sezon-garri-pottera-mozhet-vyyti-ranshe",
-  "title:Второй сезон «Гарри Поттера» может выйти раньше"
+  "title:Второй сезон «Гарри Поттера» может выйти раньше",
+  "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
+  "title:Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors"
 ]

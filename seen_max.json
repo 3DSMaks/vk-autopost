@@ -1,8 +1,4 @@
 [
-  "https://www.playground.ru/witcher_4/news/razrabotchiki_the_witcher_4_perebrali_okolo_50_variantov_stseny_mutatsii_tsiri_radi_dostovernoj_peredachi_boli-1901244#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Разработчики The Witcher 4 перебрали около 50 вариантов сцены мутации Цири ради достоверной передачи боли",
-  "https://www.igromania.ru/news/170828/bethesda-nemnogo-rasskazala-o-tom-chto-zhdyot-fallout-76-v-nastupayuschem-2027-godu-i-ne-tolko/",
-  "title:Bethesda немного рассказала о том, что ждёт Fallout 76﻿ в наступающем 2027 году и не только",
   "skip:https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
   "https://www.kinonews.ru/news_144752/",
   "title:Съемки фильма \"Мстители: Секретные войны\" еще не начались",
@@ -998,5 +994,9 @@
   "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
   "title:What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
   "https://www.kinonews.ru/news_144987/",
-  "title:Николас Кейдж хочет сняться в продолжении \"Закулисья реальности\""
+  "title:Николас Кейдж хочет сняться в продолжении \"Закулисья реальности\"",
+  "skip:https://www.film.ru/news/mstiteli-doktor-dum-slili-v-set",
+  "skip:https://www.kinonews.ru/news_144997/",
+  "https://www.film.ru/news/umerla-scenaristka-koshmara-pered-rozhdestvom",
+  "title:Умерла сценаристка «Кошмара перед Рождеством»"
 ]

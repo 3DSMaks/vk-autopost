@@ -1,7 +1,4 @@
 [
-  "skip:https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
-  "skip:https://www.playground.ru/gta_6/news/sozdatel_vodka_podtverdil_chto_svernul_pk_port_gta_6_iz_za_ugroz_ot_take_two_i_peredal_poslednie_slova_soobschestvu-1902861#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "skip:https://www.igromania.ru/news/170955/populyarnyij-pcport-gta-6-pod-nazvaniem-vodka-zakryili/",
   "https://stopgame.ru/newsdata/74001/jurassic_park_survival_dolzhna_snesti_lyudyam_kryshu_uveren_boss_saber_interactive",
   "title:Jurassic Park: Survival должна «снести людям крышу», уверен босс Saber Interactive",
   "skip:https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
@@ -998,5 +995,8 @@
   "https://www.playground.ru/infamous_second_son/news/eksklyuziv_ps4_infamous_first_light_poluchil_neofitsialnyj_pk_port_s_trassirovkoj_luchej_dlss_i_280_fps-1905518#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Эксклюзив PS4 inFAMOUS First Light получил неофициальный ПК-порт с трассировкой лучей, DLSS и 280 FPS",
   "https://www.playground.ru/gta_6/news/gta_vi_uvelichila_dolyu_igr_dorozhe_50_na_30_odnako_pochti_79_prodazh_prihoditsya_na_proekty_deshevle_20-1905519#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:GTA VI увеличила долю игр дороже 50 на 30%, однако почти 79% продаж приходится на проекты дешевле 20"
+  "title:GTA VI увеличила долю игр дороже 50 на 30%, однако почти 79% продаж приходится на проекты дешевле 20",
+  "skip:https://www.kinonews.ru/news_145000/",
+  "https://www.film.ru/news/milliard-cheburashki-3",
+  "title:Миллиард Чебурашки 3"
 ]

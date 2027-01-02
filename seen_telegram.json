@@ -1,7 +1,4 @@
 [
-  "title:Максим Аверин отправится в новогоднее путешествие в спин-оффе \"Склифосовского\"",
-  "skip:https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-  "https://www.igromania.ru/news/170956/v-warhammer-40000-space-marine-2-startovalo-sobyitie-s-novogodnimi-ubijstvami-i-prizami/",
   "title:В Warhammer 40,000: Space Marine 2 стартовало событие с «новогодними» убийствами и призами",
   "skip:https://www.playground.ru/sea_of_stars/news/sea_of_stars_sunset_edition_stala_besplatnoj_igroj_v_epic_games_store_na_rozhdestvo-1902865#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.igromania.ru/news/170962/rashvalennuyu-rolevuyu-igru-sea-of-stars-stali-besplatno-otdavat-v-epic-games-store/",
@@ -998,5 +995,8 @@
   "title:GTA 6 вчера принесла 15,2 млн долларов выручки, было продано около 187 тысяч копий — аналитики",
   "skip:https://www.igromania.ru/news/171121/glava-xbox-verit-chto-igrovaya-industriya-pomozhet-razvitiyu-iskusstvennogo-intellekta/",
   "https://www.igromania.ru/news/171131/fanatyi-igr-naughty-dog-razbirayut-post-nila-drakmanna-v-ozhidanii-intergalactic-the-heretic-prophet/",
-  "title:Фанаты игр Naughty Dog разбирают пост Нила Дракманна в ожидании Intergalactic: The Heretic Prophet"
+  "title:Фанаты игр Naughty Dog разбирают пост Нила Дракманна в ожидании Intergalactic: The Heretic Prophet",
+  "skip:https://www.playground.ru/escape_from_tarkov/news/glava_battlestate_games_poobeschal_ne_zakryvat_single_player_tarkov_i_dopustil_poyavlenie_ofitsialnoj_podderzhki_modov-1905526#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.playground.ru/infamous_second_son/news/eksklyuziv_ps4_infamous_first_light_poluchil_neofitsialnyj_pk_port_s_trassirovkoj_luchej_dlss_i_280_fps-1905518#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Эксклюзив PS4 inFAMOUS First Light получил неофициальный ПК-порт с трассировкой лучей, DLSS и 280 FPS"
 ]

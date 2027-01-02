@@ -1,9 +1,4 @@
 [
-  "title:В «Майкле» был использован ИИ",
-  "skip:https://stopgame.ru/newsdata/73998/lego_the_incredibles_vnezapno_ischezla_iz_steam_pryamo_vo_vremya_rasprodazhi",
-  "skip:https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-  "https://www.playground.ru/call_of_duty_modern_warfare_4/news/call_of_duty_modern_warfare_4_prodalas_tirazhom_bolee_2_5_mln_kopij_v_steam-1902779#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "title:Call of Duty: Modern Warfare 4 продалась тиражом более 2,5 млн копий в Steam",
   "skip:https://www.igromania.ru/news/170953/v-rukovodstve-capcom-oboznachili-pozitsiyu-kompanii-po-generativnomu-ii/",
   "skip:https://www.playground.ru/misc/news/tvorchestvo_ostanetsya_za_lyudmi_prezident_capcom_isklyuchil_zamenu_avtorov_nejrosetyami-1902801#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "skip:https://www.playground.ru/world_of_warcraft/news/team_liquid_ispolzuet_ii_dlya_podgotovki_k_race_to_world_first_v_world_of_warcraft-1902772#utm_source=rss&utm_medium=referral&utm_campaign=news",
@@ -998,5 +993,10 @@
   "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/",
   "title:Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
   "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
-  "title:Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)"
+  "title:Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
+  "skip:https://www.film.ru/news/mstiteli-doktor-dum-slili-v-set",
+  "skip:https://www.kinonews.ru/news_144997/",
+  "skip:https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
+  "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
+  "title:‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand"
 ]

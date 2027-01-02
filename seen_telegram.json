@@ -1,9 +1,4 @@
 [
-  "skip:https://gamemag.ru/news/202680/fable-doesnt-restrict-how-many-npcs-you-can-romance-but-the-punishingly-expensive-divorce-and-blackm",
-  "skip:https://stopgame.ru/newsdata/73999/v_fable_net_ogranicheniy_po_chislu_suprugov_no_razvod_vletit_v_kopeechku",
-  "https://gamemag.ru/news/202681/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
-  "title:Лара Крофт в Греции: Появился новый геймплей Tomb Raider: Legacy of Atlantis",
-  "https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/",
   "title:James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
   "skip:https://www.film.ru/articles/recenziya-na-film-basta-nachalo-igry-dramu-o-stanovlenii-molodogo-repera-v-rostove-na-donu",
   "https://www.kinonews.ru/news_144849/",
@@ -998,5 +993,10 @@
   "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/",
   "title:Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
   "https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/",
-  "title:Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73"
+  "title:Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
+  "skip:https://stopgame.ru/newsdata/74042/na_sleduyuschey_nedele_proydet_novaya_demonstraciya_geympleya_stranger_than_heaven",
+  "skip:https://www.igromania.ru/news/171125/datu-reliza-ekshena-tides-of-annihilation-s-grejs-iz-resident-evil-requiem-raskroyut-v-etom-mesyatse/",
+  "skip:https://www.playground.ru/tides_of_annihilation/news/razrabotchiki_tides_of_annihilation_poobeschali_nazvat_datu_reliza_igry_do_kontsa_yanvarya-1905473#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "https://www.igromania.ru/news/171128/gta-6-vchera-prinesla-152-mln-dollarov-vyiruchki-byilo-prodano-okolo-187-tyisyach-kopij-analitiki/",
+  "title:GTA 6 вчера принесла 15,2 млн долларов выручки, было продано около 187 тысяч копий — аналитики"
 ]

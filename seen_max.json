@@ -1,8 +1,4 @@
 [
-  "skip:https://stopgame.ru/newsdata/73961/avtory_vampire_survivors_vypustili_pati_igru_vampire_party_ee_mozhno_zabrat_besplatno_do_20_dekabrya",
-  "skip:https://www.igromania.ru/news/170821/sozdavshaya-vampire-survivors-studiya-vyipustila-pati-igru-v-kotoroj-nado-kidatsya-kamnyami/",
-  "skip:https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-  "https://www.playground.ru/gta_6/news/igroki_gta_6_nashli_sekretnuyu_papku_kela_s_kompromatom_na_brajana-1901281#utm_source=rss&utm_medium=referral&utm_campaign=news",
   "title:Игроки GTA 6 нашли секретную папку Кэла с компроматом на Брайана",
   "skip:https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
   "skip:https://kg-portal.ru/comments/136337-poigraem-skydance-snimet-film-po-halo-i-serial-warcraft-ot-sozdatelej-follaut/",
@@ -998,5 +994,9 @@
   "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
   "title:‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
   "https://www.film.ru/news/frankenshteyn-i-drakula-v-obshchestvennom-dostoyanii",
-  "title:Франкенштейн и Дракула в общественном достоянии"
+  "title:Франкенштейн и Дракула в общественном достоянии",
+  "skip:https://stopgame.ru/newsdata/74042/na_sleduyuschey_nedele_proydet_novaya_demonstraciya_geympleya_stranger_than_heaven",
+  "skip:https://gamemag.ru/news/202737/voyna-nachinaetsya-predstavlen-treyler-vtorogo-sezona-seriala-zvezdnye-voyny-asoka",
+  "https://www.playground.ru/infamous_second_son/news/eksklyuziv_ps4_infamous_first_light_poluchil_neofitsialnyj_pk_port_s_trassirovkoj_luchej_dlss_i_280_fps-1905518#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "title:Эксклюзив PS4 inFAMOUS First Light получил неофициальный ПК-порт с трассировкой лучей, DLSS и 280 FPS"
 ]

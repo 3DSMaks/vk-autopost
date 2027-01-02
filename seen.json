@@ -1,5 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
   "skip:https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
   "https://deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534/",
   "title:Skydance CEOs Say “More Change Ahead” At Company, Thank Staffers In Year-End Letter",
@@ -998,5 +997,6 @@
   "title:Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
   "posted:2027-01-02T07:37:53+00:00",
   "https://www.kinonews.ru/news_144997/",
-  "title:Полная версия \"Мстителей: Доктор Дум\" утекла в интернет в 4K"
+  "title:Полная версия \"Мстителей: Доктор Дум\" утекла в интернет в 4K",
+  "skip:https://www.film.ru/news/mstiteli-doktor-dum-slili-v-set"
 ]

@@ -1,6 +1,4 @@
 [
-  "skip:https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
-  "https://www.kinonews.ru/news_144752/",
   "title:Съемки фильма \"Мстители: Секретные войны\" еще не начались",
   "skip:https://www.kinonews.ru/news_144751/",
   "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
@@ -998,5 +996,7 @@
   "skip:https://www.film.ru/news/mstiteli-doktor-dum-slili-v-set",
   "skip:https://www.kinonews.ru/news_144997/",
   "https://www.film.ru/news/umerla-scenaristka-koshmara-pered-rozhdestvom",
-  "title:Умерла сценаристка «Кошмара перед Рождеством»"
+  "title:Умерла сценаристка «Кошмара перед Рождеством»",
+  "https://www.igromania.ru/news/171122/stranger-than-heaven-sozdatelej-yakuza-poluchit-novuyu-gejmplejnuyu-prezentatsiyu-na-sleduyuschej-nedele/",
+  "title:Stranger Than Heaven создателей Yakuza получит новую геймплейную презентацию на следующей неделе"
 ]

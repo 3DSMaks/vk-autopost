@@ -1,7 +1,4 @@
 [
-  "skip:https://www.film.ru/news/novye-ekranizacii-halo-i-warcraft",
-  "skip:https://www.film.ru/news/kto-sygraet-v-remeyke-magii-sema-reymi",
-  "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
   "title:Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
   "https://www.kinonews.ru/news_144750/",
   "title:Skydance снимет фильм по игре \"Halo\" и сериал по вселенной \"Warcraft\"",
@@ -998,5 +995,8 @@
   "https://www.igromania.ru/news/171122/stranger-than-heaven-sozdatelej-yakuza-poluchit-novuyu-gejmplejnuyu-prezentatsiyu-na-sleduyuschej-nedele/",
   "title:Stranger Than Heaven создателей Yakuza получит новую геймплейную презентацию на следующей неделе",
   "https://stopgame.ru/newsdata/74040/komanda_arholosa_rasformirovana_kontentnaya_podderzhka_zavershena",
-  "title:Команда «Архолоса» расформирована — контентная поддержка завершена"
+  "title:Команда «Архолоса» расформирована — контентная поддержка завершена",
+  "skip:https://www.kinonews.ru/news_144996/",
+  "https://www.film.ru/news/novyy-treyler-vtoroy-asoki",
+  "title:Новый трейлер второй Асоки"
 ]
